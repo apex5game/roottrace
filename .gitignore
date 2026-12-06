@@ -1,0 +1,16 @@
+# PDF documents
+*.pdf
+
+# Dependencies & build artifacts
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

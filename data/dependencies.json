@@ -1,0 +1,1047 @@
+[
+  {
+    "from": "frac.factors-lcm",
+    "to": "frac.basic-property-simplify",
+    "strength": "hard",
+    "reason": "约分化为最简分数需要快速找出分子与分母的最大公因数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.meaning",
+    "to": "frac.basic-property-simplify",
+    "strength": "hard",
+    "reason": "不理解分数代表等分份数与整体的关系，就无法理解分子分母同乘同除非零数时大小不变",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.factors-lcm",
+    "to": "frac.common-denominator",
+    "strength": "hard",
+    "reason": "异分母通分的第一步就是求两个分母的最小公倍数作为公分母",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.basic-property-simplify",
+    "to": "frac.common-denominator",
+    "strength": "hard",
+    "reason": "通分的本质是运用分数基本性质将异分母分数等值扩倍为同分母分数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.meaning",
+    "to": "frac.decimal-convert",
+    "strength": "hard",
+    "reason": "分数用分子除以分母化小数直接依赖分数与除法的关系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.basic-property-simplify",
+    "to": "frac.decimal-convert",
+    "strength": "hard",
+    "reason": "有限小数写成分母为 10、100 的分数后，必须通过约分化为最简分数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.common-denominator",
+    "to": "frac.add-sub-unlike",
+    "strength": "hard",
+    "reason": "异分母分数分数单位不同，不会通分则异分母加减法完全无从下手",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.basic-property-simplify",
+    "to": "frac.add-sub-unlike",
+    "strength": "soft",
+    "reason": "异分母加减算出结果后常需约分化简，未熟练约分会导致结果未化最简但加减主流程可通",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.meaning",
+    "to": "frac.mul-div",
+    "strength": "hard",
+    "reason": "理解一个数的几分之几与倒数概念建立在分数意义与除法之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.basic-property-simplify",
+    "to": "frac.mul-div",
+    "strength": "hard",
+    "reason": "分数乘除法中的交叉约分与结果化简直接依赖约分技能",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.mul-div",
+    "to": "frac.ratio-proportion",
+    "strength": "hard",
+    "reason": "求比值与化简分数比直接运用分数除法和交叉约分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.meaning",
+    "to": "rat.number-line-sign",
+    "strength": "hard",
+    "reason": "在数轴上标出和读取负分数刻度需要将单位长度等分，依赖分数的意义",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.common-denominator",
+    "to": "rat.number-line-sign",
+    "strength": "soft",
+    "reason": "比较两个负异分母分数的大小时需先通分比较绝对值大小",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.number-line-sign",
+    "to": "rat.abs-value",
+    "strength": "hard",
+    "reason": "绝对值的几何定义就是数轴上表示该数的点到原点的距离",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.number-line-sign",
+    "to": "rat.add-sub",
+    "strength": "hard",
+    "reason": "有理数异号相加确定正负号及相反数抵消规则建立在正负数与数轴方向之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.add-sub-unlike",
+    "to": "rat.add-sub",
+    "strength": "soft",
+    "reason": "遇到异分母负分数加减时需用到通分，但有理数符号法则本身可通过整数与同分母分数掌握",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.number-line-sign",
+    "to": "rat.mul-div",
+    "strength": "hard",
+    "reason": "理解负号代表取相反数是掌握“同号得正、异号得负”乘除符号法则的前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.mul-div",
+    "to": "rat.mul-div",
+    "strength": "hard",
+    "reason": "有理数乘除法确定正负号后，绝对值运算直接就是小学的分数乘除与乘倒数法则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.add-sub",
+    "to": "rat.mixed-ops",
+    "strength": "hard",
+    "reason": "四则混合运算在完成乘除展开后，必须通过有理数加减与去括号变号求得最终结果",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.mul-div",
+    "to": "rat.mixed-ops",
+    "strength": "hard",
+    "reason": "混合运算中的乘除环节以及负数对括号用乘法分配律展开，依赖有理数乘除符号与分数约分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.add-sub-unlike",
+    "to": "rat.mixed-ops",
+    "strength": "hard",
+    "reason": "括号内异分母分数加减（如 1/3 - 1/4）是有理数混合运算的高频组成部分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.decimal-convert",
+    "to": "rat.mixed-ops",
+    "strength": "soft",
+    "reason": "混合算式中同时出现小数与分数时，熟悉分小数互化能显著简化计算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.add-sub",
+    "to": "eq.alg-expr-combine",
+    "strength": "hard",
+    "reason": "合并同类项本质是系数做有理数加减，括号前带负号去括号变号源自减去整体的符号法则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "eq.alg-expr-combine",
+    "strength": "soft",
+    "reason": "带负系数的括号展开（如 -2(2x - 5)）运用了有理数乘法分配律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.alg-expr-combine",
+    "to": "eq.transpose-solve",
+    "strength": "hard",
+    "reason": "移项把含未知数项归到同侧后，必须合并同类项化简为 ax = b 才能继续求解",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.mul-div",
+    "to": "eq.transpose-solve",
+    "strength": "hard",
+    "reason": "解方程最后一步系数化为 1（两边同除以负系数或分数系数）直接依赖有理数除法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.ratio-proportion",
+    "to": "eq.transpose-solve",
+    "strength": "soft",
+    "reason": "解比例交叉相乘转化为整式方程与一元一次方程互为印证",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "eq.clear-denominator",
+    "strength": "hard",
+    "reason": "含分母方程完成去分母后即转化为带括号的整系数一元一次方程，不会移项求解则无法收尾",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "frac.common-denominator",
+    "to": "eq.clear-denominator",
+    "strength": "hard",
+    "reason": "去分母找各分母最小公倍数并对分子扩倍，与小学异分母通分的底层算理完全一致",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "eq.clear-denominator",
+    "strength": "soft",
+    "reason": "展开去分母后的负系数分子括号及代回分数根验算时，有理数混合运算能防止变号错误",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.clear-denominator",
+    "to": "eq.word-problem-linear",
+    "strength": "hard",
+    "reason": "行程、工程与比例分配应用题列出的方程常带分母，不会去分母解方程就求不出答案",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "eq.system-2var",
+    "strength": "hard",
+    "reason": "二元一次方程组通过消元去掉一个未知数后，直接变成解一元一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.alg-expr-combine",
+    "to": "eq.system-2var",
+    "strength": "hard",
+    "reason": "两式相加减消元时对各项系数进行加减及变号，直接依赖整式加减与合并同类项",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "eq.linear-inequality",
+    "strength": "hard",
+    "reason": "解一元一次不等式的去括号、移项、合并同类项步骤与解一元一次方程完全同构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.number-line-sign",
+    "to": "eq.linear-inequality",
+    "strength": "hard",
+    "reason": "理解两边乘除负数不等号变向以及在数轴上表示不等式解集依赖负数大小与数轴认知",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "eq.abs-value-linear",
+    "strength": "hard",
+    "reason": "含绝对值一次方程分类拆开绝对值后就是解两个标准一元一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.abs-value",
+    "to": "eq.abs-value-linear",
+    "strength": "hard",
+    "reason": "理解为什么 |ax+b|=c (c>0) 必须拆成 +c 和 -c 两个分支，完全取决于绝对值的意义",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.number-line-sign",
+    "to": "func.coord-point",
+    "strength": "hard",
+    "reason": "平面直角坐标系由两条垂直数轴构成，四象限正负号与点坐标读取完全依赖数轴概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "func.concept-eval",
+    "strength": "hard",
+    "reason": "已知自变量 x（尤其含负分数）代入 y=kx+b 计算函数值，每一步都是有理数混合运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "func.concept-eval",
+    "strength": "hard",
+    "reason": "已知函数值 y 反求对应的自变量 x，本质就是移项解一元一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "func.coord-point",
+    "to": "func.graph-properties",
+    "strength": "hard",
+    "reason": "定位坐标轴交点 (0,b)、(-b/k,0) 及判断直线经过象限，必须先掌握直角坐标系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "func.concept-eval",
+    "to": "func.graph-properties",
+    "strength": "hard",
+    "reason": "求与 x 轴交点必须令函数值 y=0 反求 x，增减性也建立在 x 变化引起 y 变化之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "func.graph-properties",
+    "to": "func.find-formula",
+    "strength": "hard",
+    "reason": "待定系数法常需从图像读取截距与经过点坐标，不理解图像与表达式对应关系则无法列式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.system-2var",
+    "to": "func.find-formula",
+    "strength": "hard",
+    "reason": "将两个一般点坐标代入 y=kx+b 后，正是通过解关于 k、b 的二元一次方程组求出解析式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.clear-denominator",
+    "to": "func.find-formula",
+    "strength": "soft",
+    "reason": "当坐标或斜率含分数时，消元与反代常涉及分数系数一次方程运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "func.find-formula",
+    "to": "func.intersection-application",
+    "strength": "hard",
+    "reason": "双方案对比综合题需要先用待定系数法写出两条直线的表达式，才能联立求交点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.linear-inequality",
+    "to": "func.intersection-application",
+    "strength": "soft",
+    "reason": "比较哪一种方案更省钱（y1 < y2）对应一次函数与一元一次不等式的图像解法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.word-problem-linear",
+    "to": "func.intersection-application",
+    "strength": "soft",
+    "reason": "理解两方案费用相等对应临界点方程的建模思路与一次方程应用题相通",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "func.find-formula",
+    "to": "func.piecewise-linear",
+    "strength": "hard",
+    "reason": "分段一次函数的每一段都需要单独建立或用待定系数法求出一次函数表达式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.word-problem-linear",
+    "to": "func.piecewise-linear",
+    "strength": "hard",
+    "reason": "阶梯水电费、打车起步价等分段关系需要先理清超出部分的文字等量建模",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.angle-measure",
+    "to": "geo.comp-supp-angles",
+    "strength": "hard",
+    "reason": "余角（90°）与补角（180°）的计算直接建立在直角、平角度数概念与拼角加减之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "geo.comp-supp-angles",
+    "strength": "soft",
+    "reason": "解决余角与补角倍数关系题（如补角是余角 3 倍）需设未知数解一元一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.comp-supp-angles",
+    "to": "geo.parallel-lines",
+    "strength": "hard",
+    "reason": "三线八角中的对顶角相等、邻补角与同旁内角互补（180°）直接依赖补角与对顶角性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.parallel-lines",
+    "to": "geo.triangle-angles",
+    "strength": "hard",
+    "reason": "三角形内角和 180° 定理的标准证明正是过顶点作平行线利用内错角相等拼成平角",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.area-triangle-quad",
+    "to": "geo.triangle-angles",
+    "strength": "soft",
+    "reason": "对三角形基本要素（顶点、对应边高、直角三角形特征）的几何直观有辅助支撑作用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.triangle-angles",
+    "to": "geo.congruent-triangles",
+    "strength": "hard",
+    "reason": "由 ASA 推导 AAS 以及在全等证明中导角证对应角相等，必须依赖三角形内角和与外角定理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "geo.parallel-lines",
+    "to": "geo.congruent-triangles",
+    "strength": "hard",
+    "reason": "初中全等三角形证明题十有八九利用平行线导内错角/同位角相等来凑齐 ASA、AAS 或 SAS 条件",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.pronouns-cases",
+    "to": "eng.sentence-skeleton",
+    "strength": "hard",
+    "reason": "判断句子主语和宾语位置必须先分清代词的主格（主语位）与宾格（宾语位）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.present-simple-3sg",
+    "strength": "hard",
+    "reason": "判断主语是否为第三人称单数（如不可数名词作单数、复数名词作复数）直接依赖名词单复数与可数性",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.sentence-skeleton",
+    "strength": "hard",
+    "reason": "分清主系表（用 be 动词）与主谓宾（用实义动词）是建立正确英语句型骨架的前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.present-simple-3sg",
+    "strength": "hard",
+    "reason": "一般现在时否定句与疑问句用 doesn’t / does 还原原形，直接建立在助动词与 be 动词分工之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.past-simple-irregular",
+    "strength": "hard",
+    "reason": "一般过去时中 was/were 与实义动词过去式及 didn’t + 原形的分工完全沿用 be 与 do 的底层规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.future-and-modals",
+    "strength": "soft",
+    "reason": "be going to 结构中的 be 动词变形及情态动词直接提前变疑问与基础助动词逻辑一致",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.past-simple-irregular",
+    "to": "eng.present-perfect",
+    "strength": "hard",
+    "reason": "现在完成时既需要熟练掌握不规则动词过去分词变化，又必须与一般过去时的时间边界做精准对比",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.past-simple-irregular",
+    "to": "eng.passive-voice",
+    "strength": "hard",
+    "reason": "被动语态（be + 过去分词）在各时态下的变形直接依赖 was/were 与动词过去分词积累",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.passive-voice",
+    "strength": "hard",
+    "reason": "不理解主语、谓语、宾语的动作执行与承受关系，就无法判断何时该用被动语态",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.non-finite-verbs",
+    "strength": "hard",
+    "reason": "只有理解“一个简单句只能有一个谓语动词”的骨架原则，才能明白为何第二个动词必须变为 to do 或 doing",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.wh-question-order",
+    "strength": "hard",
+    "reason": "把特殊疑问句转回陈述语序时，必须准确区分“直接移动 be/情态动词”与“去掉 do/does/did 并还原实义动词时态”",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.wh-question-order",
+    "strength": "hard",
+    "reason": "去掉助动词 does 转回陈述语序时（如 where he lives），必须给实义动词补回三单 -s",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.past-simple-irregular",
+    "to": "eng.wh-question-order",
+    "strength": "hard",
+    "reason": "去掉助动词 did 转回陈述语序时（如 where he went），必须把实义动词变回过去式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.wh-question-order",
+    "to": "eng.object-clause",
+    "strength": "hard",
+    "reason": "宾语从句头号高频考点就是“必须使用陈述句语序”，不会疑问转陈述则逢考必错",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.present-perfect",
+    "to": "eng.object-clause",
+    "strength": "soft",
+    "reason": "宾语从句主句为过去时从句需做时态退格（如一般过去或过去完成），依赖扎实的时态体系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.future-and-modals",
+    "to": "eng.adverbial-clause",
+    "strength": "hard",
+    "reason": "“主将从现”规则要求主句准确使用 will / 情态动词，从句使用一般现在时",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.adverbial-clause",
+    "strength": "hard",
+    "reason": "条件与时间状语从句用一般现在时代替将来时（如 If it rains），主语为三单时极易漏加 -s",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.adverbial-clause",
+    "to": "eng.object-clause",
+    "strength": "soft",
+    "reason": "中考常把 if 引导的条件状语从句（主将从现）与 if 引导的宾语从句（是否，正常用 will）放在一起对比考查",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.relative-clause",
+    "strength": "hard",
+    "reason": "选准定语从句关系代词（who/which/whose）必须先分析从句内部缺主语、宾语还是定语成分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.pronouns-cases",
+    "to": "eng.relative-clause",
+    "strength": "hard",
+    "reason": "关系代词本质就是代替先行词在从句中充当主格、宾格或所有格（whose 对应物主代词）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.relative-clause",
+    "strength": "soft",
+    "reason": "关系代词作从句主语时，从句谓语动词单复数必须与前面先行词的单复数保持一致",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.speed-ratio",
+    "strength": "hard",
+    "reason": "速度计算经常需要在 m/s 与 km/h（进率 3.6）以及分钟与小时之间准确换算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.mass-density",
+    "strength": "hard",
+    "reason": "密度计算必须在 g/cm³（mL）与 kg/m³ 两套单位及体积单位之间无误换算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.pressure-solid-liquid",
+    "strength": "hard",
+    "reason": "固体压强受力面积常给 cm²、液体压强深度常给 cm，不换算为 m² 与 m 会相差百倍万倍",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.mass-density",
+    "to": "phy.force-gravity-friction",
+    "strength": "hard",
+    "reason": "重力计算 G=mg 建立在质量概念与单位换算之上，常需由 ρ=m/V 先求质量再求重力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.speed-ratio",
+    "to": "phy.two-force-balance",
+    "strength": "soft",
+    "reason": "理解“匀速直线运动”与“静止”同属平衡状态，需要先在 s-t / v-t 图像中准确识别匀速直线运动",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.force-gravity-friction",
+    "to": "phy.two-force-balance",
+    "strength": "hard",
+    "reason": "对物体做二力平衡分析必须先准确找出重力、支持力、拉力与摩擦力的方向",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.force-gravity-friction",
+    "to": "phy.pressure-solid-liquid",
+    "strength": "hard",
+    "reason": "水平面上固体对接触面的压力大小 F=G，直接依赖重力计算与压力方向辨析",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.mass-density",
+    "to": "phy.pressure-solid-liquid",
+    "strength": "hard",
+    "reason": "液体压强公式 p=ρgh 及柱体压强推导均直接建立在密度概念与计算之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.pressure-solid-liquid",
+    "to": "phy.buoyancy-archimedes",
+    "strength": "hard",
+    "reason": "浮力产生的本质原因就是液体对物体上下表面的压力差，综合大题常将浮力与液体压强变化联考",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.two-force-balance",
+    "to": "phy.buoyancy-archimedes",
+    "strength": "hard",
+    "reason": "漂浮与悬浮时 F浮=G物、称重法 F浮=G-F拉，本质全都是竖直方向上的受力平衡方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.mass-density",
+    "to": "phy.buoyancy-archimedes",
+    "strength": "hard",
+    "reason": "通过比较物体密度 ρ物 与液体密度 ρ液 判断上浮下沉，以及阿基米德原理计算排开液重均依赖密度",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.circuit-series-parallel",
+    "to": "phy.current-voltage-rules",
+    "strength": "hard",
+    "reason": "如果连电路是串联还是并联、电表测谁都没认对，后面的电流相等或电压相等规律就会全用反",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.circuit-series-parallel",
+    "to": "phy.resistance-rheostat",
+    "strength": "hard",
+    "reason": "分析滑动变阻器哪一段电阻丝真正接入有效电路，依赖电流路径与局部短路判断能力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.current-voltage-rules",
+    "to": "phy.ohms-law",
+    "strength": "hard",
+    "reason": "欧姆定律串并联计算必须结合串联等流分压、并联等压分流规律才能建立方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.resistance-rheostat",
+    "to": "phy.ohms-law",
+    "strength": "hard",
+    "reason": "动态电路分析的第一步就是判断滑动变阻器阻值变大还是变小，以及理解定值电阻 R 不随 U、I 改变",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.ohms-law",
+    "strength": "soft",
+    "reason": "电流 mA→A、电阻 kΩ→Ω 等十进制科学换算是电学计算准确的前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.ohms-law",
+    "to": "phy.electric-power",
+    "strength": "hard",
+    "reason": "电功率推导式 P=I²R、P=U²/R 及由额定铭牌求电阻、动态功率极值计算全部以欧姆定律为基石",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "date": "2026-12-05"
+    }
+  }
+]

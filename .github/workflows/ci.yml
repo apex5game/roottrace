@@ -1,0 +1,42 @@
+name: CI — Data Audit, Engine Tests & Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-and-test:
+    name: Schema, DAG, Math Check & Unit Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Audit knowledge graph & exact math answers
+        run: pnpm run verify:data
+
+      - name: Enforce zero-DOM pure engine & full TypeScript check
+        run: pnpm run typecheck
+
+      - name: Run validator & simulated student trajectory tests
+        run: pnpm test
+
+      - name: Build static site bundle
+        run: pnpm run build

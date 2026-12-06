@@ -1,0 +1,589 @@
+import {
+  equalsRational,
+  parseStudentRational,
+  type Question,
+  type RootTraceDataset,
+} from '../schema/index.ts';
+import {
+  buildIndexedGraph,
+  getBackwardCone,
+  getMaxHardDepthInPool,
+  getProperHardAncestors,
+  type IndexedGraph,
+} from './graph.ts';
+import type {
+  AnswerRecord,
+  AnswerSubmission,
+  DiagnosticConfig,
+  DiagnosticSession,
+  NodeEvaluationStatus,
+  NodeSessionState,
+} from './types.ts';
+
+export const DEFAULT_DIAGNOSTIC_CONFIG: DiagnosticConfig = {
+  maxQuestions: 24,
+  maxDurationSec: 720,
+  minResponseMs: 2500,
+  strictSignedOnly: false,
+  enableAnchorJump: true,
+  probeSoftWhenRooted: true,
+};
+
+export interface GradedSubmission {
+  isCorrect: boolean;
+  isRapidGuess: boolean;
+  isUnsimplifiedEquivalent?: boolean;
+  misconception?: string;
+}
+
+/**
+ * Pure grading function supporting all 6 RootTrace question types.
+ */
+export function gradeQuestionSubmission(
+  question: Question,
+  submission: AnswerSubmission,
+  minResponseMs: number,
+): GradedSubmission {
+  if (submission.kind === 'skip' || submission.kind === 'flag_question') {
+    return { isCorrect: false, isRapidGuess: false };
+  }
+
+  const isRapidGuess = minResponseMs > 0 && submission.responseMs < minResponseMs;
+
+  switch (submission.kind) {
+    case 'choice': {
+      if (question.question_type !== 'choice') {
+        throw new Error(`Submission kind "choice" does not match question "${question.id}"`);
+      }
+      const isCorrect = submission.selectedOption === question.correct_option;
+      const chosenOpt = question.options.find((o) => o.key === submission.selectedOption);
+      return {
+        isCorrect,
+        isRapidGuess,
+        misconception: !isCorrect ? chosenOpt?.misconception : undefined,
+      };
+    }
+
+    case 'multi_choice': {
+      if (question.question_type !== 'multi_choice') {
+        throw new Error(`Submission kind "multi_choice" does not match question "${question.id}"`);
+      }
+      const chosenSorted = [...new Set(submission.selectedOptions)].sort();
+      const expectedSorted = [...question.correct_options].sort();
+      const isCorrect =
+        chosenSorted.length === expectedSorted.length &&
+        chosenSorted.every((val, idx) => val === expectedSorted[idx]);
+
+      if (isCorrect) {
+        return { isCorrect: true, isRapidGuess };
+      }
+
+      // Collect specific misconceptions of wrongly selected options
+      const wrongPickedNotes = submission.selectedOptions
+        .filter((k) => !question.correct_options.includes(k))
+        .map((k) => question.options.find((o) => o.key === k)?.misconception)
+        .filter((m): m is string => Boolean(m));
+
+      let misconception = wrongPickedNotes[0] ?? question.misconception_hint;
+      if (!misconception && chosenSorted.every((k) => expectedSorted.includes(k))) {
+        misconception = '已选选项正确，但漏选了其他同样符合条件的正确项';
+      }
+
+      return {
+        isCorrect: false,
+        isRapidGuess,
+        misconception,
+      };
+    }
+
+    case 'numeric': {
+      if (question.question_type !== 'numeric_or_fraction') {
+        throw new Error(`Submission kind "numeric" does not match question "${question.id}"`);
+      }
+      const expectedParsed = parseStudentRational(question.correct_value);
+      const actualParsed = parseStudentRational(submission.rawInput);
+
+      if (!expectedParsed || !actualParsed) {
+        return {
+          isCorrect: false,
+          isRapidGuess,
+          misconception: '输入格式无法识别或为空',
+        };
+      }
+
+      const numericallyEqual = equalsRational(actualParsed.value, expectedParsed.value);
+      if (!numericallyEqual) {
+        const isOppositeSign =
+          actualParsed.value.num === -expectedParsed.value.num &&
+          actualParsed.value.den === expectedParsed.value.den &&
+          expectedParsed.value.num !== 0n;
+        return {
+          isCorrect: false,
+          isRapidGuess,
+          misconception: isOppositeSign
+            ? '数字大小算对了，但正负号正好相反（请留意去括号、移项或乘除变号规则）'
+            : undefined,
+        };
+      }
+
+      if ((question.require_simplified ?? true) && !actualParsed.isCanonicalSimplified) {
+        return {
+          isCorrect: false,
+          isRapidGuess,
+          isUnsimplifiedEquivalent: true,
+          misconception: '数值大小相等，但分数尚未约分化为最简形式',
+        };
+      }
+
+      return { isCorrect: true, isRapidGuess };
+    }
+
+    case 'fill_blank': {
+      if (question.question_type !== 'fill_blank') {
+        throw new Error(`Submission kind "fill_blank" does not match question "${question.id}"`);
+      }
+      const normalize = (s: string) => {
+        const trimmed = s.trim().replace(/\s+/g, ' ');
+        return (question.case_sensitive ?? false) ? trimmed : trimmed.toLowerCase();
+      };
+      const userNorm = normalize(submission.rawInput);
+      const isCorrect =
+        userNorm.length > 0 && question.accepted_answers.some((ans) => normalize(ans) === userNorm);
+
+      return {
+        isCorrect,
+        isRapidGuess,
+        misconception: !isCorrect ? question.misconception_hint : undefined,
+      };
+    }
+
+    case 'true_false': {
+      if (question.question_type !== 'true_false') {
+        throw new Error(`Submission kind "true_false" does not match question "${question.id}"`);
+      }
+      const isCorrect = submission.selectedBoolean === question.correct_boolean;
+      return {
+        isCorrect,
+        isRapidGuess,
+        misconception: !isCorrect ? question.misconception_hint : undefined,
+      };
+    }
+
+    case 'step_order': {
+      if (question.question_type !== 'step_order') {
+        throw new Error(`Submission kind "step_order" does not match question "${question.id}"`);
+      }
+      const isCorrect =
+        submission.orderedIds.length === question.correct_order.length &&
+        submission.orderedIds.every((id, idx) => id === question.correct_order[idx]);
+
+      return {
+        isCorrect,
+        isRapidGuess,
+        misconception: !isCorrect
+          ? (question.misconception_hint ?? '先后顺序颠倒，请对照标准步骤核对每一步的前后逻辑')
+          : undefined,
+      };
+    }
+  }
+}
+
+function resolveNodeFinalStatus(
+  topicAnswers: readonly AnswerRecord[],
+): 'mastered' | 'weak' | 'unstable' {
+  if (topicAnswers.length < 2) {
+    return 'unstable';
+  }
+  const [a1, a2] = topicAnswers;
+  if (
+    a1.submission.kind === 'flag_question' ||
+    a2.submission.kind === 'flag_question' ||
+    a1.submission.kind === 'skip' ||
+    a2.submission.kind === 'skip'
+  ) {
+    return 'unstable';
+  }
+
+  if (a1.isCorrect && a2.isCorrect) {
+    if (a1.isRapidGuess || a2.isRapidGuess) {
+      return 'unstable';
+    }
+    return 'mastered';
+  }
+
+  if (!a1.isCorrect && !a2.isCorrect) {
+    return 'weak';
+  }
+
+  return 'unstable';
+}
+
+export function getMinimalWeakFrontier(
+  graph: IndexedGraph,
+  nodeStates: Readonly<Record<string, NodeSessionState>>,
+): string[] {
+  const weakIds = Object.values(nodeStates)
+    .filter((s) => s.status === 'weak')
+    .map((s) => s.topicId);
+
+  const weakSet = new Set(weakIds);
+  return weakIds.filter((w) => {
+    const ancestors = getProperHardAncestors(graph, w);
+    for (const anc of ancestors) {
+      if (weakSet.has(anc)) return false;
+    }
+    return true;
+  });
+}
+
+export function selectNextTopicToProbe(
+  graph: IndexedGraph,
+  session: DiagnosticSession,
+): { topicId: string; viaSoftFrom?: string } | null {
+  const states = session.nodeStates;
+  const isUntested = (id: string) => states[id]?.status === 'untested';
+
+  const wMin = getMinimalWeakFrontier(graph, states);
+
+  if (wMin.length > 0) {
+    const unvisitedPool = new Set<string>();
+    for (const w of wMin) {
+      for (const anc of getProperHardAncestors(graph, w)) {
+        if (isUntested(anc)) {
+          unvisitedPool.add(anc);
+        }
+      }
+    }
+
+    if (unvisitedPool.size > 0) {
+      const maxDepth = getMaxHardDepthInPool(graph, unvisitedPool);
+
+      if (session.config.enableAnchorJump && maxDepth > 4 && unvisitedPool.size >= 5) {
+        const targetHalf = unvisitedPool.size / 2;
+        let bestId: string | null = null;
+        let bestScore = Number.POSITIVE_INFINITY;
+
+        for (const candidate of unvisitedPool) {
+          const candAncs = getProperHardAncestors(graph, candidate);
+          let countInPool = 0;
+          for (const a of candAncs) {
+            if (unvisitedPool.has(a)) countInPool += 1;
+          }
+          if (countInPool === 0) continue;
+
+          const topic = graph.topics.get(candidate);
+          const anchorBonus = topic?.anchor ? 0.45 : 0;
+          const distFromHalf = Math.abs(countInPool - targetHalf) - anchorBonus;
+
+          if (distFromHalf < bestScore) {
+            bestScore = distFromHalf;
+            bestId = candidate;
+          }
+        }
+
+        if (bestId) {
+          return { topicId: bestId };
+        }
+      }
+
+      const directCandidates: string[] = [];
+      for (const w of wMin) {
+        for (const dep of graph.incomingHard.get(w) ?? []) {
+          if (isUntested(dep.from) && !directCandidates.includes(dep.from)) {
+            directCandidates.push(dep.from);
+          }
+        }
+      }
+
+      if (directCandidates.length > 0) {
+        directCandidates.sort((a, b) => {
+          const ga = graph.topics.get(a)?.grade ?? 0;
+          const gb = graph.topics.get(b)?.grade ?? 0;
+          if (gb !== ga) return gb - ga;
+          return a.localeCompare(b);
+        });
+        return { topicId: directCandidates[0] };
+      }
+
+      const fallback = Array.from(unvisitedPool).sort((a, b) => {
+        const ga = graph.topics.get(a)?.grade ?? 0;
+        const gb = graph.topics.get(b)?.grade ?? 0;
+        if (gb !== ga) return gb - ga;
+        return a.localeCompare(b);
+      });
+      return { topicId: fallback[0] };
+    }
+  }
+
+  const unstableIds = Object.values(states)
+    .filter((s) => s.status === 'unstable' && !s.probedViaSoftFrom)
+    .map((s) => s.topicId);
+
+  for (const u of unstableIds) {
+    for (const dep of graph.incomingHard.get(u) ?? []) {
+      if (isUntested(dep.from)) {
+        return { topicId: dep.from };
+      }
+    }
+  }
+
+  if (
+    session.config.probeSoftWhenRooted &&
+    wMin.length > 0 &&
+    session.answers.length <= session.config.maxQuestions - 4
+  ) {
+    const alreadySoftProbed = Object.values(states).filter((s) =>
+      Boolean(s.probedViaSoftFrom),
+    ).length;
+    if (alreadySoftProbed < 1) {
+      for (const w of wMin) {
+        for (const dep of graph.incomingSoft.get(w) ?? []) {
+          if (isUntested(dep.from)) {
+            return { topicId: dep.from, viaSoftFrom: w };
+          }
+        }
+      }
+    }
+  }
+
+  return null;
+}
+
+export function createDiagnosticSession(
+  dataset: RootTraceDataset,
+  entryTopicId: string,
+  partialConfig: Partial<DiagnosticConfig> = {},
+  nowIso: string = new Date().toISOString(),
+): DiagnosticSession {
+  const config: DiagnosticConfig = {
+    ...DEFAULT_DIAGNOSTIC_CONFIG,
+    ...partialConfig,
+  };
+
+  const graph = buildIndexedGraph(dataset, config.strictSignedOnly);
+  const entryTopic = graph.topics.get(entryTopicId);
+  if (!entryTopic) {
+    const rawTopic = dataset.topics.find((t) => t.id === entryTopicId);
+    if (!rawTopic) {
+      throw new Error(`Entry topic "${entryTopicId}" does not exist in dataset`);
+    }
+    throw new Error(
+      `Entry topic "${entryTopicId}" (${rawTopic.name}) has verify status "${rawTopic.verify.status}" and is not eligible for formal diagnosis`,
+    );
+  }
+
+  const cone = getBackwardCone(graph, entryTopicId);
+  const nodeStates: Record<string, NodeSessionState> = {};
+  for (const id of cone) {
+    nodeStates[id] = {
+      topicId: id,
+      status: id === entryTopicId ? 'testing' : 'untested',
+      questionIdsAsked: [],
+    };
+  }
+
+  const firstPair = graph.questionsByTopic.get(entryTopicId)!;
+  nodeStates[entryTopicId].questionIdsAsked.push(firstPair.primary.id);
+
+  return {
+    sessionId: `rt-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`,
+    subject: entryTopic.subject,
+    dataVersion: dataset.manifest.data_version,
+    entryTopicId,
+    startedAtIso: nowIso,
+    elapsedSec: 0,
+    config,
+    status: 'active',
+    currentTopicId: entryTopicId,
+    currentQuestionId: firstPair.primary.id,
+    nodeStates,
+    answers: [],
+    flaggedQuestionIds: [],
+  };
+}
+
+export function getCurrentQuestion(
+  dataset: RootTraceDataset,
+  session: DiagnosticSession,
+): Question | null {
+  if (session.status !== 'active' || !session.currentQuestionId) return null;
+  return dataset.questions.find((q) => q.id === session.currentQuestionId) ?? null;
+}
+
+export function submitDiagnosticAnswer(
+  dataset: RootTraceDataset,
+  session: DiagnosticSession,
+  submission: AnswerSubmission,
+  elapsedSecOverride?: number,
+  nowIso: string = new Date().toISOString(),
+): DiagnosticSession {
+  if (session.status !== 'active' || !session.currentTopicId || !session.currentQuestionId) {
+    return session;
+  }
+
+  const graph = buildIndexedGraph(dataset, session.config.strictSignedOnly);
+  const question = dataset.questions.find((q) => q.id === session.currentQuestionId);
+  if (!question) {
+    throw new Error(`Current question "${session.currentQuestionId}" not found in dataset`);
+  }
+
+  const graded = gradeQuestionSubmission(question, submission, session.config.minResponseMs);
+  const nextElapsedSec =
+    elapsedSecOverride !== undefined
+      ? elapsedSecOverride
+      : session.elapsedSec + Math.max(1, Math.round(submission.responseMs / 1000));
+
+  const record: AnswerRecord = {
+    questionId: question.id,
+    topicId: session.currentTopicId,
+    role: question.role,
+    submission,
+    isCorrect: graded.isCorrect,
+    isRapidGuess: graded.isRapidGuess,
+    isUnsimplifiedEquivalent: graded.isUnsimplifiedEquivalent,
+    misconception: graded.misconception,
+    answeredAtIso: nowIso,
+  };
+
+  const nextAnswers = [...session.answers, record];
+  const nextFlagged =
+    submission.kind === 'flag_question' && !session.flaggedQuestionIds.includes(question.id)
+      ? [...session.flaggedQuestionIds, question.id]
+      : [...session.flaggedQuestionIds];
+
+  const nextNodeStates: Record<string, NodeSessionState> = {};
+  for (const [k, v] of Object.entries(session.nodeStates)) {
+    nextNodeStates[k] = { ...v, questionIdsAsked: [...v.questionIdsAsked] };
+  }
+
+  const curNode = nextNodeStates[session.currentTopicId];
+  const topicAnswers = nextAnswers.filter((a) => a.topicId === session.currentTopicId);
+  const pair = graph.questionsByTopic.get(session.currentTopicId)!;
+
+  const abortedCurrentNode =
+    submission.kind === 'skip' || submission.kind === 'flag_question';
+
+  if (!abortedCurrentNode && topicAnswers.length === 1) {
+    if (nextAnswers.length >= session.config.maxQuestions) {
+      curNode.status = 'unstable';
+      return {
+        ...session,
+        elapsedSec: nextElapsedSec,
+        status: 'completed',
+        terminationReason: 'question_limit_reached',
+        currentTopicId: null,
+        currentQuestionId: null,
+        nodeStates: nextNodeStates,
+        answers: nextAnswers,
+        flaggedQuestionIds: nextFlagged,
+      };
+    }
+    if (nextElapsedSec >= session.config.maxDurationSec) {
+      curNode.status = 'unstable';
+      return {
+        ...session,
+        elapsedSec: nextElapsedSec,
+        status: 'completed',
+        terminationReason: 'time_limit_reached',
+        currentTopicId: null,
+        currentQuestionId: null,
+        nodeStates: nextNodeStates,
+        answers: nextAnswers,
+        flaggedQuestionIds: nextFlagged,
+      };
+    }
+
+    curNode.questionIdsAsked.push(pair.confirm.id);
+    return {
+      ...session,
+      elapsedSec: nextElapsedSec,
+      currentQuestionId: pair.confirm.id,
+      nodeStates: nextNodeStates,
+      answers: nextAnswers,
+      flaggedQuestionIds: nextFlagged,
+    };
+  }
+
+  const resolvedStatus: NodeEvaluationStatus = abortedCurrentNode
+    ? 'unstable'
+    : resolveNodeFinalStatus(topicAnswers);
+  curNode.status = resolvedStatus;
+
+  if (resolvedStatus === 'mastered') {
+    const hardAncestors = getProperHardAncestors(graph, session.currentTopicId);
+    for (const ancId of hardAncestors) {
+      const ancState = nextNodeStates[ancId];
+      if (ancState && ancState.status === 'untested') {
+        ancState.status = 'inferred_mastered';
+        ancState.prunedByTopicId = session.currentTopicId;
+      }
+    }
+  }
+
+  if (session.currentTopicId === session.entryTopicId && resolvedStatus === 'mastered') {
+    return {
+      ...session,
+      elapsedSec: nextElapsedSec,
+      status: 'completed',
+      terminationReason: 'entry_mastered',
+      currentTopicId: null,
+      currentQuestionId: null,
+      nodeStates: nextNodeStates,
+      answers: nextAnswers,
+      flaggedQuestionIds: nextFlagged,
+    };
+  }
+
+  const interimSession: DiagnosticSession = {
+    ...session,
+    elapsedSec: nextElapsedSec,
+    nodeStates: nextNodeStates,
+    answers: nextAnswers,
+    flaggedQuestionIds: nextFlagged,
+  };
+
+  const nextProbe = selectNextTopicToProbe(graph, interimSession);
+  if (!nextProbe) {
+    return {
+      ...interimSession,
+      status: 'completed',
+      terminationReason: 'localized_roots',
+      currentTopicId: null,
+      currentQuestionId: null,
+    };
+  }
+
+  if (nextAnswers.length >= session.config.maxQuestions) {
+    return {
+      ...interimSession,
+      status: 'completed',
+      terminationReason: 'question_limit_reached',
+      currentTopicId: null,
+      currentQuestionId: null,
+    };
+  }
+
+  if (nextElapsedSec >= session.config.maxDurationSec) {
+    return {
+      ...interimSession,
+      status: 'completed',
+      terminationReason: 'time_limit_reached',
+      currentTopicId: null,
+      currentQuestionId: null,
+    };
+  }
+
+  const nextTopicState = nextNodeStates[nextProbe.topicId];
+  const nextTopicPair = graph.questionsByTopic.get(nextProbe.topicId)!;
+  nextTopicState.status = 'testing';
+  if (nextProbe.viaSoftFrom) {
+    nextTopicState.probedViaSoftFrom = nextProbe.viaSoftFrom;
+  }
+  nextTopicState.questionIdsAsked.push(nextTopicPair.primary.id);
+
+  return {
+    ...interimSession,
+    currentTopicId: nextProbe.topicId,
+    currentQuestionId: nextTopicPair.primary.id,
+  };
+}

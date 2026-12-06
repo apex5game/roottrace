@@ -1,0 +1,46 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+==========================================================
+
+Copyright (c) 2026 RootTrace Contributors and Reviewing Teachers
+
+Scope of This License
+---------------------
+All knowledge graph datasets, prerequisite edges, mastery specifications,
+and original diagnostic questions located in the `data/` directory of this
+repository (`topics.json`, `dependencies.json`, `questions.json`,
+`manifest.json`, and exported JSON schemas) are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+All software source code outside `data/` is licensed under the MIT License
+(see `LICENSE`).
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt: remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to "RootTrace (溯源诊断)
+  Contributors & Reviewing Teachers", provide a link to the repository and
+  the CC BY 4.0 license, and indicate if changes were made. When redistributing
+  teacher-signed items (`verify.status = "teacher_signed"`), please preserve or
+  accurately reflect the `verify` audit metadata so unverified modifications are
+  not misrepresented as teacher-signed.
+- No additional restrictions: You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license permits.
+
+Clean-Room Provenance Notice
+----------------------------
+All items under `data/` are created clean-room by RootTrace contributors:
+1. Topic names, prerequisite relationships, and curriculum references reflect
+   public domain mathematical facts and official curriculum frameworks.
+2. Zero data has been copied or imported from CC BY-NC datasets.
+3. Every diagnostic question stem, scenario, numeric parameter set, and
+   explanation is written originally from mastery standards without copying
+   commercial workbooks or copyrighted exam papers.
+
+Full Legal Code
+---------------
+The full legal text of CC BY 4.0 is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode

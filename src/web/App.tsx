@@ -1,0 +1,301 @@
+import React, { useState } from 'react';
+import {
+  BookOpenCheck,
+  ClipboardCheck,
+  Compass,
+  FileSpreadsheet,
+  Lock,
+  Network,
+} from 'lucide-react';
+import type { SubjectId } from '../schema/index.ts';
+import {
+  buildDiagnosticReport,
+  createDiagnosticSession,
+  submitDiagnosticAnswer,
+  type AnswerSubmission,
+  type DiagnosticReport,
+  type DiagnosticSession,
+} from '../engine/index.ts';
+import { DATASET, REPO_GITHUB_URL } from './dataset.ts';
+import {
+  clearAllLocalData,
+  loadActiveSession,
+  loadSavedReports,
+  parseImportedReportJson,
+  saveActiveSession,
+  saveReportToHistory,
+} from './storage.ts';
+import { GraphExplorerView } from './components/GraphExplorerView.tsx';
+import { HomeView } from './components/HomeView.tsx';
+import { QuizView } from './components/QuizView.tsx';
+import { ReportCardView } from './components/ReportCardView.tsx';
+import { StudyCenterView } from './components/StudyCenterView.tsx';
+import { WorkbenchView } from './components/WorkbenchView.tsx';
+
+type ActiveRoute = 'home' | 'quiz' | 'report' | 'study' | 'explorer' | 'workbench';
+
+export const App: React.FC = () => {
+  const [route, setRoute] = useState<ActiveRoute>('home');
+  const [selectedSubject, setSelectedSubject] = useState<SubjectId>('math');
+  const [studyFocusTopicId, setStudyFocusTopicId] = useState<string | null>(null);
+
+  const [activeSession, setActiveSession] = useState<DiagnosticSession | null>(() =>
+    loadActiveSession(),
+  );
+  const [savedReports, setSavedReports] = useState<DiagnosticReport[]>(() => loadSavedReports());
+  const [currentReport, setCurrentReport] = useState<DiagnosticReport | null>(
+    () => loadSavedReports()[0] ?? null,
+  );
+  const [explorerColorMode, setExplorerColorMode] = useState<'verify' | 'mastery'>('verify');
+
+  const handleStartDiagnosis = (entryTopicId: string) => {
+    const topicObj = DATASET.topics.find((t) => t.id === entryTopicId);
+    if (topicObj) setSelectedSubject(topicObj.subject);
+
+    const session = createDiagnosticSession(DATASET, entryTopicId);
+    setActiveSession(session);
+    saveActiveSession(session);
+    setRoute('quiz');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleOpenTopicStudy = (topicId: string) => {
+    const topicObj = DATASET.topics.find((t) => t.id === topicId);
+    if (topicObj) setSelectedSubject(topicObj.subject);
+    setStudyFocusTopicId(topicId);
+    setRoute('study');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleAnswerSubmit = (submission: AnswerSubmission) => {
+    if (!activeSession) return;
+    const nextSession = submitDiagnosticAnswer(DATASET, activeSession, submission);
+
+    if (nextSession.status === 'completed') {
+      const report = buildDiagnosticReport(DATASET, nextSession);
+      const updatedHistory = saveReportToHistory(report);
+      saveActiveSession(null);
+      setActiveSession(null);
+      setCurrentReport(report);
+      setSavedReports(updatedHistory);
+      setRoute('report');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      setActiveSession(nextSession);
+      saveActiveSession(nextSession);
+    }
+  };
+
+  const handleImportReport = (rawJson: string) => {
+    const imported = parseImportedReportJson(rawJson);
+    const updatedHistory = saveReportToHistory(imported);
+    setSavedReports(updatedHistory);
+    setCurrentReport(imported);
+    setRoute('report');
+  };
+
+  const handleClearAll = () => {
+    clearAllLocalData();
+    setActiveSession(null);
+    setSavedReports([]);
+    setCurrentReport(null);
+    setRoute('home');
+  };
+
+  return (
+    <div className="flex min-h-screen flex-col">
+      {/* Warm Plain-Language Privacy Top Strip */}
+      <div className="bg-teal-950 px-4 py-1.5 text-center text-xs font-medium text-teal-100">
+        <span className="inline-flex items-center gap-1.5">
+          <Lock className="h-3.5 w-3.5 text-teal-300" />
+          家长放心用：不用注册登录、不填手机号、孩子的做题记录只存在您自己手机/电脑里，绝不上传网络
+        </span>
+      </div>
+
+      {/* Main Navigation Header */}
+      <header className="sticky top-0 z-30 border-b border-stone-200/90 bg-[#faf8f4]/95 backdrop-blur-xs">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+          <button
+            type="button"
+            onClick={() => setRoute('home')}
+            className="flex items-center gap-2.5 text-left"
+          >
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-teal-900 text-sm font-black tracking-tighter text-white shadow-2xs">
+              溯源
+            </div>
+            <div>
+              <div className="text-base leading-none font-extrabold tracking-tight text-slate-900">
+                RootTrace <span className="font-bold text-teal-800">中小学查漏补缺</span>
+              </div>
+              <div className="mt-0.5 text-[11px] text-slate-500">
+                数学 · 英语 · 物理 找准老病根 + 一分钟讲义详解
+              </div>
+            </div>
+          </button>
+
+          <nav className="flex flex-wrap items-center gap-1 sm:gap-1.5">
+            <button
+              type="button"
+              onClick={() => setRoute(activeSession && route === 'quiz' ? 'quiz' : 'home')}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                route === 'home' || route === 'quiz'
+                  ? 'bg-teal-900 text-white'
+                  : 'text-slate-700 hover:bg-stone-200/70'
+              }`}
+            >
+              <Compass className="h-3.5 w-3.5" />
+              {activeSession ? '找漏洞测试' : '找漏洞（选起点）'}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setStudyFocusTopicId(null);
+                setRoute('study');
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                route === 'study'
+                  ? 'bg-teal-900 text-white'
+                  : 'text-slate-700 hover:bg-stone-200/70'
+              }`}
+            >
+              <BookOpenCheck className="h-3.5 w-3.5" />
+              学讲义 · 看题库详解
+            </button>
+
+            <button
+              type="button"
+              disabled={!currentReport}
+              onClick={() => currentReport && setRoute('report')}
+              title={currentReport ? '查看诊断报告与补学顺序' : '完成一次测试后自动生成报告卡'}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
+                route === 'report'
+                  ? 'bg-teal-900 text-white'
+                  : 'text-slate-700 hover:bg-stone-200/70'
+              }`}
+            >
+              <FileSpreadsheet className="h-3.5 w-3.5" />
+              补学报告卡
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setExplorerColorMode('verify');
+                setRoute('explorer');
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+                route === 'explorer'
+                  ? 'bg-teal-900 text-white'
+                  : 'text-slate-700 hover:bg-stone-200/70'
+              }`}
+            >
+              <Network className="h-3.5 w-3.5" />
+              知识关系地图
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setRoute('workbench')}
+              className={`inline-flex items-center gap-1 rounded-xl border border-stone-300 px-2.5 py-1.5 text-xs font-medium transition ${
+                route === 'workbench'
+                  ? 'border-teal-900 bg-teal-900 text-white'
+                  : 'bg-white text-slate-600 hover:bg-stone-50'
+              }`}
+            >
+              <ClipboardCheck className="h-3.5 w-3.5" />
+              老师审题入口
+            </button>
+          </nav>
+        </div>
+      </header>
+
+      {/* Main Content */}
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-8">
+        {route === 'home' && (
+          <HomeView
+            activeSession={activeSession}
+            savedReports={savedReports}
+            selectedSubject={selectedSubject}
+            onSelectSubject={setSelectedSubject}
+            onStartDiagnosis={handleStartDiagnosis}
+            onOpenTopicStudy={handleOpenTopicStudy}
+            onResumeSession={() => setRoute('quiz')}
+            onDiscardSession={() => {
+              saveActiveSession(null);
+              setActiveSession(null);
+            }}
+            onOpenReport={(rep) => {
+              setCurrentReport(rep);
+              setRoute('report');
+            }}
+            onImportReportText={handleImportReport}
+            onClearAllLocal={handleClearAll}
+          />
+        )}
+
+        {route === 'quiz' && activeSession && (
+          <QuizView
+            session={activeSession}
+            onSubmitAnswer={handleAnswerSubmit}
+            onPauseAndExit={() => setRoute('home')}
+          />
+        )}
+
+        {route === 'study' && (
+          <StudyCenterView
+            initialSubject={selectedSubject}
+            initialTopicId={studyFocusTopicId}
+            onStartDiagnosisAt={handleStartDiagnosis}
+          />
+        )}
+
+        {route === 'report' && currentReport && (
+          <ReportCardView
+            report={currentReport}
+            onStartNew={() => setRoute('home')}
+            onRetestTopic={handleStartDiagnosis}
+            onOpenStudyTopic={handleOpenTopicStudy}
+            onOpenExplorerWithReport={() => {
+              if (currentReport.subject) setSelectedSubject(currentReport.subject);
+              setExplorerColorMode('mastery');
+              setRoute('explorer');
+            }}
+          />
+        )}
+
+        {route === 'explorer' && (
+          <GraphExplorerView
+            latestReport={currentReport}
+            initialSubject={selectedSubject}
+            initialColorMode={explorerColorMode}
+            onStartDiagnosisAt={handleStartDiagnosis}
+            onOpenStudyTopic={handleOpenTopicStudy}
+          />
+        )}
+
+        {route === 'workbench' && <WorkbenchView />}
+      </main>
+
+      {/* Friendly Footer */}
+      <footer className="border-t border-stone-200 bg-white py-5 text-xs text-slate-500">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">
+          <div>
+            <strong>RootTrace 溯源诊断</strong> · 公益开源中小学查漏补缺工具（无广告 · 无付费墙 · 零个人数据收集）
+          </div>
+          <div className="flex items-center gap-3">
+            <span>当前题库：数学 32 讲 · 英语 14 讲 · 物理 12 讲（共 174 题全详解）</span>
+            <a
+              href={REPO_GITHUB_URL}
+              target="_blank"
+              rel="noreferrer"
+              className="underline hover:text-slate-800"
+            >
+              开源代码仓库
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};

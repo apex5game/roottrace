@@ -1,0 +1,193 @@
+import type {
+  ChoiceKey,
+  EdgeStrength,
+  Question,
+  QuestionRole,
+  Stage,
+  StudyGuide,
+  SubjectId,
+  VerifyMetadata,
+  VerifyStatus,
+} from '../schema/index.ts';
+
+export interface DiagnosticConfig {
+  /** Maximum total questions asked in a single session (default: 24) */
+  maxQuestions: number;
+  /** Maximum elapsed time in seconds before graceful stop (default: 720s = 12 min) */
+  maxDurationSec: number;
+  /** Minimum response time in ms; faster correct answers are flagged as rapid guesses (no pruning) */
+  minResponseMs: number;
+  /** When true, only `teacher_signed` nodes/edges/questions may enter diagnosis */
+  strictSignedOnly: boolean;
+  /** Enable topological midpoint cut-point jumping when unvisited hard chain depth > 4 */
+  enableAnchorJump: boolean;
+  /** Probe direct soft prerequisites as non-binding hints once hard roots are localized */
+  probeSoftWhenRooted: boolean;
+}
+
+export type AnswerSubmission =
+  | { kind: 'choice'; selectedOption: ChoiceKey; responseMs: number }
+  | { kind: 'multi_choice'; selectedOptions: ChoiceKey[]; responseMs: number }
+  | { kind: 'numeric'; rawInput: string; responseMs: number }
+  | { kind: 'fill_blank'; rawInput: string; responseMs: number }
+  | { kind: 'true_false'; selectedBoolean: boolean; responseMs: number }
+  | { kind: 'step_order'; orderedIds: string[]; responseMs: number }
+  | { kind: 'skip'; responseMs: number }
+  | { kind: 'flag_question'; reason?: string; responseMs: number };
+
+export interface AnswerRecord {
+  questionId: string;
+  topicId: string;
+  role: QuestionRole;
+  submission: AnswerSubmission;
+  isCorrect: boolean;
+  isRapidGuess: boolean;
+  isUnsimplifiedEquivalent?: boolean;
+  misconception?: string;
+  answeredAtIso: string;
+}
+
+export type NodeEvaluationStatus =
+  | 'untested'
+  | 'testing'
+  | 'mastered'
+  | 'inferred_mastered'
+  | 'weak'
+  | 'inferred_affected'
+  | 'unstable';
+
+export interface NodeSessionState {
+  topicId: string;
+  status: NodeEvaluationStatus;
+  prunedByTopicId?: string;
+  probedViaSoftFrom?: string;
+  questionIdsAsked: string[];
+}
+
+export type TerminationReason =
+  | 'entry_mastered'
+  | 'localized_roots'
+  | 'question_limit_reached'
+  | 'time_limit_reached';
+
+export interface DiagnosticSession {
+  sessionId: string;
+  subject: SubjectId;
+  dataVersion: string;
+  entryTopicId: string;
+  startedAtIso: string;
+  elapsedSec: number;
+  config: DiagnosticConfig;
+  status: 'active' | 'completed';
+  terminationReason?: TerminationReason;
+  currentTopicId: string | null;
+  currentQuestionId: string | null;
+  nodeStates: Record<string, NodeSessionState>;
+  answers: AnswerRecord[];
+  flaggedQuestionIds: string[];
+}
+
+export interface TraceGraphNode {
+  topicId: string;
+  name: string;
+  grade: number;
+  stage: Stage;
+  status: NodeEvaluationStatus;
+  isRootWeakness: boolean;
+  isSoftHint: boolean;
+  isEntry: boolean;
+  verify: VerifyMetadata;
+}
+
+export interface TraceGraphEdge {
+  from: string;
+  to: string;
+  strength: EdgeStrength;
+  reason: string;
+  verify: VerifyMetadata;
+}
+
+export interface EvidenceItem {
+  topicId: string;
+  topicName: string;
+  grade: number;
+  nodeStatus: 'weak' | 'unstable';
+  questionId: string;
+  question: Question;
+  prompt: string;
+  studentAnswerLabel: string;
+  correctAnswerLabel: string;
+  misconception?: string;
+  explanation: string;
+  coreUnderstanding?: string;
+}
+
+export interface AnsweredQuestionReview {
+  orderIndex: number;
+  topicId: string;
+  topicName: string;
+  grade: number;
+  isCorrect: boolean;
+  isSkippedOrFlagged: boolean;
+  question: Question;
+  studentAnswerLabel: string;
+  correctAnswerLabel: string;
+  misconception?: string;
+  explanation: string;
+  coreUnderstanding?: string;
+}
+
+export interface RemediationStep {
+  stepNumber: number;
+  topicId: string;
+  topicName: string;
+  grade: number;
+  stage: Stage;
+  roleInPath: 'root_weakness' | 'weak_link' | 'unstable_check' | 'affected_bridge' | 'entry_retest';
+  whyThisStep: string;
+  masteryStandard: string;
+  studyGuide?: StudyGuide;
+  retestQuestion: Question;
+  retestQuestionId: string;
+  retestQuestionPrompt: string;
+  retestQuestionAnswerLabel: string;
+  retestQuestionExplanation: string;
+  retestQuestionCoreUnderstanding?: string;
+  verify: VerifyMetadata;
+}
+
+export interface DiagnosticReport {
+  reportId: string;
+  subject: SubjectId;
+  dataVersion: string;
+  generatedAtIso: string;
+  entryTopicId: string;
+  entryTopicName: string;
+  terminationReason: TerminationReason;
+  isCompleteLocalization: boolean;
+  trustSummary: {
+    lowestTierUsed: VerifyStatus;
+    signedCount: number;
+    blindSolvedCount: number;
+  };
+  headline: string;
+  summaryDetail: string;
+  rootWeakTopicIds: string[];
+  weakTopicIds: string[];
+  unstableTopicIds: string[];
+  softHintTopicIds: string[];
+  masteredTopicIds: string[];
+  inferredMasteredTopicIds: string[];
+  traceNodes: TraceGraphNode[];
+  traceEdges: TraceGraphEdge[];
+  evidenceItems: EvidenceItem[];
+  allQuestionReviews: AnsweredQuestionReview[];
+  remediationSteps: RemediationStep[];
+  retestAdvice: string[];
+  stats: {
+    questionsAnswered: number;
+    elapsedSec: number;
+    nodesDirectlyTested: number;
+    nodesPrunedByMastery: number;
+  };
+}

@@ -1,8 +1,8 @@
 {
   "name": "roottrace",
-  "version": "0.0.1-beta",
+  "version": "0.0.2-beta",
   "private": true,
-  "description": "RootTrace (溯源诊断) — Auditable, local-first K12 math prerequisite diagnostic graph & rule engine",
+  "description": "RootTrace (溯源诊断) — Auditable, local-first K12 prerequisite diagnostic graph & study platform (Math · English · Physics)",
   "type": "module",
   "license": "MIT AND CC-BY-4.0",
   "exports": {

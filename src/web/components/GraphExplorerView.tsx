@@ -299,10 +299,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h1 className="text-base font-bold text-slate-900">
-              跨年级知识关系地图（点任意方框，一眼看清“学这节前要先会什么”）
+              跨年级知识关系地图（点任意方框，看清“学这节之前要先会什么”）
             </h1>
             <p className="text-xs text-slate-500">
-              左边地图滚轮可缩放拖拽；点击任意知识点，右边立刻展示它的<strong>一分钟讲义、前置基础原因及配套题答案详解</strong>。
+              左边地图可用滚轮缩放、拖拽；点击任意知识点，右边会显示它的<strong>一分钟讲义、前置基础原因及配套题答案详解</strong>。
             </p>
           </div>
 
@@ -472,7 +472,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                 className="inline-flex items-center gap-1 rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-xs font-bold text-slate-800 hover:bg-stone-100"
               >
                 <BookOpen className="h-3.5 w-3.5 text-teal-700" />
-                去练题模式
+                学讲义·练题
               </button>
               <button
                 type="button"
@@ -498,10 +498,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
           {/* Direct Prerequisites */}
           <div className="space-y-2 border-t border-stone-100 pt-3">
             <h3 className="text-xs font-bold text-slate-900">
-              学懂这节之前，必须先会哪些基础？（点名称可直接跳过去看）
+              学懂这节之前，要先会哪些基础？（点名称可直接跳过去）
             </h3>
             {incomingEdges.length === 0 ? (
-              <p className="text-xs text-slate-400">这已经是本条知识链最底层的起点基础啦！</p>
+              <p className="text-xs text-slate-400">这是本条知识链最底层的起点。</p>
             ) : (
               <ul className="space-y-2">
                 {incomingEdges.map((edge) => {

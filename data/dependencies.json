@@ -685,7 +685,7 @@
     "from": "eng.be-vs-aux-do",
     "to": "eng.future-and-modals",
     "strength": "soft",
-    "reason": "be going to 结构中的 be 动词变形及情态动词直接提前变疑问与基础助动词逻辑一致",
+    "reason": "be going to 中的 be 要随主语变化，情态动词提到主语前构成疑问句，与 be 动词和助动词的基本用法一脉相承",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研组（双人核验）",
@@ -773,7 +773,7 @@
     "from": "eng.wh-question-order",
     "to": "eng.object-clause",
     "strength": "hard",
-    "reason": "宾语从句头号高频考点就是“必须使用陈述句语序”，不会疑问转陈述则逢考必错",
+    "reason": "宾语从句最高频的考点就是“必须使用陈述语序”，不会把疑问语序转成陈述语序就无法做对",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研组（双人核验）",
@@ -784,7 +784,7 @@
     "from": "eng.present-perfect",
     "to": "eng.object-clause",
     "strength": "soft",
-    "reason": "宾语从句主句为过去时从句需做时态退格（如一般过去或过去完成），依赖扎实的时态体系",
+    "reason": "主句为过去时，宾语从句需相应使用过去的某种时态（一般过去时、过去完成时等），依赖扎实的时态体系",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研组（双人核验）",
@@ -817,7 +817,7 @@
     "from": "eng.adverbial-clause",
     "to": "eng.object-clause",
     "strength": "soft",
-    "reason": "中考常把 if 引导的条件状语从句（主将从现）与 if 引导的宾语从句（是否，正常用 will）放在一起对比考查",
+    "reason": "考试常把 if 引导的条件状语从句（主将从现）与 if 引导的宾语从句（是否，正常用 will）放在一起对比考查",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研组（双人核验）",
@@ -872,7 +872,7 @@
     "from": "phy.unit-conversion",
     "to": "phy.mass-density",
     "strength": "hard",
-    "reason": "密度计算必须在 g/cm³（mL）与 kg/m³ 两套单位及体积单位之间无误换算",
+    "reason": "密度计算必须在 g/cm³（mL）与 kg/m³ 两套单位及体积单位之间准确换算",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -883,7 +883,7 @@
     "from": "phy.unit-conversion",
     "to": "phy.pressure-solid-liquid",
     "strength": "hard",
-    "reason": "固体压强受力面积常给 cm²、液体压强深度常给 cm，不换算为 m² 与 m 会相差百倍万倍",
+    "reason": "固体压强的受力面积常给 cm²、液体压强的深度常给 cm，不换算成 m² 和 m，结果会相差成百上万倍",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -894,7 +894,7 @@
     "from": "phy.mass-density",
     "to": "phy.force-gravity-friction",
     "strength": "hard",
-    "reason": "重力计算 G=mg 建立在质量概念与单位换算之上，常需由 ρ=m/V 先求质量再求重力",
+    "reason": "重力计算 G=mg 建立在质量概念与单位换算之上，常需先由 ρ=m/V 求质量再求重力",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -905,7 +905,7 @@
     "from": "phy.speed-ratio",
     "to": "phy.two-force-balance",
     "strength": "soft",
-    "reason": "理解“匀速直线运动”与“静止”同属平衡状态，需要先在 s-t / v-t 图像中准确识别匀速直线运动",
+    "reason": "理解“匀速直线运动”与“静止”同属平衡状态，需要先能在 s-t / v-t 图像中识别匀速直线运动",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -916,7 +916,7 @@
     "from": "phy.force-gravity-friction",
     "to": "phy.two-force-balance",
     "strength": "hard",
-    "reason": "对物体做二力平衡分析必须先准确找出重力、支持力、拉力与摩擦力的方向",
+    "reason": "做二力平衡分析必须先准确找出重力、支持力、拉力与摩擦力的方向",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -938,7 +938,7 @@
     "from": "phy.mass-density",
     "to": "phy.pressure-solid-liquid",
     "strength": "hard",
-    "reason": "液体压强公式 p=ρgh 及柱体压强推导均直接建立在密度概念与计算之上",
+    "reason": "液体压强公式 p=ρgh 及柱体压强推导都建立在密度概念与计算之上",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -949,7 +949,7 @@
     "from": "phy.pressure-solid-liquid",
     "to": "phy.buoyancy-archimedes",
     "strength": "hard",
-    "reason": "浮力产生的本质原因就是液体对物体上下表面的压力差，综合大题常将浮力与液体压强变化联考",
+    "reason": "浮力产生的原因是液体对物体上下表面的压力差，综合题也常把浮力与液体压强变化放在一起考",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -960,7 +960,7 @@
     "from": "phy.two-force-balance",
     "to": "phy.buoyancy-archimedes",
     "strength": "hard",
-    "reason": "漂浮与悬浮时 F浮=G物、称重法 F浮=G-F拉，本质全都是竖直方向上的受力平衡方程",
+    "reason": "漂浮与悬浮时 F浮=G物、称重法 F浮=G-F拉，本质上都是竖直方向的受力平衡方程",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -971,7 +971,7 @@
     "from": "phy.mass-density",
     "to": "phy.buoyancy-archimedes",
     "strength": "hard",
-    "reason": "通过比较物体密度 ρ物 与液体密度 ρ液 判断上浮下沉，以及阿基米德原理计算排开液重均依赖密度",
+    "reason": "比较物体密度 ρ物 与液体密度 ρ液 判断浮沉，以及用阿基米德原理计算排开液体的重力，都依赖密度",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -982,7 +982,7 @@
     "from": "phy.circuit-series-parallel",
     "to": "phy.current-voltage-rules",
     "strength": "hard",
-    "reason": "如果连电路是串联还是并联、电表测谁都没认对，后面的电流相等或电压相等规律就会全用反",
+    "reason": "如果电路是串联还是并联、电表测的是谁都没判断对，后面的电流、电压规律就会用错",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -993,7 +993,7 @@
     "from": "phy.circuit-series-parallel",
     "to": "phy.resistance-rheostat",
     "strength": "hard",
-    "reason": "分析滑动变阻器哪一段电阻丝真正接入有效电路，依赖电流路径与局部短路判断能力",
+    "reason": "分析滑动变阻器哪一段电阻丝真正接入电路，依赖电流路径与局部短路的判断能力",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -1004,7 +1004,7 @@
     "from": "phy.current-voltage-rules",
     "to": "phy.ohms-law",
     "strength": "hard",
-    "reason": "欧姆定律串并联计算必须结合串联等流分压、并联等压分流规律才能建立方程",
+    "reason": "用欧姆定律做串并联计算，必须结合串联电流相等、电压相加和并联电压相等、电流相加的规律才能列式",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -1015,7 +1015,7 @@
     "from": "phy.resistance-rheostat",
     "to": "phy.ohms-law",
     "strength": "hard",
-    "reason": "动态电路分析的第一步就是判断滑动变阻器阻值变大还是变小，以及理解定值电阻 R 不随 U、I 改变",
+    "reason": "动态电路分析的第一步就是判断滑动变阻器阻值变大还是变小，并理解定值电阻 R 不随 U、I 改变",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -1026,7 +1026,7 @@
     "from": "phy.unit-conversion",
     "to": "phy.ohms-law",
     "strength": "soft",
-    "reason": "电流 mA→A、电阻 kΩ→Ω 等十进制科学换算是电学计算准确的前提",
+    "reason": "电流 mA→A、电阻 kΩ→Ω 等单位换算是电学计算准确的前提",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -1037,7 +1037,7 @@
     "from": "phy.ohms-law",
     "to": "phy.electric-power",
     "strength": "hard",
-    "reason": "电功率推导式 P=I²R、P=U²/R 及由额定铭牌求电阻、动态功率极值计算全部以欧姆定律为基石",
+    "reason": "电功率推导式 P=I²R、P=U²/R，由铭牌求电阻以及实际功率计算，全部以欧姆定律为基础",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",

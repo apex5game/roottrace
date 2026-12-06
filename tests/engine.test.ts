@@ -190,3 +190,30 @@ describe('RootTrace Multi-Subject & 6-Question-Type Diagnostic Engine', () => {
     expect(softSession.nodeStates['rat.mixed-ops'].status).toBe('untested');
   });
 });
+
+describe('Answer-form grading details', () => {
+  const dataset = loadRealDataset();
+  const byId = (id: string) => dataset.questions.find((q) => q.id === id)!;
+
+  it('rejects a decimal when the fraction topic requires fraction form', () => {
+    const q = byId('q.frac.basic-property-simplify.2');
+    expect(q.question_type).toBe('numeric_or_fraction');
+    const asDecimal = gradeQuestionSubmission(q, { kind: 'numeric', rawInput: '0.75', responseMs: 8000 }, 0);
+    expect(asDecimal.isCorrect).toBe(false);
+    expect(asDecimal.isUnsimplifiedEquivalent).toBe(true);
+    const asFraction = gradeQuestionSubmission(q, { kind: 'numeric', rawInput: '3/4', responseMs: 8000 }, 0);
+    expect(asFraction.isCorrect).toBe(true);
+  });
+
+  it('normalizes full-width characters and operator spacing in fill-in answers', () => {
+    const q = byId('q.frac.factors-lcm.3');
+    expect(q.question_type).toBe('fill_blank');
+    if (q.question_type !== 'fill_blank') return;
+    const fullWidth = q.accepted_answers[0]
+      .split('')
+      .map((ch) => (/[0-9A-Za-z]/.test(ch) ? String.fromCharCode(ch.charCodeAt(0) + 0xfee0) : ch))
+      .join('');
+    const res = gradeQuestionSubmission(q, { kind: 'fill_blank', rawInput: ` ${fullWidth} `, responseMs: 8000 }, 0);
+    expect(res.isCorrect).toBe(true);
+  });
+});

@@ -132,15 +132,15 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-900 border border-teal-200">
               <BookOpenCheck className="h-3.5 w-3.5" />
-              自学讲义与全题库精讲（每道题均附答案、分步解析与核心理解）
+              自学讲义与题库精讲（每道题都附答案、分步解析和核心理解）
             </div>
             <h1 className="mt-2 text-xl font-bold text-slate-900">
               孩子怎么一步步把薄弱点真正学懂？
             </h1>
             <p className="mt-1 text-xs leading-relaxed text-slate-600 sm:text-sm">
-              按这四步走，每天 15 分钟就能啃透一节：<strong>① 先读「大白话原理」</strong>（搞懂为什么）→{' '}
-              <strong>② 看清「下笔口诀与易错坑」</strong> → <strong>③ 动手做下面 3 道题</strong> →{' '}
-              <strong>④ 看懂「底层核心理解」并讲给爸妈听一遍！</strong>
+              每天 15 分钟，按这四步学透一节：<strong>① 先读「大白话原理」</strong>（搞懂为什么）→{' '}
+              <strong>② 看清「做题步骤」和「易错坑」</strong> → <strong>③ 动手做本节配套题</strong> →{' '}
+              <strong>④ 读懂「底层核心理解」，再讲给爸妈听一遍</strong>。
             </p>
           </div>
 
@@ -155,7 +155,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
               </>
             ) : (
               <>
-                <Eye className="h-4 w-4" /> 一键展开全部题目答案与解析
+                <Eye className="h-4 w-4" /> 展开本节全部答案与解析
               </>
             )}
           </button>
@@ -223,7 +223,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
         {/* Topic Sidebar */}
         <aside className="max-h-[760px] overflow-y-auto rounded-2xl border border-stone-200 bg-white p-3 shadow-2xs lg:col-span-4">
           <div className="px-2 py-1.5 text-xs font-bold text-slate-500">
-            点击任一知识点开始学习（共 {subjectTopics.length} 节）
+            点任一知识点开始学习（共 {subjectTopics.length} 节）
           </div>
           <ul className="mt-1 space-y-1">
             {subjectTopics.map((t) => {
@@ -291,10 +291,10 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
               <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 <div className="rounded-xl bg-stone-50 p-3 text-xs">
                   <div className="font-bold text-slate-700">
-                    ← 如果这节看不太懂，先回头补这些基础：
+                    ← 这节看不太懂？先回头补这些基础：
                   </div>
                   {prereqEdges.length === 0 ? (
-                    <p className="mt-1 text-slate-400">这已经是最底层起点啦，直接学就行！</p>
+                    <p className="mt-1 text-slate-400">这是本条知识链最底层的起点，直接学就行。</p>
                   ) : (
                     <div className="mt-1.5 flex flex-wrap gap-1.5">
                       {prereqEdges.map((e) => {
@@ -316,9 +316,9 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
                 </div>
 
                 <div className="rounded-xl bg-stone-50 p-3 text-xs">
-                  <div className="font-bold text-slate-700">→ 学完这节后，可以接着往上学：</div>
+                  <div className="font-bold text-slate-700">→ 学完这节，可以接着学：</div>
                   {nextEdges.length === 0 ? (
-                    <p className="mt-1 text-slate-400">这已经是本条知识链的综合顶峰啦！</p>
+                    <p className="mt-1 text-slate-400">这是本条知识链的最高一节。</p>
                   ) : (
                     <div className="mt-1.5 flex flex-wrap gap-1.5">
                       {nextEdges.map((e) => {
@@ -352,10 +352,10 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
             )}
           </div>
 
-          {/* 3 Practice & Explained Questions */}
+          {/* Practice & Explained Questions */}
           <div className="space-y-4">
             <h3 className="text-base font-bold text-slate-900">
-              本节配套精讲题（共 {activeQuestions.length} 题 · 先自己做，做完或点「看答案解析」立见详解）
+              本节配套题（共 {activeQuestions.length} 题 · 先自己做，提交或点「直接看答案与解析」即可看到详解）
             </h3>
 
             {activeQuestions.map((q, idx) => {
@@ -365,10 +365,10 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
 
               const roleLabel =
                 q.role === 'primary'
-                  ? '第 1 题 · 基础理解探查'
+                  ? '基础理解'
                   : q.role === 'confirm'
-                    ? '第 2 题 · 变形稳固确认'
-                    : '第 3 题 · 举一反三过关题';
+                    ? '变式确认'
+                    : '举一反三';
 
               return (
                 <div

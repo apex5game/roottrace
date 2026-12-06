@@ -142,11 +142,11 @@ export const MODULE_META: Record<
 
 export const QUESTION_TYPE_LABELS: Record<Question['question_type'], string> = {
   choice: '单选题',
-  multi_choice: '多选辨析题',
+  multi_choice: '多选题',
   numeric_or_fraction: '计算填空题',
-  fill_blank: '关键词/变形填空',
-  true_false: '错题门诊判断题',
-  step_order: '步骤/语序排序题',
+  fill_blank: '填空题',
+  true_false: '判断题（错题门诊）',
+  step_order: '排序题',
 };
 
 export const VERIFY_STATUS_META: Record<

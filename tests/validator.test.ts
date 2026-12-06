@@ -4,6 +4,8 @@ import {
   formatRational,
   parseStudentRational,
   validateRawDataset,
+  verifyQuestionMath,
+  type StepOrderQuestion,
 } from '../src/schema/index.ts';
 
 const baseManifest = {
@@ -231,5 +233,28 @@ describe('RootTrace Dataset CI Validator', () => {
     });
     expect(res.valid).toBe(false);
     expect(res.issues.some((i) => i.code === 'MATH_CHECK_FAILED')).toBe(true);
+  });
+
+  it('rejects step_order questions whose cards are already in the correct order', () => {
+    const base: StepOrderQuestion = {
+      id: 'q.frac.common-denominator.9',
+      topic_id: 'frac.common-denominator',
+      role: 'practice',
+      question_type: 'step_order',
+      prompt: '把通分步骤排成正确顺序：',
+      items: [
+        { id: 's1', label: '求两个分母的最小公倍数' },
+        { id: 's2', label: '算出每个分母要乘的倍数' },
+        { id: 's3', label: '分子乘同样的倍数' },
+      ],
+      correct_order: ['s1', 's2', 's3'],
+      explanation: '先找公分母，再算倍数，最后分子跟着乘。',
+      math_check: { kind: 'rule_verified', rule_note: '通分标准步骤' },
+      verify: { status: 'unverified' },
+    };
+    expect(verifyQuestionMath(base)).toMatch(/already listed in the correct order/);
+
+    const scrambled: StepOrderQuestion = { ...base, items: [base.items[1], base.items[0], base.items[2]] };
+    expect(verifyQuestionMath(scrambled)).toBeNull();
   });
 });

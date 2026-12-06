@@ -78,20 +78,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
             数学 · 英语 · 物理 三科查漏补缺
           </span>
           <span className="rounded-full bg-stone-100 px-3 py-1 text-slate-600">
-            共 {DATASET.topics.length} 个核心知识点 · {DATASET.questions.length} 道带详解好题
+            共 {DATASET.topics.length} 个核心知识点 · {DATASET.questions.length} 道题（每题附详解）
           </span>
         </div>
 
         <h1 className="mt-3.5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-          孩子新课总出错，别急着罚抄重刷整章——先花 8 分钟找到“最早卡壳的那一步”。
+          孩子新课总出错，先别急着罚抄、重刷整章——花 8 分钟找到“最早卡壳的那一步”。
         </h1>
         <p className="mt-2.5 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
-          很多时候初中题做不对，真正的病根藏在一两年前的某个小基础上（比如初中函数不会，其实是五年级通分没熟；初中从句总错，其实是小学没分清 be 动词和 do）。顺着知识链帮孩子精准找准老病根，配上<strong>一分钟大白话讲义 + 每题分步详解</strong>，缺哪补哪，不走冤枉路。
+          很多初中题做不对，根源其实在一两年前的某个小基础上（比如一次函数学不好，可能是五年级的通分没练熟；从句总错，可能是小学没分清 be 动词和助动词 do）。我们顺着知识链一层层往下查，帮孩子找到真正的薄弱点，再配上<strong>一分钟大白话讲义 + 每题分步详解</strong>，缺哪补哪，不走弯路。
         </p>
 
         {/* Subject Switcher Pills */}
         <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-stone-100 pt-5">
-          <span className="text-xs font-bold text-slate-600">第一步 · 选择要查漏或学习的学科：</span>
+          <span className="text-xs font-bold text-slate-600">第一步 · 选择学科：</span>
           {(['math', 'english', 'physics'] as const).map((subId) => {
             const s = SUBJECT_META[subId];
             const isSelected = selectedSubject === subId;
@@ -146,7 +146,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="flex items-center gap-2">
             <HelpCircle className="h-5 w-5 text-amber-700" />
             <h2 className="text-base font-bold text-slate-900 sm:text-lg">
-              家长必读：怎么带孩子用效果最好？（教家长怎么用 · 教孩子怎么学）
+              家长必读：怎么带孩子用效果最好？
             </h2>
           </div>
           <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-800">
@@ -156,7 +156,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </>
             ) : (
               <>
-                展开看三步用法 <ChevronDown className="h-4 w-4" />
+                展开使用指南 <ChevronDown className="h-4 w-4" />
               </>
             )}
           </span>
@@ -172,13 +172,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
               <ol className="list-decimal space-y-2 pl-5 text-xs leading-relaxed text-slate-700 sm:text-sm">
                 <li>
-                  <strong>怎么选起点：</strong>看孩子最近哪次作业或小测错得最多，就在下方点那一节右侧的<strong>「测这一节」</strong>（拿不准就点上面的推荐起点）。
+                  <strong>怎么选起点：</strong>看孩子最近作业或小测哪一节错得最多，就在下方点那一节右侧的<strong>「测这一节」</strong>；拿不准就点上面的推荐起点。
                 </li>
                 <li>
-                  <strong>孩子做题时（最关键！）：</strong>请遵守<strong>「不提示、不催促、不责备」</strong>！遇到不会的题，鼓励孩子放心点「这题不会，看答案解析」——如果您在旁边提醒帮他做对了，系统会误以为他真懂了，反而漏掉底下的真病根！
+                  <strong>孩子做题时（最关键）：</strong>请做到<strong>「不提示、不催促、不责备」</strong>。遇到不会的题，鼓励孩子放心点「这题不会，看答案解析」。如果您在旁边提醒、帮他做对了，系统会误以为他已经掌握，反而漏掉真正的薄弱点。
                 </li>
                 <li>
-                  <strong>拿到报告卡后怎么补：</strong>千万别从最难的错题硬啃！照着报告卡排好的<strong>「第 1 步（最底层的病根）」</strong>开始，每天只花 15 分钟陪孩子看一遍讲义，用讲义里的「陪练妙招」问孩子一句话，做对验收题就算过关！
+                  <strong>拿到报告卡后怎么补：</strong>别从最难的错题硬啃，照着报告卡排好的顺序，从<strong>「第 1 步（最底层的薄弱点）」</strong>开始。每天花 15 分钟陪孩子看一遍讲义，用讲义里的「陪练小妙招」问一句，再做对验收题就算过关。
                 </li>
               </ol>
             </div>
@@ -187,20 +187,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="space-y-2.5 rounded-xl border border-teal-200 bg-white p-4">
               <div className="flex items-center gap-2 text-sm font-bold text-teal-900">
                 <GraduationCap className="h-4 w-4 text-teal-700" />
-                给孩子的「四步轻松搞懂法」
+                给孩子的「四步学习法」
               </div>
               <ol className="list-decimal space-y-2 pl-5 text-xs leading-relaxed text-slate-700 sm:text-sm">
                 <li>
-                  <strong>测试不是考试，不打分也不排名：</strong>会的认真做，没学过或忘了的直接点「不会做看解析」，每做完一题都能立刻看到详细答案和解题道理！
+                  <strong>测试不是考试，不打分也不排名：</strong>会的认真做，没学过或忘了的直接点「这题不会，看答案解析」，不要瞎猜。每做完一题都能马上看到答案和解题思路。
                 </li>
                 <li>
-                  <strong>先看「大白话原理」再做题：</strong>别死背枯燥公式，每个知识点都有 1 分钟就能看明白的生活比喻和下笔口诀。
+                  <strong>先看「大白话原理」再做题：</strong>不用死背公式，每个知识点都有 1 分钟就能看懂的生活比喻和做题步骤。
                 </li>
                 <li>
-                  <strong>盯住「底层核心理解」：</strong>看完解析最底下那句黄底提示，想想“原来这题考的是这个套路”，做一题顶十题。
+                  <strong>盯住「底层核心理解」：</strong>看完解析最底下那句黄底提示，想想“这题到底考的是什么”，同类题就都会了。
                 </li>
                 <li>
-                  <strong>当一回小老师：</strong>学完一节后，试着把这道题怎么想的讲给爸爸妈妈听——你能讲明白，就说明 100% 真学会啦！
+                  <strong>当一回小老师：</strong>学完一节后，试着把这道题怎么想的讲给爸爸妈妈听——能讲明白，就说明真学会了。
                 </li>
               </ol>
             </div>
@@ -212,7 +212,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       {activeSession && (
         <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-5">
           <div>
-            <div className="text-xs font-bold text-amber-900">上次还有没做完的测试进度</div>
+            <div className="text-xs font-bold text-amber-900">上次还有一次测试没做完</div>
             <div className="mt-1 text-sm font-semibold text-slate-900">
               正在测：{SUBJECT_META[activeSession.subject]?.name ?? ''}「
               {activeEntryTopic?.name ?? activeSession.entryTopicId}」 · 已完成{' '}
@@ -233,7 +233,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               className="inline-flex items-center gap-1 rounded-xl border border-amber-300 bg-white px-3 py-2 text-xs font-medium text-amber-900 hover:bg-amber-100/50"
             >
               <RotateCcw className="h-3.5 w-3.5" />
-              重新选章节
+              放弃进度，重新选
             </button>
           </div>
         </section>
@@ -243,10 +243,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="space-y-4">
         <div>
           <h2 className="text-lg font-bold text-slate-900">
-            第二步 · 按章节自由选择（可「测这一节」找漏洞，也可直接点「学讲义」看题和答案）
+            第二步 · 选一节：点「测这一节」找漏洞，或点「学讲义」直接看讲解和题目
           </h2>
           <p className="text-xs text-slate-500">
-            当前显示：{subMeta.name}学科全部章节（从高年级排到低年级基础）
+            当前显示：{subMeta.name}全部章节
           </p>
         </div>
 
@@ -294,7 +294,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                             type="button"
                             onClick={() => onOpenTopicStudy(topic.id)}
                             className="inline-flex items-center gap-1 rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-stone-100"
-                            title="查看本节一分钟讲义、3道精讲题及完整答案解析"
+                            title={`查看本节一分钟讲义、${DATASET.questions.filter((q) => q.topic_id === topic.id).length} 道配套题及答案解析`}
                           >
                             <BookOpen className="h-3.5 w-3.5 text-teal-700" />
                             学讲义
@@ -326,7 +326,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div>
             <h2 className="text-base font-bold text-slate-900">历史诊断报告记录（仅保存在您当前设备）</h2>
             <p className="text-xs text-slate-500">
-              可随时打开以前的报告卡查看补学进度，也可导入备份文件或一键清空本机全部记录。
+              可以随时打开以前的报告卡查看补学顺序，也可以导入备份文件，或一键清空本机全部记录。
             </p>
           </div>
 
@@ -388,7 +388,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         {savedReports.length === 0 ? (
           <div className="mt-4 rounded-xl border border-dashed border-stone-200 py-6 text-center text-xs text-slate-400">
-            还没有测过哦，在上方选一节点击「测这一节」8 分钟即可出报告！
+            还没有测过哦。在上方选一节，点「测这一节」，大约 8 分钟就能拿到报告。
           </div>
         ) : (
           <ul className="mt-4 divide-y divide-stone-100">

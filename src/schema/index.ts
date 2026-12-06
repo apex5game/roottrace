@@ -281,6 +281,8 @@ export const NumericQuestionSchema = z.object({
   unit: z.string().optional(),
   input_hint: z.string().optional(),
   require_simplified: z.boolean().optional(),
+  /** When true, a decimal input (e.g. 0.75 for 3/4) is graded wrong: the topic is about fraction form itself */
+  require_fraction_form: z.boolean().optional(),
 });
 
 /** 4. Keyword / word-form / expression fill-in-the-blank question */

@@ -1,5 +1,6 @@
 import {
   equalsRational,
+  normalizeMathInput,
   parseStudentRational,
   type Question,
   type RootTraceDataset,
@@ -126,6 +127,18 @@ export function gradeQuestionSubmission(
         };
       }
 
+      if (
+        question.require_fraction_form &&
+        normalizeMathInput(submission.rawInput).includes('.')
+      ) {
+        return {
+          isCorrect: false,
+          isRapidGuess,
+          isUnsimplifiedEquivalent: true,
+          misconception: '数值大小对了，但本题要求写成最简分数（如 3/4），不要写成小数',
+        };
+      }
+
       if ((question.require_simplified ?? true) && !actualParsed.isCanonicalSimplified) {
         return {
           isCorrect: false,
@@ -143,7 +156,15 @@ export function gradeQuestionSubmission(
         throw new Error(`Submission kind "fill_blank" does not match question "${question.id}"`);
       }
       const normalize = (s: string) => {
-        const trimmed = s.trim().replace(/\s+/g, ' ');
+        // Unify full-width characters (１８ / Ａ / ＋), curly apostrophes, and spacing
+        // around math operators so "3a + 3", "3a＋3" and "3a+3" grade identically.
+        const trimmed = s
+          .normalize('NFKC')
+          .replace(/[‘’`´]/g, "'")
+          .replace(/[−–—]/g, '-')
+          .trim()
+          .replace(/\s+/g, ' ')
+          .replace(/\s*([+\-*/=×÷()])\s*/g, '$1');
         return (question.case_sensitive ?? false) ? trimmed : trimmed.toLowerCase();
       };
       const userNorm = normalize(submission.rawInput);

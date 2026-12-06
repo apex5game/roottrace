@@ -235,6 +235,10 @@ export function verifyQuestionMath(question: Question): string | null {
       if (orderSet.size !== itemIds.length || question.correct_order.some((id) => !itemIdSet.has(id))) {
         return `correct_order must be an exact permutation of items IDs`;
       }
+      // Items are rendered in authored order (no runtime shuffle), so they must start scrambled.
+      if (itemIds.every((id, idx) => id === question.correct_order[idx])) {
+        return `step_order items are already listed in the correct order; author them scrambled`;
+      }
       break;
     }
   }

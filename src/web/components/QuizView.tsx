@@ -87,7 +87,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
       setPendingReview({
         submission,
         outcome: 'skipped',
-        studentLabel: '不会做（查看解析）',
+        studentLabel: '不会做（看了解析）',
       });
       return;
     }
@@ -152,7 +152,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
 
       {/* Gentle Parent Reminder Banner */}
       <div className="rounded-xl border border-amber-200/80 bg-amber-50/60 px-4 py-2.5 text-xs text-amber-950">
-        <strong>温馨提醒家长：</strong>请让孩子独立思考作答，<strong>千万不要在旁边提示答案哦</strong>——遇到没学过或忘了的题，直接点下方「这题不会，看答案解析」，这样才能帮孩子找准真正的薄弱点！
+        <strong>提醒家长：</strong>请让孩子独立思考作答，<strong>不要在旁边提示答案</strong>。遇到没学过或忘了的题，直接点下方「这题不会，看答案解析」，这样才能找准真正的薄弱点。
       </div>
 
       {/* Main Question Card */}
@@ -171,7 +171,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
           </div>
 
           <span className="text-xs font-medium text-slate-500">
-            当前考查：{topic.name}（{question.role === 'primary' ? '第1题' : '第2题确认'}）
+            正在考查：{topic.name}（{question.role === 'primary' ? '本节第 1 题' : '本节第 2 题 · 确认'}）
           </span>
         </div>
 
@@ -205,7 +205,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                   className="inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-700 hover:bg-stone-50"
                 >
                   <SkipForward className="h-3.5 w-3.5" />
-                  这题不会，直接看答案和解析
+                  这题不会，看答案解析
                 </button>
 
                 <button
@@ -214,7 +214,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                   className="inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs text-slate-400 hover:bg-stone-100 hover:text-slate-700"
                 >
                   <HelpCircle className="h-3.5 w-3.5" />
-                  题目看不清？
+                  题目有问题？
                 </button>
               </>
             }
@@ -241,7 +241,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                   <BookOpen className="h-4 w-4" />
                   {showStudyLesson
                     ? `收起「${topic.name}」一分钟讲义`
-                    : `顺便看一眼「${topic.name}」一分钟大白话讲义`}
+                    : `顺便看看「${topic.name}」一分钟讲义`}
                 </button>
                 {showStudyLesson && (
                   <div className="mt-2.5">
@@ -261,7 +261,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 onClick={handleProceedNext}
                 className="inline-flex items-center gap-2 rounded-xl bg-teal-800 px-6 py-3 text-sm font-bold text-white shadow-sm hover:bg-teal-900"
               >
-                看懂啦，继续下一步
+                看懂了，下一题
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
@@ -273,10 +273,10 @@ export const QuizView: React.FC<QuizViewProps> = ({
           <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-xs text-slate-700">
             <div className="flex items-center gap-1.5 font-bold text-amber-900">
               <AlertTriangle className="h-4 w-4 text-amber-700" />
-              题目看不懂或显示异常？（不会算孩子做错）
+              题目看不懂、有歧义或显示异常？（不会算孩子做错）
             </div>
             <p className="mt-1 leading-relaxed">
-              点下方按钮会跳过此题，绝不会把这一节误判成薄弱点。
+              点下方按钮会跳过这道题，不会把这一节误判为薄弱点。
             </p>
             <input
               type="text"
@@ -297,7 +297,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 }
                 className="rounded-lg bg-amber-700 px-3.5 py-1.5 font-semibold text-white hover:bg-amber-800"
               >
-                跳过此题并继续
+                跳过这题，继续
               </button>
               <a
                 href={buildQuestionFeedbackIssueUrl(question.id, session.dataVersion)}

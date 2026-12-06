@@ -267,7 +267,7 @@ export function buildDiagnosticReport(
 
   if (terminationReason === 'entry_mastered') {
     headline = `太棒了！「${entryTopic.name}」掌握得很扎实，前面的基础也没有漏洞。`;
-    summaryDetail = `孩子连续稳稳答对了「${entryTopic.name}」的两道测试题，系统已确认底下的 ${inferredMasteredTopicIds.length} 个前置基础点同样过关，无需再花时间重复刷旧题！`;
+    summaryDetail = `孩子连续答对了「${entryTopic.name}」的两道测试题，系统据此确认底下 ${inferredMasteredTopicIds.length} 个前置基础点也已过关，不用再花时间重复刷旧题。`;
   } else if (effectiveRoots.length > 0) {
     const rootNames = effectiveRoots.map((id) => {
       const t = graph.topics.get(id)!;
@@ -276,22 +276,22 @@ export function buildDiagnosticReport(
     if (isCompleteLocalization) {
       headline =
         effectiveRoots.length === 1 && effectiveRoots[0] === session.entryTopicId
-          ? `前面的老底子都挺稳，孩子只是卡在当前这一节「${entryTopic.name}」本身。`
-          : `「${entryTopic.name}」老出错，真正的病根在${rootNames.join('与')}。`;
+          ? `前面的基础都挺稳，孩子只是卡在当前这一节「${entryTopic.name}」本身。`
+          : `「${entryTopic.name}」总出错，根源在${rootNames.join('与')}。`;
       summaryDetail =
         effectiveRoots[0] === session.entryTopicId
-          ? `顺着知识链往下查了一圈，前面的必备基础孩子都已经掌握了！家长不用翻出低年级课本重头补，直接看下方「${entryTopic.name}」的一分钟讲义针对性练透即可。`
-          : `顺着前置基础一层层往下找发现：更早以前的基础是稳的，但从${rootNames.join('、')}这一步开始没吃透，导致后面学新课像盖楼缺了地基。请先别急着刷「${entryTopic.name}」，照着下面排好的顺序从第 1 步往上补，事半功倍！`;
+          ? `顺着知识链往下查了一圈，前面的必备基础孩子都已掌握。不用翻出低年级课本从头补，直接看下方「${entryTopic.name}」的一分钟讲义，把这一节练透即可。`
+          : `顺着前置基础一层层往下查发现：更早的基础是稳的，但从${rootNames.join('、')}这一步开始没吃透，后面的新课就像盖楼缺了地基。先别急着刷「${entryTopic.name}」，按下面排好的顺序从第 1 步往上补，事半功倍。`;
     } else {
-      headline = `本次已追查到${rootNames.join('、')}，建议休息后从这一步继续往下测。`;
-      summaryDetail = `为了不让孩子做题太累，满 ${session.answers.length} 题后已贴心停表，目前帮孩子排除了 ${masteredTopicIds.length + inferredMasteredTopicIds.length} 个没问题的基础点。`;
+      headline = `本次已追查到${rootNames.join('、')}，建议休息一下再从这一步继续往下测。`;
+      summaryDetail = `为了不让孩子太累，做满 ${session.answers.length} 题后已自动结束本轮测试；目前已排除 ${masteredTopicIds.length + inferredMasteredTopicIds.length} 个没问题的基础点。`;
     }
   } else if (unstableTopicIds.length > 0) {
     const uNames = unstableTopicIds
       .slice(0, 2)
       .map((id) => `「${graph.topics.get(id)?.name ?? id}」`);
-    headline = `${uNames.join('、')}做题一会懂一会错（发挥不太稳），先别急着当成“没学会”。`;
-    summaryDetail = `孩子在测试中出现了“两题对一题错一题”、跳过或点按太快的情况，多半是审题粗心或一时没想起来。没有发现明显的旧账断层，看一眼下方讲义避坑提醒、换天再测一次就好。`;
+    headline = `${uNames.join('、')}时对时错（发挥不太稳），先别急着当成“没学会”。`;
+    summaryDetail = `测试中出现了“两道题一对一错”、跳过或作答过快的情况，多半是审题不仔细或一时没想起来。没有发现明显的旧知识断层，看一眼下方讲义里的避坑提醒，换一天再测一次就好。`;
   } else {
     headline = `已完成「${entryTopic.name}」排查。`;
     summaryDetail = `共完成 ${session.answers.length} 道题。`;
@@ -410,19 +410,19 @@ export function buildDiagnosticReport(
   });
 
   const retestAdvice: string[] = [
-    `给家长的定心丸：一次小测试只看“眼下哪一步卡住了”，千万别拿结果给孩子贴“粗心”或“笨”的标签。`,
-    `轻松补漏节奏建议：每天只抓“补学路线”里的 1 个小步骤（看一分钟讲义 + 做 1 道验收题，不超过 15 分钟），稳扎稳打最有效！`,
+    `写给家长：一次小测试只看“眼下哪一步卡住了”，请不要拿结果给孩子贴“粗心”或“笨”的标签。`,
+    `补学节奏：每天只做补学清单里的 1 小步（看一分钟讲义 + 做 1 道验收题，不超过 15 分钟），稳扎稳打最有效。`,
   ];
   if (unstableTopicIds.length > 0) {
     const names = unstableTopicIds.map((id) => `「${graph.topics.get(id)?.name ?? id}」`).join('、');
     retestAdvice.push(
-      `发挥波动提醒：${names} 本次表现不太稳定，建议隔一两天精神好时单独点“再测一次”确认即可。`,
+      `发挥波动：${names} 这次表现不太稳定，建议隔一两天、精神好的时候单独重测一次。`,
     );
   }
   if (softHintTopicIds.length > 0) {
     const sNames = softHintTopicIds.map((id) => `「${graph.topics.get(id)?.name ?? id}」`).join('、');
     retestAdvice.push(
-      `顺带巩固提示：关联知识点 ${sNames} 也有点生疏，可以在学完主路线后顺手看一眼。`,
+      `顺带巩固：相关知识点 ${sNames} 也有点生疏，学完主路线后可以顺手看一眼。`,
     );
   }
 

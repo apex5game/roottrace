@@ -34,6 +34,9 @@ import { WorkbenchView } from './components/WorkbenchView.tsx';
 
 type ActiveRoute = 'home' | 'quiz' | 'report' | 'study' | 'explorer' | 'workbench';
 
+const topicCountBySubject: Record<SubjectId, number> = { math: 0, english: 0, physics: 0 };
+for (const t of DATASET.topics) topicCountBySubject[t.subject] += 1;
+
 export const App: React.FC = () => {
   const [route, setRoute] = useState<ActiveRoute>('home');
   const [selectedSubject, setSelectedSubject] = useState<SubjectId>('math');
@@ -108,7 +111,7 @@ export const App: React.FC = () => {
       <div className="bg-teal-950 px-4 py-1.5 text-center text-xs font-medium text-teal-100">
         <span className="inline-flex items-center gap-1.5">
           <Lock className="h-3.5 w-3.5 text-teal-300" />
-          家长放心用：不用注册登录、不填手机号、孩子的做题记录只存在您自己手机/电脑里，绝不上传网络
+          家长放心用：无需注册登录，不填手机号；孩子的答题记录只保存在您自己的手机或电脑上，不会上传
         </span>
       </div>
 
@@ -128,7 +131,7 @@ export const App: React.FC = () => {
                 RootTrace <span className="font-bold text-teal-800">中小学查漏补缺</span>
               </div>
               <div className="mt-0.5 text-[11px] text-slate-500">
-                数学 · 英语 · 物理 找准老病根 + 一分钟讲义详解
+                数学 · 英语 · 物理｜顺着知识链找到最早的卡点
               </div>
             </div>
           </button>
@@ -144,7 +147,7 @@ export const App: React.FC = () => {
               }`}
             >
               <Compass className="h-3.5 w-3.5" />
-              {activeSession ? '找漏洞测试' : '找漏洞（选起点）'}
+              {activeSession ? '继续找漏洞' : '找漏洞（选起点）'}
             </button>
 
             <button
@@ -167,7 +170,7 @@ export const App: React.FC = () => {
               type="button"
               disabled={!currentReport}
               onClick={() => currentReport && setRoute('report')}
-              title={currentReport ? '查看诊断报告与补学顺序' : '完成一次测试后自动生成报告卡'}
+              title={currentReport ? '查看诊断结论与补学顺序' : '完成一次测试后会自动生成报告卡'}
               className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
                 route === 'report'
                   ? 'bg-teal-900 text-white'
@@ -281,10 +284,13 @@ export const App: React.FC = () => {
       <footer className="border-t border-stone-200 bg-white py-5 text-xs text-slate-500">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">
           <div>
-            <strong>RootTrace 溯源诊断</strong> · 公益开源中小学查漏补缺工具（无广告 · 无付费墙 · 零个人数据收集）
+            <strong>RootTrace 溯源诊断</strong> · 公益开源的中小学查漏补缺工具（无广告 · 免费 · 不收集个人信息）
           </div>
           <div className="flex items-center gap-3">
-            <span>当前题库：数学 32 讲 · 英语 14 讲 · 物理 12 讲（共 174 题全详解）</span>
+            <span>
+              当前题库：数学 {topicCountBySubject.math} 讲 · 英语 {topicCountBySubject.english} 讲 · 物理{' '}
+              {topicCountBySubject.physics} 讲（共 {DATASET.questions.length} 题，每题附详解）
+            </span>
             <a
               href={REPO_GITHUB_URL}
               target="_blank"

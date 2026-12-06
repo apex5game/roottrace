@@ -232,17 +232,17 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
         <section className="space-y-3">
           <div>
             <h3 className="text-base font-bold text-slate-900">
-              二、 给家长和孩子的补学行动清单（按 1 → 2 → 3 顺序从病根往上补）
+              二、 补学行动清单（按 1 → 2 → 3 的顺序，从最底层往上补）
             </h3>
             <p className="mt-0.5 text-xs text-slate-600">
-              建议每天只带孩子攻克下面 <strong>1 个小步</strong>（花 15 分钟看讲义 + 做对验收题），全部过关后再测新课就会豁然开朗！
+              建议每天只攻克下面 <strong>1 小步</strong>（约 15 分钟：看讲义 + 做对验收题）。全部过关后再回到新课，就会顺很多。
             </p>
           </div>
 
           {report.remediationSteps.length === 0 ? (
             <div className="flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-bold text-emerald-900">
               <CheckCircle2 className="h-5 w-5 text-emerald-700" />
-              太赞啦！这一节和前面的铺垫基础都掌握得很稳，不需要额外补课！
+              太棒了！这一节和前面的铺垫基础都掌握得很稳，暂时不需要额外补。
             </div>
           ) : (
             <ol className="space-y-4">
@@ -266,12 +266,12 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                         </span>
                         {step.roleInPath === 'root_weakness' && (
                           <span className="rounded bg-rose-600 px-2 py-0.5 text-[11px] font-bold text-white">
-                            ★ 先从这个病根补起
+                            ★ 先从这里补起
                           </span>
                         )}
                         {step.roleInPath === 'unstable_check' && (
                           <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
-                            粗心波动·巩固一下
+                            发挥不稳·巩固一下
                           </span>
                         )}
                       </div>
@@ -282,7 +282,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                           onClick={() => onOpenStudyTopic(step.topicId)}
                           className="rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-stone-100"
                         >
-                          去精讲中心多练两题
+                          去学讲义、多练几题
                         </button>
                         <button
                           type="button"
@@ -515,7 +515,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
 
           {!showAllAnsweredQuestions && report.evidenceItems.length === 0 ? (
             <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4 text-xs font-medium text-emerald-900 sm:text-sm">
-              本次没有错题！点击右上方「展开全部做过的题」可回顾每道题的详细解析与核心理解。
+              本次没有错题！点右上方「展开全部做过的题」可以回顾每道题的解析和核心理解。
             </div>
           ) : (
             <div className="space-y-4">
@@ -626,7 +626,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 pt-2.5 text-[11px] text-slate-500">
             <span className="inline-flex items-center gap-1 font-medium text-teal-900">
               <Lock className="h-3.5 w-3.5 text-teal-700" />
-              安心承诺：所有测试与报告均只保存在您本机浏览器里，绝不上传网络。
+              隐私说明：所有测试与报告只保存在本机浏览器里，不会上传。
             </span>
             <span>RootTrace 溯源诊断</span>
           </div>

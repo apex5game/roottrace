@@ -48,7 +48,42 @@ console.log(
     .join(', ')}`,
 );
 console.log(`Max Hard Depth : ${result.stats.maxHardChainDepth} hops`);
+
+// Answer-pattern balance: options are rendered in authored order, so a skewed key
+// distribution (e.g. "B is usually right") lets children game the diagnosis.
+const rawQs = Array.isArray(questions) ? (questions as Array<Record<string, unknown>>) : [];
+const keyCounts: Record<string, number> = {};
+let tfTrue = 0;
+let tfFalse = 0;
+for (const q of rawQs) {
+  if (q.question_type === 'choice' && typeof q.correct_option === 'string') {
+    keyCounts[q.correct_option] = (keyCounts[q.correct_option] ?? 0) + 1;
+  } else if (q.question_type === 'true_false') {
+    if (q.correct_boolean === true) tfTrue += 1;
+    else tfFalse += 1;
+  }
+}
+const choiceTotal = Object.values(keyCounts).reduce((a, b) => a + b, 0);
+console.log(
+  `Answer Keys    : choice ${['A', 'B', 'C', 'D', 'E']
+    .filter((k) => keyCounts[k])
+    .map((k) => `${k}=${keyCounts[k]}`)
+    .join(' ')} | true_false true=${tfTrue} false=${tfFalse}`,
+);
+const balanceWarnings: string[] = [];
+for (const [k, v] of Object.entries(keyCounts)) {
+  if (choiceTotal >= 20 && v / choiceTotal > 0.4) {
+    balanceWarnings.push(`correct_option "${k}" accounts for ${Math.round((v / choiceTotal) * 100)}% of choice questions`);
+  }
+}
+const tfTotal = tfTrue + tfFalse;
+if (tfTotal >= 10 && (tfTrue / tfTotal < 0.3 || tfTrue / tfTotal > 0.7)) {
+  balanceWarnings.push(`true_false answers are skewed (true=${tfTrue}, false=${tfFalse})`);
+}
 console.log('---------------------------------------------------------');
+for (const w of balanceWarnings) {
+  console.log(`⚠️ WARN  [ANSWER_PATTERN] ${w}`);
+}
 
 if (result.issues.length > 0) {
   for (const issue of result.issues) {

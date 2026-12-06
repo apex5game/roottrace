@@ -3,9 +3,23 @@
 > **孩子新课总出错，别急着罚抄重刷整章——先花 8 分钟顺着知识链找到“最早卡壳的那一步”，缺哪补哪。**  
 > An auditable, local-first, parent-friendly K12 prerequisite diagnostic & micro-learning platform (Math · English · Physics).
 
+[![Online Live](https://img.shields.io/badge/🚀%20在线直接使用-apex5game.github.io%2Froottrace-059669)](https://apex5game.github.io/roottrace/)
 [![License: Code MIT](https://img.shields.io/badge/Code-MIT-0f766e.svg)](./LICENSE)
 [![License: Data CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-0284c7.svg)](./LICENSE-DATA)
-[![Architecture: Pure Static](https://img.shields.io/badge/Backend-Zero%20Server%20%2F%20100%25%20Local-f59e0b.svg)](#四部署指南支持-github-actions-全自动部署)
+[![Architecture: Pure Static](https://img.shields.io/badge/Backend-Zero%20Server%20%2F%20100%25%20Local-f59e0b.svg)](#四-部署指南含-github-actions-自动部署详细步骤)
+
+---
+
+## 🚀 在线直接使用（无需下载与部署）
+
+不想自己折腾环境或部署的家长、同学和老师，**直接点开下方官方在线网址即可免费使用**（手机、平板、电脑及微信内打开均已适配）：
+
+👉 **立即打开使用：[https://apex5game.github.io/roottrace/](https://apex5game.github.io/roottrace/)**
+
+- **零门槛**：点开即测、即看讲义与全题库详解，无需安装任何软件、无需注册账号。
+- **隐私安心**：网站为纯静态页面，孩子的答题记录与报告仅保存在您自己的手机/电脑本地，绝不上传任何服务器。
+
+---
 
 **RootTrace（溯源诊断）** 是一款完全开源、纯静态零后端的中小学跨学段查漏补缺与自学精讲工具。很多时候孩子初中题反复做错，真正的病根藏在一两年前的某个前置基础上（例如：*初二一次函数不会，病根在小学五年级异分母通分；初三宾语从句总错，病根在小学没分清 `be` 动词和助动词 `do`；初二压强浮力发懵，病根在面积体积单位换算*）。
 

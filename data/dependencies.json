@@ -627,6 +627,39 @@
     }
   },
   {
+    "from": "frac.add-sub-unlike",
+    "to": "frac.mul-div",
+    "strength": "soft",
+    "reason": "分数四则混合运算括号内加减及工程合修工效相加（$\\frac{1}{a}+\\frac{1}{b}$）直接调用异分母分数加减法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.decimal-convert",
+    "to": "frac.mul-div",
+    "strength": "soft",
+    "reason": "分数与小数混合乘除及求小数倒数需先把小数化为最简分数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.factors-lcm",
+    "to": "frac.ratio-proportion",
+    "strength": "soft",
+    "reason": "化简分数连比（统一中间量份数）需运用最小公倍数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
     "from": "eng.pronouns-cases",
     "to": "eng.sentence-skeleton",
     "strength": "hard",
@@ -858,6 +891,61 @@
     }
   },
   {
+    "from": "eng.pronouns-cases",
+    "to": "eng.present-simple-3sg",
+    "strength": "soft",
+    "reason": "辨认第三人称单数代词（he/she/it）与复数代词（they/we）是一般现在时动词是否加三单词尾的前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.past-simple-irregular",
+    "strength": "soft",
+    "reason": "结合时间状语与三单主语（如 She read / cut 未加 -s）区分一般现在时与一般过去时",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.future-and-modals",
+    "to": "eng.wh-question-order",
+    "strength": "soft",
+    "reason": "含 will 或情态动词 can 的特殊疑问句转陈述语序需将助动词/情态动词移回主语之后",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.future-and-modals",
+    "to": "eng.passive-voice",
+    "strength": "soft",
+    "reason": "一般将来时被动语态（will be done）与含情态动词的被动语态（must/should/can be done）直接依赖将来时与情态动词结构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.non-finite-verbs",
+    "to": "eng.passive-voice",
+    "strength": "soft",
+    "reason": "使役动词与感官动词（make/see sb do）变被动语态时必须还原不定式符号 to（be made to do）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
     "from": "phy.unit-conversion",
     "to": "phy.speed-ratio",
     "strength": "hard",
@@ -917,6 +1005,7 @@
     "to": "phy.two-force-balance",
     "strength": "hard",
     "reason": "做二力平衡分析必须先准确找出重力、支持力、拉力与摩擦力的方向",
+    "dispute_note": "教材八下第7章先讲弹力重力，第8章先讲二力平衡再讲滑动摩擦力测量；图谱按“先认识重力/弹力/摩擦力属性，再综合进行平衡态受力分析”聚类重排",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
@@ -1042,6 +1131,1623 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研组（双人核验）",
       "date": "2026-12-05"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.electric-power",
+    "strength": "soft",
+    "reason": "功率时间单位 h/min↔s 与倍率词头 kW↔W 换算是电能与电功率计算的基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.int-ops-laws",
+    "to": "num.decimals-meaning-ops",
+    "strength": "hard",
+    "reason": "小数四则混合运算与小数乘法简便计算（如 1.25×8.8 拆分分配律）直接建立在整数混合运算顺序与五大运算律之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.decimals-meaning-ops",
+    "to": "frac.decimal-convert",
+    "strength": "soft",
+    "reason": "小数与分数互化需要先理解十进小数的计数单位（十分之一、百分之一）及小数点移位规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.int-ops-laws",
+    "to": "rat.mixed-ops",
+    "strength": "soft",
+    "reason": "初中负数混合运算与乘法分配律展开是小学整数四则运算顺序与乘法分配律在有理数域的直接延伸",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.int-ops-laws",
+    "to": "num.factors-primes",
+    "strength": "soft",
+    "reason": "根据乘除法整除关系找一个数的因数与倍数及分解质因数依赖整数乘除运算基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.factors-primes",
+    "to": "frac.factors-lcm",
+    "strength": "soft",
+    "reason": "用短除法求最大公因数与最小公倍数以及试除约分，必须先掌握因数倍数概念、2/5/3倍数特征及质数合数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.decimals-meaning-ops",
+    "to": "num.letters-percent",
+    "strength": "hard",
+    "reason": "百分数与小数的互化（小数点移动两位）及折扣、税率、利率的实际计算直接依赖小数乘除运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.decimal-convert",
+    "to": "num.letters-percent",
+    "strength": "hard",
+    "reason": "百分数、分数与小数三者互化及求百分率问题以分数与小数互化为直接基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.letters-percent",
+    "to": "eq.alg-expr-combine",
+    "strength": "soft",
+    "reason": "初中整式合并同类项与列代数式建立在小学用字母表示数与数量关系（如 3x+2x=5x、a² 与 2a 辨析）之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.letters-percent",
+    "to": "eq.word-problem-linear",
+    "strength": "soft",
+    "reason": "一元一次方程打折销售与利润率建模题直接调用小学六年级百分数、折扣与成数的核心数量关系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.rect-perim-area",
+    "to": "geo.perp-parallel-triangle4",
+    "strength": "soft",
+    "reason": "认识长方形邻边互相垂直、对边互相平行是抽象出平面内平行与垂直概念及作高的直观起点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.angle-measure",
+    "to": "geo.perp-parallel-triangle4",
+    "strength": "hard",
+    "reason": "判定两条直线互相垂直（夹角成 90° 直角）及计算三角形内角依赖角的度量与直角平角概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.rect-perim-area",
+    "to": "geo.area-triangle-quad",
+    "strength": "soft",
+    "reason": "平行四边形割补转化为长方形推导 S=ah 的核心依据是长方形面积公式 S=ab",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.perp-parallel-triangle4",
+    "to": "geo.area-triangle-quad",
+    "strength": "soft",
+    "reason": "计算平行四边形与三角形面积时“找准互相垂直的对应底和高”直接依赖四年级垂线与指定底边作高技能",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.perp-parallel-triangle4",
+    "to": "geo.parallel-lines",
+    "strength": "soft",
+    "reason": "初中平行线的判定与性质及平行线间距离处处相等以四年级同一平面内平行与垂直概念为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.area-triangle-quad",
+    "to": "geo.trapezoid-circle-area",
+    "strength": "hard",
+    "reason": "用两个完全相同的梯形拼成平行四边形推导梯形面积 S=(a+b)h÷2 以及割补求方圆组合阴影面积，必须先掌握平行四边形与三角形面积",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.decimals-meaning-ops",
+    "to": "geo.trapezoid-circle-area",
+    "strength": "hard",
+    "reason": "含圆周率 π≈3.14 的圆周长、圆面积与圆环面积计算涉及高频两位小数乘法运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.rect-perim-area",
+    "to": "geo.solids-cuboid-cylinder",
+    "strength": "hard",
+    "reason": "长方体正方体六个面展开图表面积与圆柱侧面展开长方形面积计算直接调用长方形与正方形周长面积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.trapezoid-circle-area",
+    "to": "geo.solids-cuboid-cylinder",
+    "strength": "hard",
+    "reason": "计算圆柱表面积（底面圆面积+侧面积）、圆柱体积 V=πr²h 与圆锥体积 V=(1/3)πr²h 必须先掌握圆的周长与面积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.int-ops-laws",
+    "to": "num.classic-models-chicken-tree",
+    "strength": "hard",
+    "reason": "鸡兔同笼假设法（总差÷单差）与植树问题（总长÷间距±1）的算术列式依赖整数四则混合运算与括号运用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.classic-models-chicken-tree",
+    "to": "eq.word-problem-linear",
+    "strength": "soft",
+    "reason": "小学鸡兔同笼假设法与初中列一元一次方程/二元一次方程组呈现同一数量关系的算术与代数双视角",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.letters-percent",
+    "to": "stat.avg-bar-line-pie",
+    "strength": "hard",
+    "reason": "扇形统计图中各部分占总体的百分比计算与由部分量反求总体直接调用百分数乘除应用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.ratio-proportion",
+    "to": "stat.avg-bar-line-pie",
+    "strength": "soft",
+    "reason": "由扇形百分比求圆心角度数（360°×百分比）及按比例比较统计群体水平与比和比例密切相关",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "rat.sci-notation-real-roots",
+    "strength": "hard",
+    "reason": "科学记数法 a×10ⁿ 依赖 10 的乘方运算，开平方与开立方分别是平方与立方的逆运算（特别注意 (-a)² 与 (-a)³ 符号差异）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.abs-value",
+    "to": "rat.sci-notation-real-roots",
+    "strength": "hard",
+    "reason": "无理数与数轴上点的距离比较、实数绝对值化简（如 |√5 - 3| = 3 - √5）直接依赖绝对值非负性与大小估算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.linear-inequality",
+    "to": "eq.inequality-system",
+    "strength": "hard",
+    "reason": "解一元一次不等式组必须先分别准确求出组内每一个一元一次不等式的解集，再在数轴上取公共部分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.angle-measure",
+    "to": "geo.segments-angle-bisector",
+    "strength": "hard",
+    "reason": "度分秒六十进制换算（1°=60′, 1′=60″）与角平分线倍数关系计算建立在小学角的度量与直角平角基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "geo.segments-angle-bisector",
+    "strength": "soft",
+    "reason": "复杂线段比例与角平分线设元导角问题常借助一元一次方程求解",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.congruent-triangles",
+    "to": "geo.symmetry-perp-bisector",
+    "strength": "hard",
+    "reason": "线段垂直平分线定理、角平分线性质定理及轴对称对应边角相等均依托全等三角形（SAS/AAS/HL）严格证明",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "func.coord-point",
+    "to": "geo.symmetry-perp-bisector",
+    "strength": "hard",
+    "reason": "八年级平面直角坐标系中关于 x 轴对称（x,-y）与关于 y 轴对称（-x,y）的坐标变化规律直接建立在点的坐标与象限特征之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.alg-expr-combine",
+    "to": "alg.powers-poly-mul",
+    "strength": "hard",
+    "reason": "多项式乘多项式展开后必须准确识别并合并同类项，严格区分合并同类项（指数不变）与同底数幂相乘（指数相加）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "alg.powers-poly-mul",
+    "strength": "hard",
+    "reason": "积的乘方符号判定（如 (-2x²)³ = -8x⁶）及零指数幂、负整数指数幂运算直接依赖有理数乘方与倒数法则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.powers-poly-mul",
+    "to": "alg.mul-formulas-factor",
+    "strength": "soft",
+    "reason": "平方差公式与完全平方公式是多项式乘多项式（16.2）的特殊高频结构，逆向提公因式亦依赖同底数幂除法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.sci-notation-real-roots",
+    "to": "alg.quad-radicals-pure",
+    "strength": "hard",
+    "reason": "二次根式 √a（a≥0）的概念与 (√a)²=a 直接建立在七年级下册算术平方根的定义之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.mul-formulas-factor",
+    "to": "alg.quad-radicals-pure",
+    "strength": "hard",
+    "reason": "二次根式混合运算中的平方差巧算（如 (√5+√2)(√5-√2)=3）与分母化简直接调用乘法公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.quad-radicals-pure",
+    "to": "alg.radicals-quadratic-eq",
+    "strength": "soft",
+    "reason": "八年级下册系统的最简二次根式化简与加减乘除是九年级一元二次方程求根公式化简根式的直接前置基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.alg-expr-combine",
+    "to": "alg.mul-formulas-factor",
+    "strength": "hard",
+    "reason": "运用平方差与完全平方公式展开整式及提取公因式时，必须熟练掌握整式去括号变号法则与同类项合并",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.mixed-ops",
+    "to": "alg.mul-formulas-factor",
+    "strength": "hard",
+    "reason": "乘法公式展开中的乘方计算（如 $(-3b)^2 = 9b^2$）与交叉项正负号判定直接依赖有理数乘方及混合运算基本功",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.mul-formulas-factor",
+    "to": "alg.rational-expr-eq",
+    "strength": "hard",
+    "reason": "分式约分寻找分子分母公因式以及异分母分式通分寻找最简公分母，核心前置步骤都是先把多项式因式分解",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.common-denominator",
+    "to": "alg.rational-expr-eq",
+    "strength": "hard",
+    "reason": "分式的基本性质、约分与找最简公分母通分加减，在算理结构上是分数基本性质与异分母通分的代数推广",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.clear-denominator",
+    "to": "alg.rational-expr-eq",
+    "strength": "hard",
+    "reason": "解分式方程的核心转化步骤是方程两边各项同乘最简公分母去分母（含常数项不漏乘、分子整体加括号）化为一元一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.basic-property-simplify",
+    "to": "alg.rational-expr-eq",
+    "strength": "soft",
+    "reason": "分式的基本性质（分子分母同乘除不等于零的整式）与分式约分直接由算术分数基本性质推广而来",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.congruent-triangles",
+    "to": "geo.polygon-parallelogram",
+    "strength": "hard",
+    "reason": "连接对角线将平行四边形转化为两个全等三角形是证明平行四边形对边相等、对角相等、对角线互相平分及五大判定定理的根本工具",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.triangle-angles",
+    "to": "geo.polygon-parallelogram",
+    "strength": "hard",
+    "reason": "从 n 边形一个顶点引对角线分成 (n-2) 个三角形推导多边形内角和 (n-2)·180° 直接依赖三角形内角和定理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.polygon-parallelogram",
+    "to": "geo.rect-rhombus-square",
+    "strength": "hard",
+    "reason": "矩形、菱形、正方形都是在平行四边形基础上增加角或边的特殊条件演化而来，判定时必须严守“先证平行四边形（或矩形/菱形）再加条件”的阶梯关系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.rect-rhombus-square",
+    "strength": "hard",
+    "reason": "菱形对角线互相垂直将其分为四个全等直角三角形（结合勾股定理求边长与面积），矩形对角线相等构造等腰三角形",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.mul-formulas-factor",
+    "to": "alg.radicals-quadratic-eq",
+    "strength": "hard",
+    "reason": "用配方法把二次三项式凑成完全平方式 $(x \\pm m)^2$、用因式分解法将一元二次方程降次求解，以及借平方差公式进行分母有理化，均直接依赖乘法公式与因式分解基本功。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "rat.abs-value",
+    "to": "alg.radicals-quadratic-eq",
+    "strength": "hard",
+    "reason": "化简二次根式核心性质 $\\sqrt{a^2} = |a|$ 时，必须先转化为绝对值再根据底数 $a$ 的正负去绝对值符号，绝对值代数意义薄弱会直接导致符号出错。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eq.transpose-solve",
+    "to": "alg.radicals-quadratic-eq",
+    "strength": "hard",
+    "reason": "解一元二次方程的本质是“降次”——无论配方法开平方还是因式分解令各因式为 $0$，最后一步都归结为通过移项与系数化为 $1$ 求解一元一次方程。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "func.find-formula",
+    "to": "func.inverse-quadratic",
+    "strength": "hard",
+    "reason": "由已知点坐标求反比例函数 $y = \\frac{k}{x}$ 的比例系数 $k$，或由顶点与另一点用待定系数法确定二次函数表达式，均建立在待定系数法求函数解析式的基础之上。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.radicals-quadratic-eq",
+    "to": "func.inverse-quadratic",
+    "strength": "hard",
+    "reason": "将二次函数一般式配方化为顶点式 $y = a(x - h)^2 + k$ 求顶点与最值，以及令 $y = 0$ 用判别式 $\\Delta = b^2 - 4ac$ 和求根公式求抛物线与 $x$ 轴交点，直接依赖配方法与一元二次方程。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "func.intersection-application",
+    "to": "func.inverse-quadratic",
+    "strength": "soft",
+    "reason": "联立反比例函数或二次函数与一次函数求交点坐标，并以交点横坐标为分界结合图像高低比较函数值大小，是一次函数交点与数形结合思想的自然延伸。",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.congruent-triangles",
+    "to": "geo.isosceles-pythagorean",
+    "strength": "hard",
+    "reason": "等腰三角形“等边对等角”与“三线合一”的定理证明，以及直角翻折问题中对应边角相等的转化，均以全等三角形判定为直接基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.area-triangle-quad",
+    "to": "geo.isosceles-pythagorean",
+    "strength": "hard",
+    "reason": "用勾股定理求出等腰三角形底边高后计算面积，以及利用“等积法”反求直角三角形斜边高或等腰三角形腰上的高，直接依赖三角形面积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.mul-formulas-factor",
+    "to": "geo.isosceles-pythagorean",
+    "strength": "soft",
+    "reason": "解图形翻折勾股方程 $(a - x)^2 + b^2 = x^2$ 时，需要展开完全平方式 $(a - x)^2 = a^2 - 2ax + x^2$ 才能抵消二次项化为一次方程",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.parallel-lines",
+    "to": "geo.similar-triangles",
+    "strength": "hard",
+    "reason": "平行线截三角形构造“A 字型”与“8 字型”相似时，必须依靠两直线平行同位角相等、内错角相等为 AA 相似提供等角条件",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.congruent-triangles",
+    "to": "geo.similar-triangles",
+    "strength": "hard",
+    "reason": "全等三角形是相似比为 $1$ 的特殊相似，相似判定的 AA、SAS、SSS 结构与对应顶点对齐规则均由全等推理体系推广而来",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.ratio-proportion",
+    "to": "geo.similar-triangles",
+    "strength": "hard",
+    "reason": "由相似三角形对应边成比例列出比例式并交叉相乘求未知线段，以及化简相似比、周长比与面积比，必须以比和比例性质为运算基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.similar-triangles",
+    "strength": "soft",
+    "reason": "相似三角形综合推理（如等腰三角形顶角底角相似辨析、直角三角形斜边高母子相似与勾股求边结合）常需联用三线合一与勾股定理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.circle-chord-tangent",
+    "strength": "hard",
+    "reason": "圆中两条半径构成等腰三角形，垂径定理作弦心距与切线垂直于过切点半径均核心依赖勾股定理 r² = d² + (a/2)² 列方程求解",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.trapezoid-circle-area",
+    "to": "geo.circle-chord-tangent",
+    "strength": "hard",
+    "reason": "九年级弧长公式 l=nπR/180 与扇形面积公式 S=nπR²/360（及 S=½lR）建立在小学圆的周长与圆面积公式之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.rect-rhombus-square",
+    "to": "geo.circle-chord-tangent",
+    "strength": "soft",
+    "reason": "圆内接直角三角形直径对直角、切线长定理对称筝形及正方形内切外接圆常调用特殊四边形与斜边中线性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.similar-triangles",
+    "to": "geo.trig-right-triangle",
+    "strength": "hard",
+    "reason": "当锐角 A 确定时，所有含锐角 A 的直角三角形均相似，对应边比值不变——相似三角形是正弦、余弦、正切函数有良定义的理论根基",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.quad-radicals-pure",
+    "to": "geo.trig-right-triangle",
+    "strength": "hard",
+    "reason": "30°、45°、60° 特殊角三角函数值（√2/2、√3/2、√3/3、√3）的混合运算与仰俯角建模求解全程依赖二次根式化简计算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "alg.radicals-quadratic-eq",
+    "to": "alg.vieta-quad-modeling",
+    "strength": "hard",
+    "reason": "运用韦达定理 x₁+x₂=-b/a、x₁x₂=c/a 求对称代数式的值必须以判别式 Δ=b²-4ac≥0（确保有实根）及一元二次方程标准形式为硬前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "func.inverse-quadratic",
+    "to": "alg.vieta-quad-modeling",
+    "strength": "hard",
+    "reason": "商品降价求最大利润、围矩形篱笆与抛物线拱桥水面宽度问题需要将实际等量关系转化为二次函数顶点式并在自变量取值范围内求最值",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "stat.avg-bar-line-pie",
+    "to": "stat.data-analysis",
+    "strength": "hard",
+    "reason": "初中的加权平均数、中位数、众数、方差和四分位数箱线图，建立在小学的平均数和统计图读图基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "frac.mul-div",
+    "to": "stat.probability",
+    "strength": "hard",
+    "reason": "用列表法或树状图求概率 P(A)=m/n 并约成最简分数，要用到分数的意义、约分和分数乘法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "stat.data-analysis",
+    "to": "stat.probability",
+    "strength": "soft",
+    "reason": "用频率估计概率需要整理和分析试验数据；两者同属“统计与概率”领域",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.phonics-vowels-combos",
+    "to": "eng.articles-demonstratives",
+    "strength": "hard",
+    "reason": "精准选用不定冠词 a 还是 an（如 an hour / an umbrella vs a useful book / a university）完全取决于词首是否为元音音素而非元音字母，自然拼读辨音是冠词判别的底层根基",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.articles-demonstratives",
+    "strength": "hard",
+    "reason": "a/an 与 this/that 只能搭配可数名词单数，these/those 搭配可数名词复数，而不可数名词前绝不可加 a/an",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.articles-demonstratives",
+    "to": "eng.exclamative-and-conjunctions",
+    "strength": "soft",
+    "reason": "What a/an 感叹句中何时加 a、何时加 an（如 What an honest boy vs What a useful dictionary）、何时零冠词直接依赖冠词规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.imperatives-and-rules",
+    "to": "eng.be-vs-aux-do",
+    "strength": "soft",
+    "reason": "祈使句肯定用动词原形或 Be+形容词、否定一律在句首加 Don't（如 Don't be late!），与陈述句中 be 和助动词 do 的分工紧密呼应",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.numbers-ordinals-possessive",
+    "strength": "hard",
+    "reason": "以 -s 结尾的复数名词所有格（the students' books）与不以 -s 结尾的不规则复数所有格（Children's Day）以及共有/各有单复数搭配直接依赖名词单复数规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.articles-demonstratives",
+    "to": "eng.numbers-ordinals-possessive",
+    "strength": "hard",
+    "reason": "序数词表“第几”前通常必须加定冠词 the（the third floor），而当序数词前已有形容词性物主代词时则必须去掉 the（my twelfth birthday）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.numbers-ordinals-possessive",
+    "to": "eng.prepositions-time-place",
+    "strength": "soft",
+    "reason": "时刻钟点（at 7:30）、具体几月几日序数词日期（on May 1st）与年份月份的表达直接决定时间介词 at/on/in 的选用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.wh-family-questions",
+    "strength": "hard",
+    "reason": "构建语法正确的特殊疑问句及区分 What is he like?（外貌性格）与 What does he like?（喜好）必须先掌握 be 动词与助动词 do/does 的分工",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.there-be-quantifiers",
+    "to": "eng.wh-family-questions",
+    "strength": "soft",
+    "reason": "How many（后接可数名词复数）与 How much（后接不可数名词或问价格）的精准区分建立在可数/不可数与数量词基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.wh-family-questions",
+    "to": "eng.wh-question-order",
+    "strength": "soft",
+    "reason": "熟练识别特殊疑问词及 How old / How many books / Whose bag 等不可拆分的疑问词组，是将特殊疑问句准确还原为宾语从句陈述语序的前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.there-be-quantifiers",
+    "strength": "hard",
+    "reason": "There be 句型按就近原则选 is 还是 are，以及在 many/few 与 much/little 之间选数量词，都必须先准确判断名词的可数性与单复数",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.there-be-quantifiers",
+    "strength": "hard",
+    "reason": "There be 存现句的核心谓语是系动词 be（变否定直接加 not、变疑问把 be 提前），改掉中式英语 There have/has 依赖 be 与实义动词的分工基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.there-be-quantifiers",
+    "to": "eng.future-and-modals",
+    "strength": "soft",
+    "reason": "掌握一般现在时 There is/are 存现本质与禁写 There have 的底层规则后，才能顺利迁移到将来时 There will be 与 There is/are going to be",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.adj-adv-comparative",
+    "strength": "hard",
+    "reason": "进入比较级与最高级变形之前，必须先根据主系表或主谓宾骨架选准用形容词底板（如 taller）还是副词底板（如 faster / more carefully）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.pronouns-cases",
+    "to": "eng.adj-adv-comparative",
+    "strength": "soft",
+    "reason": "比较句型常涉及人称代词作比较对象及名词性物主代词作同类替代（如 taller than me 或 brighter than theirs），需依托代词格与物主代词基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.adj-adv-comparative",
+    "strength": "soft",
+    "reason": "“one of the + 最高级 + 可数名词复数”及 fewer/less 比较级辨析直接依赖名词可数性与复数规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "roottrace-curriculum-audit",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.present-continuous",
+    "strength": "hard",
+    "reason": "现在进行时的谓语核心是 be (am/is/are) + V-ing，变否定与一般疑问直接操作 be 动词，绝不混入助动词 do/does，也绝不漏写 be 动词",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.present-continuous",
+    "strength": "hard",
+    "reason": "根据时间信号词（Look! / Listen! / now vs usually / every day）准确切换现在进行时与一般现在时三单形式是小学高段至初一的核心时态大关",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.phonics-vowels-combos",
+    "to": "eng.present-continuous",
+    "strength": "soft",
+    "reason": "现在分词重读闭音节双写尾辅音（run→running, swim→swimming, shop→shopping）依赖自然拼读开闭音节发音规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-continuous",
+    "to": "eng.past-continuous-when-while",
+    "strength": "soft",
+    "reason": "过去进行时（was/were + V-ing）直接复用了现在进行时的 V-ing 四类拼写规则与“正在进行”的体貌概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.verb-patterns-starter",
+    "strength": "hard",
+    "reason": "辨析四大“花费”动词（人作主语 spend...on/(in) doing & pay...for vs 物/It作主语 cost & It takes sb...to do）必须先看清句子的主语性质与句型骨架",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.verb-patterns-starter",
+    "to": "eng.non-finite-verbs",
+    "strength": "soft",
+    "reason": "小学至初一积累的 like/enjoy/be good at + doing、would like/want + to do 与 Why not + 原形是八年级系统建立非谓语动词体系的感性基石",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.pronouns-cases",
+    "to": "eng.indefinite-pronouns",
+    "strength": "hard",
+    "reason": "理解代词在句中替代名词作主语或宾语的功能是掌握复合不定代词与范围不定代词（both of them / neither of us 接宾格）的基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.there-be-quantifiers",
+    "to": "eng.indefinite-pronouns",
+    "strength": "hard",
+    "reason": "some/any 在肯定句、否定疑问句与礼貌邀请句（Would you like something...?）中的语境分工直接迁移至 something/anything 系列复合不定代词",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.indefinite-pronouns",
+    "strength": "hard",
+    "reason": "everyone / everybody / everything / nobody / neither of... 作主语时谓语动词一律用第三人称单数形式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.pronouns-cases",
+    "to": "eng.reflexive-pronouns",
+    "strength": "hard",
+    "reason": "反身代词第一二人称由形容词性物主代词加 -self/-selves（myself/ourselves/yourselves），第三人称由宾格加 -self/-selves（himself/themselves，严防 *hisself/*theirselves）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.result-purpose-clauses",
+    "strength": "hard",
+    "reason": "精准区分 so + adj./adv. + that 与 such + (a/an) + adj. + n. + that，核心是先剥离 that 从句识别中心词是形容词/副词还是名词短语",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.result-purpose-clauses",
+    "strength": "hard",
+    "reason": "such a/an 搭配可数单数、such 零冠词搭配不可数/复数（such fine weather），且遇 many/much/few/little 表数量多少时强制改用 so（so little time）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.non-finite-verbs",
+    "to": "eng.result-purpose-clauses",
+    "strength": "hard",
+    "reason": "结果状语从句 so...that...can't... 与简单句 too + adj. + (for sb) to do / not + 反义adj. + enough to do 的同义转换直接调用不定式结构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.participle-adj-word-form",
+    "strength": "hard",
+    "reason": "语法填空词形转换第一步必须根据句子骨架判定空格处需要名词（作主宾）、形容词（作定表）、副词（修饰动词/形容词/整句）还是反义前缀",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.adj-adv-comparative",
+    "to": "eng.participle-adj-word-form",
+    "strength": "soft",
+    "reason": "双音节与多音节 -ing/-ed 分词形容词（more exciting / the most interested）及形容词变 -ly 副词拼写规律与比较等级词法一脉相承",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.past-simple-irregular",
+    "to": "eng.past-continuous-when-while",
+    "strength": "hard",
+    "reason": "过去进行时与 when/while 复合句中，was/were 的过去形式及突发短动作的一般过去时（如 rang/began/went）直接依赖一般过去时与不规则动词基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.past-continuous-when-while",
+    "strength": "hard",
+    "reason": "过去进行时由助动词 was/were 加 V-ing 构成，其否定句（wasn’t/weren’t）和疑问句（Was/Were 提前）必须与一般过去时借用 didn’t/Did 的规则严格区分",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.past-continuous-when-while",
+    "to": "eng.object-clause",
+    "strength": "soft",
+    "reason": "主句为一般过去时的宾语从句中（如 He asked what I was doing at that time），常需把现在进行时同步呼应转换为过去进行时且保持陈述语序",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.nouns-count-plural",
+    "to": "eng.exclamative-and-conjunctions",
+    "strength": "hard",
+    "reason": "判断感叹句用 What a/an 还是只用 What，核心前提是准确识别中心名词属于可数单数、可数复数还是 weather/news/advice 等不可数名词",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.exclamative-and-conjunctions",
+    "strength": "hard",
+    "reason": "感叹句“去主谓看词尾”必须先找准句末主谓骨架，并分清系动词配形容词（How happy she looks）与实义动词配副词（How fast she runs）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.adj-adv-comparative",
+    "to": "eng.exclamative-and-conjunctions",
+    "strength": "soft",
+    "reason": "How 引导感叹句时需准确辨别形容词与副词的修饰对象，且理解感叹句本身已表达强烈程度而不再与比较级混搭",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.non-finite-verbs",
+    "to": "eng.formal-it-structures",
+    "strength": "hard",
+    "reason": "形式主语 It is + adj. + (of/for sb) + to do sth 与形式宾语 find/think/make it + adj. + to do sth 的真正主语和真正宾语均为动词不定式短语",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.formal-it-structures",
+    "strength": "hard",
+    "reason": "理解 find/make it + adj. + to do 中 it 占据宾语位置、形容词充当宾语补足语（SVOC 骨架），才能避免漏写形式宾语 it 或误将宾补形容词写成副词",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.verb-patterns-starter",
+    "to": "eng.formal-it-structures",
+    "strength": "soft",
+    "reason": "It takes/took sb + 时间 + to do sth 与 sb spend(s) + 时间 + (in) doing sth 的句式转换是形式主语 It 最经典的日常应用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.future-and-modals",
+    "to": "eng.modals-inference-polite",
+    "strength": "hard",
+    "reason": "情态动词表可能性推测（must 一定、might/could 可能、can't 不可能）延续“情态动词后接动词原形（或 be doing 表正在）”的规则，并须严格区分 can't（不可能）与 mustn't（严禁）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.subject-verb-agreement",
+    "strength": "hard",
+    "reason": "判定复杂主语是单数还是复数后，准确选择 is/are、was/were、has/have 或实义动词三单/原形，落脚点仍是主谓单复数形态变形",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.there-be-quantifiers",
+    "to": "eng.subject-verb-agreement",
+    "strength": "hard",
+    "reason": "either...or...、neither...nor...、not only...but also... 连接并列主语时的“就近一致”与 There be 句型的就近原则同属一套句法机制",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.indefinite-pronouns",
+    "to": "eng.subject-verb-agreement",
+    "strength": "hard",
+    "reason": "复合不定代词、each/neither 单数一致以及分数/百分数/all/some + of + 名词由名词可数单复数决定谓语，直接依赖不定代词与名词体系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.past-simple-irregular",
+    "to": "eng.used-to-habit-contrast",
+    "strength": "hard",
+    "reason": "used to do 表示过去常做而现在不再做的习惯，其否定句（didn't use to do）与一般疑问句（Did...use to do?）严格遵循一般过去时借 did 还原 use 的规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.non-finite-verbs",
+    "to": "eng.used-to-habit-contrast",
+    "strength": "hard",
+    "reason": "区分 used to + 动词原形（过去常常）与 be/get used to + V-ing 动名词（习惯于……，其中 to 是介词！）的核心钥匙是非谓语动词中不定式符号 to 与介词 to 的分工",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.passive-voice",
+    "to": "eng.used-to-habit-contrast",
+    "strength": "hard",
+    "reason": "be used to do（被用来做……，等价于 be used for doing）本质是动词 use 的被动语态（be used）后接目的状语不定式 to do",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.length-time-relativity",
+    "strength": "hard",
+    "reason": "认清刻度尺的分度值（如 1 mm = 0.1 cm）并准确估读到分度值下一位、换算机械秒表 min+s 以及量筒 mL↔cm³ 读数，以物理常用单位换算为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.length-time-relativity",
+    "to": "phy.speed-ratio",
+    "strength": "soft",
+    "reason": "测量物体运动的平均速度实验（v=s/t）直接以刻度尺测路程、秒表测时间及参照物选取为实验基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.speed-ratio",
+    "to": "phy.sound-properties-control",
+    "strength": "hard",
+    "reason": "利用声速（15℃空气中约 340 m/s，固体>液体>气体）进行回声测距计算 s = ½vt（注意往返路程减半）直接调用匀速直线运动速度公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.length-time-relativity",
+    "to": "phy.temp-melting-boiling",
+    "strength": "hard",
+    "reason": "读取液体温度计（尤其零下温度自 0℃ 向下数刻度！）与体温计（分度值 0.1℃ 及缩口特性）直接迁移刻度尺认清量程、分度值与零刻线的测量规范",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.temp-melting-boiling",
+    "to": "phy.phase-six-changes",
+    "strength": "hard",
+    "reason": "完整构建固、液、气三态之间六种物态变化（熔化/凝固、汽化/液化、升华/凝华）及吸放热对称网络，必须先掌握温度概念与固液、液气沸腾实验基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.length-time-relativity",
+    "to": "phy.light-reflection-refraction",
+    "strength": "soft",
+    "reason": "探究平面镜成像特点实验中用刻度尺测量像和物到玻璃板反射面的距离关系（物距等于像距）需要规范长度测量基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.light-reflection-refraction",
+    "to": "phy.convex-lens-eye",
+    "strength": "hard",
+    "reason": "凸透镜对光线的会聚作用与凹透镜对光线的发散作用本质是光通过透镜两个球面时的两次折射，实像与虚像的成因区分直接承接平面镜虚像与小孔实像概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.two-force-balance",
+    "to": "phy.work-power-mech",
+    "strength": "hard",
+    "reason": "计算匀速提升或水平匀速拉动物体所做的功与功率时，必须先用二力平衡由物重或滑动摩擦力求出拉力大小",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.speed-ratio",
+    "to": "phy.work-power-mech",
+    "strength": "hard",
+    "reason": "推导与运用机械功率公式 $P = W/t = Fv$，以及由运动路程和时间求匀速速度来算功率，都直接依赖速度公式与运动判读",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.unit-conversion",
+    "to": "phy.work-power-mech",
+    "strength": "hard",
+    "reason": "计算功（$\\text{J} = \\text{N}\\cdot\\text{m}$）与功率（$\\text{W} = \\text{J/s} = \\text{N}\\cdot\\text{m/s}$）前，必须先把 $\\text{cm}$ 化为 $\\text{m}$、$\\text{min}$ 化为 $\\text{s}$、$\\text{km/h}$ 除以 $3.6$ 化为 $\\text{m/s}$",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.work-power-mech",
+    "to": "phy.lever-pulley-efficiency",
+    "strength": "hard",
+    "reason": "滑轮组与简单机械的有用功、额外功、总功计算及机械效率 $\\eta = W_{\\text{有}}/W_{\\text{总}}$、拉绳功率 $P = Fv$ 均建立在功与功率的定义之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.force-gravity-friction",
+    "to": "phy.lever-pulley-efficiency",
+    "strength": "hard",
+    "reason": "杠杆阻力常为物体重力 $G = mg$，而滑轮组竖直提升（克服重力 $G$）与水平拉动（克服滑动摩擦力 $f$）的有用功分析离不开重力与摩擦力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.buoyancy-archimedes",
+    "to": "phy.lever-pulley-efficiency",
+    "strength": "soft",
+    "reason": "简单机械综合题常考查滑轮组或杠杆从水中打捞重物：出水前挂钩对重物的有效拉力为 $G - F_{\\text{浮}}$，需结合阿基米德原理求解拉力与机械效率",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.two-force-balance",
+    "to": "phy.force-synthesis-atm-fluid",
+    "strength": "hard",
+    "reason": "同一直线上同向二力合力 F=F₁+F₂、反向二力合力 F=|F₁-F₂|（方向跟较大力相同）是二力平衡（反向等大时合力为 0）向非平衡受力分析的自然推广",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.pressure-solid-liquid",
+    "to": "phy.force-synthesis-atm-fluid",
+    "strength": "hard",
+    "reason": "托里拆利实验用水银柱液体压强 p₀=ρ_水银gh 测算标准大气压，以及高压锅限压阀受力平衡、机翼上下表面压强差产生升力均以固体与液体压强公式为直接基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.work-power-mech",
+    "to": "phy.kinetic-potential-energy",
+    "strength": "hard",
+    "reason": "物体能够对外做功才具有能量（功是能量转化的量度）：斜面钢球撞击木块推动距离越远表明动能越大（转换法），克服重力或摩擦做功直接决定机械能的转化与损耗",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.phase-six-changes",
+    "to": "phy.internal-energy-specific-heat",
+    "strength": "hard",
+    "reason": "辨析“物体吸收热量温度不一定升高”（如晶体熔化、水沸腾时持续吸热内能增大但温度不变！）必须以八年级物态变化吸放热规律为前置基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.mass-density",
+    "to": "phy.internal-energy-specific-heat",
+    "strength": "hard",
+    "reason": "在 Q=cmΔt 烧水吸热计算中，题目常给出水的体积（如 2 L 水），必须先由 ρ=m/V 换算出水的质量 m=2 kg 再代入比热容公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.internal-energy-specific-heat",
+    "to": "phy.heat-engine-efficiency",
+    "strength": "hard",
+    "reason": "计算燃气灶或电热水壶烧水的热效率 η = Q_吸 / Q_放 时，有用能量 Q_吸 = cmΔt 直接来自比热容吸热公式，而做功冲程与压缩冲程的能量转化亦基于做功改变内能",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.work-power-mech",
+    "to": "phy.heat-engine-efficiency",
+    "strength": "hard",
+    "reason": "汽车发动机力热综合压轴题求热机效率 η = W_有用 / Q_放 时，有用机械功 W_有用 = Fs 或 W_有用 = Pt 直接调用八年级力学功与功率公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.charge-current-direction",
+    "to": "phy.circuit-series-parallel",
+    "strength": "soft",
+    "reason": "理解电荷的定向移动形成电流、规定正电荷定向移动方向为电流方向（与金属中带负电自由电子定向移动方向相反！）及二极管单向导电性是电路电流路径分析的微观基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.ohms-law",
+    "to": "phy.va-experiment-bulb-curve",
+    "strength": "hard",
+    "reason": "探究“电压一定时电流与电阻关系”中换用更大定值电阻后根据串联分压调节滑动变阻器（“换大调大”保持定值电阻电压不变）及变阻器最大阻值选型，是欧姆定律最核心的实验综合应用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.electric-power",
+    "to": "phy.va-experiment-bulb-curve",
+    "strength": "hard",
+    "reason": "伏安法测小灯泡额定电功率（移动滑片使电压表示数等于 U_额 再读 I_额 算 P=UI）及理解小灯泡 I-U 曲线弯曲（灯丝电阻随温度升高而增大，严禁求电阻平均值！）直接融合欧姆定律与电功率",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.electric-power",
+    "to": "phy.joules-law-heat",
+    "strength": "hard",
+    "reason": "多档位电热器需紧扣恒压功率公式 P=U²/R总 判断高低温档，电动机综合题也需先用 W=Pt=UIt 求总电功才能与线圈电热 Q=I²Rt 作差求机械功",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.ohms-law",
+    "to": "phy.joules-law-heat",
+    "strength": "hard",
+    "reason": "纯电阻电路电热推导式 Q=(U²/R)t 的变形、多档位串并联总电阻计算，以及理解非纯电阻电动机中 U>IR（欧姆定律不成立），均以欧姆定律为根基",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.circuit-series-parallel",
+    "to": "phy.household-safety",
+    "strength": "hard",
+    "reason": "理解家庭电路各用电器与插座并联互不影响、电灯开关与灯泡串联在火线上，以及区分“开关局部短路”与“火零线电源短路”，均依赖串并联与短路分析能力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.electric-power",
+    "to": "phy.household-safety",
+    "strength": "hard",
+    "reason": "判断家庭电路是否因同时开启过多大功率用电器而过载跳闸，必须运用 I总=P总/U（U=220 V）计算干路总电流并与空气开关额定电流对比",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.circuit-series-parallel",
+    "to": "phy.electromagnetism-motor-gen",
+    "strength": "hard",
+    "reason": "利用安培定则由电源正负极判断螺线管电流方向与 N/S 极，以及分析电磁继电器“低压控制电路”与“高压工作电路”双回路联动，必须具备清晰的电路电流路径识别能力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.resistance-rheostat",
+    "to": "phy.electromagnetism-motor-gen",
+    "strength": "hard",
+    "reason": "探究电磁铁磁性强弱实验与巨磁电阻/热敏电磁继电器动态控制题中，通过移动滑动变阻器滑片改变电流大小从而改变电磁铁磁性强弱",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.sound-properties-control",
+    "to": "phy.em-waves-nuclear-energy",
+    "strength": "hard",
+    "reason": "高频常考将电磁波（无需介质可在真空中以 3×10⁸ m/s 传播，北斗导航/手机通信载体）与声波/超声波（机械波，真空不能传声）进行对比辨析",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.electromagnetism-motor-gen",
+    "to": "phy.em-waves-nuclear-energy",
+    "strength": "hard",
+    "reason": "迅速变化的电流在空间激起电磁波，且火力/核能/水力/风力发电站最终都通过发电机（电磁感应原理）将其他形式的能转化为电能并入电网",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
     }
   }
 ]

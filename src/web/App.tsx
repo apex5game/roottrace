@@ -42,9 +42,22 @@ export const App: React.FC = () => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId>('math');
   const [studyFocusTopicId, setStudyFocusTopicId] = useState<string | null>(null);
 
-  const [activeSession, setActiveSession] = useState<DiagnosticSession | null>(() =>
-    loadActiveSession(),
-  );
+  const [activeSession, setActiveSession] = useState<DiagnosticSession | null>(() => {
+    const saved = loadActiveSession();
+    if (!saved) return null;
+    // Drop sessions saved under an older dataset whose topics/questions were renamed or split.
+    const topicIds = new Set(DATASET.topics.map((t) => t.id));
+    const questionIds = new Set(DATASET.questions.map((q) => q.id));
+    const stillValid =
+      topicIds.has(saved.entryTopicId) &&
+      Object.keys(saved.nodeStates).every((id) => topicIds.has(id)) &&
+      (saved.currentQuestionId === null || questionIds.has(saved.currentQuestionId));
+    if (!stillValid) {
+      saveActiveSession(null);
+      return null;
+    }
+    return saved;
+  });
   const [savedReports, setSavedReports] = useState<DiagnosticReport[]>(() => loadSavedReports());
   const [currentReport, setCurrentReport] = useState<DiagnosticReport | null>(
     () => loadSavedReports()[0] ?? null,

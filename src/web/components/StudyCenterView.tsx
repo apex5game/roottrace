@@ -132,7 +132,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-900 border border-teal-200">
               <BookOpenCheck className="h-3.5 w-3.5" />
-              自学讲义与题库精讲（每道题都附答案、分步解析和核心理解）
+              七步结构化教案与八题型深度精讲（每节 9 题 · 配齐破题口 · 分步详解 · 易错排雷 · 核心理解 · 变式追问）
             </div>
             <h1 className="mt-2 text-xl font-bold text-slate-900">
               孩子怎么一步步把薄弱点真正学懂？

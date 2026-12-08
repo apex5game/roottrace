@@ -595,18 +595,40 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                     </div>
                   )}
 
-                  <div className="text-xs leading-relaxed text-slate-700">
+                  {item.question?.solving_tip && (
+                    <div className="rounded-lg bg-sky-50/80 px-3 py-2 text-xs leading-relaxed text-sky-950">
+                      <strong>🔍 审题破题口：</strong>
+                      <MathText text={item.question.solving_tip} />
+                    </div>
+                  )}
+
+                  <div className="whitespace-pre-line text-xs leading-relaxed text-slate-700">
                     <strong className="text-slate-900">📝 分步解析：</strong>
+                    {'\n'}
                     <MathText text={item.explanation} />
                   </div>
+
+                  {item.question?.pitfall_summary && (
+                    <div className="rounded-lg border border-rose-200/70 bg-rose-50/50 px-3 py-2 text-xs leading-relaxed text-rose-950">
+                      <strong>⚠️ 高频易错排雷：</strong>
+                      <MathText text={item.question.pitfall_summary} />
+                    </div>
+                  )}
 
                   {item.coreUnderstanding && (
                     <div className="flex items-start gap-1.5 rounded-lg bg-amber-50/90 px-3 py-2 text-xs leading-relaxed text-amber-950">
                       <Lightbulb className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-600" />
-                      <span>
+                      <span className="whitespace-pre-line">
                         <strong>底层核心理解：</strong>
                         <MathText text={item.coreUnderstanding} />
                       </span>
+                    </div>
+                  )}
+
+                  {item.question?.extension_tip && (
+                    <div className="rounded-lg bg-indigo-50/70 px-3 py-2 text-xs leading-relaxed text-indigo-950">
+                      <strong>🚀 举一反三追问：</strong>
+                      <MathText text={item.question.extension_tip} />
                     </div>
                   )}
                 </div>

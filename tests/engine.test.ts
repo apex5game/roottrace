@@ -56,6 +56,15 @@ function makeCorrectAnswer(q: Question, responseMs = 8000): AnswerSubmission {
       return { kind: 'true_false', selectedBoolean: q.correct_boolean, responseMs };
     case 'step_order':
       return { kind: 'step_order', orderedIds: [...q.correct_order], responseMs };
+    case 'match_pairs':
+      return { kind: 'match_pairs', pairs: q.correct_pairs.map((p) => ({ ...p })), responseMs };
+    case 'error_spot':
+      return {
+        kind: 'error_spot',
+        selectedStepId: q.error_step_id,
+        selectedCorrection: q.correct_option,
+        responseMs,
+      };
   }
 }
 
@@ -75,6 +84,22 @@ function makeWrongAnswer(q: Question, responseMs = 9000): AnswerSubmission {
       return { kind: 'true_false', selectedBoolean: !q.correct_boolean, responseMs };
     case 'step_order':
       return { kind: 'step_order', orderedIds: [...q.correct_order].reverse(), responseMs };
+    case 'match_pairs': {
+      const rotated = q.correct_pairs.map((p, idx) => ({
+        left_id: p.left_id,
+        right_id: q.correct_pairs[(idx + 1) % q.correct_pairs.length].right_id,
+      }));
+      return { kind: 'match_pairs', pairs: rotated, responseMs };
+    }
+    case 'error_spot': {
+      const wrongOpt = q.correction_options.find((o) => o.key !== q.correct_option)!;
+      return {
+        kind: 'error_spot',
+        selectedStepId: q.error_step_id,
+        selectedCorrection: wrongOpt.key,
+        responseMs,
+      };
+    }
   }
 }
 
@@ -106,10 +131,10 @@ function runSimulatedStudent(
   return { session, report };
 }
 
-describe('RootTrace Multi-Subject & 6-Question-Type Diagnostic Engine', () => {
+describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
   const dataset = loadRealDataset();
 
-  it('Grades all 6 question types accurately (choice, multi_choice, numeric, fill_blank, true_false, step_order)', () => {
+  it('Grades all 8 question types accurately (choice, multi_choice, numeric, fill_blank, true_false, step_order, match_pairs, error_spot)', () => {
     for (const q of dataset.questions) {
       const okRes = gradeQuestionSubmission(q, makeCorrectAnswer(q, 5000), 2500);
       expect(okRes.isCorrect, `Expected correct answer on ${q.id} to pass`).toBe(true);
@@ -155,6 +180,55 @@ describe('RootTrace Multi-Subject & 6-Question-Type Diagnostic Engine', () => {
     expect(report.subject).toBe('physics');
     expect(report.rootWeakTopicIds).toContain('phy.unit-conversion');
     expect(report.remediationSteps[0].topicId).toBe('phy.unit-conversion');
+  });
+
+  it('Cross-Stage Capstone Trajectories: Grade 9 Math/English/Physics trace cleanly to Primary/Early-Junior roots', () => {
+    // 1. Grade 9 Similar Triangles -> Grade 6 Ratio & Proportion
+    const simGeo = runSimulatedStudent(dataset, 'geo.similar-triangles', ['frac.ratio-proportion']);
+    expect(simGeo.report.rootWeakTopicIds).toContain('frac.ratio-proportion');
+    expect(simGeo.report.remediationSteps[0].topicId).toBe('frac.ratio-proportion');
+
+    // 2. Grade 8 Exclamative What/How -> Grade 4 Countable/Uncountable Nouns
+    const simEng = runSimulatedStudent(dataset, 'eng.exclamative-and-conjunctions', [
+      'eng.nouns-count-plural',
+    ]);
+    expect(simEng.report.rootWeakTopicIds).toContain('eng.nouns-count-plural');
+    expect(simEng.report.remediationSteps[0].topicId).toBe('eng.nouns-count-plural');
+
+    // 3. Grade 9 Household Circuit Safety -> Series/Parallel Circuit Recognition
+    const simPhy = runSimulatedStudent(dataset, 'phy.household-safety', [
+      'phy.circuit-series-parallel',
+    ]);
+    expect(simPhy.report.rootWeakTopicIds).toContain('phy.circuit-series-parallel');
+    expect(simPhy.report.remediationSteps[0].topicId).toBe('phy.circuit-series-parallel');
+  });
+
+  it('Newly Supplemented Curriculum Chains: Math Data Analysis -> G4 Ops Laws, English Ordinals -> G4 Phonics, Physics Heat Engine -> G8 Unit Conversion', () => {
+    // 1. Grade 8 Data Analysis (boxplot & variance) -> Grade 6 Stat -> Grade 6 Percent -> Grade 5 Decimals -> Grade 4 Operations Laws
+    const simMathNew = runSimulatedStudent(dataset, 'stat.data-analysis', [
+      'num.int-ops-laws',
+    ]);
+    expect(simMathNew.report.rootWeakTopicIds).toContain('num.int-ops-laws');
+    expect(simMathNew.report.remediationSteps[0].topicId).toBe('num.int-ops-laws');
+
+    // 1b. Grade 9 Probability -> Grade 6 Fraction multiplication & division
+    const simProb = runSimulatedStudent(dataset, 'stat.probability', ['frac.mul-div']);
+    expect(simProb.report.rootWeakTopicIds).toContain('frac.mul-div');
+    expect(simProb.report.remediationSteps[0].topicId).toBe('frac.mul-div');
+
+    // 2. Grade 5 Numbers/Ordinals/Possessives -> Grade 4 Articles -> Grade 4 Phonics Vowels & Sound Discrimination
+    const simEngNew = runSimulatedStudent(dataset, 'eng.numbers-ordinals-possessive', [
+      'eng.phonics-vowels-combos',
+    ]);
+    expect(simEngNew.report.rootWeakTopicIds).toContain('eng.phonics-vowels-combos');
+    expect(simEngNew.report.remediationSteps[0].topicId).toBe('eng.phonics-vowels-combos');
+
+    // 3. Grade 9 Heat Engine Efficiency -> Internal Energy -> Six Phase Changes -> Melting/Boiling -> Length/Temp Reading -> Unit Conversion
+    const simPhyNew = runSimulatedStudent(dataset, 'phy.heat-engine-efficiency', [
+      'phy.unit-conversion',
+    ]);
+    expect(simPhyNew.report.rootWeakTopicIds).toContain('phy.unit-conversion');
+    expect(simPhyNew.report.remediationSteps[0].topicId).toBe('phy.unit-conversion');
   });
 
   it('Rapid guessing (< 2.5s) never triggers ancestor pruning, and pruning never crosses soft edges', () => {
@@ -215,5 +289,60 @@ describe('Answer-form grading details', () => {
       .join('');
     const res = gradeQuestionSubmission(q, { kind: 'fill_blank', rawInput: ` ${fullWidth} `, responseMs: 8000 }, 0);
     expect(res.isCorrect).toBe(true);
+  });
+
+  it('provides 9 verified questions per topic (125 topics, 1125 total) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(125);
+    expect(dataset.questions).toHaveLength(1125);
+
+    for (const topic of dataset.topics) {
+      const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
+      expect(topicQs.length, `Expected 9 questions on ${topic.id}`).toBe(9);
+    }
+
+    for (const q of dataset.questions) {
+      expect(q.solving_tip?.trim().length ?? 0, `${q.id} missing solving_tip`).toBeGreaterThanOrEqual(18);
+      expect(q.explanation.trim().length, `${q.id} explanation too brief`).toBeGreaterThanOrEqual(75);
+      expect(q.pitfall_summary?.trim().length ?? 0, `${q.id} missing pitfall_summary`).toBeGreaterThanOrEqual(18);
+      expect(q.core_understanding?.trim().length ?? 0, `${q.id} missing core_understanding`).toBeGreaterThanOrEqual(18);
+      expect(q.extension_tip?.trim().length ?? 0, `${q.id} missing extension_tip`).toBeGreaterThanOrEqual(22);
+    }
+  });
+
+  it('mixes >= 5 question types per topic with <= 4 single-choice, >= 3 interactive/open questions, and match_pairs/error_spot', () => {
+    for (const topic of dataset.topics) {
+      const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
+      const types = new Set(topicQs.map((q) => q.question_type));
+      const choiceCount = topicQs.filter((q) => q.question_type === 'choice').length;
+      const openCount = topicQs.filter((q) =>
+        ['numeric_or_fraction', 'fill_blank', 'step_order', 'match_pairs', 'error_spot'].includes(
+          q.question_type,
+        ),
+      ).length;
+      expect(types.size, `${topic.id} distinct question types`).toBeGreaterThanOrEqual(5);
+      expect(choiceCount, `${topic.id} single-choice count`).toBeLessThanOrEqual(4);
+      expect(openCount, `${topic.id} open/interactive count`).toBeGreaterThanOrEqual(3);
+      expect(
+        types.has('match_pairs') || types.has('error_spot'),
+        `${topic.id} must include match_pairs or error_spot`,
+      ).toBe(true);
+    }
+  });
+
+  it('gives every topic a full 7-part structured micro-lesson', () => {
+    for (const topic of dataset.topics) {
+      const sg = topic.study_guide;
+      expect(sg, `${topic.id} study_guide`).toBeDefined();
+      expect(sg!.core_rules?.length ?? 0, `${topic.id} core_rules`).toBeGreaterThanOrEqual(2);
+      expect(sg!.steps.length, `${topic.id} study_guide.steps`).toBeGreaterThanOrEqual(3);
+      expect(sg!.worked_example, `${topic.id} worked_example`).toBeDefined();
+      expect(sg!.worked_example!.walkthrough.length).toBeGreaterThanOrEqual(2);
+      expect(sg!.mistake_contrast, `${topic.id} mistake_contrast`).toBeDefined();
+      expect(sg!.quick_checks?.length ?? 0, `${topic.id} quick_checks`).toBeGreaterThanOrEqual(1);
+      const prompts = dataset.questions.filter((q) => q.topic_id === topic.id).map((q) => q.prompt.trim());
+      expect(prompts, `${topic.id} worked_example must not copy a question`).not.toContain(
+        sg!.worked_example!.problem.trim(),
+      );
+    }
   });
 });

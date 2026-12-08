@@ -241,6 +241,82 @@ export function verifyQuestionMath(question: Question): string | null {
       }
       break;
     }
+    case 'match_pairs': {
+      const leftIds = question.left_items.map((it) => it.id);
+      const rightIds = question.right_options.map((it) => it.id);
+      if (new Set(leftIds).size !== leftIds.length) {
+        return `Duplicate IDs in match_pairs left_items`;
+      }
+      if (new Set(rightIds).size !== rightIds.length) {
+        return `Duplicate IDs in match_pairs right_options`;
+      }
+      if (question.right_options.length < question.left_items.length) {
+        return `match_pairs right_options length (${question.right_options.length}) must be >= left_items length (${question.left_items.length})`;
+      }
+      if (question.correct_pairs.length !== leftIds.length) {
+        return `match_pairs correct_pairs length (${question.correct_pairs.length}) must equal left_items length (${leftIds.length})`;
+      }
+      const leftSet = new Set(leftIds);
+      const rightSet = new Set(rightIds);
+      const pairedLeft = new Set<string>();
+      const pairedRight = new Set<string>();
+      const pairMap = new Map<string, string>();
+      for (const p of question.correct_pairs) {
+        if (!leftSet.has(p.left_id)) {
+          return `correct_pairs references unknown left_id "${p.left_id}"`;
+        }
+        if (!rightSet.has(p.right_id)) {
+          return `correct_pairs references unknown right_id "${p.right_id}"`;
+        }
+        if (pairedLeft.has(p.left_id)) {
+          return `Duplicate left_id "${p.left_id}" in correct_pairs`;
+        }
+        if (pairedRight.has(p.right_id)) {
+          return `Duplicate right_id "${p.right_id}" in correct_pairs (must be 1-to-1 injective)`;
+        }
+        pairedLeft.add(p.left_id);
+        pairedRight.add(p.right_id);
+        pairMap.set(p.left_id, p.right_id);
+      }
+      // Anti-pattern-guess check: right_options must not be listed in direct row-by-row answer order.
+      if (leftIds.every((lid, idx) => pairMap.get(lid) === rightIds[idx])) {
+        return `match_pairs right_options are already aligned 1-to-1 with left_items; scramble right_options order`;
+      }
+      break;
+    }
+    case 'error_spot': {
+      const stepIds = question.steps.map((s) => s.id);
+      if (new Set(stepIds).size !== stepIds.length) {
+        return `Duplicate step IDs in error_spot steps`;
+      }
+      if (!stepIds.includes(question.error_step_id)) {
+        return `error_step_id "${question.error_step_id}" does not exist in error_spot steps`;
+      }
+      const keys = new Set<string>();
+      for (const opt of question.correction_options) {
+        if (keys.has(opt.key)) return `Duplicate correction_options key "${opt.key}"`;
+        keys.add(opt.key);
+      }
+      const winning = question.correction_options.find((o) => o.key === question.correct_option);
+      if (!winning) {
+        return `correct_option "${question.correct_option}" does not exist in correction_options`;
+      }
+      if (winning.math_value !== undefined && computedPrimaryValue !== null) {
+        const parsedWin = parseStudentRational(winning.math_value);
+        if (!parsedWin || !equalsRational(parsedWin.value, computedPrimaryValue)) {
+          return `Winning correction_option ${winning.key} math_value "${winning.math_value}" mismatches math_check result ${formatRational(computedPrimaryValue)}`;
+        }
+        for (const opt of question.correction_options) {
+          if (opt.key !== winning.key && opt.math_value !== undefined) {
+            const parsedDist = parseStudentRational(opt.math_value);
+            if (parsedDist && equalsRational(parsedDist.value, computedPrimaryValue)) {
+              return `Distractor correction_option ${opt.key} ("${opt.math_value}") is mathematically equivalent to correct option ${winning.key}`;
+            }
+          }
+        }
+      }
+      break;
+    }
   }
 
   return null;

@@ -5,6 +5,8 @@ import {
   parseStudentRational,
   validateRawDataset,
   verifyQuestionMath,
+  type ErrorSpotQuestion,
+  type MatchPairsQuestion,
   type StepOrderQuestion,
 } from '../src/schema/index.ts';
 
@@ -256,5 +258,76 @@ describe('RootTrace Dataset CI Validator', () => {
 
     const scrambled: StepOrderQuestion = { ...base, items: [base.items[1], base.items[0], base.items[2]] };
     expect(verifyQuestionMath(scrambled)).toBeNull();
+  });
+
+  it('validates match_pairs 1-to-1 bijection and rejects unscrambled right_options', () => {
+    const unscrambled: MatchPairsQuestion = {
+      id: 'q.frac.common-denominator.10',
+      topic_id: 'frac.common-denominator',
+      role: 'practice',
+      question_type: 'match_pairs',
+      prompt: '将下列各组分数与它们的最小公分母配对：',
+      left_items: [
+        { id: 'l1', label: '$\\frac{1}{2}$ 与 $\\frac{1}{3}$' },
+        { id: 'l2', label: '$\\frac{1}{4}$ 与 $\\frac{1}{6}$' },
+        { id: 'l3', label: '$\\frac{1}{3}$ 与 $\\frac{1}{5}$' },
+      ],
+      right_options: [
+        { id: 'r1', label: '$6$' },
+        { id: 'r2', label: '$12$' },
+        { id: 'r3', label: '$15$' },
+      ],
+      correct_pairs: [
+        { left_id: 'l1', right_id: 'r1' },
+        { left_id: 'l2', right_id: 'r2' },
+        { left_id: 'l3', right_id: 'r3' },
+      ],
+      explanation: '最小公倍数分别为 6、12、15。',
+      math_check: { kind: 'rule_verified', rule_note: '最小公倍数配对校验' },
+      verify: { status: 'unverified' },
+    };
+    expect(verifyQuestionMath(unscrambled)).toMatch(/scramble right_options order/);
+
+    const scrambled: MatchPairsQuestion = {
+      ...unscrambled,
+      right_options: [unscrambled.right_options[1], unscrambled.right_options[2], unscrambled.right_options[0]],
+    };
+    expect(verifyQuestionMath(scrambled)).toBeNull();
+  });
+
+  it('validates error_spot step reference and blocks equivalent distractor math_value', () => {
+    const baseSpot: ErrorSpotQuestion = {
+      id: 'q.eq.clear-denominator.10',
+      topic_id: 'eq.clear-denominator',
+      role: 'practice',
+      question_type: 'error_spot',
+      prompt: '找出下面解方程 $\\frac{x+1}{2} - 1 = 3$ 过程中最先出错的一步并订正：',
+      steps: [
+        { id: 's1', label: '两边同乘 $2$，得 $x + 1 - 1 = 6$' },
+        { id: 's2', label: '合并同类项，得 $x = 6$' },
+        { id: 's3', label: '检验得出原方程的解为 $x = 6$' },
+      ],
+      error_step_id: 's1',
+      correction_options: [
+        { key: 'A', label: '应为 $x + 1 - 2 = 6$（最终解得 $x = 7$）', math_value: '7' },
+        { key: 'B', label: '应为 $x + 1 - 2 = 3$（最终解得 $x = 4$）', math_value: '4', misconception: '右边常数 3 漏乘 2' },
+        { key: 'C', label: '应为 $x + 2 - 2 = 6$（最终解得 $x = 6$）', math_value: '14/2', misconception: '等价干扰项测试' },
+      ],
+      correct_option: 'A',
+      explanation: '去分母时常数项 $-1$ 也要乘 $2$ 得 $-2$，故 $x=7$。',
+      math_check: { kind: 'linear_root', lhs: '(x+1)/2 - 1', rhs: '3', root: '7' },
+      verify: { status: 'unverified' },
+    };
+    expect(verifyQuestionMath(baseSpot)).toMatch(/mathematically equivalent/);
+
+    const fixedSpot: ErrorSpotQuestion = {
+      ...baseSpot,
+      correction_options: [
+        baseSpot.correction_options[0],
+        baseSpot.correction_options[1],
+        { ...baseSpot.correction_options[2], math_value: '6' },
+      ],
+    };
+    expect(verifyQuestionMath(fixedSpot)).toBeNull();
   });
 });

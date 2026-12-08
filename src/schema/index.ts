@@ -45,11 +45,14 @@ export type SubjectId = z.infer<typeof SubjectSchema>;
 
 export const ChainModuleSchema = z.enum([
   // Mathematics
+  'num_dec_ops',
   'fraction',
   'rational',
   'linear_eq',
   'linear_func',
+  'quad_func_alg',
   'geometry',
+  'stat_prob',
   // English
   'eng_foundation',
   'eng_tense_voice',
@@ -57,6 +60,8 @@ export const ChainModuleSchema = z.enum([
   // Physics
   'phy_mechanics',
   'phy_electricity',
+  'phy_optics_waves',
+  'phy_thermal_energy',
 ]);
 export type ChainModule = z.infer<typeof ChainModuleSchema>;
 
@@ -64,17 +69,61 @@ export const StageSchema = z.enum(['小学', '初中']);
 export type Stage = z.infer<typeof StageSchema>;
 
 /**
+ * Fully worked demonstration problem inside the micro-lesson ("例题示范").
+ * Shows the steps of the guide applied once, end-to-end, before the child practises alone.
+ */
+export const WorkedExampleSchema = z.object({
+  /** Original example problem (not copied from any copyrighted source) */
+  problem: z.string().min(6),
+  /** 2-5 narrated solving steps that mirror `study_guide.steps` */
+  walkthrough: z.array(z.string().min(4)).min(2).max(5),
+  /** Final answer stated plainly */
+  answer: z.string().min(1),
+});
+export type WorkedExample = z.infer<typeof WorkedExampleSchema>;
+
+/**
+ * Side-by-side wrong vs. right demonstration inside the micro-lesson ("正误对比门诊").
+ */
+export const MistakeContrastSchema = z.object({
+  /** Typical faulty student expression, step, or sentence */
+  wrong: z.string().min(3),
+  /** Correct expression, step, or sentence */
+  correct: z.string().min(3),
+  /** Concise explanation of why the wrong form fails and how to spot it */
+  analysis: z.string().min(8),
+});
+export type MistakeContrast = z.infer<typeof MistakeContrastSchema>;
+
+/**
+ * Interactive Feynman oral self-check Q&A inside the micro-lesson ("费曼自检快问快答").
+ */
+export const QuickCheckItemSchema = z.object({
+  question: z.string().min(6),
+  answer: z.string().min(4),
+});
+export type QuickCheckItem = z.infer<typeof QuickCheckItemSchema>;
+
+/**
  * Actionable child study micro-lesson & parent coaching guide attached to every topic.
  */
 export const StudyGuideSchema = z.object({
   /** Plain-language explanation a child and parent can understand in 1 minute */
   concept_plain: z.string().min(8),
-  /** 2-4 concrete step-by-step action rules for solving problems in this topic */
+  /** 2-4 crisp core formulas, grammar templates, or memory rhymes ("核心公式与必背口诀") */
+  core_rules: z.array(z.string().min(6)).min(2).max(4).optional(),
+  /** 2-5 concrete step-by-step action rules for solving problems in this topic */
   steps: z.array(z.string().min(4)).min(2).max(5),
   /** Common trap / mistake alert */
   pitfall: z.string().min(6),
   /** Concrete 1-sentence tip for parents on how to check understanding without lecturing */
   parent_tip: z.string().min(8),
+  /** One fully worked example applying the steps ("例题示范") */
+  worked_example: WorkedExampleSchema.optional(),
+  /** Side-by-side wrong vs. right contrast ("正误对比门诊") */
+  mistake_contrast: MistakeContrastSchema.optional(),
+  /** 1-3 click-to-reveal oral self-check Q&A items ("费曼自检快问快答") */
+  quick_checks: z.array(QuickCheckItemSchema).min(1).max(3).optional(),
 });
 export type StudyGuide = z.infer<typeof StudyGuideSchema>;
 
@@ -250,11 +299,27 @@ const BaseQuestionFields = {
   role: QuestionRoleSchema,
   prompt: z.string().min(6),
   diagram: DiagramSchema.optional(),
+  /** First-glance entry angle: what keyword/signal to spot and how to start thinking */
+  solving_tip: z.string().min(8).optional(),
+  /** Detailed step-by-step derivation, reasoning, and verification check */
   explanation: z.string().min(8),
+  /** Summary of the most common student traps and how to avoid them */
+  pitfall_summary: z.string().min(8).optional(),
+  /** Underlying principle, rule of thumb, or cross-grade conceptual takeaway */
   core_understanding: z.string().min(6).optional(),
+  /** Transferable follow-up variant or 1-sentence parent check-in question with answer */
+  extension_tip: z.string().min(8).optional(),
   math_check: MathCheckSchema,
   verify: VerifyMetadataSchema,
 };
+
+export interface QuestionDeepExplanation {
+  solving_tip: string;
+  explanation: string;
+  pitfall_summary: string;
+  core_understanding: string;
+  extension_tip: string;
+}
 
 /** 1. Single-choice diagnostic question */
 export const ChoiceQuestionSchema = z.object({
@@ -318,6 +383,47 @@ export const StepOrderQuestionSchema = z.object({
   misconception_hint: z.string().optional(),
 });
 
+/** 7. Concept / case / formula pair-matching diagnostic question ("配对题") */
+export const MatchPairItemSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+});
+export type MatchPairItem = z.infer<typeof MatchPairItemSchema>;
+
+export const MatchPairMappingSchema = z.object({
+  left_id: z.string().min(1),
+  right_id: z.string().min(1),
+});
+export type MatchPairMapping = z.infer<typeof MatchPairMappingSchema>;
+
+export const MatchPairsQuestionSchema = z.object({
+  ...BaseQuestionFields,
+  question_type: z.literal('match_pairs'),
+  left_items: z.array(MatchPairItemSchema).min(3).max(5),
+  right_options: z.array(MatchPairItemSchema).min(3).max(6),
+  correct_pairs: z.array(MatchPairMappingSchema).min(3).max(5),
+  misconception_hint: z.string().optional(),
+});
+
+/** 8. Multi-step derivation bug-spotting & correction question ("分步找错门诊题") */
+export const ErrorSpotStepSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+});
+export type ErrorSpotStep = z.infer<typeof ErrorSpotStepSchema>;
+
+export const ErrorSpotQuestionSchema = z.object({
+  ...BaseQuestionFields,
+  question_type: z.literal('error_spot'),
+  steps: z.array(ErrorSpotStepSchema).min(3).max(5),
+  /** ID of the FIRST step where the student's derivation/sentence/calculation goes wrong */
+  error_step_id: z.string().min(1),
+  /** 3-4 candidate ways to fix that faulty step */
+  correction_options: z.array(ChoiceOptionSchema).min(3).max(4),
+  correct_option: ChoiceKeySchema,
+  misconception_hint: z.string().optional(),
+});
+
 export const QuestionSchema = z.discriminatedUnion('question_type', [
   ChoiceQuestionSchema,
   MultiChoiceQuestionSchema,
@@ -325,6 +431,8 @@ export const QuestionSchema = z.discriminatedUnion('question_type', [
   FillBlankQuestionSchema,
   TrueFalseQuestionSchema,
   StepOrderQuestionSchema,
+  MatchPairsQuestionSchema,
+  ErrorSpotQuestionSchema,
 ]);
 
 export type Question = z.infer<typeof QuestionSchema>;
@@ -334,6 +442,8 @@ export type NumericQuestion = z.infer<typeof NumericQuestionSchema>;
 export type FillBlankQuestion = z.infer<typeof FillBlankQuestionSchema>;
 export type TrueFalseQuestion = z.infer<typeof TrueFalseQuestionSchema>;
 export type StepOrderQuestion = z.infer<typeof StepOrderQuestionSchema>;
+export type MatchPairsQuestion = z.infer<typeof MatchPairsQuestionSchema>;
+export type ErrorSpotQuestion = z.infer<typeof ErrorSpotQuestionSchema>;
 
 export const ManifestSchema = z.object({
   dataset_id: z.string().min(3),

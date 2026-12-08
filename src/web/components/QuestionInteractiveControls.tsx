@@ -33,6 +33,10 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
   const [blankInput, setBlankInput] = useState('');
   const [selectedBool, setSelectedBool] = useState<boolean | null>(null);
   const [orderedIds, setOrderedIds] = useState<string[]>([]);
+  const [pairMap, setPairMap] = useState<Record<string, string>>({});
+  const [activeLeftId, setActiveLeftId] = useState<string | null>(null);
+  const [spotStepId, setSpotStepId] = useState<string | null>(null);
+  const [spotCorrection, setSpotCorrection] = useState<ChoiceKey | null>(null);
   const [unsimplifiedWarned, setUnsimplifiedWarned] = useState(false);
 
   useEffect(() => {
@@ -41,11 +45,19 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
     setNumericInput('');
     setBlankInput('');
     setSelectedBool(null);
+    setPairMap({});
+    setSpotStepId(null);
+    setSpotCorrection(null);
     setUnsimplifiedWarned(false);
     if (question.question_type === 'step_order') {
       setOrderedIds(question.items.map((it) => it.id));
     } else {
       setOrderedIds([]);
+    }
+    if (question.question_type === 'match_pairs') {
+      setActiveLeftId(question.left_items[0]?.id ?? null);
+    } else {
+      setActiveLeftId(null);
     }
   }, [question]);
 
@@ -101,6 +113,10 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
         return selectedBool !== null;
       case 'step_order':
         return orderedIds.length > 0;
+      case 'match_pairs':
+        return question.left_items.every((l) => Boolean(pairMap[l.id]));
+      case 'error_spot':
+        return spotStepId !== null && spotCorrection !== null;
     }
   })();
 
@@ -138,6 +154,24 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
         return;
       case 'step_order':
         onSubmit({ kind: 'step_order', orderedIds, responseMs });
+        return;
+      case 'match_pairs':
+        onSubmit({
+          kind: 'match_pairs',
+          pairs: question.left_items.map((l) => ({
+            left_id: l.id,
+            right_id: pairMap[l.id],
+          })),
+          responseMs,
+        });
+        return;
+      case 'error_spot':
+        onSubmit({
+          kind: 'error_spot',
+          selectedStepId: spotStepId!,
+          selectedCorrection: spotCorrection!,
+          responseMs,
+        });
         return;
     }
   };
@@ -350,7 +384,7 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
         </div>
       )}
 
-      {/* 5. True / False ("错题门诊") */}
+      {/* 5. True / False ("判断正误") */}
       {question.question_type === 'true_false' && (
         <div className="grid grid-cols-2 gap-3">
           <button
@@ -444,6 +478,220 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
                 </div>
               );
             })}
+          </div>
+        </div>
+      )}
+
+      {/* 7. Pair Matching ("配对题") */}
+      {question.question_type === 'match_pairs' && (
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+            <span className="font-semibold text-teal-900">
+              【配对题】先点左侧编号条目，再点右侧对应答案完成配对（共 {question.left_items.length} 组）：
+            </span>
+            {!disabled && Object.keys(pairMap).length > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  setPairMap({});
+                  setActiveLeftId(question.left_items[0]?.id ?? null);
+                }}
+                className="inline-flex items-center gap-1 text-slate-500 hover:text-slate-800"
+              >
+                <RotateCcw className="h-3 w-3" /> 清空重配
+              </button>
+            )}
+          </div>
+
+          <div className="grid gap-3 md:grid-cols-2">
+            {/* Left Items */}
+            <div className="space-y-2">
+              <div className="text-[11px] font-bold text-slate-500">左侧条目（点选当前要配对的一项）</div>
+              {question.left_items.map((leftIt, idx) => {
+                const isActive = activeLeftId === leftIt.id && !disabled;
+                const pairedRightId = pairMap[leftIt.id];
+                const pairedRightIdx = pairedRightId
+                  ? question.right_options.findIndex((r) => r.id === pairedRightId)
+                  : -1;
+                const rightLetter = pairedRightIdx >= 0 ? String.fromCharCode(65 + pairedRightIdx) : null;
+
+                return (
+                  <button
+                    key={leftIt.id}
+                    type="button"
+                    disabled={disabled}
+                    onClick={() => setActiveLeftId(leftIt.id)}
+                    className={`flex w-full items-center justify-between gap-2.5 rounded-xl border p-3 text-left transition ${
+                      isActive
+                        ? 'border-teal-700 bg-teal-50/90 ring-2 ring-teal-700/20'
+                        : pairedRightId
+                          ? 'border-emerald-300 bg-emerald-50/40'
+                          : 'border-stone-200 bg-stone-50/40 hover:border-stone-300'
+                    } disabled:cursor-default`}
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <span
+                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                          isActive || pairedRightId
+                            ? 'bg-teal-800 text-white'
+                            : 'border border-stone-300 bg-white text-slate-700'
+                        }`}
+                      >
+                        {idx + 1}
+                      </span>
+                      <span className="text-xs font-medium text-slate-900 sm:text-sm">
+                        <MathText text={leftIt.label} />
+                      </span>
+                    </div>
+                    {rightLetter ? (
+                      <span className="shrink-0 rounded-md bg-emerald-700 px-2 py-0.5 text-xs font-bold text-white">
+                        ⇔ {rightLetter}
+                      </span>
+                    ) : (
+                      <span className="shrink-0 text-[11px] text-slate-400">待配对</span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Right Options */}
+            <div className="space-y-2">
+              <div className="text-[11px] font-bold text-slate-500">右侧选项（点一下与当前左侧条目配对）</div>
+              {question.right_options.map((rightOpt, rIdx) => {
+                const letter = String.fromCharCode(65 + rIdx);
+                const ownerLeftId = Object.entries(pairMap).find(([, rid]) => rid === rightOpt.id)?.[0];
+                const ownerLeftIdx = ownerLeftId
+                  ? question.left_items.findIndex((l) => l.id === ownerLeftId)
+                  : -1;
+
+                return (
+                  <button
+                    key={rightOpt.id}
+                    type="button"
+                    disabled={disabled}
+                    onClick={() => {
+                      const targetLeft =
+                        activeLeftId ??
+                        question.left_items.find((l) => !pairMap[l.id])?.id ??
+                        question.left_items[0]?.id;
+                      if (!targetLeft) return;
+
+                      setPairMap((prev) => {
+                        const next: Record<string, string> = {};
+                        for (const [lid, rid] of Object.entries(prev)) {
+                          if (rid !== rightOpt.id && lid !== targetLeft) {
+                            next[lid] = rid;
+                          }
+                        }
+                        next[targetLeft] = rightOpt.id;
+                        const nextUnpaired = question.left_items.find((l) => !next[l.id]);
+                        setActiveLeftId(nextUnpaired ? nextUnpaired.id : targetLeft);
+                        return next;
+                      });
+                    }}
+                    className={`flex w-full items-center justify-between gap-2.5 rounded-xl border p-3 text-left transition ${
+                      ownerLeftIdx >= 0
+                        ? 'border-emerald-400 bg-emerald-50/70'
+                        : 'border-stone-200 bg-white hover:border-teal-600 hover:bg-teal-50/30'
+                    } disabled:cursor-default`}
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-stone-300 bg-stone-50 text-xs font-bold text-slate-700">
+                        {letter}
+                      </span>
+                      <span className="text-xs font-medium text-slate-900 sm:text-sm">
+                        <MathText text={rightOpt.label} />
+                      </span>
+                    </div>
+                    {ownerLeftIdx >= 0 && (
+                      <span className="shrink-0 rounded-md bg-teal-800 px-2 py-0.5 text-xs font-bold text-white">
+                        已配 #{ownerLeftIdx + 1}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* 8. Multi-step Error Spotting & Correction ("分步找错题") */}
+      {question.question_type === 'error_spot' && (
+        <div className="space-y-4">
+          <div className="space-y-2">
+            <div className="text-xs font-bold text-rose-900">
+              【第一步 · 揪出病根】下面是某同学的分步过程，请点选<strong>最先出错</strong>的那一步：
+            </div>
+            <div className="grid gap-2">
+              {question.steps.map((st, idx) => {
+                const isPicked = spotStepId === st.id;
+                return (
+                  <button
+                    key={st.id}
+                    type="button"
+                    disabled={disabled}
+                    onClick={() => setSpotStepId(st.id)}
+                    className={`flex w-full items-center gap-3 rounded-xl border p-3 text-left transition ${
+                      isPicked
+                        ? 'border-rose-600 bg-rose-50/90 ring-2 ring-rose-600/20'
+                        : 'border-stone-200 bg-stone-50/50 hover:border-stone-300 hover:bg-stone-50'
+                    } disabled:cursor-default`}
+                  >
+                    <span
+                      className={`shrink-0 rounded-md px-2 py-0.5 text-xs font-bold ${
+                        isPicked
+                          ? 'bg-rose-700 text-white'
+                          : 'border border-stone-300 bg-white text-slate-700'
+                      }`}
+                    >
+                      第 {idx + 1} 步
+                    </span>
+                    <span className="text-xs font-medium text-slate-900 sm:text-sm">
+                      <MathText text={st.label} />
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <div className="text-xs font-bold text-teal-900">
+              【第二步 · 正确订正】把上面最先出错的那一步改正，正确的写法应该是：
+            </div>
+            <div className="grid gap-2">
+              {question.correction_options.map((opt) => {
+                const isSelected = spotCorrection === opt.key;
+                return (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    disabled={disabled}
+                    onClick={() => setSpotCorrection(opt.key)}
+                    className={`flex w-full items-center gap-3 rounded-xl border p-3 text-left transition ${
+                      isSelected
+                        ? 'border-teal-700 bg-teal-50/90 ring-2 ring-teal-700/20'
+                        : 'border-stone-200 bg-white hover:border-stone-300 hover:bg-stone-50'
+                    } disabled:cursor-default`}
+                  >
+                    <span
+                      className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-bold ${
+                        isSelected
+                          ? 'bg-teal-800 text-white'
+                          : 'border border-stone-300 bg-stone-50 text-slate-700'
+                      }`}
+                    >
+                      {opt.key}
+                    </span>
+                    <span className="text-xs font-medium text-slate-900 sm:text-sm">
+                      <MathText text={opt.label} />
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
           </div>
         </div>
       )}

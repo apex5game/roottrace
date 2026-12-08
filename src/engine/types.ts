@@ -32,6 +32,17 @@ export type AnswerSubmission =
   | { kind: 'fill_blank'; rawInput: string; responseMs: number }
   | { kind: 'true_false'; selectedBoolean: boolean; responseMs: number }
   | { kind: 'step_order'; orderedIds: string[]; responseMs: number }
+  | {
+      kind: 'match_pairs';
+      pairs: Array<{ left_id: string; right_id: string }>;
+      responseMs: number;
+    }
+  | {
+      kind: 'error_spot';
+      selectedStepId: string;
+      selectedCorrection: ChoiceKey;
+      responseMs: number;
+    }
   | { kind: 'skip'; responseMs: number }
   | { kind: 'flag_question'; reason?: string; responseMs: number };
 

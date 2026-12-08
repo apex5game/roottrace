@@ -22,8 +22,8 @@
 ```json
 {
   "dataset_id": "roottrace-k12-multi-subject",
-  "data_version": "0.0.2-beta",
-  "updated_at": "2026-12-06",
+  "data_version": "0.0.3-beta",
+  "updated_at": "2026-12-07",
   "license": "CC-BY-4.0",
   "chain_name": "中小学跨学段先修溯源图谱（数学 · 英语 · 物理）",
   "description": "数据集说明（由 scripts/build-dataset.ts 自动写入知识点与题目数量）"
@@ -54,8 +54,15 @@
 ```
 
 - `subject`：`math | english | physics`；先修边不允许跨学科。
-- `module`：数学 `fraction | rational | linear_eq | linear_func | geometry`，英语 `eng_foundation | eng_tense_voice | eng_clauses`，物理 `phy_mechanics | phy_electricity`，用于图谱分组与每次 `<= 15` 点的审核分批。
-- `study_guide`（可选但强烈建议）：`concept_plain`（大白话原理）、`steps`（2–5 条做题步骤）、`pitfall`（易错坑）、`parent_tip`（家长陪练提示）。
+- `module`：数学 `fraction | rational | linear_eq | linear_func | quad_func_alg | geometry`，英语 `eng_foundation | eng_tense_voice | eng_clauses`，物理 `phy_mechanics | phy_electricity`，用于图谱分组与每次 `<= 15` 点的审核分批。
+- `study_guide`（七步结构化微教案，`verify:data` 强制校验完整性与公式语法）：
+  1. `concept_plain`：大白话原理（1 分钟讲透为什么）
+  2. `core_rules`：2–4 条核心公式、语法模板或必背口诀
+  3. `steps`：3–5 条标准做题步骤
+  4. `worked_example`：原创例题示范（`problem`、`walkthrough` 分步讲解、`answer` 答案，不得与本节题目重复）
+  5. `mistake_contrast`：错误与正确写法对比（`wrong` 常见错写 vs `correct` 正确写法 + `analysis` 错因点拨）
+  6. `pitfall` & `parent_tip`：最容易踩的坑 & 家长陪练小妙招
+  7. `quick_checks`：1–3 道自我检查快问快答（点击揭晓参考回答）
 - `anchor`（可选布尔值）：标记长链路中适合作为拓扑折半探查锚点的里程碑节点。
 - `verify.status`：`unverified | blind_solved | teacher_signed`。当状态非 `unverified` 时，`reviewer` 与 `date` (`YYYY-MM-DD`) 为必填项！
 
@@ -83,15 +90,22 @@
 
 ### 2.4 `data/questions.json` — 原创诊断题与自动验算断言
 
-每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库每节配 5 道（primary + confirm + 3 道 practice）。
+每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库每节配齐 **9 道题**（`primary` + `confirm` + 7 道多角度 `practice`，全库 72 讲共 648 道），且每道题均包含五维深度精讲字段：
+- `solving_tip`：审题破题口（拿到题第一眼抓哪个关键词/信号词、如何切入）
+- `explanation`：分步详细推导与代回验算/巧解步骤（支持多行 `① / ② / ③` 排版与 KaTeX 公式）
+- `pitfall_summary`：高频易错排雷（点破典型错法及规避动作；单选/多选题还会同步展示各干扰项的 `misconception`）
+- `core_understanding`：底层核心理解（算理/语法/物理规律本质与跨年级前后衔接）
+- `extension_tip`：举一反三与家长追问检验（微变式思考题及简明参考答案）
 
-支持六类题型（选项与排序卡片按编写顺序原样展示，不在运行时随机打乱）：
-1. `choice`：3–5 个选项，错误干扰项建议附带 `misconception`（命中典型错因，直接呈现在家长报告卡中）；正确项应在 A–D 间均匀分布。
+支持八类防瞎猜互动题型（选项、配对项与排序卡片按编写顺序原样展示，不在运行时随机打乱）：
+1. `choice`：3–5 个选项，错误干扰项须附带 `misconception`（命中典型错因，直接呈现在家长报告卡中）；正确项应在 A–D 间均匀分布。
 2. `multi_choice`：4–5 个选项，2–4 个正确项，必须全部选对才算对。
 3. `numeric_or_fraction`：结构化整数/分数/有限小数输入；`require_simplified`（默认 `true`）时必须写成最简分数。
 4. `fill_blank`：关键词/词形填空，比对时去首尾空格、合并连续空格，默认不区分大小写；`accepted_answers` 应列出所有合理写法。
-5. `true_false`：错题门诊判断题，“对 / 错”两类答案应大致平衡。
+5. `true_false`：判断正误题，“对 / 错”两类答案应大致平衡。
 6. `step_order`：3–6 张卡片排序（解题步骤或英语词序），`items` 必须以打乱的顺序编写。
+7. `match_pairs`：概念/公式/条件一对一配对题（3–5 个 `left_items` 匹配 3–6 个 `right_options`），`right_options` 必须打乱顺序编写，支持额外干扰项。
+8. `error_spot`：分步找错题（展示 3–5 步推导过程 `steps`，先定位最先出错的 `error_step_id`，再从 3–4 个 `correction_options` 中选出正确订正写法，每个错误订正项均附专属 `misconception`）。
 
 支持三类内置声明式高清矢量配图（`diagram`）：
 - `fraction_bar`：等分面积条（用于分数意义、通分对比）

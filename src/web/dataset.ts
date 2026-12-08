@@ -36,25 +36,36 @@ export const SUBJECT_META: Record<
 > = {
   math: {
     name: '数学',
-    subtitle: '小学四–六年级 → 初中七–八年级',
-    heroPainPoint: '初中一次函数、解方程、全等几何老丢分？根源常常卡在小学的通分、移项变号或平行线导角。',
+    subtitle: '小学三–六年级 → 初中七–九年级',
+    heroPainPoint: '初中二次函数、分式方程、圆与三角函数老丢分？根源常常卡在小学的小数运算律、通分比例、移项变号或平行线全等导角。',
     recommendedEntryIds: [
-      { id: 'func.intersection-application', label: '代数推荐起点：一次函数交点与方案应用（八年级）' },
-      { id: 'eq.clear-denominator', label: '计算高频卡点：去分母解一元一次方程（七年级）' },
-      { id: 'geo.congruent-triangles', label: '几何推荐起点：全等三角形性质与判定（八年级）' },
+      { id: 'alg.vieta-quad-modeling', label: '初三代数建模：韦达定理与二次函数利润最值（九年级）' },
+      { id: 'geo.trig-right-triangle', label: '初三几何压轴：锐角三角函数与解直角三角形（九年级）' },
+      { id: 'geo.circle-chord-tangent', label: '圆与切线起点：垂径定理、圆周角与扇形面积（九年级）' },
+      { id: 'alg.rational-expr-eq', label: '八年级高频卡点：分式通分、分式方程与验根（八年级）' },
     ],
     accentClass: 'bg-teal-50 text-teal-900 border-teal-200',
     activeTabClass: 'bg-teal-800 text-white border-teal-800',
-    modules: ['linear_func', 'linear_eq', 'rational', 'fraction', 'geometry'],
+    modules: [
+      'quad_func_alg',
+      'linear_func',
+      'linear_eq',
+      'rational',
+      'fraction',
+      'num_dec_ops',
+      'geometry',
+      'stat_prob',
+    ],
   },
   english: {
     name: '英语',
-    subtitle: '小学四–六年级 → 初中七–九年级',
-    heroPainPoint: '初中宾语从句、定语从句、现在完成时总选错？根源往往是小学没分清 be 动词与助动词 do，或疑问转陈述语序没搞懂。',
+    subtitle: '小学三/四–六年级 → 初中七–九年级',
+    heroPainPoint: '初中宾语从句、定语从句、现在完成时、主谓一致总选错？根源往往是小学没分清自然拼读音素、be 动词与助动词 do，或疑问转陈述语序没搞懂。',
     recommendedEntryIds: [
       { id: 'eng.object-clause', label: '语法推荐起点：宾语从句三要素（九年级）' },
       { id: 'eng.relative-clause', label: '长难句起点：定语从句 who/which/that（九年级）' },
-      { id: 'eng.present-perfect', label: '时态高频卡点：现在完成时与过去时辨析（八年级）' },
+      { id: 'eng.subject-verb-agreement', label: '中考高频易错：主谓一致就近/就远/意义原则（九年级）' },
+      { id: 'eng.result-purpose-clauses', label: '八年级核心句式：so/such...that 与 too...to（八年级）' },
     ],
     accentClass: 'bg-indigo-50 text-indigo-900 border-indigo-200',
     activeTabClass: 'bg-indigo-800 text-white border-indigo-800',
@@ -62,15 +73,17 @@ export const SUBJECT_META: Record<
   },
   physics: {
     name: '物理',
-    subtitle: '初中七–九年级（力学与电学双主线）',
-    heroPainPoint: '初二压强浮力、初三欧姆定律电功率一做就懵？根源往往卡在面积体积单位换算、二力平衡或没认准串并联电路。',
+    subtitle: '初中八–九年级（力学 · 电学 · 声光 · 热学全覆盖）',
+    heroPainPoint: '初二凸透镜压强浮力、初三比热容欧姆定律电功率一做就懵？根源往往卡在常用物理量单位换算、刻度尺温度计读数、二力平衡或没认准串并联电路。',
     recommendedEntryIds: [
-      { id: 'phy.buoyancy-archimedes', label: '八年级力学起点：阿基米德原理与浮沉条件' },
-      { id: 'phy.electric-power', label: '九年级电学起点：电功率与灯泡亮暗分析' },
+      { id: 'phy.convex-lens-eye', label: '八上头号难点：凸透镜成像规律与视力矫正（八年级）' },
+      { id: 'phy.lever-pulley-efficiency', label: '八下力学终点：杠杆力臂、滑轮组与机械效率（八年级）' },
+      { id: 'phy.heat-engine-efficiency', label: '九年级热学综合：四冲程热机、热值与热效率（九年级）' },
+      { id: 'phy.va-experiment-bulb-curve', label: '九年级电学实验：伏安法测小灯泡与电路排障（九年级）' },
     ],
     accentClass: 'bg-amber-50 text-amber-900 border-amber-200',
     activeTabClass: 'bg-amber-800 text-white border-amber-800',
-    modules: ['phy_mechanics', 'phy_electricity'],
+    modules: ['phy_mechanics', 'phy_electricity', 'phy_thermal_energy', 'phy_optics_waves'],
   },
 };
 
@@ -78,6 +91,12 @@ export const MODULE_META: Record<
   ChainModule,
   { title: string; stageLabel: string; badgeClass: string; subject: SubjectId }
 > = {
+  quad_func_alg: {
+    title: '因式分解、分式、二次方程与二次函数',
+    stageLabel: '初中 · 八/九年级',
+    badgeClass: 'bg-cyan-50 text-cyan-800 border-cyan-200',
+    subject: 'math',
+  },
   linear_func: {
     title: '坐标系与一次函数',
     stageLabel: '初中 · 七/八年级',
@@ -102,10 +121,22 @@ export const MODULE_META: Record<
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     subject: 'math',
   },
+  num_dec_ops: {
+    title: '整数小数运算律、因数质数、字母与百分数',
+    stageLabel: '小学 · 四–六年级',
+    badgeClass: 'bg-lime-50 text-lime-800 border-lime-200',
+    subject: 'math',
+  },
   geometry: {
-    title: '几何图形：角度、平行线与全等三角形',
-    stageLabel: '小学四年级 → 初中八年级',
+    title: '几何图形：长方圆体、平行全等、四边形、圆与三角函数',
+    stageLabel: '小学三年级 → 初中九年级',
     badgeClass: 'bg-purple-50 text-purple-800 border-purple-200',
+    subject: 'math',
+  },
+  stat_prob: {
+    title: '统计图表、方差箱线图与树状图概率',
+    stageLabel: '小学六年级 → 初中九年级',
+    badgeClass: 'bg-fuchsia-50 text-fuchsia-800 border-fuchsia-200',
     subject: 'math',
   },
   eng_clauses: {
@@ -121,21 +152,33 @@ export const MODULE_META: Record<
     subject: 'english',
   },
   eng_foundation: {
-    title: '代词、名词单复数、be/助动词与句型骨架',
-    stageLabel: '小学 · 四–六年级',
+    title: '代词、名词单复数、be/助动词、句型骨架与比较等级',
+    stageLabel: '小学四年级 → 初中八年级',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     subject: 'english',
   },
   phy_mechanics: {
-    title: '力学主线：单位换算 · 速度密度 · 平衡压强浮力',
-    stageLabel: '初中 · 七/八年级',
+    title: '力学主线：单位 · 速度密度 · 压强浮力 · 功与滑轮效率',
+    stageLabel: '初中 · 八年级',
     badgeClass: 'bg-amber-50 text-amber-800 border-amber-200',
     subject: 'physics',
   },
   phy_electricity: {
-    title: '电学主线：串并联识别 · 变阻器 · 欧姆定律与电功率',
+    title: '电磁与现代物理：电荷电路 · 欧姆电功率 · 电磁感应与核能',
     stageLabel: '初中 · 九年级',
     badgeClass: 'bg-rose-50 text-rose-800 border-rose-200',
+    subject: 'physics',
+  },
+  phy_thermal_energy: {
+    title: '热学与内能：物态变化 · 分子动理论与比热容 · 热机效率',
+    stageLabel: '初中 · 八/九年级',
+    badgeClass: 'bg-orange-50 text-orange-800 border-orange-200',
+    subject: 'physics',
+  },
+  phy_optics_waves: {
+    title: '声光与透镜：声现象三特性 · 光的反射折射 · 凸透镜与视力',
+    stageLabel: '初中 · 八年级',
+    badgeClass: 'bg-violet-50 text-violet-800 border-violet-200',
     subject: 'physics',
   },
 };
@@ -145,8 +188,10 @@ export const QUESTION_TYPE_LABELS: Record<Question['question_type'], string> = {
   multi_choice: '多选题',
   numeric_or_fraction: '计算填空题',
   fill_blank: '填空题',
-  true_false: '判断题（错题门诊）',
+  true_false: '判断题',
   step_order: '排序题',
+  match_pairs: '配对题',
+  error_spot: '分步找错题',
 };
 
 export const VERIFY_STATUS_META: Record<

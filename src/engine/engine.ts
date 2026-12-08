@@ -206,6 +206,71 @@ export function gradeQuestionSubmission(
           : undefined,
       };
     }
+
+    case 'match_pairs': {
+      if (question.question_type !== 'match_pairs') {
+        throw new Error(`Submission kind "match_pairs" does not match question "${question.id}"`);
+      }
+      const submittedMap = new Map<string, string>();
+      for (const p of submission.pairs) {
+        submittedMap.set(p.left_id, p.right_id);
+      }
+      const isCorrect =
+        submittedMap.size === question.correct_pairs.length &&
+        question.correct_pairs.every((cp) => submittedMap.get(cp.left_id) === cp.right_id);
+
+      if (isCorrect) {
+        return { isCorrect: true, isRapidGuess };
+      }
+
+      const wrongLabels = question.correct_pairs
+        .filter((cp) => submittedMap.get(cp.left_id) !== cp.right_id)
+        .map((cp) => question.left_items.find((l) => l.id === cp.left_id)?.label ?? cp.left_id);
+
+      const prefix =
+        wrongLabels.length > 0 ? `「${wrongLabels.slice(0, 2).join('」「')}」配对有误。` : '';
+      return {
+        isCorrect: false,
+        isRapidGuess,
+        misconception: `${prefix}${question.misconception_hint ?? '请逐项对照概念特征与对应条件重新核对'}`,
+      };
+    }
+
+    case 'error_spot': {
+      if (question.question_type !== 'error_spot') {
+        throw new Error(`Submission kind "error_spot" does not match question "${question.id}"`);
+      }
+      const stepRight = submission.selectedStepId === question.error_step_id;
+      const corrRight = submission.selectedCorrection === question.correct_option;
+      if (stepRight && corrRight) {
+        return { isCorrect: true, isRapidGuess };
+      }
+
+      if (!stepRight) {
+        const pickedIdx = question.steps.findIndex((s) => s.id === submission.selectedStepId);
+        const trueIdx = question.steps.findIndex((s) => s.id === question.error_step_id);
+        const stepNote =
+          pickedIdx >= 0 && trueIdx >= 0
+            ? `第 ${pickedIdx + 1} 步并不是最先出错的地方（真正的首处漏洞在第 ${trueIdx + 1} 步）。`
+            : '尚未找准最先出错的那一步。';
+        return {
+          isCorrect: false,
+          isRapidGuess,
+          misconception: `${stepNote}${question.misconception_hint ?? ''}`.trim(),
+        };
+      }
+
+      const chosenOpt = question.correction_options.find(
+        (o) => o.key === submission.selectedCorrection,
+      );
+      return {
+        isCorrect: false,
+        isRapidGuess,
+        misconception: `已找准出错步骤，但订正方式有误：${
+          chosenOpt?.misconception ?? question.misconception_hint ?? '请对照分步解析核对正确改法'
+        }`,
+      };
+    }
   }
 }
 

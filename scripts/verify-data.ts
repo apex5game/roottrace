@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import katex from 'katex';
 import { validateRawDataset } from '../src/schema/index.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -70,6 +71,224 @@ console.log(
     .map((k) => `${k}=${keyCounts[k]}`)
     .join(' ')} | true_false true=${tfTrue} false=${tfFalse}`,
 );
+
+// Deep-explanation completeness, escape-character & KaTeX syntax audit
+let fullFiveDimCount = 0;
+let totalExplanationChars = 0;
+let katexSegmentCount = 0;
+const depthErrors: string[] = [];
+
+function auditFormattedText(loc: string, val: unknown): void {
+  if (typeof val !== 'string') return;
+  if (/[\x08\x09\x0c\x0d]/.test(val)) {
+    depthErrors.push(
+      `${loc}: contains raw control character (check unescaped backslash like \\frac, \\times, \\rho, \\beta in TS string)`,
+    );
+  }
+  const withoutBlock = val.replace(/\$\$[\s\S]+?\$\$/g, '');
+  const singleDollars = (withoutBlock.match(/\$/g) ?? []).length;
+  if (singleDollars % 2 !== 0) {
+    depthErrors.push(`${loc}: unmatched '$' math delimiter`);
+  }
+  const regex = /\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g;
+  let match: RegExpExecArray | null = null;
+  while ((match = regex.exec(val)) !== null) {
+    const expr = match[1] ?? match[2] ?? '';
+    katexSegmentCount += 1;
+    try {
+      katex.renderToString(expr, {
+        displayMode: match[1] !== undefined,
+        throwOnError: true,
+        strict: 'ignore',
+      });
+    } catch (err) {
+      depthErrors.push(
+        `${loc}: KaTeX render error on "$${expr}$" -> ${err instanceof Error ? err.message : String(err)}`,
+      );
+    }
+  }
+}
+
+for (const q of rawQs) {
+  const qId = typeof q.id === 'string' ? q.id : '(unknown)';
+  const st = typeof q.solving_tip === 'string' ? q.solving_tip.trim() : '';
+  const ex = typeof q.explanation === 'string' ? q.explanation.trim() : '';
+  const pf = typeof q.pitfall_summary === 'string' ? q.pitfall_summary.trim() : '';
+  const cu = typeof q.core_understanding === 'string' ? q.core_understanding.trim() : '';
+  const et = typeof q.extension_tip === 'string' ? q.extension_tip.trim() : '';
+
+  totalExplanationChars += ex.length;
+  if (st.length >= 18 && ex.length >= 75 && pf.length >= 18 && cu.length >= 18 && et.length >= 22) {
+    fullFiveDimCount += 1;
+  } else {
+    depthErrors.push(
+      `${qId}: incomplete 5-dim deep explanation (tip=${st.length}, exp=${ex.length}, pitfall=${pf.length}, core=${cu.length}, ext=${et.length})`,
+    );
+  }
+
+  for (const field of [
+    'prompt',
+    'solving_tip',
+    'explanation',
+    'pitfall_summary',
+    'core_understanding',
+    'extension_tip',
+    'input_hint',
+    'placeholder',
+    'misconception_hint',
+  ]) {
+    auditFormattedText(`${qId}.${field}`, q[field]);
+  }
+  if (Array.isArray(q.options)) {
+    for (const opt of q.options as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.options[${String(opt.key)}].label`, opt.label);
+      auditFormattedText(`${qId}.options[${String(opt.key)}].misconception`, opt.misconception);
+    }
+  }
+  if (Array.isArray(q.items)) {
+    for (const it of q.items as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.items[${String(it.id)}].label`, it.label);
+    }
+  }
+  if (Array.isArray(q.left_items)) {
+    for (const it of q.left_items as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.left_items[${String(it.id)}].label`, it.label);
+    }
+  }
+  if (Array.isArray(q.right_options)) {
+    for (const it of q.right_options as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.right_options[${String(it.id)}].label`, it.label);
+    }
+  }
+  if (Array.isArray(q.steps)) {
+    for (const st of q.steps as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.steps[${String(st.id)}].label`, st.label);
+    }
+  }
+  if (Array.isArray(q.correction_options)) {
+    for (const opt of q.correction_options as Array<Record<string, unknown>>) {
+      auditFormattedText(`${qId}.correction_options[${String(opt.key)}].label`, opt.label);
+      auditFormattedText(`${qId}.correction_options[${String(opt.key)}].misconception`, opt.misconception);
+    }
+  }
+}
+
+const avgExpLen = rawQs.length > 0 ? Math.round(totalExplanationChars / rawQs.length) : 0;
+console.log(
+  `Deep Solutions : ${fullFiveDimCount}/${rawQs.length} full 5-dimension explanations (avg explanation = ${avgExpLen} chars, ${katexSegmentCount} KaTeX formulas verified)`,
+);
+
+// Per-question option hygiene: identical option labels make a question unanswerable.
+for (const q of rawQs) {
+  for (const arrKey of ['options', 'left_items', 'right_options', 'correction_options'] as const) {
+    if (!Array.isArray(q[arrKey])) continue;
+    const seenLabels = new Set<string>();
+    for (const opt of q[arrKey] as Array<Record<string, unknown>>) {
+      const norm = String(opt.label ?? '').replace(/\s+/g, '');
+      if (seenLabels.has(norm)) {
+        depthErrors.push(`${String(q.id)}.${arrKey}: duplicate label "${String(opt.label)}"`);
+      }
+      seenLabels.add(norm);
+    }
+  }
+}
+
+// Lesson depth: every topic micro-lesson needs >= 3 steps, core_rules, worked_example, mistake_contrast, and quick_checks.
+const rawTopics = Array.isArray(topics) ? (topics as Array<Record<string, unknown>>) : [];
+const lessonErrors: string[] = [];
+let fullSevenPartLessonCount = 0;
+for (const t of rawTopics) {
+  const tId = typeof t.id === 'string' ? t.id : '(unknown)';
+  const sg = t.study_guide as Record<string, unknown> | undefined;
+  if (!sg) {
+    lessonErrors.push(`${tId}: missing study_guide`);
+    continue;
+  }
+  const steps = Array.isArray(sg.steps) ? (sg.steps as unknown[]) : [];
+  if (steps.length < 3) {
+    lessonErrors.push(`${tId}: study_guide.steps has ${steps.length} step(s), need >= 3`);
+  }
+  const coreRules = Array.isArray(sg.core_rules) ? (sg.core_rules as unknown[]) : [];
+  if (coreRules.length < 2) {
+    lessonErrors.push(`${tId}: study_guide.core_rules has ${coreRules.length} item(s), need >= 2`);
+  }
+  coreRules.forEach((r, i) => auditFormattedText(`${tId}.study_guide.core_rules[${i}]`, r));
+
+  const we = sg.worked_example as Record<string, unknown> | undefined;
+  if (!we) {
+    lessonErrors.push(`${tId}: study_guide.worked_example is missing`);
+  } else {
+    auditFormattedText(`${tId}.worked_example.problem`, we.problem);
+    auditFormattedText(`${tId}.worked_example.answer`, we.answer);
+    if (Array.isArray(we.walkthrough)) {
+      (we.walkthrough as unknown[]).forEach((w, i) => auditFormattedText(`${tId}.worked_example.walkthrough[${i}]`, w));
+    }
+  }
+
+  const mc = sg.mistake_contrast as Record<string, unknown> | undefined;
+  if (!mc) {
+    lessonErrors.push(`${tId}: study_guide.mistake_contrast is missing`);
+  } else {
+    auditFormattedText(`${tId}.mistake_contrast.wrong`, mc.wrong);
+    auditFormattedText(`${tId}.mistake_contrast.correct`, mc.correct);
+    auditFormattedText(`${tId}.mistake_contrast.analysis`, mc.analysis);
+  }
+
+  const qcs = Array.isArray(sg.quick_checks) ? (sg.quick_checks as Array<Record<string, unknown>>) : [];
+  if (qcs.length < 1) {
+    lessonErrors.push(`${tId}: study_guide.quick_checks is missing`);
+  } else {
+    qcs.forEach((qc, i) => {
+      auditFormattedText(`${tId}.quick_checks[${i}].question`, qc.question);
+      auditFormattedText(`${tId}.quick_checks[${i}].answer`, qc.answer);
+    });
+  }
+
+  if (steps.length >= 3 && coreRules.length >= 2 && we && mc && qcs.length >= 1) {
+    fullSevenPartLessonCount += 1;
+  }
+
+  for (const field of ['concept_plain', 'pitfall', 'parent_tip']) {
+    auditFormattedText(`${tId}.study_guide.${field}`, sg[field]);
+  }
+  steps.forEach((s, i) => auditFormattedText(`${tId}.study_guide.steps[${i}]`, s));
+}
+console.log(`Lesson Plans   : ${fullSevenPartLessonCount}/${rawTopics.length} full 7-part structured lessons, ${lessonErrors.length} lesson-depth issue(s)`);
+
+// Question-type mix: each topic should probe from >= 5 angles and not lean on guessable single-choice.
+const typeMixErrors: string[] = [];
+const qsByTopic = new Map<string, Array<Record<string, unknown>>>();
+for (const q of rawQs) {
+  const tid = String(q.topic_id);
+  const arr = qsByTopic.get(tid) ?? [];
+  arr.push(q);
+  qsByTopic.set(tid, arr);
+}
+for (const [tid, list] of qsByTopic) {
+  const cnt: Record<string, number> = {};
+  for (const q of list) cnt[String(q.question_type)] = (cnt[String(q.question_type)] ?? 0) + 1;
+  const distinct = Object.keys(cnt).length;
+  const open =
+    (cnt.numeric_or_fraction ?? 0) +
+    (cnt.fill_blank ?? 0) +
+    (cnt.step_order ?? 0) +
+    (cnt.match_pairs ?? 0) +
+    (cnt.error_spot ?? 0);
+  if (list.length >= 9) {
+    if (distinct < 5) typeMixErrors.push(`${tid}: only ${distinct} distinct question types (need >= 5 in 9-question topic)`);
+    if ((cnt.choice ?? 0) > 4) typeMixErrors.push(`${tid}: ${cnt.choice} single-choice questions (max 4 of 9)`);
+    if (open < 3) typeMixErrors.push(`${tid}: only ${open} anti-guess interactive/open questions (need >= 3)`);
+    if (!cnt.match_pairs && !cnt.error_spot) {
+      typeMixErrors.push(`${tid}: missing new diagnostic type (must include match_pairs or error_spot)`);
+    }
+  } else if (list.length >= 8) {
+    if (distinct < 4) typeMixErrors.push(`${tid}: only ${distinct} distinct question types (need >= 4)`);
+    if ((cnt.choice ?? 0) > 4) typeMixErrors.push(`${tid}: ${cnt.choice} single-choice questions (max 4 of 8)`);
+    if (open < 2) typeMixErrors.push(`${tid}: only ${open} open-input questions (need >= 2)`);
+  }
+}
+console.log(`Type Mix       : ${qsByTopic.size - new Set(typeMixErrors.map((e) => e.split(':')[0])).size}/${qsByTopic.size} topics meet multi-type & anti-guess rules`);
+
 const balanceWarnings: string[] = [];
 for (const [k, v] of Object.entries(keyCounts)) {
   if (choiceTotal >= 20 && v / choiceTotal > 0.4) {
@@ -84,6 +303,18 @@ console.log('---------------------------------------------------------');
 for (const w of balanceWarnings) {
   console.log(`⚠️ WARN  [ANSWER_PATTERN] ${w}`);
 }
+for (const de of depthErrors.slice(0, 20)) {
+  console.log(`❌ ERROR [EXPLANATION_DEPTH] ${de}`);
+}
+if (depthErrors.length > 20) {
+  console.log(`❌ ERROR [EXPLANATION_DEPTH] ... and ${depthErrors.length - 20} more questions`);
+}
+for (const le of lessonErrors) {
+  console.log(`❌ ERROR [LESSON_DEPTH] ${le}`);
+}
+for (const te of typeMixErrors) {
+  console.log(`❌ ERROR [QUESTION_TYPE_MIX] ${te}`);
+}
 
 if (result.issues.length > 0) {
   for (const issue of result.issues) {
@@ -93,9 +324,12 @@ if (result.issues.length > 0) {
   console.log('---------------------------------------------------------');
 }
 
-if (!result.valid) {
+const extraErrorCount = depthErrors.length + lessonErrors.length + typeMixErrors.length;
+if (!result.valid || extraErrorCount > 0) {
   console.error(
-    `❌ Dataset validation FAILED with ${result.issues.filter((i) => i.severity === 'error').length} error(s).`,
+    `❌ Dataset validation FAILED with ${
+      result.issues.filter((i) => i.severity === 'error').length + extraErrorCount
+    } error(s).`,
   );
   process.exit(1);
 }

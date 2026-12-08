@@ -78,6 +78,29 @@ export function formatStudentSubmission(question: Question, sub: AnswerSubmissio
       }
       return sub.orderedIds.join(' → ');
     }
+    case 'match_pairs': {
+      if (question.question_type === 'match_pairs') {
+        if (sub.pairs.length === 0) return '（未完成配对）';
+        return sub.pairs
+          .map((p) => {
+            const l = question.left_items.find((x) => x.id === p.left_id)?.label ?? p.left_id;
+            const r = question.right_options.find((x) => x.id === p.right_id)?.label ?? p.right_id;
+            return `${l} ⇔ ${r}`;
+          })
+          .join('；');
+      }
+      return sub.pairs.map((p) => `${p.left_id}⇔${p.right_id}`).join('；');
+    }
+    case 'error_spot': {
+      if (question.question_type === 'error_spot') {
+        const sIdx = question.steps.findIndex((s) => s.id === sub.selectedStepId);
+        const sLabel = sIdx >= 0 ? `第${sIdx + 1}步出错` : sub.selectedStepId;
+        const opt = question.correction_options.find((o) => o.key === sub.selectedCorrection);
+        const cLabel = opt ? `${opt.key}. ${opt.label}` : sub.selectedCorrection;
+        return `${sLabel}；订正选 ${cLabel}`;
+      }
+      return `${sub.selectedStepId} -> ${sub.selectedCorrection}`;
+    }
   }
 }
 
@@ -111,6 +134,20 @@ export function formatCorrectAnswer(question: Question): string {
           return `第${i + 1}步：${item?.label ?? id}`;
         })
         .join(' → ');
+    case 'match_pairs':
+      return question.correct_pairs
+        .map((cp) => {
+          const l = question.left_items.find((x) => x.id === cp.left_id)?.label ?? cp.left_id;
+          const r = question.right_options.find((x) => x.id === cp.right_id)?.label ?? cp.right_id;
+          return `${l} ⇔ ${r}`;
+        })
+        .join('；');
+    case 'error_spot': {
+      const errIdx = question.steps.findIndex((s) => s.id === question.error_step_id);
+      const stepTag = errIdx >= 0 ? `第${errIdx + 1}步（${question.steps[errIdx].label}）最先出错` : question.error_step_id;
+      const opt = question.correction_options.find((o) => o.key === question.correct_option);
+      return `${stepTag}；正确订正为 ${opt ? `${opt.key}. ${opt.label}` : question.correct_option}`;
+    }
   }
 }
 

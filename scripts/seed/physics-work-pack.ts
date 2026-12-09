@@ -541,8 +541,8 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'D',
-        label: '$F = 135\\text{ N}$，$F\' = 90\\text{ N}$',
-        math_value: '90',
+        label: '$F = 135\\text{ N}$，$F\' = 67.5\\text{ N}$',
+        math_value: '67.5',
         misconception:
           '把杠杆平衡条件 F₁l₁ = F₂l₂ 误算成了 F₁ / l₁ = F₂ / l₂，把省力杠杆的动力和阻力比例彻底算反了。',
       },

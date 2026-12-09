@@ -368,7 +368,7 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
     pitfall_summary:
       '容易把 e3 排到 e2 前面（还没算出 $12\\text{ }\\Omega$ 就去除以 $12\\text{ }\\Omega$，逻辑倒置），或者平时做题跳过求电阻直接拿额定电流 $I_{\\text{额}} = 0.5\\text{ A}$ 去乘实际电压 $3\\text{ V}$ 错算成 $1.5\\text{ W}$（忘了电压变了电流也跟着变！）。',
     core_understanding:
-      '用电器跨电压工作问题的标准思维链：“铭牌（$U_{\\text{额}}, P_{\\text{额}}$）$\\xrightarrow{R = U_{\\text{额}}^2 / P_{\\text{额}}}$ 不变电阻 $R$ $\\xrightarrow{P_{\\text{实}} = U_{\\text{实}}^2 / R}$ 实际功率 $P_{\\text{实}}$”。记住额定电流和额定功率都会随电压变，唯独电阻 $R$ 是过河的桥！',
+      '用电器跨电压工作问题的标准思维链：“铭牌（$U_{\\text{额}}, P_{\\text{额}}$）$\\xrightarrow{R = U_{\\text{额}}^2 / P_{\\text{额}}}$ 不变电阻 $R$ $\\xrightarrow{P_{\\text{实}} = U_{\\text{实}}^2 / R}$ 实际功率 $P_{\\text{实}}$”。记住实际电流和实际功率都会随实际电压变化（额定电压、额定电流、额定功率是固有铭牌参数，固定不变），忽略温度影响时电阻 $R$ 保持不变，它是连接额定状态和实际状态的桥梁！',
     extension_tip:
       '家长可以追问孩子：“如果把这只‘$6\\text{ V } 3\\text{ W}$’（电阻 $12\\text{ }\\Omega$）的小灯泡与一个 $6\\text{ }\\Omega$ 的定值电阻串联后接在 $9\\text{ V}$ 电源上，这只小灯泡能正常发光吗？”（答案：总电阻 $12 + 6 = 18\\text{ }\\Omega$，电流 $9 \\div 18 = 0.5\\text{ A}$，灯泡分压 $0.5 \\times 12 = 6\\text{ V} = U_{\\text{额}}$，恰好能正常发光！）',
   },

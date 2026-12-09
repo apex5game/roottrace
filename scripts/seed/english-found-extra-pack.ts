@@ -16,52 +16,52 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.there-be-quantifiers',
     subject: 'english',
-    name: 'There be 句型“就近原则”与数量词（many/much/few/little）',
+    name: 'There be 句型“就近原则”与数量词（some/any/many/much）',
     grade: 5,
     stage: '小学',
     module: 'eng_foundation',
     standard:
-      '掌握 There is/are 存现句结构与并列主语“就近原则”，消除中式英语 There have/has，精准区分修饰可数复数与不可数名词的数量词',
+      '掌握 There is/are 存现句结构与并列主语“就近原则”，消除中式英语 There have/has，精准区分 some/any 及修饰可数复数与不可数名词的数量词（many/much/a lot of）',
     curriculum_ref:
-      '英语课标（2022）二级语法与词法：There be 存现句结构及数量限定词（many/much/a few/few/a little/little）用法',
+      '英语课标（2022）二级语法与词法及人教PEP版（2024）四上 Unit 3 / 五上 Units 5–6（衔接初中七上 Unit 3）：There be 存现句结构及数量限定词（some/any/many/much/a lot of）用法',
     mastery:
-      '熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；精准区分 many / a few / few（接可数名词复数）与 much / a little / little（接不可数名词）',
+      '熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；掌握肯定句 some 与否定/疑问句 any 的切换，精准区分 many / How many（接可数名词复数）与 much / How much（接不可数名词）及 a lot of 的用法',
     study_guide: {
       concept_plain:
-        "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many、a few、few，不可数名词用 much、a little、little；带 a 的（a few、a little）表示“有一些”，不带 a 的（few、little）表示“几乎没有”。",
+        "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many，不可数名词用 much，a lot of / lots of 两者都能接（但不能漏掉 of）；肯定句常用 some，否定句和一般疑问句常把 some 换成 any。",
       core_rules: [
         '存现与拥有楚河汉界：“某处/某时有某物”用 There is / are（绝无 There have / has）；“某人/某物拥有”用 主语 + have / has。',
         'There be“近视眼”就近原则：后接并列主语时，选 is 还是 are 只看紧挨着空格的第一个名词（单数可数或不可数名词用 is，复数名词用 are）；变否定加 not，变疑问把 Is / Are 提到 there 前（句中 some 常改 any）。',
-        '数量词“双赛道×双态度”口诀：可数复数用 many（许多）/ a few（有几个，肯定）/ few（几乎没有，否定）；不可数用 much（许多）/ a little（有一点，肯定）/ little（几乎没有，否定）——记住“有 a 就有，无 a 几乎无”。',
-        '提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（a lot of / lots of / some / any 两条赛道通吃，但 a lot 缺了 of 不能直接接名词）。',
+        '数量词双赛道口诀：可数名词复数配 many，不可数名词配 much；some（肯定句/礼貌邀请）与 any（否定句/一般疑问句）以及 a lot of / lots of 两条赛道通吃，但副词短语 a lot 缺了 of 绝不能直接修饰名词。',
+        '提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（紧盯紧跟 How many / How much 后面的核心名词单复数与可数性）。',
       ],
       steps: [
         '第一步先辨“存在”还是“拥有”：句首是 There 表示某处存在某物，先把所有带 have / has 的选项全部划掉。',
         '第二步用“近视眼”定 is / are：只圈出紧贴在 There be 后面的第一个名词（或量词短语如 a piece of…）——单数或不可数填 is，复数填 are，忽略 and 后面的其他名词。',
-        '第三步过“可数筛子”选数量词家族：圈出被修饰的名词，可数名词复数只在 many / a few / few 里选；不可数名词只在 much / a little / little 里选。',
-        '第四步看上下文语气分“有 a / 无 a”：语境说“还够用、别担心、正好能做”表肯定 → 选带 a 的 a few / a little；语境说“快迟到了、得去买、感到孤单”表否定 → 选不带 a 的 few / little。',
+        '第三步看句式定 some / any：普通肯定句（及 Would you like...? 礼貌邀请）用 some；否定句与一般疑问句改为 any。',
+        '第四步过“可数筛子”选 many / much：圈出被修饰的核心名词，可数名词复数选 many（提问用 How many... are there?），不可数名词选 much（提问用 How much... is there?）。',
       ],
       worked_example: {
         problem:
-          '用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② Relax! We still have ______ (a little / little / a few) time before the concert begins. ③ How ______ (many / much) crayons are there in your art bag?',
+          '用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② There isn’t ______ (some / any / many) milk left in the glass. ③ How ______ (many / much) crayons are there in your art bag?',
         walkthrough: [
           '第 ① 空：句首是 There 表存现，先排除 have；按“近视眼就近原则”只看紧挨着的第一个名词 orange juice（橙汁，不可数名词）→ 填单数 is（不受后面 three apples 影响）。',
-          '第 ② 空：被修饰的名词 time（时间）不可数，先排除修饰可数复数的 a few；句首“Relax!（放轻松）”说明“还有一点时间”，表肯定意义 → 选带 a 的 a little。',
+          '第 ② 空：句中有否定词 isn’t，且被修饰的名词 milk（牛奶）不可数——先排除只接可数复数的 many，普通否定句中把 some 改为 any → 填 any。',
           '第 ③ 空：紧跟在疑问词后面的名词 crayons（蜡笔）是可数名词复数，提问可数复数的数量固定用 How many → 填 many。',
-          '通读自检：There is some orange juice… / a little time / How many crayons are there…，主谓一致与可数性全部吻合。',
+          '通读自检：There is some orange juice… / There isn’t any milk… / How many crayons are there…，主谓一致与可数性全部吻合。',
         ],
-        answer: '① is　② a little　③ many',
+        answer: '① is　② any　③ many',
       },
       mistake_contrast: {
         wrong:
-          'There have two dictionaries and a ruler on my desk, and I have few homework tonight.',
+          'There have two dictionaries and a ruler on my desk, and I don’t have many homework tonight.',
         correct:
-          'There are two dictionaries and a ruler on my desk, and I have little homework tonight.',
+          'There are two dictionaries and a ruler on my desk, and I don’t have much homework tonight.',
         analysis:
-          '第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，表达“几乎没有作业”不能用修饰可数复数的 few，必须换成修饰不可数名词的 little。',
+          '第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，不能用修饰可数复数的 many，在否定句中表达“没有多少作业”应改用 much。',
       },
       pitfall:
-        '① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 把 a few / a little 与 few / little 的肯否定记反，或把副词短语 a lot 当成 a lot of 直接放在名词前。',
+        '① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 否定句或一般疑问句忘记把 some 改为 any，混淆 many（接可数复数）与 much（接不可数名词），或把副词短语 a lot 当成 a lot of 直接放在名词前。',
       parent_tip:
         "拿餐桌上的水果问孩子两句：“盘子里有一个苹果和两根香蕉”“盘子里有两根香蕉和一个苹果”分别怎么说？看孩子能否说出 There is an apple and two bananas… 和 There are two bananas and an apple…——be 动词和离它最近的名词保持一致。",
       quick_checks: [
@@ -73,9 +73,9 @@ const TOPICS: Topic[] = [
         },
         {
           question:
-            '“Jack just transferred here, so he has ___ friends yet, but he made ___ friends in the chess club today.”两空分别填 few 还是 a few？',
+            '“今天冰箱里没有多少牛奶，也没有多少鸡蛋”用 many 和 much 分别怎么填：There isn’t ___ milk, and there aren’t ___ eggs.？',
           answer:
-            '第一空填 few（刚转学来，几乎还没有朋友，表否定）；第二空填 a few（今天在象棋社交到了几个朋友，表肯定）。',
+            '第一空填 much（milk 是不可数名词，配 isn’t much）；第二空填 many（eggs 是可数名词复数，配 aren’t many）。',
         },
       ],
     },
@@ -157,7 +157,7 @@ const DEPENDENCIES: Dependency[] = [
     to: 'eng.there-be-quantifiers',
     strength: 'hard',
     reason:
-      'There be 句型按就近原则选 is 还是 are，以及在 many/few 与 much/little 之间选数量词，都必须先准确判断名词的可数性与单复数',
+      'There be 句型按就近原则选 is 还是 are，以及在 many/How many 与 much/How much 之间选数量词，都必须先准确判断名词的可数性与单复数',
     verify: V,
   },
   {
@@ -265,29 +265,29 @@ const QUESTIONS: Question[] = [
     role: 'confirm',
     question_type: 'fill_blank',
     prompt:
-      '根据语境，从 a few / few / a little / little 中选出最恰当的一项填入空格：Hurry up! There is ______ time left before the school bus leaves, or we will miss it.',
-    accepted_answers: ['little'],
+      '根据名词可数性与句意，从 many / much / a lot 中选出唯一恰当的一项填入空格：There isn’t ______ orange juice left in the pitcher, so Mum is making more.',
+    accepted_answers: ['much'],
     case_sensitive: false,
-    placeholder: '输入 few / a few / little / a little 之一',
+    placeholder: '输入 many / much / a lot 之一',
     misconception_hint:
-      '分两步筛查：① time（时间）可不可数？先确定 little 家族还是 few 家族；② 句首催促“Hurry up!（快点！）”说明时间“还有一点”还是“几乎没剩多少了”？',
+      '分两步筛查：① orange juice（橙汁）可不可数？先排除只修饰可数名词复数的词；② 空格后面紧跟着名词 orange juice，不带 of 的副词短语 a lot 能直接修饰名词吗？',
     solving_tip:
-      '用“两刀切法”精准确定：第一刀看空格后的名词 time 可不可数，砍掉另一半赛道；第二刀读“Hurry up!... or we will miss it”是宽慰还是催命，定要不要带 a！',
+      '先圈出空格后面被修饰的核心名词 orange juice（橙汁，不可数名词）：一查可不可数排除 many，二查 a lot 后面有没有 of！',
     explanation:
-      '① 先理解句意：“快点儿！校车出发前几乎没剩多少时间了，否则我们就要错过了。”\n' +
-      '② 第一步过“可数筛子”：空格修饰的名词 time 作“时间”讲时是不可数名词（前面的系动词 is 也给出了单数提示），因此只能在修饰不可数名词的 a little 与 little 中选择，排除修饰可数复数的 a few 和 few。\n' +
-      '③ 第二步判“肯否定语气”：句首感叹“Hurry up!（快点！）”加上句尾警告“or we will miss it（否则会错过校车）”，说明剩下的时间极少、“几乎没有”，属于否定语气；按口诀“有 a 就有，无 a 几乎无”，必须选用不带 a 的 little。\n' +
-      '④ 代入验算：“There is little time left...”，语义紧迫自然，故填 little。',
+      '① 先理解句意：“水壶里没剩多少橙汁了，所以妈妈正在多榨一些。”\n' +
+      '② 第一步过“可数筛子”：空格修饰的核心名词是 orange juice（橙汁），属于液体类不可数名词（前面的 isn’t 也提示了单数），而 many 只能修饰可数名词复数，先排除 many。\n' +
+      '③ 第二步查 a lot 的语法限制：a lot 是副词短语（常跟在动词后，如 Thanks a lot），缺少介词 of 绝对不能直接放在名词前面（必须说 a lot of orange juice）。\n' +
+      '④ 在否定句 There isn’t... 中修饰不可数名词 orange juice，唯一正确的数量词是 much，故填 much。',
     pitfall_summary:
-      '孩子最容易只看中文感觉“只剩一点点时间了”，顺手填了带 a 的 a little；殊不知英语里单纯写 a little time 偏向积极肯定的“好在还有点时间”，一旦遇到 Hurry up! 催促赶车且前面没有 only，必须用表否定的 little！',
+      '最常见的两类失误：一是把“a lot”当成“a lot of”的简写直接填在名词前面（拼出 *a lot orange juice 的病句）；二是没注意 juice 不可数而顺手填了 many。',
     core_understanding:
-      '攻克 few / a few / little / a little 四胞胎的坐标轴：① 横轴看名词——可数复数归 few 组，不可数归 little 组；② 纵轴看态度——多了一个字母 a，态度就从“几乎为零（愁）”变成“总算有一些（喜）”（特例：前面若紧跟 only，则固定搭配带 a 的 only a little / only a few）。',
+      '数量词修饰名词先过两道关：① 可数复数配 many（There aren’t many apples），不可数配 much（There isn’t much juice）；② a lot of / lots of 虽然可数不可数通吃，但末尾的介词 of 一个字母都不能省！',
     extension_tip:
-      '家长追问：“如果妈妈笑着说‘别急，校车出发前我们还有一点时间吃块饼干’，把 Hurry up 换成 Take your time，这空该改填什么？”——答案：改填 a little（语境变成肯定宽慰“还有一点时间”，有 a 就有）。',
+      '家长追问：“如果把句子里的‘橙汁（orange juice）’换成复数‘橙子（oranges）’，变成 There aren’t ______ oranges left in the basket，还是从这三个词里选，该改填哪个？”——答案：改填 many！（oranges 是可数名词复数，配 aren’t many）。',
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'uncountable noun time + urgent negative context (Hurry up!... or we will miss it) → negative uncountable quantifier little',
+        'uncountable noun phrase orange juice in negative existential sentence takes much; many requires countable plural and bare a lot cannot modify a noun without of',
     },
     verify: V,
   },
@@ -297,46 +297,46 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'choice',
     prompt:
-      '选择正确的一项：— How ______ milk ______ there in the carton?  — Only ______; let’s buy two more cartons at the supermarket.',
+      '选择正确的一项：— How ______ milk ______ there in the carton?  — There isn’t ______ left; let’s buy two more cartons at the supermarket.',
     options: [
       {
         key: 'A',
-        label: 'many; is; a little',
+        label: 'many; is; any',
         misconception:
           'milk（牛奶）是不可数名词，对不可数名词的数量提问必须用 How much，不能用修饰可数名词复数的 How many。',
       },
       {
         key: 'B',
-        label: 'much; are; little',
+        label: 'much; are; some',
         misconception:
-          'milk 是不可数名词，There be 一般疑问句中的系动词必须用单数 is（is there），不能用 are；且 only 后面必须接带 a 的 only a little。',
+          'milk 是不可数名词，There be 一般疑问句中的系动词必须用单数 is（is there），且答句 isn’t 为否定句，不能用 some。',
       },
-      { key: 'C', label: 'much; is; a little' },
+      { key: 'C', label: 'much; is; any' },
       {
         key: 'D',
-        label: 'much; is; a few',
+        label: 'much; is; some',
         misconception:
-          '答句省略了上文的不可数名词 milk（完整表达为 Only a little milk），a few 只能指代可数名词复数，不能指代牛奶。',
+          '前两空正确，但答句“There isn’t ______ left”是明确的否定句，普通否定句中应把 some 改为 any。',
       },
     ],
     correct_option: 'C',
     solving_tip:
-      '三空全部围绕主角名词 milk（牛奶，不可数）转：① 不可数用 How much 问；② 不可数配单数 is there；③ 答句注意句首的关键词 Only 只能和“带 a”的词做朋友！',
+      '三空紧扣主角名词 milk（牛奶，不可数）与答句否定标志 isn’t：① 不可数用 How much 问；② 不可数配单数 is there；③ 否定句 isn’t 后面把 some 换成 any！',
     explanation:
-      '① 先梳理对话句意：“——纸盒里有多少牛奶？——只有一点儿了；咱们去超市再买两盒吧。”\n' +
-      '② 破译前两空：被提问的核心名词是 milk（牛奶，液体不可数名词），提问不可数名词的量固定用“How much + 不可数名词 + is there…?”，因此第一空填 much（排除 A），第二空填单数系动词 is（排除 B）。\n' +
-      '③ 破译第三空：答句指代的是上文不可数的 milk，先排除修饰可数复数的 a few（排除 D）；同时注意句首有副词 Only（仅仅、只有），英语固定搭配“only a little（只有一点儿）”和“only a few（只有几个）”——only 后面不能直接接光杆的 little/few。\n' +
-      '④ 综合三空得出“much; is; a little”，故选 C。',
+      '① 先梳理对话句意：“——纸盒里有多少牛奶？——没剩什么了；咱们去超市再买两盒吧。”\n' +
+      '② 破译前两空：被提问的核心名词是 milk（牛奶，液体不可数名词），提问不可数名词的数量固定用“How much + 不可数名词 + is there…?”，因此第一空填 much（排除 A），第二空填单数系动词 is（排除 B）。\n' +
+      '③ 破译第三空：答句“There isn’t ______ left”（省略了上文的不可数名词 milk）是普通否定句；英语中 some 常用于肯定句，而在否定句与一般疑问句中必须改为 any（排除 D）。\n' +
+      '④ 综合三空得出“much; is; any”，故选 C。',
     pitfall_summary:
-      '两个易错细节：一是看到句末提到了复数“two more cartons（再买两盒）”就受干扰把第三空选成了 a few（其实问句问的是 milk 而不是 cartons）；二是看到要去买牛奶觉得不够喝，忽略了前面的 Only 而想选不带 a 的 little。',
+      '两处易错细节：一是看到句末出现了复数“two more cartons（再买两盒）”就受干扰想用 How many / are；二是忽略了答句里的否定缩写 isn’t，顺手选了只用于肯定句的 some。',
     core_understanding:
-      '记住两条实用搭配规则：① 问答一致性——问句问 How much milk，简略答句省略的就仍是不可数名词 milk，必须用不可数代词/数量词 a little 承接；② 修饰词绑定——only / just 后面永远接带 a 的“only a little / only a few”，而 very 后面若接否定数量词则说“very little / very few”。',
+      '串联小学数量提问与肯否定切换两条核心规则：① 问数量先看名词——可数复数用 How many... are there?，不可数用 How much... is there?；② 答存现先看肯否——肯定句用 There is some...，否定句用 There isn’t any...。',
     extension_tip:
       '家长追问：“如果把问句改成问可数复数‘纸盒：How ______ cartons of milk ______ there in the fridge?’，前两空分别怎么变？”——答案：变成 How many cartons of milk are there…?（核心词换成了复数量词 cartons，立刻切换为 How many + are there）。',
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'uncountable milk takes How much + singular existential is there; elliptical reply with Only requires uncountable positive quantifier a little (only a little)',
+        'uncountable milk takes How much + singular existential is there; negative existential reply There isn’t... takes any instead of some',
     },
     verify: V,
   },
@@ -389,35 +389,35 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'C',
-        label: 'Don’t worry! I still have a little coins in my pocket for the bus.',
+        label: 'Don’t worry! I still have too much coins in my pocket for the bus.',
         misconception:
-          'coins（硬币）带了复数词尾 -s，是可数名词复数；表达“还有几枚硬币”必须用 a few coins，不能用修饰不可数名词的 a little。',
+          'coins（硬币）带了复数词尾 -s，是可数名词复数；表达“太多硬币”应用 too many coins，不能用修饰不可数名词的 too much。',
       },
       {
         key: 'D',
-        label: 'My uncle has a small farm, and there are a few sheep on it.',
+        label: 'My uncle has a small farm, and there are many sheep on it.',
       },
     ],
     correct_options: ['A', 'D'],
     misconception_hint:
       '逐项过四道关：① 并列主语第一个词是复数还是单数？② 否定句里能留 some 吗？③ coins 可不可数？④ sheep 单复数同形吗，“人拥有”和“某处存在”分清了吗？',
     solving_tip:
-      '每句抓一个核心检查点：A 查“就近原则第一词”，B 查“否定句的 some/any”，C 查“a little 后面的名词词尾”，D 查“has 与 there are 的分工 + sheep 的单复数”！',
+      '每句抓一个核心检查点：A 查“就近原则第一词”，B 查“否定句的 some/any”，C 查“too much 后面的名词词尾”，D 查“has 与 there are 的分工 + sheep 的单复数”！',
     explanation:
       '① 检查 A 项：紧挨着 There be 的第一个名词是复数 three armchairs（三把扶手椅），按就近原则用复数 There are，后面跟 and a round table 完全正确！\n' +
       '② 检查 B 项：句中 isn’t 表示否定，普通否定句中应将 some 变为 any（There isn’t any water in the kettle），故 B 错。\n' +
-      '③ 检查 C 项：money（钱）虽不可数，但 coins（硬币）是可以一枚一枚数的可数名词复数，前面不能用 a little，应改为 a few coins，故 C 错。\n' +
-      '④ 检查 D 项：前半句“我叔叔拥有一个小农场”是人拥有某物，用三单 has；后半句“农场上有几只绵羊”是某处存在某物，用 there are，且 sheep 单复数同形，a few sheep + are 严丝合缝！综上正确选项为 A、D。',
+      '③ 检查 C 项：money（钱）虽不可数，但 coins（硬币）是可以一枚一枚数的可数名词复数，前面不能用修饰不可数名词的 too much，应改为 too many coins（或 some coins），故 C 错。\n' +
+      '④ 检查 D 项：前半句“我叔叔拥有一个小农场”是人拥有某物，用三单 has；后半句“农场上有许多绵羊”是某处存在某物，用 there are，且 sheep 单复数同形，many sheep + are 严丝合缝！综上正确选项为 A、D。',
     pitfall_summary:
-      'C 项和 D 项是极其经典的双向迷惑陷阱：C 项里孩子脑子里想着“钱（money）不可数”就放过了 a little coins；D 项里孩子看见 sheep 末尾没有 -s，误以为是单数或不可数名词而漏选了 D！',
+      'C 项和 D 项是极其经典的双向迷惑陷阱：C 项里孩子脑子里想着“钱（money）不可数”就放过了 too much coins；D 项里孩子看见 sheep 末尾没有 -s，误以为是单数或不可数名词而漏选了 D！',
     core_understanding:
-      '跨知识点联防记忆：① 区分“上位不可数概念 vs 下位可数个体”——money 不可数（a little money），但 coin / dollar / yuan(张/枚) 中 coin 是标准可数复数（a few coins）；homework 不可数（much homework），但 exercise(练习题) 可数（many exercises）；② sheep / deer 单复数同形，配 a few 时谓语照样用复数 are！',
+      '跨知识点联防记忆：① 区分“上位不可数概念 vs 下位可数个体”——money 不可数（much money），但 coin 是标准可数复数（many coins / too many coins）；homework 不可数（much homework），但 exercise(练习题) 可数（many exercises）；② sheep / deer 单复数同形，配 many 时谓语照样用复数 are！',
     extension_tip:
-      '家长追问：“把 C 项里的 coins 换成 money，‘口袋里还有一点坐公交的钱’怎么说就对了？”——答案：I still have a little money in my pocket for the bus.（money 不可数，正好配 a little！）。',
+      '家长追问：“把 C 项里的 coins 换成 money，‘口袋里有太多钱（too much money）’用 too much 对不对？”——答案：对！（money 不可数，正好配 too much money；可数复数 coins 才配 too many coins）。',
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'A (plural first conjunct three armchairs → There are) and D (person owns → has; farm exists + irregular plural sheep → there are a few sheep) are correct; B misuses some in negative; C misuses a little with plural coins',
+        'A (plural first conjunct three armchairs → There are) and D (person owns → has; farm exists + irregular plural sheep → there are many sheep) are correct; B misuses some in negative; C misuses too much with plural coins',
     },
     verify: V,
   },
@@ -496,61 +496,57 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'match_pairs',
     prompt:
-      '将左侧 4 个语境句子与右侧唯一恰当的数量词配对，注意同时核查“名词可数性”与“肯定/否定语气”（右侧有 1 个语法错误干扰项）：',
+      '将左侧 4 个句子的空白处与右侧唯一恰当的词配对，同时核查 There be“就近原则”与 How many / How much 数量提问（右侧有 1 个中式英语语法错误干扰项）：',
     left_items: [
       {
         id: 'l1',
-        label:
-          'Leo just moved to this new town last week, so he knows ______ people here and often feels lonely.',
+        label: 'There ______ a dictionary and two notebooks in my schoolbag.',
       },
       {
         id: 'l2',
-        label:
-          'Good! There are still ______ eggs in the kitchen—just enough to cook egg noodles for lunch.',
+        label: 'There ______ two tomatoes and an egg in the bowl.',
       },
       {
         id: 'l3',
-        label:
-          'Could you add ______ honey to my warm lemon water? Not too much, just one small spoon.',
+        label: 'How ______ crayons are there in your art box?',
       },
       {
         id: 'l4',
-        label:
-          'There was ______ rain all spring, so the river nearly dried up and the farmers were worried.',
+        label: 'How ______ water is there in your sports bottle?',
       },
     ],
     right_options: [
-      { id: 'r1', label: 'a little' },
-      { id: 'r2', label: 'little' },
-      { id: 'r3', label: 'a lot' },
-      { id: 'r4', label: 'few' },
-      { id: 'r5', label: 'a few' },
+      { id: 'r1', label: 'many' },
+      { id: 'r2', label: 'is' },
+      { id: 'r3', label: 'has' },
+      { id: 'r4', label: 'much' },
+      { id: 'r5', label: 'are' },
     ],
     correct_pairs: [
-      { left_id: 'l1', right_id: 'r4' },
+      { left_id: 'l1', right_id: 'r2' },
       { left_id: 'l2', right_id: 'r5' },
       { left_id: 'l3', right_id: 'r1' },
-      { left_id: 'l4', right_id: 'r2' },
+      { left_id: 'l4', right_id: 'r4' },
     ],
     misconception_hint:
-      '先给每句空格后的名词（people / eggs / honey / rain）贴上“可数复数”或“不可数”标签，再按句意是“有几个/有一点（喜）”还是“几乎没有（忧）”精准对位；注意不带 of 的 a lot 绝不能直接修饰名词！',
+      '前两句用 There be“近视眼就近原则”只盯紧挨空格的第一个名词（警惕中式英语干扰项 There has！）；后两句看紧跟在疑问词后面的名词是可数复数 crayons 还是不可数 water！',
     solving_tip:
-      '画个“2×2 田字格”秒解：先找可数复数句（l1 的 people、l2 的 eggs）分给 few / a few；再找不可数句（l3 的 honey、l4 的 rain）分给 a little / little；干扰项 a lot 缺了 of 直接淘汰！',
+      '先把一眼假的干扰项 has（英语绝无 There has）踢出局；前两句看“第一顺位名词”分 is / are，后两句看“可数复数 vs 不可数”分 many / much！',
     explanation:
-      '① l1 配 few（r4）：people（人们）是集体复数可数名词；句中“上周刚搬来”且“经常感到孤单（often feels lonely）”说明他在此地“几乎不认识什么人”，表否定意义，故配不带 a 的 few。\n' +
-      '② l2 配 a few（r5）：eggs（鸡蛋）是可数名词复数；句首“Good!”加上“刚好够做午饭的鸡蛋面（just enough）”表积极肯定“还有几个鸡蛋”，故配带 a 的 a few。\n' +
-      '③ l3 配 a little（r1）：honey（蜂蜜）是液体/物质类不可数名词；请求“往温柠檬水里加一点儿蜂蜜，就一小勺”表肯定数量，故配带 a 的 a little。\n' +
-      '④ l4 配 little（r2）：rain 作名词“雨水”讲不可数（前面也是单数 was）；“河水差点干涸、农民很发愁”说明整个春天“几乎没下雨”，表否定意义，故配不带 a 的 little。（干扰项 r3 a lot 是副词短语，缺少介词 of 绝不能直接放在名词前。）',
+      '① l1 配 is（r2）：并列主语中紧挨着 There be 的第一个名词是单数 a dictionary（一本词典），按就近原则用单数系动词 is（绝不能选干扰项 r3 has，英语没有 There has）。\n' +
+      '② l2 配 are（r5）：紧挨着 There be 的第一个名词是复数 two tomatoes（两个西红柿），按就近原则用复数系动词 are（不受后面 an egg 影响）。\n' +
+      '③ l3 配 many（r1）：紧跟疑问词的名词 crayons（蜡笔）是可数名词复数（后面也有 are there 印证），提问可数复数的数量固定用 How many。\n' +
+      '④ l4 配 much（r4）：紧跟疑问词的名词 water（水）是不可数名词（后面也有 is there 印证），提问不可数名词的量固定用 How much。',
     pitfall_summary:
-      '两处常见失误：一是第 1 句看到 people 末尾没有字母 -s，误当成不可数名词去连 little（其实 people 本身就是复数可数名词，“一个人”说 a person，“几个人”说 a few people）；二是误以为干扰项 a lot 可以直接修饰名词。',
+      '两大常见失误：一是在 l1 看到单数“有一本词典”就误选了中式英语干扰项 has（拼出 *There has a dictionary）；二是在 l1 把“1 本词典 + 2 个笔记本 = 3 样文具”加总后跟 l2 配反了 is 和 are。',
     core_understanding:
-      '这张配对题完整覆盖了“数量四象限”与两大高频陷阱：① people / police / cattle 天生是复数可数名词（不加 -s 也是复数，配 many / few / a few）；② a lot of + 名词（许多……，形容词性限定词组）vs 动词 + a lot（非常/很多，副词短语，如 Thanks a lot / learned a lot），少一个 of 词性全变！',
+      '一张配对题串起本讲四大支柱：① 存现句永远姓“be”不姓“have/has”；② 并列主语永远听“排第一位的名词”指挥（a dictionary → is，two tomatoes → are）；③ 问数量双轨分流——How many + 可数复数 + are there? vs How much + 不可数名词 + is there?。',
     extension_tip:
-      '家长追问：“‘我从这本书中学到了很多知识’：如果句末有不可数名词 knowledge，说 learned a lot knowledge 对吗？该怎么改？”——答案：不对！后面有名词必须带 of，说 learned a lot of knowledge（如果去掉末尾的 knowledge，直接说 I learned a lot from this book 就对了）。',
+      '家长追问：“如果把第 2 句碗里食物的顺序调过来，说成‘碗里有一个鸡蛋和两个西红柿：There ______ an egg and two tomatoes in the bowl.’，这时该配 is 还是 are？”——答案：改配 is！（排第一位的名词变成了单数 an egg）。',
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        '2x2 quantifier matrix: l1 (plural people + lonely negative) → few (r4); l2 (plural eggs + Good/enough positive) → a few (r5); l3 (uncountable honey + one spoon positive) → a little (r1); l4 (uncountable rain + dried up negative) → little (r2); bare a lot (r3) cannot precede nouns without of',
+        'proximity & quantity matrix: l1 (first conjunct singular a dictionary) → is (r2); l2 (first conjunct plural two tomatoes) → are (r5); l3 (plural crayons) → How many (r1); l4 (uncountable water) → How much (r4); *There has (r3) is ungrammatical distractor',
     },
     verify: V,
   },

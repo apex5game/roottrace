@@ -613,11 +613,11 @@ async function main() {
       { id: 'stat.probability', subject: 'math', grade: 9 },
       // Stage 2: English 16 new pack topics
       { id: 'eng.phonics-vowels-combos', subject: 'english', grade: 4 },
-      { id: 'eng.articles-demonstratives', subject: 'english', grade: 4 },
+      { id: 'eng.articles-demonstratives', subject: 'english', grade: 5 },
       { id: 'eng.imperatives-and-rules', subject: 'english', grade: 4 },
       { id: 'eng.numbers-ordinals-possessive', subject: 'english', grade: 5 },
       { id: 'eng.prepositions-time-place', subject: 'english', grade: 5 },
-      { id: 'eng.wh-family-questions', subject: 'english', grade: 5 },
+      { id: 'eng.wh-family-questions', subject: 'english', grade: 7 },
       { id: 'eng.present-continuous', subject: 'english', grade: 6 },
       { id: 'eng.verb-patterns-starter', subject: 'english', grade: 7 },
       { id: 'eng.indefinite-pronouns', subject: 'english', grade: 8 },

@@ -447,7 +447,7 @@ const QUESTIONS: Question[] = [
       {
         id: 's3',
         label:
-          '设 $CD = x\\text{ cm}$，由翻折得 $DE = CD = x\\text{ cm}$、$\\angle DEB = 90^\\circ$，且边 $BC$ 余下段 $BD = (8 - x)\\text{ cm}$',
+          '设 $CD = x\\text{ cm}$，由翻折得 $DE = CD = x\\text{ cm}$、$\\angle AED = \\angle C = 90^\\circ$（故 $\\angle DEB = 90^\\circ$），结合已求得的 $EB = 4\\text{ cm}$ 与边 $BC$ 余下段 $BD = (8 - x)\\text{ cm}$，集齐 $\\text{Rt}\\triangle BDE$ 的三边',
       },
       {
         id: 's1',

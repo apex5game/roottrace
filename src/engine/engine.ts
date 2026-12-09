@@ -162,9 +162,12 @@ export function gradeQuestionSubmission(
           .normalize('NFKC')
           .replace(/[‘’`´]/g, "'")
           .replace(/[−–—]/g, '-')
+          .replace(/[⩽≦]/g, '≤')
+          .replace(/[⩾≧]/g, '≥')
+          .replace(/->/g, '→')
           .trim()
           .replace(/\s+/g, ' ')
-          .replace(/\s*([+\-*/=×÷()])\s*/g, '$1');
+          .replace(/\s*([+\-*/=×÷()<>≤≥→])\s*/g, '$1');
         return (question.case_sensitive ?? false) ? trimmed : trimmed.toLowerCase();
       };
       const userNorm = normalize(submission.rawInput);

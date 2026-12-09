@@ -19,7 +19,7 @@
       ],
       "steps": [
         "第一步【看结构定顺序】：普通脱式计算先找小括号和中括号，用横线标出当前步最优先计算的局部，没有轮到计算的数字和符号原封不动照抄下来。",
-        "第二步【辨符号选定律】：简算时先看运算符号是“纯连乘/纯连加”还是“乘加/乘减混合”——纯连乘用乘法结合律拆积（如 $88 = 8 \\times 11$），乘加乘减混合用乘法分配律拆和或提公因数（如 $102 = 100 + 2$）。",
+        "第二步【辨结构选定律】：原式是纯连加或纯连乘时，用交换律和结合律凑整；原式是两数相乘（如 $125 \\times 88$、$102 \\times 45$、$35 \\times 98$）时，既可把因数拆成积（如 $88 = 8 \\times 11$）用乘法结合律，也可拆成和或差（如 $102 = 100 + 2$、$98 = 100 - 2$）正用乘法分配律——关键看拆数后括号里是乘号还是加减号；原式已是乘加或乘减混合且含相同因数时，逆用乘法分配律提公因数。",
         "第三步【查隐形1与变号】：逆用乘法分配律遇到孤单的公因数本身（如 $99 \\times 38 + 38$）立即补写成 $\\times 1$；使用连减、连除添括号或去括号时，核查括号前是否为减号或除号并翻转括号内符号。",
         "第四步【凑整口算并验算】：先算出凑成的 $100$、$1000$ 等整百整千中间结果，得出最终答案后，用常规顺序或尾数估算快速复核一遍。"
       ],
@@ -81,7 +81,7 @@
         "第三步【点准位置再化简】：乘法务必“先点小数点，再去掉小数末尾的 $0$”；除法商的小数点要与移动后的被除数小数点对齐，某一位不够商 $1$ 时写 $0$ 占位。",
         "第四步【余数还原与量级验算】：求小数除法余数时用“原被除数 $-$ 除数 $\\times$ 商”核对余数小数点；同时用“乘小于 $1$ 的正数积变小、除以小于 $1$ 的正数商变大”检验结果量级。"
       ],
-      "pitfall": "四大高频易错陷阱：① 计算 $10 - 3.46$ 时未补写成 $10.00$，直接把 $.46$ 照抄下来错得 $7.46$（正确为 $6.54$）；② 计算 $0.25 \\times 0.04$ 时看到 $25 \\times 4 = 100$ 先把两个 $0$ 划掉再点小数点，错得 $0.001$ 或 $0.1$（正确为 $0.01$）；③ 计算 $12.6 \\div 0.28$ 时被除数漏补 $0$ 错当成 $126 \\div 28$；④ 计算 $1.7 \\div 0.3$ 商 $5$ 后把放大后的 $2$ 当成余数（真实余数应为 $0.2$）。",
+      "pitfall": "四大高频易错陷阱：① 计算 $10 - 3.46$ 时未补写成 $10.00$，直接把 $.46$ 照抄下来错得 $7.46$（正确为 $6.54$）；② 计算 $0.25 \\times 0.04$ 时看到 $25 \\times 4 = 100$ 先把末尾两个 $0$ 划掉再数四位小数错得 $0.0001$，或数错小数总位数错得 $0.1$（正确为 $0.01$）；③ 计算 $12.6 \\div 0.28$ 时被除数漏补 $0$ 错当成 $126 \\div 28$；④ 计算 $1.7 \\div 0.3$ 商 $5$ 后把放大后的 $2$ 当成余数（真实余数应为 $0.2$）。",
       "parent_tip": "出一道 1.7÷0.3（商取整数 5），问孩子余数是 2 还是 0.2。让孩子用“0.3×5＋余数”算回去，能还原成 1.7 的才对（余数是 0.2）。孩子会用这个方法自己验算，就说明理解了小数除法中余数的意义。",
       "worked_example": {
         "problem": "分别计算下列三题并说明关键点：(1) $20 - 6.38$；(2) $0.35 \\times 0.06$；(3) 求 $2.3 \\div 0.4$ 当商取整数时的商和真实余数。",
@@ -122,9 +122,9 @@
     "grade": 5,
     "stage": "小学",
     "module": "num_dec_ops",
-    "standard": "理解整除语境下因数与倍数的相互依存关系，掌握 2、5、3 的倍数特征与奇偶运算规律，准确辨析质数、合数与 1 并能分解质因数",
-    "curriculum_ref": "人教版五年级下册第2单元《因数和倍数》；课标（2022）第三学段·数与运算：了解自然数、奇数、偶数、质数和合数，掌握 2、3、5 的倍数特征",
-    "mastery": "能成对不重不漏找出 100 以内自然数的全部因数，快速判断 2/5/3 的倍数与和差积奇偶性，熟记 20 以内 8 个质数并规范分解质因数",
+    "standard": "理解整除语境下因数与倍数的相互依存关系，掌握 2、5、3 的倍数特征与奇偶运算规律，准确辨析质数、合数与 1 并了解分解质因数（拓展）",
+    "curriculum_ref": "人教版五年级下册第2单元《因数和倍数》，其中“分解质因数”源自第4单元《分数的意义和性质》（最大公因数）“你知道吗？”拓展阅读栏目（非2022课标必学硬性要求，作为短除法约分通分衔接拓展）；课标（2022）第三学段·数与运算：了解自然数、奇数、偶数、质数和合数，掌握 2、3、5 的倍数特征",
+    "mastery": "能成对不重不漏找出 100 以内自然数的全部因数，快速判断 2/5/3 的倍数与和差积奇偶性，熟记 20 以内 8 个质数并掌握分解质因数拓展方法",
     "study_guide": {
       "concept_plain": "在没有余数的整数除法里（如 $12 \\div 3 = 4$），$12$ 是 $3$ 和 $4$ 的倍数，$3$ 和 $4$ 是 $12$ 的因数。因数和倍数是相互依存的，要说清“谁是谁的因数（倍数）”。按是不是 $2$ 的倍数，自然数分为偶数和奇数；按因数的个数，非零自然数分为三类：$1$（只有 $1$ 个因数）、质数（只有 $1$ 和它本身两个因数）、合数（有 $3$ 个或更多因数）。",
       "core_rules": [
@@ -1005,14 +1005,14 @@
       "mistake_contrast": {
         "wrong": "计算 $-3^2 - 18 \\times \\left(\\frac{1}{2} - \\frac{2}{3}\\right)$：写成 $9 - 9 - 12 = -12$",
         "correct": "$-3^2 = -9$，后段把 $-18$ 带负号分配：$-9 + (-18) \\times \\frac{1}{2} + (-18) \\times \\left(-\\frac{2}{3}\\right) = -9 - 9 + 12 = -6$",
-        "analysis": "错写连踩两错误：① $-3^2$ 没有括号，底数是 $3$ 不是 $-3$，应得 $-9$ 而不是 $+9$；② 用 $-18$ 乘括号内第二项 $-\\frac{2}{3}$ 时，两个负数相乘应“负负得正”变 $+12$，不能写成 $-12$。"
+        "analysis": "错写连犯两处错误：① $-3^2$ 没有括号，底数是 $3$ 不是 $-3$，应得 $-9$ 而不是 $+9$；② 用 $-18$ 乘括号内第二项 $-\\frac{2}{3}$ 时，两个负数相乘应“负负得正”变 $+12$，不能写成 $-12$。"
       },
       "pitfall": "算 -12 × (1/3 - 1/4) 时，第一项 -4 写对了，第二项却忘了负负得正，仍写成减 3，结果错算成 -7。",
       "parent_tip": "让孩子用分配律时，先用铅笔把括号里的每一项连同它前面的符号圈起来，再逐项与外面的数相乘，就不容易漏变号。",
       "quick_checks": [
         {
           "question": "对比口算：$(-2)^2$、$-2^2$、$(-2)^3$、$-2^3$ 这四个式子的值分别是多少？",
-          "answer": "$(-2)^2 = 4$，$-2^2 = -4$（偶次幂必须看清负号是否在括号里，有无括号符号相反）；$(-2)^3 = -8$，$-2^3 = -8$（负数的奇次幂仍是负数）。"
+          "answer": "$(-2)^2 = 4$，$-2^2 = -4$（偶次幂必须看清负号是否在括号里，有无括号符号相反）；$(-2)^3 = -8$（底数是 $-2$，负数的奇次幂仍是负数），$-2^3 = -(2^3) = -8$（无括号，底数是 $2$，表示 $2^3$ 的相反数；两式结果虽相等，但底数和意义不同）。"
         },
         {
           "question": "计算 $12 \\div \\left(\\frac{1}{3} - \\frac{1}{4}\\right)$ 时，能写成 $12 \\div \\frac{1}{3} - 12 \\div \\frac{1}{4} = 36 - 48 = -12$ 吗？",
@@ -1090,8 +1090,8 @@
     "grade": 7,
     "stage": "初中",
     "module": "rational",
-    "standard": "人教版（2024）七年级上册2.3.2《科学记数法》及七年级下册第八章《实数》（课标2022版数与代数·实数）",
-    "curriculum_ref": "会用科学记数法表示大数并判断精确度；理解平方根、算术平方根、立方根及无理数概念，能用有理数夹逼估算无理数大小",
+    "standard": "会用科学记数法表示大数并判断精确度；理解平方根、算术平方根、立方根及无理数概念，能用有理数夹逼估算无理数大小",
+    "curriculum_ref": "人教版（2024）七年级上册2.3.2《科学记数法》及七年级下册第八章《实数》（课标2022版数与代数·实数）",
     "mastery": "能准确将含“万/亿”大数化为科学记数法并还原判断精确数位；严格区分平方根与算术平方根（含嵌套根号化简）、熟练求负数的立方根；能准确识别无理数并用完全平方数夹逼确定无理数的整数与小数部分",
     "study_guide": {
       "concept_plain": "科学记数法把一个数写成 $a \\times 10^n$ 的形式，其中 $1 \\le |a| < 10$。开平方是平方的逆运算：一个正数有两个平方根，它们互为相反数（$\\pm\\sqrt{a}$），其中正的那个叫算术平方根（$\\sqrt{a}$）；$0$ 的平方根是 $0$；负数没有平方根。开立方是立方的逆运算：任何数都只有一个立方根（$\\sqrt[3]{a}$）。像 $\\sqrt{2}$、$\\pi$ 这样的无限不循环小数叫无理数，有理数和无理数统称实数。",
@@ -1486,8 +1486,8 @@
     "grade": 7,
     "stage": "初中",
     "module": "linear_eq",
-    "standard": "人教版（2024）七年级下册11.3《一元一次不等式组》（课标2022版数与代数·方程与不等式）",
-    "curriculum_ref": "理解一元一次不等式组及其解集的意义，能解一元一次不等式组并在数轴上表示解集；掌握含参不等式组端点检验与方案分配应用",
+    "standard": "理解一元一次不等式组及其解集的意义，能解一元一次不等式组并在数轴上表示解集；掌握含参不等式组端点检验与方案分配应用",
+    "curriculum_ref": "人教版（2024）七年级下册11.3《一元一次不等式组》（课标2022版数与代数·方程与不等式）",
     "mastery": "能独立解组内各不等式并在数轴上借助空心圈与实心点配合四大口诀准确写出公共解集与整数解；能用“先定大致范围、再代入临界端点检验等号”的规范方法攻克含参不等式组问题，并能建立“盈不足”双界不等式组模型解决分配方案问题",
     "study_guide": {
       "concept_plain": "不等式组的解集，是组中每个不等式的解集的公共部分。可以把每个不等式的解集画在数轴上，找出重叠的部分；如果没有重叠部分，不等式组就无解。遇到含字母（参数）的不等式组，把参数的边界值代回去检验一下，就能确定边界上能不能取等号。",
@@ -1527,7 +1527,7 @@
         },
         {
           "question": "不等式组解集为 $-2 < x \\le 1$ 时共有哪几个整数解？最容易错算哪两个数？",
-          "answer": "共有 $-1, 0, 1$ 这 $3$ 个整数解。最容易误把左端空心圈 $-2$ 多算进去，或者漏掉既非正也非负的整数 $0$ 以及右端实心点 $1$。"
+          "answer": "共有 $-1, 0, 1$ 这 $3$ 个整数解。最容易在两个边界数上出错：误把左端空心圈 $-2$ 多算进去，或者把右端实心点 $1$ 漏掉。"
         }
       ]
     },
@@ -1992,7 +1992,7 @@
     "stage": "初中",
     "module": "quad_func_alg",
     "standard": "能推导并熟练运用平方差公式与完全平方公式进行整式乘法运算，能用提公因式法和公式法（直接利用公式不超过二次）进行因式分解",
-    "curriculum_ref": "课标（2022）第四学段·数与式：理解乘法公式 $(a+b)(a-b)=a^2-b^2$，$(a\\pm b)^2=a^2\\pm 2ab+b^2$，能用提公因式法、公式法进行因式分解",
+    "curriculum_ref": "人教版（2024）八年级上册第十六章 16.3《乘法公式》（16.3.1 平方差公式、16.3.2 完全平方公式）及第十七章 17.1《用提公因式法分解因式》、17.2《用公式法分解因式》；课标（2022）第四学段·数与式",
     "mastery": "能准确展开 $(a+b)(a-b)=a^2-b^2$ 与 $(a\\pm b)^2=a^2\\pm 2ab+b^2$（绝不漏掉中间项 $2ab$），并能按“一提二套三彻底”先提公因式再套乘法公式彻底分解因式",
     "study_guide": {
       "concept_plain": "整式乘法是把几个整式的乘积展开成多项式；因式分解正好相反，是把一个多项式写成几个整式的乘积。平方差公式 $(a + b)(a - b) = a^2 - b^2$ 和完全平方公式 $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$，从左往右用是展开，从右往左用就是因式分解。",
@@ -2077,7 +2077,7 @@
         "answer": "原分式方程无解（$x = 1$ 为增根，舍去）。"
       },
       "mistake_contrast": {
-        "wrong": "约分 $\\frac{x^2 + xy}{x^2} = y$；解方程 $\\frac{2}{x - 3} - 1 = \\frac{x - 1}{x - 3}$ 去分母写成 $2 - 1 = x - 1$，得 $x = 2$",
+        "wrong": "约分 $\\frac{x^2 + xy}{x^2} = xy$；解方程 $\\frac{2}{x - 3} - 1 = \\frac{x - 1}{x - 3}$ 去分母写成 $2 - 1 = x - 1$，得 $x = 2$",
         "correct": "先提公因式再约分 $\\frac{x(x + y)}{x^2} = \\frac{x + y}{x}$；去分母各项同乘 $(x - 3)$ 得 $2 - (x - 3) = x - 1$，解得 $x = 3$，验根得 $x - 3 = 0$ 为增根，故无解",
         "analysis": "约分只能约去整个分子与分母相乘的公因式 $x$，绝不能划掉加号旁边的部分项 $x^2$；去分母时整数项 $-1$ 漏乘了公分母 $(x - 3)$，不仅算错数值，还掩盖了真正的增根 $x = 3$。"
       },
@@ -2651,7 +2651,7 @@
       "mistake_contrast": {
         "wrong": "设这个角为 $x^\\circ$，“补角比余角的 $2$ 倍多 $30^\\circ$”列成 $90 - x = 2 \\times 180 - x + 30$",
         "correct": "余角为 $(90 - x)^\\circ$，补角为 $(180 - x)^\\circ$，给余角整体加括号列式：$180 - x = 2(90 - x) + 30$，解得 $x = 30$",
-        "analysis": "错解既把“余九十、补一百八”记反了，又在算余角的 $2$ 倍时漏给 $(90 - x)$ 加括号，导致漏乘 $-x$。"
+        "analysis": "错解既把“余九十、补一百八”记反了（误把 $180 - x$ 当成余角、$90 - x$ 当成补角），又在求所认定的“余角”的 $2$ 倍时漏加括号（把 $2(180 - x)$ 写成了 $2 \\times 180 - x$），导致漏乘 $-x$。正确列式应给余角 $(90 - x)$ 整体加括号再乘 $2$。"
       },
       "quick_checks": [
         {
@@ -3470,85 +3470,30 @@
     }
   },
   {
-    "id": "eng.pronouns-cases",
-    "subject": "english",
-    "name": "人称代词（主格/宾格）与物主代词",
-    "grade": 4,
-    "stage": "小学",
-    "module": "eng_foundation",
-    "standard": "区分主格（I/he/they）、宾格（me/him/them）、形容词性与名词性物主代词（my/mine）",
-    "curriculum_ref": "英语课标（2022）一级至二级语法：代词在句中的基本功能",
-    "mastery": "动词、介词后面自觉用宾格；分清“my + 名词”（形容词性物主代词）与单独使用的 mine（名词性物主代词）",
-    "study_guide": {
-      "concept_plain": "英语里的“我、你、他”换个位置就要换个形式：当主语（通常在谓语动词前面）用主格（I / he / they）；在动词或介词（to, for, with）后面当宾语用宾格（me / him / them）。表示“谁的”时，后面紧跟名词用 my / her 等形容词性物主代词；后面没有名词、单独使用时用 mine / hers 等名词性物主代词。",
-      "core_rules": [
-        "主宾格定位口诀：动词前面当主语用主格（I / he / we / they），动词或介词后面当宾语用宾格（me / him / us / them）。",
-        "物主代词公式：形容词性物主代词 + 名词 = 名词性物主代词（如 my bag = mine，her bike = hers，their classroom = theirs）。",
-        "并列人称试读法：遇到“某人 and 我”，先把别人遮住单独读一遍（在主语位用 … and I，在宾语位用 … and me）。"
-      ],
-      "steps": [
-        "先看空格位置：在谓语动词前当主语，填主格；在动词或介词（at, with, for, between）后面，填宾格。",
-        "物主代词口诀：“有名（后接名词）用形（my / our / their），无名（不接名词）用名（mine / ours / theirs）”。",
-        "遇到并列（Tom and ___）时，先把别人去掉、只留代词读一遍：“let ___ answer”要说 let me answer，所以是 let Tom and me answer；放在句首作主语则说 Tom and I（礼貌起见，I / me 放在后面）。"
-      ],
-      "pitfall": "单独写“我”不容易错，一和别人并列就容易错：“老师让我和汤姆回答问题”常被写成 let Tom and I answer（let 后面是宾语位置，应为 Tom and me）。",
-      "parent_tip": "问孩子：“This book is my 还是 mine？为什么？”孩子能说出“后面没有 book 了，mine 就等于 my book”，就说明真正理解了。",
-      "worked_example": {
-        "problem": "用括号中正确的词填空：① My sister and ______ (I / me) often visit Grandma on Sundays. ② Grandma always makes dumplings for ______ (we / us). ③ Their kite is red, and ______ (our / ours) is green.",
-        "walkthrough": [
-          "看位置：① 空格在谓语 visit 前面，和 My sister 一起作主语 → 用主格；② 空格在介词 for 后面，是宾语 → 用宾格 us。",
-          "看后面有没有名词：③ 空格后面直接是 is，没有名词 → “无名用名”，用名词性物主代词 ours（= our kite）。",
-          "并列检查：① 去掉 My sister 读一遍——“I often visit Grandma”通顺，“me often visit…”不通，所以填 I。"
-        ],
-        "answer": "① I　② us　③ ours"
-      },
-      "mistake_contrast": {
-        "wrong": "Mr. Green bought some stickers for Jack and I, and this blue one is her.",
-        "correct": "Mr. Green bought some stickers for Jack and me, and this blue one is hers.",
-        "analysis": "第一处 for 是介词，介词后面必须用宾格 me（遮住 Jack and 试读：for me，不能说 for I）；第二处句末后面没有名词，要填名词性物主代词 hers（= her sticker），不能填形容词性的 her。"
-      },
-      "quick_checks": [
-        {
-          "question": "为什么“This dictionary is hers.”用 hers，而“This is her dictionary.”用 her？",
-          "answer": "看后面有没有紧跟名词：her 是形容词性物主代词，后面必须带名词 dictionary；hers 是名词性物主代词，自己就等于 her dictionary，后面不能再跟名词。"
-        },
-        {
-          "question": "判断“Please wait for Leo and I at the school gate.”对不对？怎么用遮盖法一眼验出来？",
-          "answer": "不对，应改为 wait for Leo and me。把“Leo and”遮住只读“Please wait for ___”，for 是介词，后面显然要接宾格 me，不能用主格 I。"
-        }
-      ]
-    },
-    "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
-      "date": "2026-12-05"
-    }
-  },
-  {
     "id": "eng.nouns-count-plural",
     "subject": "english",
     "name": "可数与不可数名词及复数变化",
     "grade": 4,
     "stage": "小学",
     "module": "eng_foundation",
-    "standard": "区分可数名词与常见不可数名词（water/advice/news/information），掌握规则与不规则复数",
-    "curriculum_ref": "英语课标（2022）一级至二级词法：名词的可数性与单复数形式",
-    "mastery": "熟记 advice / news / weather / homework 等高频不可数名词（不加 a/an，不加 -s），掌握 children / teeth / men 等不规则复数",
+    "standard": "区分可数名词与常见不可数名词（water/milk/bread/paper/weather/homework），掌握规则与不规则复数",
+    "curriculum_ref": "英语课标（2022）一级词法：人教PEP版（2024）三上 Unit 4、三下 Units 3–6、四上 Units 1 & 5–6、四下 Units 2 & 5–6（可数与不可数名词及单复数形式）",
+    "mastery": "熟记 water / milk / bread / paper / weather / homework 等高频不可数名词（不加 a/an，不加 -s），掌握 children / leaves / sheep / mice 等不规则复数",
     "study_guide": {
-      "concept_plain": "英语名词分两类：能一个一个数的叫“可数名词”，单数前面要有 a / an / the / my 等限定词，两个及以上要变复数；像水（water）、空气（air）、建议（advice）、消息（news）这样没法按个数的叫“不可数名词”，不能加 a / an，也不能加 -s，作主语时谓语用单数。",
+      "concept_plain": "英语名词分两类：能一个一个数的叫“可数名词”，单数前面要有 a / an / the / my 等限定词，两个及以上要变复数；像水（water）、空气（air）、牛奶（milk）、面包（bread）、纸（paper）、家庭作业（homework）这样没法按个数的叫“不可数名词”，不能加 a / an，也不能加 -s，作主语时谓语用单数。",
       "core_rules": [
         "不可数名词“三不”规则：前面不加 a / an，词尾不加复数 -s，作主语时谓语一律用单数（is / has / 动词三单）。",
         "不可数名词计量公式：数词 + 量词（大于 1 时量词变复数）+ of + 不可数名词原形（如 three cups of tea，two pieces of paper）。",
         "高频不规则复数口诀：男女脚牙元音换（man→men, woman→women, foot→feet, tooth→teeth），孩子加 ren 老鼠变 mice（child→children, mouse→mice），羊鹿单复同形（sheep, deer）。"
       ],
       "steps": [
-        "看到名词先问：“它可数吗？”如果不可数（homework, weather, advice, information），就不能加 a / an，也不能加 -s。",
+        "看到名词先问：“它可数吗？”如果不可数（water, milk, bread, paper, weather, homework），就不能加 a / an，也不能加 -s。",
         "如果是可数名词，单数时前面必须有 a / an / the / my 等限定词，否则就要用复数。",
-        "不可数名词要表示数量时，借助量词：a piece of advice，two glasses of milk。",
+        "不可数名词要表示数量时，借助量词：a piece of paper，two glasses of milk。",
         "可数名词变复数：一般加 -s；以 s, x, ch, sh 结尾加 -es（box → boxes）；辅音字母 + y 结尾变 y 为 i 加 -es（city → cities）；不规则复数要背熟（child → children, man → men, woman → women, tooth → teeth, foot → feet），sheep、deer 单复数同形。"
       ],
-      "pitfall": "最容易看走眼的三个不可数名词：advice（建议；可数的同义词是 suggestion）、news（以 s 结尾却不可数，谓语用 is）、weather（感叹句说 What fine weather!，不加 a）。",
-      "parent_tip": "让孩子用英语说“一条好建议”。如果说成 a good advice，提醒他 advice 是不可数名词，要说 a piece of good advice。",
+      "pitfall": "最容易看走眼的三个不可数名词：paper（纸；“一张纸”要说 a piece of paper，不能说 a paper）、homework（家庭作业；词尾不能加 -s）、bread（面包；不能加 a 或 -s）。",
+      "parent_tip": "让孩子用英语说“一张白纸”。如果说成 a white paper，提醒他 paper 是不可数名词，要说 a piece of white paper。",
       "worked_example": {
         "problem": "用括号内的正确形式填空：① There are three ______ (watch) on Grandpa’s desk. ② My little brother lost two front ______ (tooth) last month. ③ What ______ (a fine / fine) weather it is today!",
         "walkthrough": [
@@ -3560,14 +3505,14 @@
         "answer": "① watches　② teeth　③ fine"
       },
       "mistake_contrast": {
-        "wrong": "Can you give me two pieces of papers? I want to write down these useful informations.",
-        "correct": "Can you give me two pieces of paper? I want to write down this useful information.",
-        "analysis": "paper（纸）和 information（信息）都是不可数名词，词尾绝不能加 -s：表示“两张纸”时只把量词 piece 变复数（two pieces of paper），修饰不可数名词也不能用复数指示代词 these，应改用 this（或 some）。"
+        "wrong": "Can you give me two pieces of papers? I have many homeworks today.",
+        "correct": "Can you give me two pieces of paper? I have a lot of homework today.",
+        "analysis": "paper（纸）和 homework（家庭作业）都是不可数名词，词尾绝不能加 -s：表示“两张纸”时只把量词 piece 变复数（two pieces of paper）；修饰不可数名词 homework 也不能用只接可数复数的 many，应改用 a lot of（或 some / much）。"
       },
       "quick_checks": [
         {
-          "question": "“The news on TV ___ (is / are) very helpful.”该填哪个？news 明明以 s 结尾，为什么？",
-          "answer": "填 is。news（新闻、消息）末尾的 s 是单词本身的一部分，不是复数词尾；它是不可数名词，作主语时谓语动词一律用单数。"
+          "question": "“Fresh milk ___ (is / are) good for us.”该填哪个？为什么？",
+          "answer": "填 is。milk（牛奶）是不可数名词，没有复数形式，作主语时谓语动词一律用单数。"
         },
         {
           "question": "想表达“三杯牛奶”和“四只绵羊”，英语分别怎么说？哪个词要变复数，哪个不变？",
@@ -3639,63 +3584,6 @@
     }
   },
   {
-    "id": "eng.articles-demonstratives",
-    "subject": "english",
-    "name": "冠词（a/an音素判别、the特指与零冠词规则）及指示代词（this/that/these/those）",
-    "grade": 4,
-    "stage": "小学",
-    "module": "eng_foundation",
-    "standard": "依据词首音素精准选用不定冠词 a/an，掌握定冠词 the 特指与乐器用法及球类/三餐/限定词零冠词规则，正确运用指示代词及其标准答语",
-    "curriculum_ref": "义务教育英语课程标准（2022）一级至二级词法 & 人教PEP版三上至六下、人教版初中（2024）七上及九下语法附录《冠词》",
-    "mastery": "坚持“看音素不看字母”判准 an hour / a useful book 等高频词，分清 play the piano 与 play basketball，并在指示代词疑问句中自觉用 it / they 作答",
-    "study_guide": {
-      "concept_plain": "表示“一个”时，可数名词单数前用 a 或 an：选哪个要看后面单词开头的发音，而不是字母——开头是元音音素用 an，是辅音音素用 a（如 an hour、a useful book）。特指某个人或物、世界上独一无二的事物、乐器前，用 the。球类、棋类、三餐、学科前，或名词前已有 my、this、Lucy's 等词时，不用冠词。指示代词：近处单数用 this，远处单数用 that，近处复数用 these，远处复数用 those；回答时分别用 it 和 they 代替。",
-      "core_rules": [
-        "a / an 听音不看字规则：元音音素开头用 an（an hour, an honest boy, an umbrella, an English book, an old man）；辅音音素开头用 a（a useful book, a university, a uniform, a European country, a one-way street）。",
-        "定冠词 the 必加五场景：特指双方已知或前文提过重提的事物、世上独一无二事物（the sun / earth / moon）、序数词与最高级前、西洋或民族乐器前（play the piano / violin / erhu）。",
-        "零冠词“摘帽”四规则：球类与棋类前不加（play basketball / chess）、一日三餐前不加（have breakfast / lunch）、学科前不加、名词前已有 my / this / that / 名词所有格时绝不叠用冠词。",
-        "指示代词配对与答语规则：this（近）/ that（远）配单数名词，Is this/that...? 必用 it 作答；these（近）/ those（远）配复数名词，What are these/those? 必答 They are...（严禁答 These/Those are...）。"
-      ],
-      "steps": [
-        "第一步查名词属性与已有门神：先确认中心名词是否可数、是单数还是复数（不可数与复数绝不可加 a / an），再看名词前是否已有 my、this、these、Lucy’s 等限定词（已有则零冠词）。",
-        "第二步辨固定搭配与特指语境：排查是否属于“演奏乐器加 the（play the piano / erhu），球棋运动与三餐零冠词（play basketball / have lunch）”，以及是否为前文重提或独一无二事物（the earth）。",
-        "第三步读首音素定 a 或 an：凡泛指单数可数名词，轻读紧跟空格那个词的第一个音素——h 不发音（hour, honest）或发 /ʌ/（umbrella）用 an；发 /j/（useful, university, uniform, European）或 /w/（one-way）用 a。",
-        "第四步核对指示代词单复与答语代词：主语是 this / that 配 is 且答句换 it；主语是 these / those 配 are 且答句一律换 they。"
-      ],
-      "pitfall": "最高频三大丢分陷阱：① 死背“元音字母 a/e/i/o/u 前用 an”，把 a useful book、a university、a one-way street 错写成 an，把 an hour、an honest boy 错写成 a；② 混淆文体搭配写成 play piano 或 play the basketball，甚至写出 a my friend；③ 回答 What are these / those? 时顺嘴照抄问句答成 These / Those are...（必须答 They are...）。",
-      "parent_tip": "问孩子：“一所大学”是 a university 还是 an university？“一个诚实的男孩”是 a honest boy 还是 an honest boy？能答出 a university、an honest boy，并说出“看第一个音，不看第一个字母”，这一关就过了。",
-      "worked_example": {
-        "problem": "用 a、an、the、“/”（表示零冠词）或恰当代词填空：① My elder sister wants to enter ______ university, and she reads ______ useful storybook for ______ hour every night. ② After ______ breakfast, Leo plays ______ violin, while his dad plays ______ chess. ③ —What are these in the box? —______ are strawberries.",
-        "walkthrough": [
-          "第①题看首音素选 a / an：university 首音素是辅音 /j/ 填 a；useful 首音素也是辅音 /j/ 填 a；hour 首字母 h 不发音，首音素是元音 /aʊ/ 填 an。",
-          "第②题辨 the 与零冠词：一日三餐 breakfast 前零冠词填 /；西洋乐器 violin 前必加定冠词填 the；棋类运动 chess 前零冠词填 /。",
-          "第③题套指示代词答语规则：问句用复数指示代词 What are these? 提问，答语严禁重复 These are...，必须换成人称代词主格 They。"
-        ],
-        "answer": "① a；a；an　② /；the；/　③ They"
-      },
-      "mistake_contrast": {
-        "wrong": "This is a my new uniform. My brother plays the basketball for a hour every afternoon.",
-        "correct": "This is my new uniform. My brother plays basketball for an hour every afternoon.",
-        "analysis": "短短两句话连踩三个核心冠词易错点：① 名词 uniform 前已经有物主代词 my，限定词绝不能与冠词 a 叠用（删去 a）；② 球类运动 basketball 前遵循零冠词规则（删去 the）；③ hour 的 h 不发音，以元音音素 /aʊ/ 开头，必须用 an hour 而非 a hour。"
-      },
-      "quick_checks": [
-        {
-          "question": "umbrella（雨伞）和 uniform（校服）都是元音字母 u 开头的单数名词，为什么一个是 an umbrella，另一个却是 a uniform？",
-          "answer": "因为选 a 还是 an 只看发音首音素：umbrella 首音素是元音 /ʌ/，所以用 an；uniform 开头读 /juː/，首音素 /j/ 属于辅音音素，所以必须用 a。"
-        },
-        {
-          "question": "别人指着远处问“Is that your violin?”和“What are those?”时，答语里的主语分别必须换成哪两个词？",
-          "answer": "单数指示代词 this / that 在答语中必须换成 it（Yes, it is. / No, it isn’t.）；复数指示代词 these / those 在答语中必须换成 they（They are...），绝不能重复 that 或 those。"
-        }
-      ]
-    },
-    "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
-      "date": "2026-12-08"
-    }
-  },
-  {
     "id": "eng.imperatives-and-rules",
     "subject": "english",
     "name": "祈使句（Do / Be / Don't be / Let's / No + V-ing）与公共规则表达",
@@ -3751,6 +3639,61 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "eng.pronouns-cases",
+    "subject": "english",
+    "name": "人称代词（主格/宾格）与物主代词",
+    "grade": 5,
+    "stage": "小学",
+    "module": "eng_foundation",
+    "standard": "区分主格（I/he/they）、宾格（me/him/them）、形容词性与名词性物主代词（my/mine）",
+    "curriculum_ref": "英语课标（2022）一级至二级语法：人教PEP版（2024）三上至四上（主宾格与形物代、四上 Unit 6 初识 mine）、人教PEP版五下 Unit 5《Whose dog is it?》（物主代词全表）及人教版初中（2024）七上 Unit 1、七下 Unit 3",
+    "mastery": "动词、介词后面自觉用宾格；分清“my + 名词”（形容词性物主代词）与单独使用的 mine（名词性物主代词）",
+    "study_guide": {
+      "concept_plain": "英语里的“我、你、他”换个位置就要换个形式：当主语（通常在谓语动词前面）用主格（I / he / they）；在动词或介词（to, for, with）后面当宾语用宾格（me / him / them）。表示“谁的”时，后面紧跟名词用 my / her 等形容词性物主代词；后面没有名词、单独使用时用 mine / hers 等名词性物主代词。",
+      "core_rules": [
+        "主宾格定位口诀：动词前面当主语用主格（I / he / we / they），动词或介词后面当宾语用宾格（me / him / us / them）。",
+        "物主代词公式：形容词性物主代词 + 名词 = 名词性物主代词（如 my bag = mine，her bike = hers，their classroom = theirs）。",
+        "并列人称试读法：遇到“某人 and 我”，先把别人遮住单独读一遍（在主语位用 … and I，在宾语位用 … and me）。"
+      ],
+      "steps": [
+        "先看空格位置：在谓语动词前当主语，填主格；在动词或介词（at, with, for, between）后面，填宾格。",
+        "物主代词口诀：“有名（后接名词）用形（my / our / their），无名（不接名词）用名（mine / ours / theirs）”。",
+        "遇到并列（Tom and ___）时，先把别人去掉、只留代词读一遍：“let ___ answer”要说 let me answer，所以是 let Tom and me answer；放在句首作主语则说 Tom and I（礼貌起见，I / me 放在后面）。"
+      ],
+      "pitfall": "单独写“我”不容易错，一和别人并列就容易错：“老师让我和汤姆回答问题”常被写成 let Tom and I answer（let 后面是宾语位置，应为 Tom and me）。",
+      "parent_tip": "问孩子：“This book is my 还是 mine？为什么？”孩子能说出“后面没有 book 了，mine 就等于 my book”，就说明真正理解了。",
+      "worked_example": {
+        "problem": "用括号中正确的词填空：① My sister and ______ (I / me) often visit Grandma on Sundays. ② Grandma always makes dumplings for ______ (we / us). ③ Their kite is red, and ______ (our / ours) is green.",
+        "walkthrough": [
+          "看位置：① 空格在谓语 visit 前面，和 My sister 一起作主语 → 用主格；② 空格在介词 for 后面，是宾语 → 用宾格 us。",
+          "看后面有没有名词：③ 空格后面直接是 is，没有名词 → “无名用名”，用名词性物主代词 ours（= our kite）。",
+          "并列检查：① 去掉 My sister 读一遍——“I often visit Grandma”通顺，“me often visit…”不通，所以填 I。"
+        ],
+        "answer": "① I　② us　③ ours"
+      },
+      "mistake_contrast": {
+        "wrong": "Mr. Green bought some stickers for Jack and I, and this blue one is her.",
+        "correct": "Mr. Green bought some stickers for Jack and me, and this blue one is hers.",
+        "analysis": "第一处 for 是介词，介词后面必须用宾格 me（遮住 Jack and 试读：for me，不能说 for I）；第二处句末后面没有名词，要填名词性物主代词 hers（= her sticker），不能填形容词性的 her。"
+      },
+      "quick_checks": [
+        {
+          "question": "为什么“This dictionary is hers.”用 hers，而“This is her dictionary.”用 her？",
+          "answer": "看后面有没有紧跟名词：her 是形容词性物主代词，后面必须带名词 dictionary；hers 是名词性物主代词，自己就等于 her dictionary，后面不能再跟名词。"
+        },
+        {
+          "question": "判断“Please wait for Leo and I at the school gate.”对不对？怎么用遮盖法一眼验出来？",
+          "answer": "不对，应改为 wait for Leo and me。把“Leo and”遮住只读“Please wait for ___”，for 是介词，后面显然要接宾格 me，不能用主格 I。"
+        }
+      ]
+    },
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "date": "2026-12-05"
     }
   },
   {
@@ -3811,6 +3754,63 @@
     }
   },
   {
+    "id": "eng.articles-demonstratives",
+    "subject": "english",
+    "name": "冠词（a/an音素判别、the特指与零冠词规则）及指示代词（this/that/these/those）",
+    "grade": 5,
+    "stage": "小学",
+    "module": "eng_foundation",
+    "standard": "依据词首音素精准选用不定冠词 a/an，掌握定冠词 the 特指与乐器用法及球类/三餐/限定词零冠词规则，正确运用指示代词及其标准答语",
+    "curriculum_ref": "义务教育英语课程标准（2022）一级至二级词法 & 人教PEP版（2024）三上至六下（重点含五上 Unit 4 乐器加 the 与球类零冠词，衔接初中七上冠词与指示代词）",
+    "mastery": "坚持“看音素不看字母”判准 an hour / a useful book 等高频词，分清 play the piano 与 play basketball，并在指示代词疑问句中自觉用 it / they 作答",
+    "study_guide": {
+      "concept_plain": "表示“一个”时，可数名词单数前用 a 或 an：选哪个要看后面单词开头的发音，而不是字母——开头是元音音素用 an，是辅音音素用 a（如 an hour、a useful book）。特指某个人或物、世界上独一无二的事物、乐器前，用 the。球类、棋类、三餐、学科前，或名词前已有 my、this、Lucy's 等词时，不用冠词。指示代词：近处单数用 this，远处单数用 that，近处复数用 these，远处复数用 those；回答时分别用 it 和 they 代替。",
+      "core_rules": [
+        "a / an 听音不看字规则：元音音素开头用 an（an hour, an umbrella, an English book, an old man, an orange）；辅音音素开头用 a（a useful book, a uniform, a cute dog, a university）。",
+        "定冠词 the 必加五场景：特指双方已知或前文提过重提的事物、世上独一无二事物（the sun / earth / moon）、序数词与最高级前、西洋或民族乐器前（play the piano / violin / pipa / erhu）。",
+        "零冠词“摘帽”四规则：球类与棋类前不加（play basketball / chess）、一日三餐前不加（have breakfast / lunch）、学科前不加、名词前已有 my / this / that / 名词所有格时绝不叠用冠词。",
+        "指示代词配对与答语规则：this（近）/ that（远）配单数名词，Is this/that...? 必用 it 作答；these（近）/ those（远）配复数名词，What are these/those? 必答 They are...（严禁答 These/Those are...）。"
+      ],
+      "steps": [
+        "第一步查名词属性与已有门神：先确认中心名词是否可数、是单数还是复数（不可数与复数绝不可加 a / an），再看名词前是否已有 my、this、these、Lucy’s 等限定词（已有则零冠词）。",
+        "第二步辨固定搭配与特指语境：排查是否属于“演奏乐器加 the（play the piano / erhu），球棋运动与三餐零冠词（play basketball / have lunch）”，以及是否为前文重提或独一无二事物（the earth）。",
+        "第三步读首音素定 a 或 an：凡泛指单数可数名词，轻读紧跟空格那个词的第一个音素——h 不发音（hour）或发元音音素（umbrella /ʌ/, English /ɪ/, old /əʊ/, orange /ɒ/）用 an；发辅音音素 /j/（useful, uniform, university）或普通辅音（cute）用 a。",
+        "第四步核对指示代词单复与答语代词：主语是 this / that 配 is 且答句换 it；主语是 these / those 配 are 且答句一律换 they。"
+      ],
+      "pitfall": "最高频三大丢分陷阱：① 死背“元音字母 a/e/i/o/u 前用 an”，把 a useful book、a uniform、a university 错写成 an，把 an hour 错写成 a；② 混淆文体搭配写成 play piano 或 play the basketball，甚至写出 a my friend；③ 回答 What are these / those? 时顺嘴照抄问句答成 These / Those are...（必须答 They are...）。",
+      "parent_tip": "问孩子：“一套校服”是 a uniform 还是 an uniform？“一个小时”是 a hour 还是 an hour？能答出 a uniform、an hour，并说出“看第一个音，不看第一个字母”，这一关就过了。",
+      "worked_example": {
+        "problem": "用 a、an、the、“/”（表示零冠词）或恰当代词填空：① There is ______ university near our home, and my elder sister reads ______ useful storybook for ______ hour every night. ② After ______ breakfast, Leo plays ______ violin, while his dad plays ______ chess. ③ —What are these in the box? —______ are strawberries.",
+        "walkthrough": [
+          "第①题看首音素选 a / an：university 首音素是辅音 /j/ 填 a；useful 首音素也是辅音 /j/ 填 a；hour 首字母 h 不发音，首音素是元音 /aʊ/ 填 an。",
+          "第②题辨 the 与零冠词：一日三餐 breakfast 前零冠词填 /；西洋乐器 violin 前必加定冠词填 the；棋类运动 chess 前零冠词填 /。",
+          "第③题套指示代词答语规则：问句用复数指示代词 What are these? 提问，答语严禁重复 These are...，必须换成人称代词主格 They。"
+        ],
+        "answer": "① a；a；an　② /；the；/　③ They"
+      },
+      "mistake_contrast": {
+        "wrong": "This is a my new uniform. My brother plays the basketball for a hour every afternoon.",
+        "correct": "This is my new uniform. My brother plays basketball for an hour every afternoon.",
+        "analysis": "短短两句话连踩三个核心冠词易错点：① 名词 uniform 前已经有物主代词 my，限定词绝不能与冠词 a 叠用（删去 a）；② 球类运动 basketball 前遵循零冠词规则（删去 the）；③ hour 的 h 不发音，以元音音素 /aʊ/ 开头，必须用 an hour 而非 a hour。"
+      },
+      "quick_checks": [
+        {
+          "question": "umbrella（雨伞）和 uniform（校服）都是元音字母 u 开头的单数名词，为什么一个是 an umbrella，另一个却是 a uniform？",
+          "answer": "因为选 a 还是 an 只看发音首音素：umbrella 首音素是元音 /ʌ/，所以用 an；uniform 开头读 /juː/，首音素 /j/ 属于辅音音素，所以必须用 a。"
+        },
+        {
+          "question": "别人指着远处问“Is that your violin?”和“What are those?”时，答语里的主语分别必须换成哪两个词？",
+          "answer": "单数指示代词 this / that 在答语中必须换成 it（Yes, it is. / No, it isn’t.）；复数指示代词 these / those 在答语中必须换成 they（They are...），绝不能重复 that 或 those。"
+        }
+      ]
+    },
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
+    }
+  },
+  {
     "id": "eng.numbers-ordinals-possessive",
     "subject": "english",
     "name": "基数词与序数词变形、确数概数（hundred/hundreds of）及名词所有格（'s 共有与各有）",
@@ -3846,8 +3846,8 @@
         "answer": "① ninth　② hundreds　③ Sam and Peter's"
       },
       "mistake_contrast": {
-        "wrong": "About five hundreds pupils celebrated Teacher's Day on their the twelfth school art show.",
-        "correct": "About five hundred pupils celebrated Teachers' Day on their twelfth school art show.",
+        "wrong": "About five hundreds pupils celebrated Teacher's Day at their the twelfth school art show.",
+        "correct": "About five hundred pupils celebrated Teachers' Day at their twelfth school art show.",
         "analysis": "这句话连续踩中三个经典错误：① five 是具体数字，hundred 表确数时不能加 -s（应为 five hundred pupils）；② 教师节是全体教师的节日，必须用复数名词 teachers 的所有格，以 s 结尾只加撇号（Teachers' Day）；③ 序数词 twelfth 前已有形容词性物主代词 their，必须去掉定冠词 the。"
       },
       "quick_checks": [
@@ -3926,43 +3926,43 @@
   {
     "id": "eng.there-be-quantifiers",
     "subject": "english",
-    "name": "There be 句型“就近原则”与数量词（many/much/few/little）",
+    "name": "There be 句型“就近原则”与数量词（some/any/many/much）",
     "grade": 5,
     "stage": "小学",
     "module": "eng_foundation",
-    "standard": "掌握 There is/are 存现句结构与并列主语“就近原则”，消除中式英语 There have/has，精准区分修饰可数复数与不可数名词的数量词",
-    "curriculum_ref": "英语课标（2022）二级语法与词法：There be 存现句结构及数量限定词（many/much/a few/few/a little/little）用法",
-    "mastery": "熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；精准区分 many / a few / few（接可数名词复数）与 much / a little / little（接不可数名词）",
+    "standard": "掌握 There is/are 存现句结构与并列主语“就近原则”，消除中式英语 There have/has，精准区分 some/any 及修饰可数复数与不可数名词的数量词（many/much/a lot of）",
+    "curriculum_ref": "英语课标（2022）二级语法与词法及人教PEP版（2024）四上 Unit 3 / 五上 Units 5–6（衔接初中七上 Unit 3）：There be 存现句结构及数量限定词（some/any/many/much/a lot of）用法",
+    "mastery": "熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；掌握肯定句 some 与否定/疑问句 any 的切换，精准区分 many / How many（接可数名词复数）与 much / How much（接不可数名词）及 a lot of 的用法",
     "study_guide": {
-      "concept_plain": "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many、a few、few，不可数名词用 much、a little、little；带 a 的（a few、a little）表示“有一些”，不带 a 的（few、little）表示“几乎没有”。",
+      "concept_plain": "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many，不可数名词用 much，a lot of / lots of 两者都能接（但不能漏掉 of）；肯定句常用 some，否定句和一般疑问句常把 some 换成 any。",
       "core_rules": [
         "存现与拥有楚河汉界：“某处/某时有某物”用 There is / are（绝无 There have / has）；“某人/某物拥有”用 主语 + have / has。",
         "There be“近视眼”就近原则：后接并列主语时，选 is 还是 are 只看紧挨着空格的第一个名词（单数可数或不可数名词用 is，复数名词用 are）；变否定加 not，变疑问把 Is / Are 提到 there 前（句中 some 常改 any）。",
-        "数量词“双赛道×双态度”口诀：可数复数用 many（许多）/ a few（有几个，肯定）/ few（几乎没有，否定）；不可数用 much（许多）/ a little（有一点，肯定）/ little（几乎没有，否定）——记住“有 a 就有，无 a 几乎无”。",
-        "提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（a lot of / lots of / some / any 两条赛道通吃，但 a lot 缺了 of 不能直接接名词）。"
+        "数量词双赛道口诀：可数名词复数配 many，不可数名词配 much；some（肯定句/礼貌邀请）与 any（否定句/一般疑问句）以及 a lot of / lots of 两条赛道通吃，但副词短语 a lot 缺了 of 绝不能直接修饰名词。",
+        "提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（紧盯紧跟 How many / How much 后面的核心名词单复数与可数性）。"
       ],
       "steps": [
         "第一步先辨“存在”还是“拥有”：句首是 There 表示某处存在某物，先把所有带 have / has 的选项全部划掉。",
         "第二步用“近视眼”定 is / are：只圈出紧贴在 There be 后面的第一个名词（或量词短语如 a piece of…）——单数或不可数填 is，复数填 are，忽略 and 后面的其他名词。",
-        "第三步过“可数筛子”选数量词家族：圈出被修饰的名词，可数名词复数只在 many / a few / few 里选；不可数名词只在 much / a little / little 里选。",
-        "第四步看上下文语气分“有 a / 无 a”：语境说“还够用、别担心、正好能做”表肯定 → 选带 a 的 a few / a little；语境说“快迟到了、得去买、感到孤单”表否定 → 选不带 a 的 few / little。"
+        "第三步看句式定 some / any：普通肯定句（及 Would you like...? 礼貌邀请）用 some；否定句与一般疑问句改为 any。",
+        "第四步过“可数筛子”选 many / much：圈出被修饰的核心名词，可数名词复数选 many（提问用 How many... are there?），不可数名词选 much（提问用 How much... is there?）。"
       ],
       "worked_example": {
-        "problem": "用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② Relax! We still have ______ (a little / little / a few) time before the concert begins. ③ How ______ (many / much) crayons are there in your art bag?",
+        "problem": "用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② There isn’t ______ (some / any / many) milk left in the glass. ③ How ______ (many / much) crayons are there in your art bag?",
         "walkthrough": [
           "第 ① 空：句首是 There 表存现，先排除 have；按“近视眼就近原则”只看紧挨着的第一个名词 orange juice（橙汁，不可数名词）→ 填单数 is（不受后面 three apples 影响）。",
-          "第 ② 空：被修饰的名词 time（时间）不可数，先排除修饰可数复数的 a few；句首“Relax!（放轻松）”说明“还有一点时间”，表肯定意义 → 选带 a 的 a little。",
+          "第 ② 空：句中有否定词 isn’t，且被修饰的名词 milk（牛奶）不可数——先排除只接可数复数的 many，普通否定句中把 some 改为 any → 填 any。",
           "第 ③ 空：紧跟在疑问词后面的名词 crayons（蜡笔）是可数名词复数，提问可数复数的数量固定用 How many → 填 many。",
-          "通读自检：There is some orange juice… / a little time / How many crayons are there…，主谓一致与可数性全部吻合。"
+          "通读自检：There is some orange juice… / There isn’t any milk… / How many crayons are there…，主谓一致与可数性全部吻合。"
         ],
-        "answer": "① is　② a little　③ many"
+        "answer": "① is　② any　③ many"
       },
       "mistake_contrast": {
-        "wrong": "There have two dictionaries and a ruler on my desk, and I have few homework tonight.",
-        "correct": "There are two dictionaries and a ruler on my desk, and I have little homework tonight.",
-        "analysis": "第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，表达“几乎没有作业”不能用修饰可数复数的 few，必须换成修饰不可数名词的 little。"
+        "wrong": "There have two dictionaries and a ruler on my desk, and I don’t have many homework tonight.",
+        "correct": "There are two dictionaries and a ruler on my desk, and I don’t have much homework tonight.",
+        "analysis": "第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，不能用修饰可数复数的 many，在否定句中表达“没有多少作业”应改用 much。"
       },
-      "pitfall": "① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 把 a few / a little 与 few / little 的肯否定记反，或把副词短语 a lot 当成 a lot of 直接放在名词前。",
+      "pitfall": "① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 否定句或一般疑问句忘记把 some 改为 any，混淆 many（接可数复数）与 much（接不可数名词），或把副词短语 a lot 当成 a lot of 直接放在名词前。",
       "parent_tip": "拿餐桌上的水果问孩子两句：“盘子里有一个苹果和两根香蕉”“盘子里有两根香蕉和一个苹果”分别怎么说？看孩子能否说出 There is an apple and two bananas… 和 There are two bananas and an apple…——be 动词和离它最近的名词保持一致。",
       "quick_checks": [
         {
@@ -3970,8 +3970,8 @@
           "answer": "因为 There be 句型遵循“就近原则”而不是“求和原则”：紧挨着 be 动词的第一个名词是单数 a teacher，所以用 is；如果把 forty students 调到前面，就要改成 There are forty students and a teacher。"
         },
         {
-          "question": "“Jack just transferred here, so he has ___ friends yet, but he made ___ friends in the chess club today.”两空分别填 few 还是 a few？",
-          "answer": "第一空填 few（刚转学来，几乎还没有朋友，表否定）；第二空填 a few（今天在象棋社交到了几个朋友，表肯定）。"
+          "question": "“今天冰箱里没有多少牛奶，也没有多少鸡蛋”用 many 和 much 分别怎么填：There isn’t ___ milk, and there aren’t ___ eggs.？",
+          "answer": "第一空填 much（milk 是不可数名词，配 isn’t much）；第二空填 many（eggs 是可数名词复数，配 aren’t many）。"
         }
       ]
     },
@@ -4103,14 +4103,14 @@
     "grade": 8,
     "stage": "初中",
     "module": "eng_foundation",
-    "standard": "掌握 something/anything/nothing/everything 等复合不定代词的语境选择、定语后置与单数谓语规则，精准辨析两者与三者及以上范围代词（both/neither/either/all/none）及 other 家族四象限用法",
-    "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 1 语法：Indefinite pronouns；英语课标（2022）三级词法与句法",
-    "mastery": "自觉把修饰复合不定代词的形容词与不定式后置（something important to do）并配单数谓语；遇范围代词先划“2 还是 ≥3”与“肯/否/任一”二维坐标，分清 none（可接 of、答 How many/much）与 no one（只指人、不接 of、答 Who），以及有 the 特指剩余全部（the other / the others）与无 the 泛指（another / others）",
+    "standard": "掌握 something/anything/nothing/everything 等复合不定代词的语境选择、定语后置与单数谓语规则，精准辨析两者与三者及以上范围代词（both/neither/either/all/none）、数量不定代词（few/a few/little/a little）及 other 家族四象限用法",
+    "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 1 语法：Indefinite pronouns（含复合不定代词与 few/a few/little/a little 辨析）；英语课标（2022）三级词法与句法",
+    "mastery": "自觉把修饰复合不定代词的形容词与不定式后置（something important to do）并配单数谓语；遇范围代词先划“2 还是 ≥3”与“肯/否/任一”二维坐标，分清 few/a few（接可数复数）与 little/a little（接不可数）的肯否定语气、none（可接 of、答 How many/much）与 no one（只指人、不接 of、答 Who），以及有 the 特指剩余全部（the other / the others）与无 the 泛指（another / others）",
     "study_guide": {
-      "concept_plain": "不定代词用来泛指人或物。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none。none 可以接 of，可回答 How many/much；no one 只指人，不接 of，常回答 Who。③ other 的用法：两者中的另一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
+      "concept_plain": "不定代词用来泛指人、物或数量。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围与少量：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none（none 可接 of、答 How many/much；no one 只指人、不接 of、答 Who）；修饰或指代少量时，可数复数用 a few（有几个，肯定）/ few（几乎没有，否定），不可数用 a little（有一点，肯定）/ little（几乎没有，否定）。③ other 的用法：特指封闭范围剩下的唯一一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
       "core_rules": [
         "复合不定代词三规则：肯与礼邀（Would you like / Could I have）用 some-，否疑用 any-；定语（形容词 + to do）必须后置；作主语谓语一律用三单。",
-        "两者 vs 三者+ 范围矩阵：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none。",
+        "范围与少量肯否矩阵：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none；【少量四胞胎】可数复数 a few（有）/ few（几乎无），不可数 a little（有）/ little（几乎无）——“有 a 就有，无 a 几乎无”。",
         "none 与 no one 分水岭：none 指人或物、可接 of 短语、回答 How many / How much；no one（= nobody）只指人、绝不接 of、专门回答 Who。",
         "other 四象限口诀：有 the 特指剩余全（单数 the other 常用 one... the other...，复数 the others）；无 the 泛指不封顶（单数 another 或 another + 数词 + 复数，复数 others 常用 some... others...）。"
       ],
@@ -4225,14 +4225,14 @@
       "core_rules": [
         "-ing / -ed 判据：表示“令人……的”用 -ing（amazing news，a tiring trip，a boring speaker）；表示“（人）感到……的”用 -ed（feel relaxed，且修饰人的 look / voice / smile / expression 一律用 -ed！）。",
         "名形派生高频后缀：动/形变名词认准 -ment（achievement）、-tion/-sion（invention, decision）、-ness（kindness）、-ty（safety）；名变形认准 -ful/-less（careful/careless）、-y（lucky, healthy）、-al（traditional）、-ous（dangerous）。",
-        "形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；-ble/-ple 结尾去 e 改 y（terribly, possibly, comfortably, gently）；特例独苗 true 去 e 变 truly！",
+        "形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；辅音字母 + le 结尾（如 -ble/-ple/-tle）去 e 改 y（terribly, possibly, comfortably, simply, gently）；初中最常考的去 e 特例是 true → truly（另有 whole → wholly、due → duly）！",
         "“假副词”与反义前缀警报：friendly / lovely / lonely / lively / daily 虽以 -ly 结尾却是纯正形容词（绝不能直接修饰实义动词）；高频否定前缀牢记 unhappy、impolite / impossible、dishonest、incorrect。"
       ],
       "steps": [
         "第一步剥句子骨架定词性：看空格担当的成分——冠词/物主代词/介词后缺主语或宾语填名词；系动词（be/feel/look/seem）后或名词前作定表填形容词；修饰实义动词、形容词或放句首修饰全句填副词。",
         "第二步遇情感词追问“散发还是感受”：切忌一见人就填 -ed、一见物就填 -ing！问自己它是“令别人产生这种感觉”（填 -ing）还是“人内心的感受或流露在 voice / look 上的情绪”（填 -ed）。",
         "第三步通读上下文查正负逻辑与单复数：词性确定后，必须找 without / fail / never / but 等线索核对是否要加 un-/im-/in-/dis- 或换 -less 反义词；若填可数名词还要核对单复数。",
-        "第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是 -ble/-ple 结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”"
+        "第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是辅音 + le（-ble/-ple/-tle）结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”"
       ],
       "pitfall": "四大高频失分陷阱：① 把“激动的声音”错写成 an exciting voice（声音流露人的感受应用 excited）；② 拼写错写成 truely、terriblely、heavyly 或 politey；③ 把 friendly / lonely 当副词直接修饰动词（如 treated us friendly）；④ 语法填空中只变了词性却漏加否定前缀（如该填 impossible 却填了 possible）。",
       "parent_tip": "问孩子：“激动的表情”是 exciting look 还是 excited look？（excited look，表情反映的是人的感受）true、terrible、polite 变成副词怎么拼？（truly、terribly、politely）都答对，说明这一节掌握了。",
@@ -4390,7 +4390,7 @@
     "stage": "小学",
     "module": "eng_tense_voice",
     "standard": "掌握过去具体时间发生的动作用一般过去时，熟练掌握高频不规则过去式及 did 后还原",
-    "curriculum_ref": "人教版初中英语（2024）七年级下册 Unit 7、Unit 8 语法：Simple past tense；英语课标（2022）二级至三级语法",
+    "curriculum_ref": "英语课标（2022）二级至三级语法：一般过去时；人教PEP版小学英语（2024）六年级上册 Unit 1《Amazing landmarks》、Unit 2《Getting together》及（2013）六年级下册 Unit 2《Last weekend》、Unit 3《Where did you go?》；衔接人教版初中英语（2024）七年级下册 Unit 7、Unit 8 Simple past tense",
     "mastery": "看到 yesterday / last week / in 2020 / ago 立即用过去式，熟记 go-went, buy-bought, take-took 等高频不规则动词",
     "anchor": true,
     "study_guide": {
@@ -4446,7 +4446,7 @@
     "stage": "小学",
     "module": "eng_tense_voice",
     "standard": "掌握 will + 动词原形、be going to + 动词原形及 can/must/should + 动词原形用法",
-    "curriculum_ref": "人教版初中英语（2024）七年级上册 Unit 5（can）、七年级下册 Unit 2（can, have to, must）、八年级上册 Unit 6（be going to）与 Unit 7（will）；英语课标（2022）二级至三级语法",
+    "curriculum_ref": "人教PEP版（2024）四下 Unit 2（have to）、五上 Unit 4（should）与 Unit 6（There will be）、六上 Units 3–4（be going to, should）及五下（2013）Unit 3（will）（旧版2013六上对应 Unit 3 be going to）；人教版初中英语（2024）七年级上册 Unit 5（can）、七年级下册 Unit 2（can, have to, must）、八年级上册 Unit 6（be going to）与 Unit 7（will）、八年级下册 Unit 2（should）；英语课标（2022）二级至三级语法",
     "mastery": "不漏掉 be going to 里的 be 动词，牢记 There be 句型的将来时是 There will be / There is going to be（不写 There will have）",
     "study_guide": {
       "concept_plain": "will、can、must、should 这些词不随主语变化，后面永远跟动词原形。be going to 表示“打算、计划做某事”或“有迹象表明即将发生”，其中的 be 要随主语变成 am / is / are。",
@@ -4534,7 +4534,7 @@
       "mistake_contrast": {
         "wrong": "Look! My mother shoping in the supermarket and my father is openning a carton of milk.",
         "correct": "Look! My mother is shopping in the supermarket and my father is opening a carton of milk.",
-        "analysis": "前半句连踩两错误：既漏掉了谓语必配的 be 动词 is，又漏掉了重读闭音节动词 shop 的尾字母双写（应为 is shopping）；后半句 open 的重音在第一个音节，末尾音节非重读，绝不能双写 n（应为 is opening）。"
+        "analysis": "前半句连犯两处错误：既漏掉了谓语必配的 be 动词 is，又漏掉了重读闭音节动词 shop 的尾字母双写（应为 is shopping）；后半句 open 的重音在第一个音节，末尾音节非重读，绝不能双写 n（应为 is opening）。"
       },
       "quick_checks": [
         {
@@ -4590,7 +4590,7 @@
       "mistake_contrast": {
         "wrong": "Why not going to bed early? You had better not to spend too much time to play video games.",
         "correct": "Why not go to bed early? You had better not spend too much time playing video games.",
-        "analysis": "短短两句连踩三个核心搭配错误：① Why not（= Why don’t you）后必须直接接动词原形 go（What/How about 后才接 going）；② had better 的否定式是 had better not + 动词原形 spend，绝不能加 to；③ spend + 时间 + (in) doing sth 后面只能用 V-ing（playing），严禁接不定式 to play。"
+        "analysis": "短短两句连犯三个核心搭配错误：① Why not（= Why don’t you）后必须直接接动词原形 go（What/How about 后才接 going）；② had better 的否定式是 had better not + 动词原形 spend，绝不能加 to；③ spend + 时间 + (in) doing sth 后面只能用 V-ing（playing），严禁接不定式 to play。"
       },
       "quick_checks": [
         {
@@ -4828,7 +4828,7 @@
         },
         {
           "question": "主动句“Mum made me clean my desk.”（make sb. do 不带 to）改成被动语态“I was made ___ my desk.”时，clean 前面要补什么？",
-          "answer": "要补回不定式符号 to，写成 I was made to clean my desk.（口诀：“使役动词主动省 to，变被动把 to 还回来”）。"
+          "answer": "要补回不定式符号 to，写成 I was made to clean my desk.（口诀：“使役动词 make 主动省 to，变被动把 to 还回来”）。"
         }
       ]
     },
@@ -4955,63 +4955,6 @@
     }
   },
   {
-    "id": "eng.wh-family-questions",
-    "subject": "english",
-    "name": "特殊疑问词家族精准辨析（Who/Whose, How many/much/often/long/soon 与三大 like 问句）",
-    "grade": 5,
-    "stage": "小学",
-    "module": "eng_clauses",
-    "standard": "精准辨析 Who/Whose 与 What/Which，掌握 How many/much/often/long/soon/far 与答语信号对位，区分三大 like 问句",
-    "curriculum_ref": "英语课标（2022）二级语法及人教PEP版五下 Unit 2、初中（2024）七上 Units 6–7 & 七下 Unit 3",
-    "mastery": "能依据答语信号词（所有格、频度词、for 时间段、in 时间段、距离）直接选出对应疑问词，分清 Whose + 名词打包提问及三大 like 问句的外貌、性格与喜好分工",
-    "study_guide": {
-      "concept_plain": "特殊疑问词要根据回答的内容来选：问“谁”用 Who，问“谁的”用 Whose（后面常接名词，如 Whose dictionary is this?）；问“什么”用 What，在给定的范围中问“哪一个”用 Which。How 开头的词组要根据答语来判断：数量（可数）用 How many，数量（不可数）或价格用 How much，频率用 How often，时间长度用 How long，“多久以后”用 How soon，距离用 How far。What is he like? 问性格，What does he look like? 问外貌，What does he like? 问喜好。",
-      "core_rules": [
-        "人物归属与范围口诀：问人身份关系用 Who（答姓名/称呼），问物归属主人用 Whose（答 mine / Lily’s）；无范围泛问用 What，有范围选择（or / of the three）用 Which。",
-        "How 数量价格与距离口诀：How many + 可数名词复数问个数；How much + 不可数名词问分量（或单独问价格多少钱）；How far 问两地距离（答 5 kilometers / ten minutes’ walk）。",
-        "How 时间三兄弟信号对位规则：答语表频率（twice a week / every day / hardly ever）选 How often；答语表持续时长（for three hours / since Monday）选 How long；答语是“in + 时间段”配将来时表“多久以后”（in ten minutes）必选 How soon！",
-        "三大 like 问句秒分公式：What does he look like?（look like 看上去像→问高矮胖瘦外貌）；What is he like?（be like 像怎样的人→主问性格品质，也可兼顾印象）；What does he like?（does + 动词喜欢→问兴趣爱好）。"
-      ],
-      "steps": [
-        "第一步（先读答语圈信号词）：做特殊疑问词题要“以答定问”！先圈出答语里的 ’s / mine（归属）、频度词、for + 时间段、in + 时间段、距离或性格/外貌形容词。",
-        "第二步（观察空格后是否紧跟名词）：若横线后直接跟着名词（如 ______ bag / ______ apples / ______ milk），优先确定 Whose（谁的）、Which（哪一个）、How many（接可数复数）或 How much（接不可数名词）。",
-        "第三步（核对时态与介词严防时间混用）：看到问句是一般将来时 will 且答语为“in + 时间段”（十分钟后），严禁误选 How long，必须确定 How soon；看到 for / since 表持续才选 How long；看到次数或频度副词选 How often。",
-        "第四步（拆解谓语识别三大 like 问句）：句中有 look 必问外貌长相；没有 look 时，前面配 be 动词（is / are）说明 like 是介词“像”（问性格品质），前面配助动词（do / does）说明 like 是动词“喜欢”（问喜好）。"
-      ],
-      "pitfall": "最高频两大失分陷阱：① 看到答语“In ten minutes.（十分钟以后）”里有时间段，就按中文“多长时间”误选 How long！记住“将来时 + in + 时间段”问的是还要过多久才发生，必须用 How soon；② 把同音词 Who’s（= Who is 谁是）和 Whose（谁的）混淆，答语是 Tom’s / hers 时绝不能填 Who’s！",
-      "parent_tip": "问孩子：回答是 twice a week、for two weeks、in two weeks 时，分别用哪个词组提问？（How often、How long、How soon）再让孩子说说 What is he like?（他是什么样的人）和 What does he like?（他喜欢什么）有什么不同。",
-      "worked_example": {
-        "problem": "根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ② — ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.",
-        "walkthrough": [
-          "第①题看答语与空格后名词：答语 It’s Leo’s（是利奥的）表示归属，空格后紧跟名词词组 badminton racket，询问“谁的球拍”填 Whose。",
-          "第②题抓将来时与 in + 时间段：问句含 will arrive，答语 In fifteen minutes 意为“十五分钟后”，询问“多久以后到达”填 How soon。",
-          "第③题看 be ... like 结构与性格答语：答语 patient and humorous 描述内在性格，对应固定句型 What + be + 主语 + like?，句首填 What（不能填副词 How）。"
-        ],
-        "answer": "① Whose　② How soon　③ What"
-      },
-      "mistake_contrast": {
-        "wrong": "— How long will your dad come back from Shanghai? — In three days. / — Who’s notebook is that? — Mine.",
-        "correct": "— How soon will your dad come back from Shanghai? — In three days. / — Whose notebook is that? — Mine.",
-        "analysis": "第一组问句为将来时 will come back，答语“In three days（三天以后）”指距离动作发生还要过多久，必须用 How soon（How long 只能对应 for three days 持续三天）；第二组空格后紧跟名词 notebook 且答语为名词性物主代词 Mine（我的），问归属必须用所有格疑问词 Whose，而 Who’s 是 Who is 的缩写。"
-      },
-      "quick_checks": [
-        {
-          "question": "答语里同样都有“two hours”，回答“For two hours.”和回答“In two hours.”提问词有什么本质区别？",
-          "answer": "“For two hours.（持续两小时）”描述动作延续的时长，用 How long 提问；“In two hours.（两小时以后）”配合将来时描述还要等多久才发生，必须用 How soon 提问。"
-        },
-        {
-          "question": "新转来一位同学，问“What does he look like?”“What is he like?”和“What does he like?”分别在问什么？",
-          "answer": "What does he look like? 问高矮胖瘦等外貌长相；What is he like? 主要问友善或内向等性格品质；What does he like? 问他喜欢踢球还是看书等个人喜好。"
-        }
-      ]
-    },
-    "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
-      "date": "2026-12-08"
-    }
-  },
-  {
     "id": "eng.wh-question-order",
     "subject": "english",
     "name": "特殊疑问句与“疑问语序转陈述语序”",
@@ -5067,6 +5010,63 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研组（双人核验）",
       "date": "2026-12-05"
+    }
+  },
+  {
+    "id": "eng.wh-family-questions",
+    "subject": "english",
+    "name": "特殊疑问词家族精准辨析（Who/Whose, How many/much/often/long/soon 与三大 like 问句）",
+    "grade": 7,
+    "stage": "初中",
+    "module": "eng_clauses",
+    "standard": "精准辨析 Who/Whose 与 What/Which，掌握 How many/much/often/long/soon/far 与答语信号对位，区分三大 like 问句",
+    "curriculum_ref": "英语课标（2022）二级至三级语法；人教版初中英语（2024）七年级上册 Units 6–7、七年级下册 Unit 3（衔接人教PEP版五下 Unit 2）",
+    "mastery": "能依据答语信号词（所有格、频度词、for 时间段、in 时间段、距离）直接选出对应疑问词，分清 Whose + 名词打包提问及三大 like 问句的外貌、性格与喜好分工",
+    "study_guide": {
+      "concept_plain": "特殊疑问词要根据回答的内容来选：问“谁”用 Who，问“谁的”用 Whose（后面常接名词，如 Whose dictionary is this?）；问“什么”用 What，在给定的范围中问“哪一个”用 Which。How 开头的词组要根据答语来判断：数量（可数）用 How many，数量（不可数）或价格用 How much，频率用 How often，时间长度用 How long，“多久以后”用 How soon，距离用 How far。What is he like? 问性格，What does he look like? 问外貌，What does he like? 问喜好。",
+      "core_rules": [
+        "人物归属与范围口诀：问人身份关系用 Who（答姓名/称呼），问物归属主人用 Whose（答 mine / Lily’s）；无范围泛问用 What，有范围选择（or / of the three）用 Which。",
+        "How 数量价格与距离口诀：How many + 可数名词复数问个数；How much + 不可数名词问分量（或单独问价格多少钱）；How far 问两地距离（答 5 kilometers / ten minutes’ walk）。",
+        "How 时间三兄弟信号对位规则：答语表频率（twice a week / every day / hardly ever）选 How often；答语表持续时长（for three hours / since Monday）选 How long；答语是“in + 时间段”配将来时表“多久以后”（in ten minutes）必选 How soon！",
+        "三大 like 问句秒分公式：What does he look like?（look like 看上去像→问高矮胖瘦外貌）；What is he like?（be like 像怎样的人→主问性格品质，也可兼顾印象）；What does he like?（does + 动词喜欢→问兴趣爱好）。"
+      ],
+      "steps": [
+        "第一步（先读答语圈信号词）：做特殊疑问词题要“以答定问”！先圈出答语里的 ’s / mine（归属）、频度词、for + 时间段、in + 时间段、距离或性格/外貌形容词。",
+        "第二步（观察空格后是否紧跟名词）：若横线后直接跟着名词（如 ______ bag / ______ apples / ______ milk），优先确定 Whose（谁的）、Which（哪一个）、How many（接可数复数）或 How much（接不可数名词）。",
+        "第三步（核对时态与介词严防时间混用）：看到问句是一般将来时 will 且答语为“in + 时间段”（十分钟后），严禁误选 How long，必须确定 How soon；看到 for / since 表持续才选 How long；看到次数或频度副词选 How often。",
+        "第四步（拆解谓语识别三大 like 问句）：句中有 look 必问外貌长相；没有 look 时，前面配 be 动词（is / are）说明 like 是介词“像”（问性格品质），前面配助动词（do / does）说明 like 是动词“喜欢”（问喜好）。"
+      ],
+      "pitfall": "最高频两大失分陷阱：① 看到答语“In ten minutes.（十分钟以后）”里有时间段，就按中文“多长时间”误选 How long！记住“将来时 + in + 时间段”问的是还要过多久才发生，必须用 How soon；② 把同音词 Who’s（= Who is 谁是）和 Whose（谁的）混淆，答语是 Tom’s / hers 时绝不能填 Who’s！",
+      "parent_tip": "问孩子：回答是 twice a week、for two weeks、in two weeks 时，分别用哪个词组提问？（How often、How long、How soon）再让孩子说说 What is he like?（他是什么样的人）和 What does he like?（他喜欢什么）有什么不同。",
+      "worked_example": {
+        "problem": "根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ② — ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.",
+        "walkthrough": [
+          "第①题看答语与空格后名词：答语 It’s Leo’s（是利奥的）表示归属，空格后紧跟名词词组 badminton racket，询问“谁的球拍”填 Whose。",
+          "第②题抓将来时与 in + 时间段：问句含 will arrive，答语 In fifteen minutes 意为“十五分钟后”，询问“多久以后到达”填 How soon。",
+          "第③题看 be ... like 结构与性格答语：答语 patient and humorous 描述内在性格，对应固定句型 What + be + 主语 + like?，句首填 What（不能填副词 How）。"
+        ],
+        "answer": "① Whose　② How soon　③ What"
+      },
+      "mistake_contrast": {
+        "wrong": "— How long will your dad come back from Shanghai? — In three days. / — Who’s notebook is that? — Mine.",
+        "correct": "— How soon will your dad come back from Shanghai? — In three days. / — Whose notebook is that? — Mine.",
+        "analysis": "第一组问句为将来时 will come back，答语“In three days（三天以后）”指距离动作发生还要过多久，必须用 How soon（How long 只能对应 for three days 持续三天）；第二组空格后紧跟名词 notebook 且答语为名词性物主代词 Mine（我的），问归属必须用所有格疑问词 Whose，而 Who’s 是 Who is 的缩写。"
+      },
+      "quick_checks": [
+        {
+          "question": "答语里同样都有“two hours”，回答“For two hours.”和回答“In two hours.”提问词有什么本质区别？",
+          "answer": "“For two hours.（持续两小时）”描述动作延续的时长，用 How long 提问；“In two hours.（两小时以后）”配合将来时描述还要等多久才发生，必须用 How soon 提问。"
+        },
+        {
+          "question": "新转来一位同学，问“What does he look like?”“What is he like?”和“What does he like?”分别在问什么？",
+          "answer": "What does he look like? 问高矮胖瘦等外貌长相；What is he like? 主要问友善或内向等性格品质；What does he like? 问他喜欢踢球还是看书等个人喜好。"
+        }
+      ]
+    },
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-08"
     }
   },
   {
@@ -5223,7 +5223,7 @@
       "mistake_contrast": {
         "wrong": "What an useful advice Ms. Wang gave me! Because I followed it, so I made rapid progress.",
         "correct": "What useful advice Ms. Wang gave me! Because I followed it, I made rapid progress.",
-        "analysis": "第一句连踩两错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。"
+        "analysis": "第一句连犯两处错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。"
       },
       "quick_checks": [
         {
@@ -5369,7 +5369,7 @@
       "concept_plain": "当主语或宾语是较长的不定式短语（to do sth.）或从句时，英语常用 it 代替它，把真正的主语或宾语放到句子后面，这就是形式主语和形式宾语。① It is + 形容词 + of/for sb. to do sth.：形容词描述人的品质（如 kind、careless）时用 of，描述事情本身（如 hard、important）时用 for。② find、think、make、feel、consider 等动词后面，如果宾语是不定式，要用 it 作形式宾语，结构是“动词 + it + 形容词/名词 + to do”，it 不能省略，也不能换成 that。",
       "core_rules": [
         "形式主语 of 与 for 检验方法（还原造句法）：试着拼一句“sb is + adj.”——如果通顺合理（kind, nice, polite, rude, brave, clever, wise, foolish, careless, generous 等评价人的品格心智），必用 of sb；如果说不通（important, necessary, easy, hard, dangerous, safe, possible, helpful 等评价做这件事的客观属性），必用 for sb！",
-        "形式主语四大高频延伸模型：① 名词型 It's one's turn / duty / a good idea to do sth；② 花费时间型 It takes / took sb + 时间 + to do sth；③ 动名词特例型 It's no use / no good + V-ing（表示“做某事没用/没好处”，唯一后接 doing 的高频形式主语！）；④ 主语从句型 It is said / reported / believed + that 从句。",
+        "形式主语四大高频延伸模型：① 名词型 It's one's turn / duty / a good idea to do sth；② 花费时间型 It takes / took sb + 时间 + to do sth；③ 动名词特例型 It's no use / no good / a waste of time + V-ing（表示“做某事没用/没好处/白费时间”，后接动名词 doing 作真正主语的高频形式主语特例！）；④ 主语从句型 It is said / reported / believed + that 从句。",
         "形式宾语“五虎将”铁三角公式：find / think / make / feel / consider + it + adj./n. (+ for sb) + to do sth——其中 it 是唯一合法的形式宾语占位词，adj./n. 是宾语补足语，句末 to do sth 是真正宾语。",
         "形式宾语“三不准”防错口诀：一不准漏写占位词 it（严禁写 *find difficult to learn）；二不准把 it 偷换成指示代词 that / this（严禁写 *make that easy）；三不准把宾补形容词误写成 -ly 副词（严禁写 *make it easily / conveniently）。"
       ],
@@ -6138,7 +6138,7 @@
       "mistake_contrast": {
         "wrong": "“震耳欲聋”形容声音的音调太高；月球上的宇航员可以用超声波声呐测环形山距离，若 $2\\text{ s}$ 收到回声则距离 $s = 340\\text{ m/s} \\times 2\\text{ s} = 680\\text{ m}$",
         "correct": "“震耳欲聋”形容声音的响度很大；月球表面是真空，真空不能传播超声波（需改用激光/电磁波测距），即使在地球 $15^\\circ\\text{C}$ 空气中 $2\\text{ s}$ 回声测距也必须减半为 $s = \\frac{1}{2} \\times 340\\text{ m/s} \\times 2\\text{ s} = 340\\text{ m}$",
-        "analysis": "原解连踩三错误：混淆了响度（强弱震耳）与音调（高低尖细）；忽视了超声波也是声波、不能在月球真空中传播；回声测距公式漏乘 $\\frac{1}{2}$ 把往返双程当成了单程距离。"
+        "analysis": "原解连犯三处错误：混淆了响度（强弱震耳）与音调（高低尖细）；忽视了超声波也是声波、不能在月球真空中传播；回声测距公式漏乘 $\\frac{1}{2}$ 把往返双程当成了单程距离。"
       },
       "quick_checks": [
         {
@@ -6353,7 +6353,7 @@
         "第三步（拆解连环物态变化）：遇到“干冰舞台白雾/人工降雨”或“旧灯泡发黑”，必须拆成前后两步——干冰先**升华吸热**降温，空气中水蒸气再**液化**成小水滴（白雾）或**凝华**成小冰晶！",
         "第四步（核吸放热与生活效应）：按“固 $\\rightarrow$ 液 $\\rightarrow$ 气吸热，反向放热”核验；如 $100\\,^\\circ\\text{C}$ 水蒸气比 $100\\,^\\circ\\text{C}$ 开水多一步“液化放热”，故烫伤严重得多。"
       ],
-      "pitfall": "三大经典掉错误点：① 把烧水壶口“白气”说成汽化形成的水蒸气，或把干冰舞台“白雾”说成二氧化碳气体（二氧化碳和水蒸气都看不见，“白气/白雾”100%是水蒸气液化的小水滴！）；② 以为用电风扇给干燥的温度计吹风示数会下降（没液体蒸发就不吸热，示数不变！）；③ 冬天窗玻璃上的冰花误填结在窗外侧（室外既冷又干，其实是室内温暖水蒸气遇冷玻璃在**内表面**凝华！）。",
+      "pitfall": "三大经典易错点：① 把烧水壶口“白气”说成汽化形成的水蒸气，或把干冰舞台“白雾”说成二氧化碳气体（二氧化碳和水蒸气都看不见，“白气/白雾”100%是水蒸气液化的小水滴！）；② 以为用电风扇给干燥的温度计吹风示数会下降（没液体蒸发就不吸热，示数不变！）；③ 冬天窗玻璃上的冰花误填结在窗外侧（室外既冷又干，其实是室内温暖水蒸气遇冷玻璃在**内表面**凝华！）。",
       "parent_tip": "烧水或拿冷冻食品时问孩子：“壶嘴冒出的白气和冻肉旁边的白气，是水蒸气吗？”能答出“都不是，都是小水滴；壶嘴的来自壶里冒出的水蒸气，冻肉旁的来自空气中的水蒸气”，说明真正理解了“白气”的成因。",
       "worked_example": {
         "problem": "寒冬夜晚室外气温降至 $-18\\,^\\circ\\text{C}$，开着暖气（$22\\,^\\circ\\text{C}$）的客厅玻璃窗上慢慢浮现出一层晶莹的“冰花”；与此同时，阳台上晾晒的一件冻得硬邦邦的衣服第二天却变干了。请分别指出：（1）“冰花”出现在窗玻璃的内表面还是外表面？属于什么物态变化、吸热还是放热？（2）冰冻衣服变干属于什么物态变化、吸热还是放热？",
@@ -6376,7 +6376,7 @@
         },
         {
           "question": "气体液化有哪两种方式？火箭里的液态氢和清晨树叶上的露珠分别靠哪种方式液化？",
-          "answer": "液化有**降低温度**和**压缩体积**两种方式；火箭储箱中的液氢（及打火机液态丁烷）主要靠压缩体积（结合降温）液化以便储运，清晨露珠则是空气中水蒸气夜间遇冷**降低温度**液化而成。"
+          "answer": "液化有**降低温度**和**压缩体积**两种方式；火箭储箱中的液态氢需同时采用**降低温度**和**压缩体积**的方式液化以便储运（打火机里的液态丁烷、家用液化石油气则是在常温下靠**压缩体积**液化），清晨露珠是空气中水蒸气夜间遇冷**降低温度**液化而成。"
         }
       ]
     },
@@ -6465,7 +6465,7 @@
         "转速换算先除 $60$：遇到飞轮转速 $\\text{r/min}$，第一步必先除以 $60$ 化为每秒转数 $\\text{r/s}$，再除以 $2$ 得每秒做功次数、乘以 $2$ 得每秒冲程数。",
         "认准场景确定分子：炉灶或锅炉烧水题，分子算水吸热 $Q_{\\text{吸}} = cm\\Delta t$；汽车或船只匀速行驶题，分子算有用机械功 $W_{\\text{有}} = Fs$（匀速时 $F = f$）或 $W_{\\text{有}} = Pt$。",
         "统一国际单位算分母：把路程 $\\text{km}$ 化为 $\\text{m}$、功率 $\\text{kW}$ 化为 $\\text{W}$、时间 $\\text{min}$ 化为 $\\text{s}$、质量 $\\text{g}$ 化为 $\\text{kg}$，再用 $Q_{\\text{放}} = mq$（或 $Vq$）求总放热。",
-        "求比值验算合理性：代入 $\\eta = \\frac{\\text{有用能量}}{Q_{\\text{放}}} \\times 100\\%$ 求解，普通汽油机效率多在 $20\\%\\sim 45\\%$ 之间，若算出 $\\ge 100\\%$ 必有单位漏换算或分子分母颠倒。"
+        "求比值验算合理性：代入 $\\eta = \\frac{\\text{有用能量}}{Q_{\\text{放}}} \\times 100\\%$ 求解，传统汽油机效率一般为 $20\\%\\sim 30\\%$、柴油机为 $30\\%\\sim 45\\%$（现代高效发动机可达 $40\\%$ 左右），若算出 $\\ge 100\\%$ 必有单位漏换算或分子分母颠倒。"
       ],
       "pitfall": "最高频三大失分错误：① 飞轮转速 $1800\\text{ r/min}$ 忘记先除以 $60$ 化成 $30\\text{ r/s}$，直接拿 $1800 \\div 2 = 900$ 当成每秒做功次数；② 误认为“燃料燃烧越充分或质量加倍，热值 $q$ 就变大”（热值只由燃料种类决定！）；③ 汽车力热综合题中 $\\text{km}$、$\\text{kW}$、$\\text{min}$ 忘记化成国际单位。",
       "parent_tip": "问孩子：“汽油机飞轮转速是 1800 r/min，每秒对外做功几次？”能算出“每秒转 30 圈；飞轮转 2 圈做功 1 次，所以每秒做功 15 次”，说明掌握了四冲程汽油机的换算。",
@@ -6475,7 +6475,7 @@
           "第一步（换算速度并求路程）：$v = 72\\text{ km/h} = 72 \\div 3.6\\text{ m/s} = 20\\text{ m/s}$，路程 $s = vt = 20\\text{ m/s} \\times 1000\\text{ s} = 2\\times 10^4\\text{ m}$。",
           "第二步（由二力平衡求有用机械功）：轿车匀速直线行驶，牵引力 $F = f = 1380\\text{ N}$，故 $W_{\\text{有}} = Fs = 1380\\text{ N} \\times 2\\times 10^4\\text{ m} = 2.76\\times 10^7\\text{ J}$。",
           "第三步（计算汽油完全燃烧放出的总热量）：$Q_{\\text{放}} = m_{\\text{油}}q = 1.5\\text{ kg} \\times 4.6\\times 10^7\\text{ J/kg} = 6.9\\times 10^7\\text{ J}$。",
-          "第四步（求热机效率并核验）：$\\eta = \\frac{W_{\\text{有}}}{Q_{\\text{放}}} \\times 100\\% = \\frac{2.76\\times 10^7\\text{ J}}{6.9\\times 10^7\\text{ J}} \\times 100\\% = 40\\%$（小于 $100\\%$，符合实际汽油机效率范围）。"
+          "第四步（求热机效率并核验）：$\\eta = \\frac{W_{\\text{有}}}{Q_{\\text{放}}} \\times 100\\% = \\frac{2.76\\times 10^7\\text{ J}}{6.9\\times 10^7\\text{ J}} \\times 100\\% = 40\\%$（小于 $100\\%$，结果合理）。"
         ],
         "answer": "（1）有用机械功为 $2.76\\times 10^7\\text{ J}$；（2）发动机热机效率为 $40\\%$。"
       },
@@ -6547,7 +6547,7 @@
         },
         {
           "question": "做实验时不小心把电压表串联进了电路（与小灯泡串联接在电源上），会出现什么现象？会烧坏电表吗？",
-          "answer": "小灯泡不亮，电流表示数几乎为 $0$，电压表示数接近电源电压；因为电压表电阻极大、电路中电流极小，不会烧坏电表或电源。"
+          "answer": "小灯泡不亮（电路中电流几乎为 $0$），电压表示数接近电源电压；因为电压表电阻极大、电路中电流极小，不会烧坏电表或电源。"
         }
       ]
     },
@@ -7045,12 +7045,12 @@
       "worked_example": {
         "problem": "某恒温培养箱的温控电磁继电器控制电路中，低压电源左端为正极、右端为负极，串联了一个负温度系数热敏电阻 $R_t$（温度升高时阻值减小）、滑动变阻器 $R_p$ 和竖直放置的螺线管（导线从螺线管上端正面水平向右绕入、背面绕出并依次向下缠绕）。当箱内温度升高到设定上限时，电磁铁吸下上方的铁质衔铁，切断加热器工作电路。请回答：① 通电螺线管的上端是什么磁极？② 若想把培养箱的断电上限温度调低一些，滑动变阻器 $R_p$ 接入电路的阻值应调大还是调小？",
         "walkthrough": [
-          "① 标正面电流用安培定则判磁极：电流从电源左端正极流出，在竖直螺线管正面全部水平向右流过；伸出右手握住螺线管，让四指指向正面水平向右的电流方向，大拇指竖直向下，故螺线管下端为 $\\text{N}$ 极、上端为 $\\text{S}$ 极（铁质衔铁面对 $\\text{S}$ 极同样会被磁化吸引）。",
+          "① 标正面电流用安培定则判磁极：电流从电源左端正极流出，在竖直螺线管正面全部水平向右流过；伸出右手握住螺线管，让四指指向正面水平向右的电流方向，大拇指竖直向上，故螺线管上端为 $\\text{N}$ 极、下端为 $\\text{S}$ 极（上方的铁质衔铁被磁化吸引）。",
           "② 抓临界吸合电流不变量：弹簧拉力和螺线管匝数不变，电磁铁吸下衔铁所需的最小临界电流 $I_{\\text{临界}}$ 恒定，因此触发断电时控制电路的临界总电阻 $R_{\\text{总}} = \\frac{U}{I_{\\text{临界}}}$ 保持不变。",
           "③ 推导调低温度时的阻值补偿：要把断电上限温度调低，由于温度越低热敏电阻 $R_t$ 的阻值越大，为维持触发时刻 $R_{\\text{总}} = R_t + R_p + R_{\\text{线圈}}$ 不变，$R_t$ 增大了多少，滑动变阻器接入阻值 $R_p$ 就必须相应调小多少。",
           "④ 闭环检验：将 $R_p$ 调小后，在较低温度（$R_t$ 尚较大）时控制电路电流即可提前达到 $I_{\\text{临界}}$ 吸下衔铁切断加热器，符合调低恒温上限的要求。"
         ],
-        "answer": "① 通电螺线管的上端是 S 极（下端是 N 极）；② 滑动变阻器接入电路的阻值应调小。"
+        "answer": "① 通电螺线管的上端是 N 极（下端是 S 极）；② 滑动变阻器接入电路的阻值应调小。"
       },
       "mistake_contrast": {
         "wrong": "认为磁体周围真实分布着从 $\\text{N}$ 极出发回到 $\\text{S}$ 极的磁感线；认为导体在磁场中只要高速运动就一定产生感应电流；把动圈式话筒归为利用“通电导体在磁场中受力”工作。",

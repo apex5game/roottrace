@@ -55,7 +55,7 @@ const TOPICS: Topic[] = [
         wrong: 'Look! My mother shoping in the supermarket and my father is openning a carton of milk.',
         correct: 'Look! My mother is shopping in the supermarket and my father is opening a carton of milk.',
         analysis:
-          '前半句连踩两错误：既漏掉了谓语必配的 be 动词 is，又漏掉了重读闭音节动词 shop 的尾字母双写（应为 is shopping）；后半句 open 的重音在第一个音节，末尾音节非重读，绝不能双写 n（应为 is opening）。',
+          '前半句连犯两处错误：既漏掉了谓语必配的 be 动词 is，又漏掉了重读闭音节动词 shop 的尾字母双写（应为 is shopping）；后半句 open 的重音在第一个音节，末尾音节非重读，绝不能双写 n（应为 is opening）。',
       },
       quick_checks: [
         {
@@ -117,7 +117,7 @@ const TOPICS: Topic[] = [
         wrong: 'Why not going to bed early? You had better not to spend too much time to play video games.',
         correct: 'Why not go to bed early? You had better not spend too much time playing video games.',
         analysis:
-          '短短两句连踩三个核心搭配错误：① Why not（= Why don’t you）后必须直接接动词原形 go（What/How about 后才接 going）；② had better 的否定式是 had better not + 动词原形 spend，绝不能加 to；③ spend + 时间 + (in) doing sth 后面只能用 V-ing（playing），严禁接不定式 to play。',
+          '短短两句连犯三个核心搭配错误：① Why not（= Why don’t you）后必须直接接动词原形 go（What/How about 后才接 going）；② had better 的否定式是 had better not + 动词原形 spend，绝不能加 to；③ spend + 时间 + (in) doing sth 后面只能用 V-ing（playing），严禁接不定式 to play。',
       },
       quick_checks: [
         {
@@ -379,7 +379,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '凡是疑问词不作主语的特殊疑问句，疑问词后面必须保持“助动词/be 动词前置”的倒装疑问语序，双核谓语 are putting 会像夹心饼干一样把主语 the children 夹在中间。',
     extension_tip:
-      '变式追问：对这句话做否定意思的简短提醒“别把湿外套放在椅子上”，如果改写成现在进行时否定陈述句“The children ___ ___ their wet coats on the chair.”两空填什么？（答案：aren’t putting。）',
+      '变式追问：如果要表达“孩子们此刻没有把湿外套放在椅子上”，改写成现在进行时否定陈述句“The children ___ ___ their wet coats on the chair.”（每空一词，否定用缩写），两空填什么？（答案：aren’t putting；不缩写则为 are not putting，注意陈述句中 be 动词回到主语后且 put 双写 t 加 -ing。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '特殊疑问句唯一合法语序：Why + are + the children + putting + their wet coats on the chair?',

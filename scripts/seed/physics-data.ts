@@ -424,7 +424,7 @@ export const PHYSICS_TOPICS: Topic[] = [
         },
         {
           question: '做实验时不小心把电压表串联进了电路（与小灯泡串联接在电源上），会出现什么现象？会烧坏电表吗？',
-          answer: '小灯泡不亮，电流表示数几乎为 $0$，电压表示数接近电源电压；因为电压表电阻极大、电路中电流极小，不会烧坏电表或电源。',
+          answer: '小灯泡不亮（电路中电流几乎为 $0$），电压表示数接近电源电压；因为电压表电阻极大、电路中电流极小，不会烧坏电表或电源。',
         },
       ],
     },
@@ -847,7 +847,11 @@ export const PHYSICS_QUESTIONS: Question[] = [
     unit: 'km/h',
     input_hint: '总时间要包括等红灯的 5 min，并把分钟化成小时',
     correct_value: '18',
-    explanation: '① 总路程 s总 = 3 + 6 = 9 km；② 总时间 t总 = 10 + 5 + 15 = 30 min = 0.5 h（等红灯的时间也要算进去）；③ 平均速度 v = s总 ÷ t总 = 9 ÷ 0.5 = 18 km/h。若漏掉停留的 5 min，会错算成 9 ÷ (25/60) = 21.6 km/h。',
+    explanation:
+      '① 计算全程总路程：等红灯期间路程为 $0$，所以总路程 $s_{\\text{总}} = 3\\text{ km} + 6\\text{ km} = 9\\text{ km}$；\n' +
+      '② 计算全程总时间并换算单位：从出发到抵达共耗时 $t_{\\text{总}} = 10\\text{ min} + 5\\text{ min} + 15\\text{ min} = 30\\text{ min}$，换算成小时为 $t_{\\text{总}} = \\frac{30}{60}\\text{ h} = 0.5\\text{ h}$；\n' +
+      '③ 代入平均速度公式：$v = \\frac{s_{\\text{总}}}{t_{\\text{总}}} = \\frac{9\\text{ km}}{0.5\\text{ h}} = 18\\text{ km/h}$；\n' +
+      '④ 常识验算：中学生骑自行车正常速度大约是 $15\\sim 20\\text{ km/h}$（约 $4\\sim 5.5\\text{ m/s}$），$18\\text{ km/h}$ 非常贴合实际；若忘了把 $30\\text{ min}$ 化成 $0.5\\text{ h}$，算成 $9 \\div 30 = 0.3\\text{ km/h}$（约 $8\\text{ cm/s}$），连人正常步行速度（约 $4\\sim 5\\text{ km/h}$）的十分之一都不到，立刻能发现错误。',
     core_understanding: '求全程平均速度时，中途停留的时间也属于“总时间”。',
     math_check: { kind: 'rational_eval', expression: '(3 + 6) / ((10 + 5 + 15) / 60)', expected: '18' },
     verify: V,
@@ -1689,7 +1693,8 @@ export const PHYSICS_QUESTIONS: Question[] = [
     correct_order: ['e1', 'e2', 'e3', 'e4'],
     misconception_hint: '额定状态和实际状态之间，什么量保持不变？',
     explanation: '① 先读铭牌得到 U额、P额；② 用 R = U额²/P额 求出不变的灯丝电阻 12 Ω；③ 再用实际电压求实际功率 P实 = 3² ÷ 12 = 0.75 W；④ 最后用“电压减半、功率变为 1/4”验算。',
-    core_understanding: '求实际功率的通用思路：铭牌 → 电阻（不变的桥梁）→ 实际功率。',
+    core_understanding:
+      '用电器跨电压工作问题的标准思维链：“铭牌（$U_{\\text{额}}, P_{\\text{额}}$）$\\xrightarrow{R = U_{\\text{额}}^2 / P_{\\text{额}}}$ 不变电阻 $R$ $\\xrightarrow{P_{\\text{实}} = U_{\\text{实}}^2 / R}$ 实际功率 $P_{\\text{实}}$”。记住实际电流和实际功率都会随实际电压变化（额定电压、额定电流、额定功率是固有铭牌参数，固定不变），忽略温度影响时电阻 $R$ 保持不变，它是连接额定状态和实际状态的桥梁！',
     math_check: { kind: 'rational_eval', expression: '(3 * 3) / (6 * 6 / 3)', expected: '3/4' },
     verify: V,
   },

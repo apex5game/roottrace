@@ -26,7 +26,7 @@ const TOPICS: Topic[] = [
         "当主语或宾语是较长的不定式短语（to do sth.）或从句时，英语常用 it 代替它，把真正的主语或宾语放到句子后面，这就是形式主语和形式宾语。① It is + 形容词 + of/for sb. to do sth.：形容词描述人的品质（如 kind、careless）时用 of，描述事情本身（如 hard、important）时用 for。② find、think、make、feel、consider 等动词后面，如果宾语是不定式，要用 it 作形式宾语，结构是“动词 + it + 形容词/名词 + to do”，it 不能省略，也不能换成 that。",
       core_rules: [
         '形式主语 of 与 for 检验方法（还原造句法）：试着拼一句“sb is + adj.”——如果通顺合理（kind, nice, polite, rude, brave, clever, wise, foolish, careless, generous 等评价人的品格心智），必用 of sb；如果说不通（important, necessary, easy, hard, dangerous, safe, possible, helpful 等评价做这件事的客观属性），必用 for sb！',
-        '形式主语四大高频延伸模型：① 名词型 It\'s one\'s turn / duty / a good idea to do sth；② 花费时间型 It takes / took sb + 时间 + to do sth；③ 动名词特例型 It\'s no use / no good + V-ing（表示“做某事没用/没好处”，唯一后接 doing 的高频形式主语！）；④ 主语从句型 It is said / reported / believed + that 从句。',
+        '形式主语四大高频延伸模型：① 名词型 It\'s one\'s turn / duty / a good idea to do sth；② 花费时间型 It takes / took sb + 时间 + to do sth；③ 动名词特例型 It\'s no use / no good / a waste of time + V-ing（表示“做某事没用/没好处/白费时间”，后接动名词 doing 作真正主语的高频形式主语特例！）；④ 主语从句型 It is said / reported / believed + that 从句。',
         '形式宾语“五虎将”铁三角公式：find / think / make / feel / consider + it + adj./n. (+ for sb) + to do sth——其中 it 是唯一合法的形式宾语占位词，adj./n. 是宾语补足语，句末 to do sth 是真正宾语。',
         '形式宾语“三不准”防错口诀：一不准漏写占位词 it（严禁写 *find difficult to learn）；二不准把 it 偷换成指示代词 that / this（严禁写 *make that easy）；三不准把宾补形容词误写成 -ly 副词（严禁写 *make it easily / conveniently）。',
       ],
@@ -276,9 +276,9 @@ const QUESTIONS: Question[] = [
     pitfall_summary:
       '很多同学背熟了“形式主语 It 后面都接 to do”，一见到 It is... 就直接选不定式（误选 A），结果在高频常考特例 It\'s no use / no good doing 上栽了跟头。',
     core_understanding:
-      '形式主语非谓语速记口诀：“形容词、好主意（a good idea）、轮到谁（one\'s turn）全接 to do；唯独没用没好处（no use / no good）偏爱接 doing！”',
+      '形式主语非谓语速记口诀：“常规形容词、好主意（a good idea）、轮到谁（one\'s turn）接 to do；遇到没用没好处、白费时间（no use / no good / a waste of time）等特例接 doing！”',
     extension_tip:
-      '家长追问：除了 It\'s no use / no good doing，学过的“做某事很开心/值得做”如果不用 It 开头，比如“在雨天读故事书很有趣（It\'s fun / It\'s no good...）”，如果换成“It takes me half an hour ___ (practice) passing”，该用 to practice 还是 practicing？（答：用不定式 to practice！It takes sb + 时间 + to do sth；若用 I spend half an hour 才配 practicing。）',
+      '家长追问：如果接着说“我每天放学后要花半小时练传球（It takes me half an hour ___ (practice) passing the ball after school every day）”，横线上该用 to practice 还是 practicing？（答：用不定式 to practice！It takes sb + 时间 + to do sth；若换成 I spend half an hour 开头才配 practicing。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -469,7 +469,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 配对第 1 句（l1 → r3）：形容词 brave（勇敢的）评价的是年轻消防员的内在品质（The young firefighter was brave），逻辑主语前必须用介词 of。\n② 配对第 2 句（l2 → r5）：形容词 dangerous（危险的）评价的是“冬天在薄河冰上滑冰这件事”本身的客观危险性，而非说孩子们很危险，因此必须用介词 for。\n③ 配对第 3 句（l3 → r1）：固定句型“It is no good / no use + V-ing”表示“做某事没有好处/没有用”，后接动名词 staying（stay up late 熬夜）。\n④ 配对第 4 句（l4 → r4）：动词 makes 后跟形容词比较级宾补 easier 和真正宾语不定式 to stay focused...，中间缺形式宾语占位词 it（排开典型中式直译干扰项 r2 that）。',
     pitfall_summary:
-      '最容易掉进两个错误：① 在 l4 中把干扰项 that 当成形式宾语选进去（误配 make that easier）；② 把 l1 和 l2 的 of / for 搞混，误以为只要翻译成“对某人来说”就全选 for。',
+      '最容易犯下两处错误：① 在 l4 中把干扰项 that 当成形式宾语选进去（误配 make that easier）；② 把 l1 和 l2 的 of / for 搞混，误以为只要翻译成“对某人来说”就全选 for。',
     core_understanding:
       '这四句话浓缩了九上 Unit 2 It 专章的四根顶梁柱：评人品格用 of、评事性质用 for、no good/use 特例接 doing、形式宾语五虎将只认 it 不认 that！',
     extension_tip:
@@ -822,7 +822,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '人教版九年级最经典的街头观察推测模型就是“主语 + must / might / could + be + doing sth (+ to do sth)”：既守住了情态动词后接动词原形（be）的规矩，又精准描绘了此刻正在发生的动态画面！',
     extension_tip:
-      '家长追问：顺着这句话往下想——“她跑这么急，也可能是怕上课迟到，不一定是为了赶校车”，如果把“一定正在跑着锻炼身体”改成“可能正在跑着锻炼身体”，只需把 must be 换成什么？（答：换成 might be / could be / may be，即 She might be running for exercise.！）',
+      '家长追问：如果你不太确定她是不是在赶校车，想表达“那个穿运动鞋的女孩可能正在跑着赶校车”，只需把原句中的 must be 换成什么？（答：换成 might be / could be / may be，即 The girl in sports shoes might be running to catch the school bus.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -935,7 +935,7 @@ const QUESTIONS: Question[] = [
         label:
           '保留第 2 步的 mustn\'t 不变，因为第 2 步没错，真正错在第 3 步应该写成 belong to Linda\'s。',
         misconception:
-          '连踩两处错误：mustn\'t 绝不能表否定推测，且第 3 步写 belong to Linda 原本完全正确，加上 \'s 反而变成了病句。',
+          '连犯两处错误：mustn\'t 绝不能表否定推测，且第 3 步写 belong to Linda 原本完全正确，加上 \'s 反而变成了病句。',
       },
       {
         key: 'D',

@@ -54,7 +54,7 @@
 ```
 
 - `subject`：`math | english | physics`；先修边不允许跨学科。
-- `module`：数学 `fraction | rational | linear_eq | linear_func | quad_func_alg | geometry`，英语 `eng_foundation | eng_tense_voice | eng_clauses`，物理 `phy_mechanics | phy_electricity`，用于图谱分组与每次 `<= 15` 点的审核分批。
+- `module`：数学 `num_dec_ops | fraction | rational | linear_eq | linear_func | quad_func_alg | geometry | stat_prob`，英语 `eng_foundation | eng_tense_voice | eng_clauses`，物理 `phy_mechanics | phy_electricity | phy_optics_waves | phy_thermal_energy`，用于图谱分组与每次 `<= 15` 点的审核分批。
 - `study_guide`（七步结构化微教案，`verify:data` 强制校验完整性与公式语法）：
   1. `concept_plain`：大白话原理（1 分钟讲透为什么）
   2. `core_rules`：2–4 条核心公式、语法模板或必背口诀
@@ -90,7 +90,7 @@
 
 ### 2.4 `data/questions.json` — 原创诊断题与自动验算断言
 
-每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库每节配齐 **9 道题**（`primary` + `confirm` + 7 道多角度 `practice`，全库 72 讲共 648 道），且每道题均包含五维深度精讲字段：
+每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库每节配齐 **9 道题**（`primary` + `confirm` + 7 道多角度 `practice`，全库 145 讲共 1305 道），且每道题均包含五维深度精讲字段：
 - `solving_tip`：审题破题口（拿到题第一眼抓哪个关键词/信号词、如何切入）
 - `explanation`：分步详细推导与代回验算/巧解步骤（支持多行 `① / ② / ③` 排版与 KaTeX 公式）
 - `pitfall_summary`：高频易错排雷（点破典型错法及规避动作；单选/多选题还会同步展示各干扰项的 `misconception`）
@@ -101,7 +101,7 @@
 1. `choice`：3–5 个选项，错误干扰项须附带 `misconception`（命中典型错因，直接呈现在家长报告卡中）；正确项应在 A–D 间均匀分布。
 2. `multi_choice`：4–5 个选项，2–4 个正确项，必须全部选对才算对。
 3. `numeric_or_fraction`：结构化整数/分数/有限小数输入；`require_simplified`（默认 `true`）时必须写成最简分数。
-4. `fill_blank`：关键词/词形填空，比对时去首尾空格、合并连续空格，默认不区分大小写；`accepted_answers` 应列出所有合理写法。
+4. `fill_blank`：关键词/词形填空，比对时执行 Unicode NFKC 全半角统一、直弯撇号/斜底不等号/箭头归一化、去首尾空格、合并连续空格及运算符两侧去空格，默认不区分大小写；`accepted_answers` 应列出所有合理写法。
 5. `true_false`：判断正误题，“对 / 错”两类答案应大致平衡。
 6. `step_order`：3–6 张卡片排序（解题步骤或英语词序），`items` 必须以打乱的顺序编写。
 7. `match_pairs`：概念/公式/条件一对一配对题（3–5 个 `left_items` 匹配 3–6 个 `right_options`），`right_options` 必须打乱顺序编写，支持额外干扰项。

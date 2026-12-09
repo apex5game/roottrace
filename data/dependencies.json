@@ -2523,7 +2523,7 @@
     "from": "eng.nouns-count-plural",
     "to": "eng.there-be-quantifiers",
     "strength": "hard",
-    "reason": "There be 句型按就近原则选 is 还是 are，以及在 many/few 与 much/little 之间选数量词，都必须先准确判断名词的可数性与单复数",
+    "reason": "There be 句型按就近原则选 is 还是 are，以及在 many/How many 与 much/How much 之间选数量词，都必须先准确判断名词的可数性与单复数",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
@@ -2798,7 +2798,7 @@
     "from": "eng.there-be-quantifiers",
     "to": "eng.indefinite-pronouns",
     "strength": "hard",
-    "reason": "some/any 在肯定句、否定疑问句与礼貌邀请句（Would you like something...?）中的语境分工直接迁移至 something/anything 系列复合不定代词",
+    "reason": "some/any 在肯否疑与礼貌邀请句中的语境分工以及 many/much 的可数/不可数双赛道基础，直接延伸至 something/anything 复合不定代词与 few/a few/little/a little 肯否定语气辨析",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",

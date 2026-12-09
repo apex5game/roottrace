@@ -141,7 +141,7 @@ export const MODULE_META: Record<
   },
   eng_clauses: {
     title: '三大从句、It 形式主语从句与句子类型综合',
-    stageLabel: '小学五年级 → 初中九年级',
+    stageLabel: '初中 · 七–九年级',
     badgeClass: 'bg-indigo-50 text-indigo-800 border-indigo-200',
     subject: 'english',
   },

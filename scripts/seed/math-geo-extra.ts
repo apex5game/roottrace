@@ -221,7 +221,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '给几何证明“挑刺”时，先检查因果链条有没有缺条件：问问自己——如果随便画两条歪斜相交的直线被第三条线截，同位角还相等吗？',
       explanation:
-        '① 区分“位置关系”与“大小关系”：“$\\angle 1$ 和 $\\angle 2$ 是同位角”只是指出它们在三线八角中处于同一个 $\\text{F}$ 形方位，任意两条不平行的直线被第三条直线所截，同样存在 $4$ 对同位角。\n② 找出缺失的核心前提：平行线的性质定理完整表述是“两直线平行，同位角相等”，没有“两直线平行”这个前提，同位角的大小根本不相等。\n③ 举反例验证：画一个三角形 $\\triangle ABC$，延长一边，可清楚看到不平行的两条边与第三边所成的同位角一大一小，故小刚的推理不成立。',
+        '① 区分“位置关系”与“大小关系”：“$\\angle 1$ 和 $\\angle 2$ 是同位角”只是指出它们在三线八角中处于同一个 $\\text{F}$ 形方位，任意两条不平行的直线被第三条直线所截，同样存在 $4$ 对同位角。\n② 找出缺失的核心前提：平行线的性质定理完整表述是“两直线平行，同位角相等”，没有“两直线平行”这个前提，同位角的大小不一定相等（只有两直线平行时才相等，不平行时则不相等），因此不能直接写 $\\angle 1 = \\angle 2$。\n③ 举反例验证：画一个三角形 $\\triangle ABC$，延长一边，可清楚看到不平行的两条边与第三边所成的同位角一大一小，故小刚的推理不成立。',
       pitfall_summary:
         '背口诀时图省事只背“同位角相等、内错角相等”，把前半句性命攸关的前提“两直线平行”给吞掉了，导致写证明题时无中生有直接写角相等。',
       core_understanding:
@@ -1000,7 +1000,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       explanation:
         '① 算 `l1`（内错角相等）：已知 $a \\parallel b$，两直线平行，内错角相等，故 $\\angle \\alpha = 64^\\circ$，配 `r4`。\n② 算 `l2`（同旁内角互补）：已知 $a \\parallel b$，两直线平行，同旁内角之和为 $180^\\circ$，故 $\\angle \\alpha = 180^\\circ - 64^\\circ = 116^\\circ$，配 `r1`。\n③ 算 `l3`（同旁内角按比分配）：一对同旁内角之和为 $180^\\circ$，按 $1 : 3$ 共分成 $1 + 3 = 4$ 份，较小的 $1$ 份 $\\angle \\alpha = 180^\\circ \\div 4 = 45^\\circ$（较大的角为 $135^\\circ$），配 `r5`。\n④ 算 `l4`（平行线 $+$ 角平分线）：由 $AB \\parallel CD$，同旁内角互补，先算 $\\angle EFD = 180^\\circ - \\angle BEF = 180^\\circ - 104^\\circ = 76^\\circ$；再由 $FG$ 平分 $\\angle EFD$，得 $\\angle \\alpha = \\angle EFG = 76^\\circ \\div 2 = 38^\\circ$，配 `r2`（`r3` 的 $52^\\circ$ 是误把同旁内角当相等算成 $104^\\circ \\div 2$ 的典型干扰项）。',
       pitfall_summary:
-        '最易掉错误的是 `l4`：不先算互补就急着拿 $104^\\circ \\div 2 = 52^\\circ$ 误选 `r3`！此外 `l3` 按 $1:3$ 分配时总份数是 $1 + 3 = 4$ 份（$180^\\circ \\div 4 = 45^\\circ$），别错除以 $3$ 算成 $60^\\circ$。',
+        '最易出错的是 `l4`：不先算互补就急着拿 $104^\\circ \\div 2 = 52^\\circ$ 误选 `r3`！此外 `l3` 按 $1:3$ 分配时总份数是 $1 + 3 = 4$ 份（$180^\\circ \\div 4 = 45^\\circ$），别错除以 $3$ 算成 $60^\\circ$。',
       core_understanding:
         '“平行线 $+$ 角平分线”与“平行线 $+$ 角度比”是七年级平行线求角的两大高频母题，底层核心都是先把几何位置关系转化为相等或和为 $180^\\circ$ 的数量关系。',
       extension_tip:
@@ -1163,7 +1163,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       core_understanding:
         '这道题在一张图里连续两次运用了三角形外角定理：第一次在大 $\\triangle ABC$ 中逆向作差（$\\angle BAC = \\angle ACD - \\angle B$），第二次在左小 $\\triangle ABE$ 中正向求和（$\\angle AEC = \\angle B + \\angle BAE$），全程无需绕道平角。',
       extension_tip:
-        '家长追问：“在这道题正确的图里（$\\angle B = 42^\\circ$，$\\angle ACB = 64^\\circ$，$\\angle AEC = 79^\\circ$），你能算出右侧小三角形里的另一个邻角 $\\angle AEB$ 是多少度吗？”（答：$\\angle AEB$ 与 $\\angle AEC$ 在直线 $BC$ 上互为邻补角，$180^\\circ - 79^\\circ = 101^\\circ$！）',
+        '家长追问：“在这道题正确的图里（$\\angle B = 42^\\circ$，$\\angle ACB = 64^\\circ$，$\\angle AEC = 79^\\circ$），你能算出左侧小三角形 $\\triangle ABE$ 中的内角 $\\angle AEB$ 是多少度吗？”（答：$\\angle AEB$ 与 $\\angle AEC$ 在直线 $BC$ 上互为邻补角，$180^\\circ - 79^\\circ = 101^\\circ$；验算：在 $\\triangle ABE$ 中，$\\angle BAE = 37^\\circ$，$180^\\circ - 42^\\circ - 37^\\circ = 101^\\circ$！）',
       math_check: { kind: 'rational_eval', expression: '42 + (116 - 42) / 2', expected: '79' },
       verify: V,
     },

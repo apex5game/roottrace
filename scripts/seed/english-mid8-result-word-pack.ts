@@ -91,14 +91,14 @@ const TOPICS: Topic[] = [
       core_rules: [
         '-ing / -ed 判据：表示“令人……的”用 -ing（amazing news，a tiring trip，a boring speaker）；表示“（人）感到……的”用 -ed（feel relaxed，且修饰人的 look / voice / smile / expression 一律用 -ed！）。',
         '名形派生高频后缀：动/形变名词认准 -ment（achievement）、-tion/-sion（invention, decision）、-ness（kindness）、-ty（safety）；名变形认准 -ful/-less（careful/careless）、-y（lucky, healthy）、-al（traditional）、-ous（dangerous）。',
-        '形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；-ble/-ple 结尾去 e 改 y（terribly, possibly, comfortably, gently）；特例独苗 true 去 e 变 truly！',
+        '形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；辅音字母 + le 结尾（如 -ble/-ple/-tle）去 e 改 y（terribly, possibly, comfortably, simply, gently）；初中最常考的去 e 特例是 true → truly（另有 whole → wholly、due → duly）！',
         '“假副词”与反义前缀警报：friendly / lovely / lonely / lively / daily 虽以 -ly 结尾却是纯正形容词（绝不能直接修饰实义动词）；高频否定前缀牢记 unhappy、impolite / impossible、dishonest、incorrect。',
       ],
       steps: [
         '第一步剥句子骨架定词性：看空格担当的成分——冠词/物主代词/介词后缺主语或宾语填名词；系动词（be/feel/look/seem）后或名词前作定表填形容词；修饰实义动词、形容词或放句首修饰全句填副词。',
         '第二步遇情感词追问“散发还是感受”：切忌一见人就填 -ed、一见物就填 -ing！问自己它是“令别人产生这种感觉”（填 -ing）还是“人内心的感受或流露在 voice / look 上的情绪”（填 -ed）。',
         '第三步通读上下文查正负逻辑与单复数：词性确定后，必须找 without / fail / never / but 等线索核对是否要加 un-/im-/in-/dis- 或换 -less 反义词；若填可数名词还要核对单复数。',
-        '第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是 -ble/-ple 结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”',
+        '第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是辅音 + le（-ble/-ple/-tle）结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”',
       ],
       pitfall:
         '四大高频失分陷阱：① 把“激动的声音”错写成 an exciting voice（声音流露人的感受应用 excited）；② 拼写错写成 truely、terriblely、heavyly 或 politey；③ 把 friendly / lonely 当副词直接修饰动词（如 treated us friendly）；④ 语法填空中只变了词性却漏加否定前缀（如该填 impossible 却填了 possible）。',
@@ -331,7 +331,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'B',
         label: 'Clara set out early this morning in order to she could catch the first ferry.',
-        misconception: 'in order to 是介词性短语结构，后面只能接动词原形 catch，接完整从句必须改用 so that 或 in order that。',
+        misconception: 'in order to 中的 to 是不定式符号（构成 in order to do 表目的的不定式短语），后面只能接动词原形 catch；要接完整从句，必须改用连词 so that 或 in order that。',
       },
       {
         key: 'C',
@@ -385,7 +385,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '记住口诀“形副前、名词后”：形容词和副词必须在 enough 前面（warm enough, fast enough），名词通常在 enough 后面（enough time）。',
     extension_tip:
-      '同义转换追问：把排好的这句还原成 so...that 复合句怎么说？答案：This thin coat is so thin/cold（或 isn’t warm, 常用正向 This coat is too thin... / so thin that the little boy can’t wear it in winter）。',
+      '同义转换追问：把排好的这句还原成 so...that 复合句怎么说？答案：This coat is so thin that the little boy can’t wear it in winter.（把“薄外套不够暖和”转化为“外套太薄 so thin”，且还原成复合句后从句末尾须补回宾语代词 it。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'unique valid word order: S + isn’t + adj. (warm) + enough + for sb + to do (s2-s4-s1-s3-s5)',
@@ -577,7 +577,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '先看句子骨架 are ___ proud（修饰形容词必用副词），再启动“-ly 拼写特例警报”检查词尾字母 e！',
     explanation:
-      '① 判句子成分定词性：主系表骨架 We are proud... 已完整，空格位于系动词 are 与表语形容词 proud 之间，用来修饰形容词 proud（“真正地自豪”），必须将形容词 true 转换为副词。② 查拼写特例规则：绝大多数以不发音 e 结尾的形容词变副词时保留 e 直接加 -ly（如 polite → politely, wide → widely），但 true 是常考的“去 e 特例独苗”，必须去掉末尾的 e 再加 -ly，写作 truly。③ 核对拼写：严禁写成 truely，唯一正确答案为 truly。',
+      '① 判句子成分定词性：主系表骨架 We are proud... 已完整，空格位于系动词 are 与表语形容词 proud 之间，用来修饰形容词 proud（“真正地自豪”），必须将形容词 true 转换为副词。② 查拼写特例规则：绝大多数以不发音 e 结尾的形容词变副词时保留 e 直接加 -ly（如 polite → politely, wide → widely），但 true 是初中最常考的去 e 特例，必须去掉末尾的 e 再加 -ly，写作 truly。③ 核对拼写：严禁写成 truely，唯一正确答案为 truly。',
     pitfall_summary:
       '十个写错九个写成 truely！务必把“true → truly（去 e 变副词）”和“true → truth（去 e 加 th 变名词）”打包背死。',
     core_understanding:
@@ -624,7 +624,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 第一空定语位：位于冠词 The 与名词词组 traffic volunteers 之间作定语，需用形容词；friendly（友好的）虽以 -ly 结尾却是地道形容词（排除填名词 friend 的 C）。② 第二空状语位：修饰实义动词 greeted（问候），需用副词；friendly 是形容词绝不能直接修饰动词（排除 D），且 polite 变副词必须保留词尾 e 直接加 -ly 写作 politely（排除 B、C）。③ 第三空介词宾语位：介词 about 后需要名词核心词，road safety 意为“道路安全”，形容词 safe 变名词直接加 -ty 为 safety（印证排除 B、D）。综上选 A。',
     pitfall_summary:
-      '最易掉进两个连环错误：一是看到 friendly 以 -ly 结尾就误当成副词修饰 greeted；二是把 safe 的名词 safety 与副词 safely 混用。',
+      '最易犯下两个连环错误：一是看到 friendly 以 -ly 结尾就误当成副词修饰 greeted；二是把 safe 的名词 safety 与副词 safely 混用。',
     core_understanding:
       '“名词 + ly → 形容词”（friend→friendly, love→lovely, day→daily）；“形容词 + ly → 副词”（polite→politely, safe→safely）。',
     extension_tip:

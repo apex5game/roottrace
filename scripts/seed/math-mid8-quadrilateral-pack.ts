@@ -179,9 +179,9 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'D',
-        label: '$9$ 条边，每个内角 $140^\\circ$',
+        label: '$10$ 条边，每个内角 $144^\\circ$',
         misconception:
-          '混淆了“内角和是外角和的 3 倍”与“内角和比外角和多 3 倍”，误按 $(n - 2) \\times 180^\\circ = 1260^\\circ$ 求解',
+          '混淆了“内角和是外角和的 3 倍”与“内角和比外角和多 3 倍”（即 4 倍），误按 $(n - 2) \\times 180^\\circ = 4 \\times 360^\\circ = 1440^\\circ$ 求解',
       },
     ],
     correct_option: 'B',
@@ -294,7 +294,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '全等三角形没有“SSA”判定，决定了四边形也没有“一组对边平行、另一组对边相等”和“一组对边相等、一组对角相等”这两个平行四边形判定——几何结论的真伪追根溯源都由三角形全等决定。',
     extension_tip:
-      '家长追问：“如果要保留 $AD \\parallel BC$ 这个条件不变，把后面的 $AB = CD$ 换成哪一个角相等的条件，就能稳稳判定它是平行四边形？”（答：换成对角相等 $\\angle A = \\angle C$ 或同旁内角互补 $\\angle A + \\angle B = 180^\\circ$，就能推出 $AB \\parallel CD$，由两组对边分别平行判定！）',
+      '家长追问：“如果要保留 $AD \\parallel BC$ 这个条件不变，把后面的 $AB = CD$ 换成哪一个关于角的条件，就能稳稳判定它是平行四边形？”（答：换成对角相等 $\\angle A = \\angle C$（或 $\\angle B = \\angle D$），或同旁内角互补 $\\angle A + \\angle D = 180^\\circ$（或 $\\angle B + \\angle C = 180^\\circ$），就能推出 $AB \\parallel CD$，由两组对边分别平行判定！）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -952,7 +952,7 @@ const QUESTIONS: Question[] = [
         label:
           '第二步多余但结论没错：不需要证平行四边形，由 $AC = BD$ 直接根据“对角线相等的四边形是矩形”就能一步证出矩形',
         misconception:
-          '掉进了“对角线相等的四边形是矩形”的假命题错误：缺少平行四边形底盘时，对角线相等的四边形完全可以是等腰梯形甚至一般等对角线四边形',
+          '陷入了“对角线相等的四边形是矩形”的假命题误区：缺少平行四边形底盘时，对角线相等的四边形完全可以是等腰梯形甚至一般等对角线四边形',
       },
     ],
     correct_option: 'B',

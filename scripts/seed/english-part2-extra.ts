@@ -27,7 +27,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       explanation:
         '① 读懂句意：“格林先生去过北京三次，上个月他又去了一次。”\n② 判前半句：three times（三次）强调到目前为止的人生经历，且人已经回来了，要用现在完成时 has been（to）；A 项 has gone 表示“去了还没回来”，无法说“去了三次还没回”，D 项 went 不能体现截至目前的累计经历。\n③ 判后半句：last month（上个月）是明确的过去时间状语，与现在完成时互斥，必须用一般过去时 went，排除 C 项。\n④ 代入验算：Mr. Green has been to Beijing three times, and he went there again last month，语境与时态完全吻合，故选 B。',
       pitfall_summary:
-        '最容易踩两个错误：① 分不清 has been to（去过已回）与 has gone to（去了未回）；② 看到前半句用现在完成时，后半句忽略了 last month 也跟着误选完成时。',
+        '最容易犯两个错误：① 分不清 has been to（去过已回）与 has gone to（去了未回）；② 看到前半句用现在完成时，后半句忽略了 last month 也跟着误选完成时。',
       core_understanding:
         '记牢两句口诀：“去过已回 been，去了未回 gone”；一旦出现 last month / yesterday / ago 等具体过去时间，一律回归一般过去时。',
       extension_tip:
@@ -859,7 +859,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       pitfall_summary:
         '主动变被动时最容易在“省 to 动词”上栽跟头：看到原句写的是 made us wear，改写时顺手就把 wear 原封不动搬了过去，忘了补回不定式符号 to。',
       core_understanding:
-        '主动省 to、被动还 to 口诀：“一感（feel）二听（hear/listen to）三让（make/let/have）四看（see/watch/notice/look at），主动原形省掉 to，一变被动 to 必归！”',
+        '“主动省 to、被动还 to”核心考点：make、see、hear、notice 等动词在主动句中接不带 to 的动词原形（如 make sb. do / see sb. do），改为被动语态时必须补回不定式符号 to（be made to do / be seen to do / be heard to do）。注意并非所有“主动省 to”的词都能这样变被动：let 的被动通常改用 be allowed to do，have sb. do 一般不用被动语态。',
       extension_tip:
         '家长追问：把主动句 “Someone saw the boy enter the shop.”（see sb. do sth.）改成以 The boy 开头的被动句，enter 前面要加什么？（答：要加回 to！写成 The boy was seen to enter the shop.）',
       math_check: {
@@ -1301,7 +1301,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       explanation:
         '① 查 A 项：asked 表询问，whether … or not 表“是否”，I would join 是陈述语序，且主句过去时 asked 对应从句过去将来时 would join（主过从过），三要素全对！\n② 查 B 项：从句 where did Mom put 保留了助动词提前的疑问语序，应改为 where Mom put（put 的过去式仍为 put），错误。\n③ 查 C 项：“太阳每天从东方升起”是客观自然真理，即使主句是 told，从句也必须用一般现在时三单 rises，写过去式 rose 错误。\n④ 查 D 项：wonder（想知道）是一般现在时，从句中 who 本身作主语，针对明天晨会用将来时 will give，语序、引导词与时态全对！\n⑤ 查 E 项：介词 about 后面不能用 if 引导宾语从句，应改为 whether，错误。综上选 A、D。',
       pitfall_summary:
-        '最容易在 B 项和 E 项踩错误：B 项因为 put 的原形和过去式同形，有些同学没意识到 did 必须删掉；E 项则是忽略了介词 about 后禁用 if。',
+        '最容易在 B 项和 E 项出错：B 项因为 put 的原形和过去式同形，有些同学没意识到 did 必须删掉；E 项则是忽略了介词 about 后禁用 if。',
       core_understanding:
         '九年级宾语从句检查清单：① 语序永远“主语在前谓语在后”（疑问词本身作主语除外）；② 主过从过，唯独客观真理永葆一般现在时；③ 介词后、or not 旁、to do 前，只认 whether 不认 if。',
       extension_tip:
@@ -1378,46 +1378,46 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       role: 'practice',
       question_type: 'choice',
       prompt:
-        '结果状语从句辨析：It was ______ fine weather yesterday, and the lake water was ______ clear that we took dozens of photos by the bank.',
+        '双面 if 时态辨析：I wonder if it ______ tomorrow. If it ______, we will move the book fair indoors.',
       options: [
         {
           key: 'A',
-          label: 'so; so',
+          label: 'rains; rains',
           misconception:
-            '第一空落脚的核心词是不可数名词 weather（fine 只是修饰 weather 的形容词），修饰名词短语必须用 such，不能用副词 so。',
+            '第一句中的 if 跟在动词 wonder 后意为“是否”，引导宾语从句而非条件状语从句，询问明天是否下雨应正常使用一般将来时 will rain。',
         },
         {
           key: 'B',
-          label: 'such; so',
+          label: 'will rain; rains',
         },
         {
           key: 'C',
-          label: 'such a; so',
+          label: 'will rain; will rain',
           misconception:
-            'weather（天气）是不可数名词，前面绝对不能加不定冠词 a，应直接用 such fine weather。',
+            '第二句中的 If 意为“如果”，引导条件状语从句，与主句 will move 搭配必须遵循“主将从现”，从句不能加 will，应改用一般现在时三单 rains。',
         },
         {
           key: 'D',
-          label: 'such; such',
+          label: 'will rain; rain',
           misconception:
-            '第二空 that 前面只有形容词 clear（清澈的），没有任何名词跟随，修饰单纯的形容词或副词必须用 so，不能用 such。',
+            '第二句虽然按“主将从现”选用了一般现在时，但忽略了从句主语 it 是第三人称单数，实义动词 rain 必须加 -s 变为 rains。',
         },
       ],
       correct_option: 'B',
       solving_tip:
-        '选 so 还是 such，不要看紧挨空格的第一个词（两处第一个词都是形容词）！往后看到底“落脚点”有没有名词：落脚是名词用 such（再查可不可数定要不要 a），落脚只剩形容词/副词用 so！',
+        '看到两个 if 先辨身份：跟在动词 wonder/know 后译为“是否”的是宾语从句（明天发生正常用 will）；放在分句开头译为“如果”的是条件状语从句（严格执行主将从现并检查三单）！',
       explanation:
-        '① 读懂句意：“昨天天气如此晴好，而且湖水如此清澈，以至于我们在岸边拍了好几十张照片。”前后两处都表达“如此……以至于……”的结果状语从句。\n② 突破第一空（such + 形容词 + 不可数名词）：空格后面是名词短语 fine weather，中心词是名词 weather，修饰名词词组必须用形容词 such（排除 A 项 so）；同时 weather 是高频不可数名词，绝不能加不定冠词 a（排除 C 项 such a），故第一空填 such。\n③ 突破第二空（so + 形容词 + that）：第二空与连词 that 之间只有一个纯形容词 clear（清澈的），后面没有带任何名词，修饰形容词或副词必须用副词 so（排除 D 项 such）。\n④ 对照核验：such fine weather 与 so clear that… 搭配严密地道，故选 B。',
+        '① 判定第一空（宾语从句）：第一句 if 紧跟在及物动词 wonder 之后，意为“是否（whether）”，引导宾语从句；询问明天（tomorrow）是否下雨属于尚未发生的将来事件，不适用“主将从现”，应正常使用一般将来时 will rain（排除 A 项）。\n② 判定第二空（条件状语从句）：第二句 If 意为“如果”，引导条件状语从句，主句 we will move... 为一般将来时，从句必须遵循“主将从现”，用一般现在时代替将来时（排除多加了 will 的 C 项）。\n③ 核对三单主谓一致：条件从句主语 it 是第三人称单数，实义动词 rain 必须加 -s 变为 rains（排除用原形的 D 项）。故正确答案为 B。',
       pitfall_summary:
-        '八年级下册结果状语从句最容易踩两颗雷：一是看到空格后紧挨着形容词 fine 就条件反射选了 so（没往后看中心词 weather）；二是记住了选 such，却顺嘴背出“such a…”选了 C 项 such a fine weather，掉进了不可数名词加冠词的错误！',
+        '学生学完“主将从现”后容易见 if 就套用一般现在时，误把动词后表“是否”的宾语从句也填成 rains；或者分清了后半句是条件从句，却漏掉三单主语 it 的词尾 -s。',
       core_understanding:
-        '四句口诀彻底通关 `so ... that` 与 `such ... that`：① 名词核心归 such——可数单数 `such + a/an + adj. + 单数名词`（such a nice day），复数或不可数去掉冠词 `such + adj. + 复数/不可数名词`（such fine weather）；② 形副核心归 so——`so + adj./adv. + that`（so clear that）；③ 唯一特例“多多少少还用 so”——名词前若出现表示数量的 `many / much / few / little`，一律改用 `so`（如 so many photos that…）！',
+        '“主将从现”只管时间和条件状语从句，不管宾语从句！区分口诀：动词后面译“是否”，明日之事照用 will；分句开头译“如果”，主将从现查三单。',
       extension_tip:
-        '家长追问：如果把第一句里的不可数名词 weather 换成可数单数 day，“昨天是如此晴好的一天（It was ___ fine day yesterday）”，横线上该填 such 还是 such a？（答：要填 such a！因为 day 是单数可数名词，必须带冠词 a：such a fine day。）',
+        '家长追问：把“我不知道她下周什么时候回来”和“她下周回来时我会去接她”里两个 when 从句的动词 return 填出来，分别填什么？（答：第一句译“什么时候”是宾语从句，填 will return；第二句译“当……时”是时间状语从句，主将从现且主语 she 是三单，填 returns。）',
       math_check: {
         kind: 'rule_verified',
         rule_note:
-          'result adverbial clauses: such + adj. + uncountable noun (such fine weather, no article a); so + standalone adjective + that (so clear that)',
+          "dual-if contrast: object clause after wonder ('whether') takes future will rain with tomorrow; conditional clause ('if') follows future-main/present-subordinate rule with 3sg rains",
       },
       verify: V_EXTRA,
     },

@@ -586,23 +586,23 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'numeric_or_fraction',
     prompt:
-      '在 $\\triangle ABC$ 中，$AD$ 是 $\\angle BAC$ 的平分线（点 $D$ 在边 $BC$ 上），过点 $D$ 分别作 $DE \\perp AB$ 于点 $E$，$DF \\perp AC$ 于点 $F$。已知 $AB = 9\\text{ cm}$，$AC = 7\\text{ cm}$，且 $\\triangle ABC$ 的面积为 $32\\text{ cm}^2$，则点 $D$ 到边 $AB$ 的距离 $DE$ 是多少 $\\text{cm}$？',
-    correct_value: '4',
+      '在 $\\triangle ABC$ 中，$AD$ 是 $\\angle BAC$ 的平分线（点 $D$ 在边 $BC$ 上），过点 $D$ 分别作 $DE \\perp AB$ 于点 $E$，$DF \\perp AC$ 于点 $F$。已知 $AB = 9\\text{ cm}$，$AC = 7\\text{ cm}$，且 $\\triangle ABC$ 的面积为 $24\\text{ cm}^2$，则点 $D$ 到边 $AB$ 的距离 $DE$ 是多少 $\\text{cm}$？',
+    correct_value: '3',
     unit: 'cm',
     input_hint: '直接填写数字',
     solving_tip: '抓住“角平分线 + 两边垂线 + 三角形面积”铁三角组合：由 $DE = DF$ 设公共高为 $h$，把大三角形拆成左右两个小三角形列等面积方程！',
     explanation:
-      '① 用角平分线性质导等高：因为 $AD$ 平分 $\\angle BAC$，且 $DE \\perp AB$，$DF \\perp AC$，所以 $DE = DF$；② 割补法列等面积方程：将 $\\triangle ABC$ 沿 $AD$ 拆分为 $\\triangle ABD$ 与 $\\triangle ACD$，则 $S_{\\triangle ABC} = S_{\\triangle ABD} + S_{\\triangle ACD} = \\frac{1}{2} \\cdot AB \\cdot DE + \\frac{1}{2} \\cdot AC \\cdot DF$；③ 代入数据求解：因 $DF = DE$，得 $\\frac{1}{2} \\times (9 + 7) \\times DE = 32$，即 $8 \\cdot DE = 32$，解得 $DE = 4\\text{ cm}$；④ 验算：$\\frac{1}{2}\\times 9\\times 4 + \\frac{1}{2}\\times 7\\times 4 = 18 + 14 = 32\\text{ cm}^2$，完全正确。',
+      '① 用角平分线性质导等高：因为 $AD$ 平分 $\\angle BAC$，且 $DE \\perp AB$，$DF \\perp AC$，所以 $DE = DF$；② 割补法列等面积方程：将 $\\triangle ABC$ 沿 $AD$ 拆分为 $\\triangle ABD$ 与 $\\triangle ACD$，则 $S_{\\triangle ABC} = S_{\\triangle ABD} + S_{\\triangle ACD} = \\frac{1}{2} \\cdot AB \\cdot DE + \\frac{1}{2} \\cdot AC \\cdot DF$；③ 代入数据求解：因 $DF = DE$，得 $\\frac{1}{2} \\times (9 + 7) \\times DE = 24$，即 $8 \\cdot DE = 24$，解得 $DE = 3\\text{ cm}$；④ 验算：$\\frac{1}{2}\\times 9\\times 3 + \\frac{1}{2}\\times 7\\times 3 = 13.5 + 10.5 = 24\\text{ cm}^2$，完全正确。',
     pitfall_summary:
-      '计算三角形面积时最容易漏乘 $\\frac{1}{2}$，把 $(9 + 7) \\times DE = 32$ 错算成 $DE = 2\\text{ cm}$；列式时务必先把 $\\frac{1}{2}$ 写在最前面！',
+      '计算三角形面积时最容易漏乘 $\\frac{1}{2}$，把 $(9 + 7) \\times DE = 24$ 错算成 $DE = 1.5\\text{ cm}$；列式时务必先把 $\\frac{1}{2}$ 写在最前面！',
     core_understanding:
       '“角平分线 + 面积法”是八年级几何的高频常用搭配，同时顺带证明了角平分线比例定理 $S_{\\triangle ABD} : S_{\\triangle ACD} = AB : AC = 9 : 7$（等高三角形面积比等于底之比）。',
     extension_tip:
       '顺势追问：在本题条件下，$\\triangle ABD$ 与 $\\triangle ACD$ 的面积之比是多少？（答案：因为它们的高 $DE = DF$ 相等，所以面积比等于底边之比 $AB : AC = 9 : 7$。）',
     math_check: {
       kind: 'rational_eval',
-      expression: '32 * 2 / (9 + 7)',
-      expected: '4',
+      expression: '24 * 2 / (9 + 7)',
+      expected: '3',
     },
     verify: V,
   },
@@ -749,7 +749,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'error_spot',
     prompt:
-      '【分步找错】在 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，点 $E$ 在边 $AB$ 上且 $\\angle AED = 60^\\circ$，$DE = 5\\text{ cm}$；过点 $D$ 作 $DF \\perp AC$ 于点 $F$，测得 $DF = 4\\text{ cm}$。已知 $AB = 10\\text{ cm}$，求 $\\triangle ABD$ 的面积。某同学书写了如下四步解答，请找出**最早出错**的一步并选出正确订正：',
+      '【分步找错】在 $\\triangle ABC$ 中，$AD$ 平分 $\\angle BAC$，点 $E$ 在边 $AB$ 上（$DE$ 与 $AB$ 不垂直），$DE = 5\\text{ cm}$；过点 $D$ 作 $DF \\perp AC$ 于点 $F$，测得 $DF = 4\\text{ cm}$。已知 $AB = 10\\text{ cm}$，求 $\\triangle ABD$ 的面积。某同学书写了如下四步解答，请找出**最早出错**的一步并选出正确订正：',
     steps: [
       {
         id: 'step1',
@@ -781,8 +781,8 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'C',
-        label: '因为 $\\angle AED = 60^\\circ$，所以底边 $AB$ 上的高应等于斜边 $DE$ 的一半即 $2.5\\text{ cm}$',
-        misconception: '把直角三角形中 $30^\\circ$ 所对直角边等于斜边一半用到了 $60^\\circ$ 对边上，且违背了已知高必等于 $DF = 4\\text{ cm}$ 的事实',
+        label: '因为 $DE$ 与 $AB$ 不垂直，所以底边 $AB$ 上的高应取斜线段 $DE$ 的一半即 $2.5\\text{ cm}$',
+        misconception: '在没有特殊角和直角三角形依据的情况下凭空将斜线段折半当高，忽略了过点 $D$ 作 $DH \\perp AB$ 后由角平分线性质可直接得高 $DH = DF = 4\\text{ cm}$',
       },
       {
         key: 'D',
@@ -791,10 +791,10 @@ const QUESTIONS: Question[] = [
       },
     ],
     correct_option: 'A',
-    misconception_hint: '题中的 $\\angle AED = 60^\\circ \\neq 90^\\circ$，$DE = 5\\text{ cm}$ 只是出题人故意放的干扰斜线段！真正的垂直距离必须作 $DH \\perp AB$，且由角平分线性质得 $DH = DF = 4\\text{ cm}$！',
-    solving_tip: '凡用角平分线性质，必先核查“有没有垂直（$90^\\circ$）符号”！看到 $\\angle AED = 60^\\circ$ 立刻警觉 $DE$ 是斜线陷阱，果断自己作垂线！',
+    misconception_hint: '题中的 $DE$ 与 $AB$ 并不垂直，$DE = 5\\text{ cm}$ 只是出题人故意放的干扰斜线段！真正的垂直距离必须作 $DH \\perp AB$，且由角平分线性质得 $DH = DF = 4\\text{ cm}$！',
+    solving_tip: '凡用角平分线性质，必先核查“有没有垂直（$90^\\circ$）符号”！看到 $DE$ 与 $AB$ 不垂直立刻警觉 $DE$ 是斜线陷阱，果断自己作垂线！',
     explanation:
-      '① 定位最早出错步骤：第一步提取已知条件无误；第二步直接把与 $AB$ 夹角为 $60^\\circ$ 的斜线段 $DE = 5\\text{ cm}$ 当作点 $D$ 到 $AB$ 的距离（即三角形的高），违背了点到直线的距离以及三角形高都必须“垂直于底边”的定义，故最早出错在 step2；② 正确辅助线与订正：过点 $D$ 作 $DH \\perp AB$ 于点 $H$，因为 $AD$ 平分 $\\angle BAC$，$DH \\perp AB$，$DF \\perp AC$，由角平分线性质定理得 $DH = DF = 4\\text{ cm}$；③ 算出正确面积：$S_{\\triangle ABD} = \\frac{1}{2} \\times AB \\times DH = \\frac{1}{2} \\times 10 \\times 4 = 20\\text{ cm}^2$，故选 A。',
+      '① 定位最早出错步骤：第一步提取已知条件无误；第二步直接把与 $AB$ 不垂直的斜线段 $DE = 5\\text{ cm}$ 当作点 $D$ 到 $AB$ 的距离（即三角形的高），违背了点到直线的距离以及三角形高都必须“垂直于底边”的定义，故最早出错在 step2；② 正确辅助线与订正：过点 $D$ 作 $DH \\perp AB$ 于点 $H$，因为 $AD$ 平分 $\\angle BAC$，$DH \\perp AB$，$DF \\perp AC$，由角平分线性质定理得 $DH = DF = 4\\text{ cm}$；③ 算出正确面积：$S_{\\triangle ABD} = \\frac{1}{2} \\times AB \\times DH = \\frac{1}{2} \\times 10 \\times 4 = 20\\text{ cm}^2$，故选 A。',
     pitfall_summary:
       '命题人最爱在角平分线的一侧画垂线（$DF = 4$）、另一侧故意画一条更长的斜线（$DE = 5$）做诱饵；记住“无垂直，不相等，自己补垂线”！',
     core_understanding:
@@ -803,7 +803,7 @@ const QUESTIONS: Question[] = [
       '趁热打铁：若在题中再补充已知 $AC = 8\\text{ cm}$，那么整个 $\\triangle ABC$ 的总面积是多少？（答案：$S_{\\triangle ACD} = \\frac{1}{2} \\times 8 \\times 4 = 16\\text{ cm}^2$，总面积为 $20 + 16 = 36\\text{ cm}^2$。）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: 'step2误将60°斜线段DE=5当高；应作DH⊥AB得高DH=DF=4，面积10*4/2=20',
+      rule_note: 'step2误将非垂直斜线段DE=5当高；应作DH⊥AB得高DH=DF=4，面积10*4/2=20',
     },
     verify: V,
   },

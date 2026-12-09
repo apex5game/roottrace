@@ -96,18 +96,18 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
   // =========================================================================
   'q.eng.nouns-count-plural.1': {
     solving_tip:
-      '先确定四个选项里的核心名词 advice（建议）：在动笔前先问自己一句——“advice 在英语里能不能一个一个数？”定好可数性再筛选项。',
+      '先确定四个选项里的核心名词 paper（纸）：在动笔前先问自己一句——“paper 表示纸张时在英语里能不能按张直接数？”定好可数性再筛选项。',
     explanation:
-      '① 先理解句意：“老师就如何学好数学给了我们一些好建议。”\n' +
-      '② 判定核心词属性：advice（建议、忠告）在英语中是典型的抽象不可数名词——既没有单数冠词，也没有复数词尾。\n' +
-      '③ 逐项排查：A 项多了不定冠词 a（不可数名词前不能直接加 a/an）；B 项错误地加了复数 -s（没有 advices 这个词）；D 项用了 many（many 只能修饰可数名词复数）；C 项用 some（既可接可数复数也可接不可数名词）修饰 good advice，完全正确。\n' +
-      '④ 自检替换：若想用可数名词表达“建议”，必须换成 suggestion（some good suggestions），故选 C。',
+      '① 先理解句意：“妈妈，我能拿一些白纸来画画吗？”\n' +
+      '② 判定核心词属性：paper（纸、纸张）在英语中是典型的物质类不可数名词——既不能直接加不定冠词 a，也没有复数词尾 -s。\n' +
+      '③ 逐项排查：A 项多了不定冠词 a（不可数名词前不能直接加 a/an）；B 项错误地加了复数 -s（表示“纸张”时不能写 papers）；D 项用了 many（many 只能修饰可数名词复数）；C 项用 some（既可接可数复数也可接不可数名词，且在希望得到肯定回答的请求句 Can I have...? 中保留 some）修饰 white paper，完全正确。\n' +
+      '④ 自检替换：若想表达“一张白纸”，必须借用量词说 a piece of white paper，故选 C。',
     pitfall_summary:
-      '中文里常说“一条好建议、许多好建议”，孩子把中文量词“一条”直接等同于英语的 a，或把“许多”直接译成 many + advices，掉进中英可数性差异的错误。',
+      '中文里常说“一张白纸、许多张白纸”，孩子容易把中文的“一张”直接等同于英语的 a，或把“许多纸”译成 many + papers，陷入中英可数性差异的误区。',
     core_understanding:
-      '英语不可数名词遵守“三不原则”：前面不直接加 a/an，词尾不加复数 -s，前面不用 many/few 修饰（改用 much/little/some/a lot of）。熟记 advice（不可数）与 suggestion（可数）这对双胞胎，能直接快速解决初中感叹句与完形填空高频考点。',
+      '英语不可数名词遵守“三不原则”：前面不直接加 a/an，词尾不加复数 -s，前面不用 many 修饰（改用 some / much / a lot of）。熟记 paper（纸）、bread（面包）、milk（牛奶）、homework（家庭作业）等高频不可数名词，需要计数时借用量词 piece / glass / bottle。',
     extension_tip:
-      '家长追问：“如果非要表达‘一条好建议’，英语怎么说才地道？”——a piece of good advice（借用量词 piece 来计数）。',
+      '家长追问：“如果只想向妈妈要‘一张白纸’，英语怎么说才地道？”——a piece of white paper（借用量词 piece 来计数；如果是两张白纸，只把 piece 变复数：two pieces of white paper）。',
   },
   'q.eng.nouns-count-plural.2': {
     solving_tip:
@@ -126,18 +126,18 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
   },
   'q.eng.nouns-count-plural.3': {
     solving_tip:
-      '拿到多选题先圈出每句的主角名词：A 的 weather、B 的 news、C 的 teeth、D 的 sheeps，逐一用“可不可数？复数规不规则？”两把尺子量一量。',
+      '拿到多选题先圈出每句的主角名词：A 的 bread、B 的 milk、C 的 children、D 的 sheeps，逐一用“可不可数？复数规不规则？”两把尺子量一量。',
     explanation:
-      '① 检查 A 项：weather（天气）是不可数名词，What 引导的感叹句修饰不可数名词时绝不能加 a，应改为“What fine weather today!”，故 A 错。\n' +
-      '② 检查 B 项：谚语“没有消息就是好消息”，news（新闻、消息）虽然天生以字母 s 结尾，但它不是复数，而是不可数名词，作主语时谓语动词用单数 is，故 B 正确。\n' +
-      '③ 检查 C 项：“每天刷两次牙”，刷牙不止刷一颗，tooth（牙齿）的不规则复数是把 oo 变为 ee，即 teeth，故 C 正确。\n' +
+      '① 检查 A 项：bread（面包）是不可数名词，前面不能直接加不定冠词 a（与可数的 an apple 并列时极易顺嘴带出 a），应改为“some bread”或“a piece of bread”，故 A 错。\n' +
+      '② 检查 B 项：“新鲜牛奶对我们的健康有好处”，milk（牛奶）是不可数名词，没有复数形式，作主语时谓语动词一律用单数 is，故 B 正确。\n' +
+      '③ 检查 C 项：“两个孩子正在扫地”，前面有数词 Two，child（孩子）的不规则复数是 children（后接复数谓语 are sweeping），故 C 正确。\n' +
       '④ 检查 D 项：sheep（绵羊）是“单复数同形”名词，五只绵羊仍是 five sheep，不能加 -s，故 D 错。综上正确选项为 B、C。',
     pitfall_summary:
-      '两个最迷惑眼睛的假象：看到 weather 前面有形容词 fine 就顺嘴加上 What a fine...；看到 news 末尾自带字母 s 就误当成复数配 are，看到 sheep 前有 five 就顺手加 s。',
+      '两个最容易看走眼的陷阱：一是 A 项前面刚写了可数的 an apple，后面遇到不可数的 bread 也顺手加上了 a；二是 D 项看到数词 five 就习惯性给单复同形的 sheep 加上 -s。',
     core_understanding:
-      '名词单复数要防“两类伪装者”：① 长着 s 尾巴却是不可数/单数的词（news 新闻、maths 数学、physics 物理），谓语一律用单数；② 数量变多长相却丝毫不变的“单复数同形词”（sheep 绵羊、deer 鹿、fish 鱼条数、Chinese 中国人）。',
+      '小学名词单复数必过三关：① 不可数饮食与日常词（bread 面包、milk 牛奶、water 水、paper 纸、homework 作业）前不加 a/an、后不加 -s、作主语配单数谓语 is；② 核心不规则复数（child → children，tooth → teeth，foot → feet）；③ 数量变多长相不变的“单复数同形词”（sheep 绵羊、deer 鹿）。',
     extension_tip:
-      '家长追问：“‘山上有三只鹿和五只鹅’里，deer 和 goose 分别怎么变复数？”——three deer（单复同形）and five geese（oo 变 ee，和 tooth → teeth 同规律）。',
+      '家长追问：“‘山上有三只小鹿和四个孩子’里，deer 和 child 分别怎么变复数？”——three deer（单复同形，不加 -s）and four children（不规则复数，不写 childs）。',
   },
   'q.eng.nouns-count-plural.4': {
     solving_tip:
@@ -373,7 +373,7 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
     pitfall_summary:
       '孩子在写疑问句和否定句时，眼睛紧挨着三单主语 your father，手就会不由自主地写出 father goes，忘了句首的 Does 已经替它完成了三单变形。',
     core_understanding:
-      '记住“三单能量守恒定律”：一个简单句分句里，第三人称单数的 -s/-es 标志只准出现一次！肯定句没助动词，-es 穿在实义动词身上（father goes）；疑问句/否定句请来了 Does / doesn’t，-es 被助动词收走，实义动词立刻打回原形（Does father go / father doesn’t go）。',
+      '在同一组谓语（助动词与实义动词之间）里，第三人称单数的 -s/-es 标志只出现一次：肯定句没有助动词时，-s/-es 加在实义动词上（father goes）；疑问句或否定句请出 Does / doesn’t 后，-es 被助动词收走，后面的实义动词立即还原为原形（Does father go / father doesn’t go）。注意：若同一三单主语带有并列的多个实义动词谓语，则每个并列谓语动词都要用三单（如 He gets up early and goes to school.）。',
     extension_tip:
       '家长追问：“把这句改成否定句‘我爸爸不坐地铁上班’，go 要不要加 -es？”——不加！My father doesn’t go to work by subway.（doesn’t 后同样还原为 go）。',
   },
@@ -805,7 +805,7 @@ const EXTRA_QUESTIONS: Question[] = [
       '③ 分析第二空（以 -o 结尾的名词复数）：a basket of fresh red...（一篮子新鲜红西红柿）表示不止一个；tomato 以字母 o 结尾，属于需要加 -es 变复数的核心词，应写作 tomatoes（排除漏写 e 的 C）。\n' +
       '④ 两空合起来为“sheep; tomatoes”，故选 B。',
     pitfall_summary:
-      '孩子逛“英语农场”最常踩两个相反的错误：该保持不变的 sheep 忍不住给它加上了 -s（写成 sheeps）；该加 -es 的 tomato / potato 却偷懒只加了一个 -s（写成 tomatos / potatos）。',
+      '孩子逛“英语农场”最常犯两个相反的错误：该保持不变的 sheep 忍不住给它加上了 -s（写成 sheeps）；该加 -es 的 tomato / potato 却偷懒只加了一个 -s（写成 tomatos / potatos）。',
     core_understanding:
       '把小学 PEP 农场与日常高频特殊复数对照记牢：① 动物单复同形三伙伴——sheep（绵羊）、deer（小鹿）、fish（指数几条鱼时，如 three fish）；② 以 o 结尾分两队——有生命的农作物代表 tomatoes（西红柿）、potatoes（土豆）加 -es，而无生命的日常物品 photos（照片）、zoos（动物园）、pianos（钢琴）直接加 -s！',
     extension_tip:
@@ -823,27 +823,27 @@ const EXTRA_QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'true_false',
     prompt:
-      '【病句辨析】判断句子是否正确：“We found many useful informations about space travel on the Internet.”',
+      '【病句辨析】判断句子是否正确：“We don’t have many homeworks on weekends, so we can play football in the park.”',
     correct_boolean: false,
     misconception_hint:
-      'information（信息、资料）在英语里可数还是不可数？能不能加 -s 和用 many 修饰？',
+      'homework（家庭作业）在英语里可数还是不可数？能不能加 -s 和用 many 修饰？',
     solving_tip:
-      '先圈出核心名词 informations 和它前面的修饰词 many：立刻调出脑海里的“高频不可数名词黑名单”，查查 information 在不在榜上！',
+      '先圈出核心名词 homeworks 和它前面的修饰词 many：立刻调出脑海里的“小学高频不可数名词清单”，查查 homework 在不在榜上！',
     explanation:
-      '① 先理解句意：“我们在网上找到了许多关于太空旅行的有用信息。”\n' +
-      '② 找出第一处错误（词尾误加 -s）：information（信息、资料）和 advice（建议）、homework（家庭作业）、furniture（家具）一样，是常见的不可数名词，永远没有复数形式 informations！\n' +
-      '③ 找出第二处错误（限定词误用 many）：many 只能修饰可数名词复数；修饰不可数名词 information 要把 many 改成 much、some 或 a lot of / lots of。\n' +
-      '④ 正确句子应改为“We found a lot of / some useful information about space travel on the Internet.”，故原句判断为错误（false）。',
+      '① 先理解句意：“我们周末没有很多家庭作业，所以可以去公园踢足球。”\n' +
+      '② 找出第一处错误（词尾误加 -s）：homework（家庭作业）和 housework（家务）、paper（纸）、weather（天气）、bread（面包）一样，是小学阶段最常考的不可数名词，永远没有复数形式 homeworks！\n' +
+      '③ 找出第二处错误（限定词误用 many）：many 只能修饰可数名词复数；在否定句中修饰不可数名词 homework，要把 many 改成 much 或 a lot of / lots of。\n' +
+      '④ 正确句子应改为“We don’t have much / a lot of homework on weekends, so we can play football in the park.”，故原句判断为错误（false）。',
     pitfall_summary:
-      '中文说“许多条有用的资料/信息”，孩子很容易把“信息、作业、家具”想象成一件件可以数的东西，接连踩中“many + 不可数名词”和“不可数名词加 -s”两个连环错误。',
+      '中文说“很多项作业、好几门作业”，孩子很容易把“家庭作业”想象成一件件可以数的东西，接连犯下“many + 不可数名词”和“不可数名词加 -s”两处错误。',
     core_understanding:
-      '把这批高频不可数名词（不少在中文里听起来像能一条一件地数）编成口诀锁死：“建议（advice）信息（information）和新闻（news），作业（homework）家具（furniture）天气（weather）——前不加 a 后无 s，不用 many 用 much/some，一条一件借 piece！”',
+      '把小学阶段最容易误当成可数的日常不可数名词编成口诀锁死：“作业（homework）家务（housework）和天气（weather），纸张（paper）面包（bread）加牛奶（milk）——前不加 a 后无 s，不用 many 用 much/some/a lot of！”',
     extension_tip:
-      '家长追问：“想说‘今天我们有很多家庭作业’，能写成 We have many homeworks today 吗？应该怎么改才对？”——答案：不能！homework 同样是不可数名词，不加 s 也不用 many，应说 We have a lot of / lots of homework today.（much homework 多用于否定句和疑问句，如 We don’t have much homework.）',
+      '家长追问：“如果改成肯定句‘今天我们有很多家庭作业’，怎么说最自然？”——答案：We have a lot of / lots of homework today.（肯定句常用 a lot of / lots of 修饰 homework，词尾同样绝不加 -s；否定句和疑问句常用 much homework。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'information is uncountable: cannot take plural -s or determiner many (use much / some / a lot of useful information)',
+        'homework is uncountable: cannot take plural -s or determiner many (use much / a lot of homework in negative sentence)',
     },
     verify: V_EXTRA,
   },
@@ -1503,7 +1503,7 @@ const EXTRA_QUESTIONS: Question[] = [
     misconception_hint:
       '紧盯两条规则：① 句中只要出现助动词 Does 或 doesn’t，后面的实义动词必须脱掉 -es 变回原形（警惕双重三单干扰项！）；② 肯定句三单主语 he 后，以 ch 结尾的 watch 要加 -es。',
     solving_tip:
-      '先看句子类型（疑问、肯定还是否定），再查主语是三单（your grandpa / he / she）还是复数（they）：牢记“一个分句里三单标志 -es 最多只出现一次”！',
+      '先看句子类型（疑问、肯定还是否定），再查主语是三单（your grandpa / he / she）还是复数（they）：牢记“助动词 Does / doesn’t 和后面的实义动词之间，三单标志 -es 只出现一次”！',
     explanation:
       '① 第 1 句配 watch（r4）：句首已经请出了三单助动词 Does，“照妖镜”后实义动词必须还原为动词原形 watch。\n' +
       '② 第 2 句配 watches（r1）：前半句说里奥热爱篮球，后半句为肯定句；主语 he 是第三人称单数，watch 以 ch 结尾，变三单加 -es 为 watches。\n' +

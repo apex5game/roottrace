@@ -289,6 +289,19 @@ describe('Answer-form grading details', () => {
       .join('');
     const res = gradeQuestionSubmission(q, { kind: 'fill_blank', rawInput: ` ${fullWidth} `, responseMs: 8000 }, 0);
     expect(res.isCorrect).toBe(true);
+
+    const ineqQ = byId('q.eq.inequality-system.4');
+    expect(
+      gradeQuestionSubmission(ineqQ, { kind: 'fill_blank', rawInput: 'm ⩽ 2', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(true);
+    expect(
+      gradeQuestionSubmission(ineqQ, { kind: 'fill_blank', rawInput: 'm≤ 2', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(true);
+
+    const dirQ = byId('q.phy.charge-current-direction.3');
+    expect(
+      gradeQuestionSubmission(dirQ, { kind: 'fill_blank', rawInput: '乙 -> 甲', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(true);
   });
 
   it('provides 9 verified questions per topic (125 topics, 1125 total) with full 5-dimension deep explanations', () => {

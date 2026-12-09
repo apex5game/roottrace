@@ -110,8 +110,8 @@ const TOPICS: Topic[] = [
         answer: "① ninth　② hundreds　③ Sam and Peter's",
       },
       mistake_contrast: {
-        wrong: "About five hundreds pupils celebrated Teacher's Day on their the twelfth school art show.",
-        correct: "About five hundred pupils celebrated Teachers' Day on their twelfth school art show.",
+        wrong: "About five hundreds pupils celebrated Teacher's Day at their the twelfth school art show.",
+        correct: "About five hundred pupils celebrated Teachers' Day at their twelfth school art show.",
         analysis:
           "这句话连续踩中三个经典错误：① five 是具体数字，hundred 表确数时不能加 -s（应为 five hundred pupils）；② 教师节是全体教师的节日，必须用复数名词 teachers 的所有格，以 s 结尾只加撇号（Teachers' Day）；③ 序数词 twelfth 前已有形容词性物主代词 their，必须去掉定冠词 the。",
       },
@@ -333,7 +333,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '区分“动名词作主语的陈述句（Walking on the path is safe.）”与“无主语的祈使句（Walk on the path, please!）”：前者后面还有谓语动词 is，后者本身就需要动词原形作谓语。',
     extension_tip:
-      '追问变式：怎么给 B 项加两个词，让“Walking on the grass...”变成语法正确的陈述句班规？（答案：Walking on the grass is not allowed.）',
+      '追问变式：如果去掉 B 项末尾的“, please!”，怎么在“Walking on the stone path”后面加两个词，让它变成动名词作主语的正确陈述句？（答案：Walking on the stone path is safe.）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'Never+原形、No+名词复数、Let+宾格+原形正确性与 *V-ing+please 病句辨析核验',
@@ -415,7 +415,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'error_spot',
     prompt:
-      '小华在制作班级《微机室文明守则（Computer Room Rules）》英文海报价签时，分四步写下了四条句子。请找出**最早出现语法错误**的那一步，并选出正确的订正方案：',
+      '小华在制作班级《微机室文明守则（Computer Room Rules）》英文海报时，分四步写下了四条句子。请找出**最早出现语法错误**的那一步，并选出正确的订正方案：',
     steps: [
       {
         id: 'step1',

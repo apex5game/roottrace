@@ -71,11 +71,11 @@ const TOPICS: Topic[] = [
     id: 'eng.wh-family-questions',
     subject: 'english',
     name: '特殊疑问词家族精准辨析（Who/Whose, How many/much/often/long/soon 与三大 like 问句）',
-    grade: 5,
-    stage: '小学',
+    grade: 7,
+    stage: '初中',
     module: 'eng_clauses',
     standard: '精准辨析 Who/Whose 与 What/Which，掌握 How many/much/often/long/soon/far 与答语信号对位，区分三大 like 问句',
-    curriculum_ref: '英语课标（2022）二级语法及人教PEP版五下 Unit 2、初中（2024）七上 Units 6–7 & 七下 Unit 3',
+    curriculum_ref: '英语课标（2022）二级至三级语法；人教版初中英语（2024）七年级上册 Units 6–7、七年级下册 Unit 3（衔接人教PEP版五下 Unit 2）',
     mastery: '能依据答语信号词（所有格、频度词、for 时间段、in 时间段、距离）直接选出对应疑问词，分清 Whose + 名词打包提问及三大 like 问句的外貌、性格与喜好分工',
     study_guide: {
       concept_plain:
@@ -144,12 +144,12 @@ const QUESTIONS: Question[] = [
     role: 'primary',
     question_type: 'choice',
     prompt:
-      '阅读句子并选出三处空格完全正确的时间介词组合：\n"Our winter camp starts ______ 9:00 ______ January, and we arrived there ______ a cold snowy morning."',
+      '阅读句子并选出三处空格完全正确的时间介词组合：\n"Our winter camp started ______ 9:00 every day ______ January, and we first arrived there ______ a cold snowy morning."',
     options: [
       {
         key: 'A',
         label: 'in; on; in',
-        misconception: '把钟点 9:00 和月份 January 的介词用法记反，且第三空看到 morning 就盲填 in，忽略了具体特征修饰语',
+        misconception: '9:00 是精确钟点应用 at 而非 in，January 是月份应用 in 而非 on，且第三空看到 morning 就盲填 in，忽略了具体特征修饰语',
       },
       {
         key: 'B',
@@ -545,7 +545,7 @@ const QUESTIONS: Question[] = [
       '① 审答语定提问方向：答语“It’s Emma’s.”使用了名词所有格，回答的是“这本词典是谁的”，针对物品归属提问；\n② 审句法结构验词性：空格后面紧跟单数名词 dictionary，再接谓语动词 is lying，说明空格处需要一个能作定语修饰名词的疑问词，构成打包疑问词组“______ dictionary（谁的词典）”；\n③ 排除同音干扰项：Who’s 是 Who is 的缩写，若填入会造成一句出现两个 is（Who is dictionary is lying...）的严重语病，因此唯一正确答案是 Whose。',
     pitfall_summary: '听力和拼写中最容易把 Whose（谁的）与 Who’s（谁是）写串；检验绝招是把 Who’s 展开成 Who is 代回原句读一遍，句子立刻不通顺就能发现写错了。',
     core_understanding: 'Whose 既是疑问代词也是疑问限定词：既可以打包修饰名词（Whose dictionary is this?），也可以单独前置（Whose is this dictionary?），两种句式意思完全等价。',
-    extension_tip: '句式互换练习：把本题问句“Whose dictionary is this?”改写成 Whose 后面不紧跟名词的等价问句怎么说？（答案：Whose is this dictionary?）',
+    extension_tip: '句式互换练习：如果问句是主系表结构“Whose umbrella is that?”，改写成 Whose 后面不紧跟名词的等价问句怎么说？（答案：Whose is that umbrella?）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '答语 Emma’s 表所属关系且空格后紧跟名词 dictionary，句首唯一正确疑问词为 Whose',

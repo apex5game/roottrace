@@ -124,7 +124,7 @@ const TOPICS: Topic[] = [
         correct:
           'What useful advice Ms. Wang gave me! Because I followed it, I made rapid progress.',
         analysis:
-          '第一句连踩两错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。',
+          '第一句连犯两处错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。',
       },
       quick_checks: [
         {
@@ -239,7 +239,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 读懂句意：“昨晚灯突然熄灭的时候，林涛正在卧室里看一本英语小说。”\n② 分析第一空（长背景）：在停电那一刻，“看小说”这个动作正在持续进行中，作背景长动作要用过去进行时；主语 Lin Tao 是第三人称单数，且发生在 last night，因此填 was reading（排除 A、D）。\n③ 分析第二空（短插曲）：when 引导的从句中有 suddenly（突然），go out（熄灭）是一瞬间完成的短动作，打断了看书过程，必须用一般过去时 went（排除 B）。\n④ 代入验证：Lin Tao was reading ... when the lights suddenly went out 完美符合“长背景 was doing + when + 短突袭 did”结构，故选 C。',
     pitfall_summary:
-      '最容易踩两个错误：① 看到句末 last night 就把两空都选成一般过去时（误选 A）；② 以为同一句话前后时态必须一模一样，把瞬间动作“熄灭”也选成了过去进行时（误选 B）。',
+      '最容易犯两个错误：① 看到句末 last night 就把两空都选成一般过去时（误选 A）；② 以为同一句话前后时态必须一模一样，把瞬间动作“熄灭”也选成了过去进行时（误选 B）。',
     core_understanding:
       '记住“长背景、短插曲”常用搭配：早就持续的背景画面用 was / were doing，突然闯进来打断它的瞬间动作用 when + 一般过去时 did。',
     extension_tip:
@@ -370,7 +370,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '一句话看透 when 与 while 的脾气：while 是“挑食大王”，只肯领着延续性的长动作（while + was/were doing）；when 是“全能选手”，领长动作、领突发短动作都可以。',
     extension_tip:
-      '家长追问：如果保留 A 项句首的 While 不变，想把句子改对，可以把 While 移到后半句前面吗？（答：可以！改成 Some students were still chatting in the hallway when the school bell rang，或把 While 放到 chatting 那半句前：While some students were still chatting..., the school bell rang.）',
+      '家长追问：如果坚持用 While（不换成 when）来改对 A 项，可以把 While 移到后半句 some students were still chatting 前面吗？（答：可以！While 必须跟着延续性动作 were chatting：While some students were still chatting in the hallway, the school bell rang. 或 The school bell rang while some students were still chatting in the hallway. 如果不坚持用 While，也可以直接把句首的 While 换成 When：When the school bell rang, some students were still chatting in the hallway.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -755,7 +755,7 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'C',
-        label: 'What an honest boy Sam is, so everyone in our team trusts him completely!',
+        label: 'What an honest boy our teammate Sam is!',
       },
       {
         key: 'D',
@@ -770,7 +770,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '逐项过筛：查感叹句时先括掉主谓看中心词和冠词（特别留意 fun 和 honest），查复合句时数一数两个分句之间是不是多塞了死对头连词！',
     explanation:
-      '① 诊断 A 项（正确）：括掉主谓及状语 `(the children had making paper lanterns together)`（来自短语 have fun doing sth.），前面核心词组是 `great fun`；fun（乐趣、开心事）是高频不可数名词，前面不加 a，用 What great fun...! 完全正确。\n② 诊断 B 项（错误）：前半句用了让步连词 Although，后半句又重复加了转折连词 but，属于典型的双连词病句。\n③ 诊断 C 项（正确）：前半句括掉 `(Sam is)` 剩可数单数名词短语 `honest boy`，且 honest 首字母 h 不发音、以元音音素 /ɒ/ 开头，冠词用 an（What an honest boy Sam is）；后半句仅用一个并列连词 so 引出结果，完全合乎语法。\n④ 诊断 D 项（错误）：中心词是单数名词 show，前面有冠词 a，应为 What a wonderful science show...!（若用 How 需写 How wonderful a science show...!，绝无 How a wonderful... 结构）。故正确选项为 A、C。',
+      '① 诊断 A 项（正确）：括掉主谓及状语 `(the children had making paper lanterns together)`（来自短语 have fun doing sth.），前面核心词组是 `great fun`；fun（乐趣、开心事）是高频不可数名词，前面不加 a，用 What great fun...! 完全正确。\n② 诊断 B 项（错误）：前半句用了让步连词 Although，后半句又重复加了转折连词 but，属于典型的双连词病句。\n③ 诊断 C 项（正确）：括掉句末主谓 `(our teammate Sam is)` 后剩下可数单数名词短语 `honest boy`，且 honest 首字母 h 不发音、以元音音素 /ɒ/ 开头，不定冠词必须用 an（What an honest boy...!），完全合乎语法。\n④ 诊断 D 项（错误）：中心词是单数名词 show，前面有冠词 a，应为 What a wonderful science show...!（若用 How 需写 How wonderful a science show...!，绝无 How a wonderful... 结构）。故正确选项为 A、C。',
     pitfall_summary:
       'A 项的 fun 最容易被学生误当成可数名词（误以为少了个 a 而不敢选 A）；C 项的 honest 开头字母是 h，粗心的同学容易误以为该用 a honest。',
     core_understanding:
@@ -780,7 +780,7 @@ const QUESTIONS: Question[] = [
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'A valid (uncountable fun -> What great fun); B invalid (*Although...but...); C valid (vowel-sound honest -> What an honest boy + single connector so); D invalid (*How a wonderful show)',
+        'A valid (uncountable fun -> What great fun); B invalid (*Although...but...); C valid (vowel-sound honest -> What an honest boy); D invalid (*How a wonderful show)',
     },
     verify: V,
   },

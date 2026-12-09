@@ -16,17 +16,17 @@ const TOPICS: Topic[] = [
     stage: '初中',
     module: 'eng_foundation',
     standard:
-      '掌握 something/anything/nothing/everything 等复合不定代词的语境选择、定语后置与单数谓语规则，精准辨析两者与三者及以上范围代词（both/neither/either/all/none）及 other 家族四象限用法',
+      '掌握 something/anything/nothing/everything 等复合不定代词的语境选择、定语后置与单数谓语规则，精准辨析两者与三者及以上范围代词（both/neither/either/all/none）、数量不定代词（few/a few/little/a little）及 other 家族四象限用法',
     curriculum_ref:
-      "人教版初中英语（2024）八年级上册 Unit 1 语法：Indefinite pronouns；英语课标（2022）三级词法与句法",
+      "人教版初中英语（2024）八年级上册 Unit 1 语法：Indefinite pronouns（含复合不定代词与 few/a few/little/a little 辨析）；英语课标（2022）三级词法与句法",
     mastery:
-      '自觉把修饰复合不定代词的形容词与不定式后置（something important to do）并配单数谓语；遇范围代词先划“2 还是 ≥3”与“肯/否/任一”二维坐标，分清 none（可接 of、答 How many/much）与 no one（只指人、不接 of、答 Who），以及有 the 特指剩余全部（the other / the others）与无 the 泛指（another / others）',
+      '自觉把修饰复合不定代词的形容词与不定式后置（something important to do）并配单数谓语；遇范围代词先划“2 还是 ≥3”与“肯/否/任一”二维坐标，分清 few/a few（接可数复数）与 little/a little（接不可数）的肯否定语气、none（可接 of、答 How many/much）与 no one（只指人、不接 of、答 Who），以及有 the 特指剩余全部（the other / the others）与无 the 泛指（another / others）',
     study_guide: {
       concept_plain:
-        "不定代词用来泛指人或物。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none。none 可以接 of，可回答 How many/much；no one 只指人，不接 of，常回答 Who。③ other 的用法：两者中的另一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
+        "不定代词用来泛指人、物或数量。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围与少量：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none（none 可接 of、答 How many/much；no one 只指人、不接 of、答 Who）；修饰或指代少量时，可数复数用 a few（有几个，肯定）/ few（几乎没有，否定），不可数用 a little（有一点，肯定）/ little（几乎没有，否定）。③ other 的用法：特指封闭范围剩下的唯一一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
       core_rules: [
         '复合不定代词三规则：肯与礼邀（Would you like / Could I have）用 some-，否疑用 any-；定语（形容词 + to do）必须后置；作主语谓语一律用三单。',
-        '两者 vs 三者+ 范围矩阵：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none。',
+        '范围与少量肯否矩阵：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none；【少量四胞胎】可数复数 a few（有）/ few（几乎无），不可数 a little（有）/ little（几乎无）——“有 a 就有，无 a 几乎无”。',
         'none 与 no one 分水岭：none 指人或物、可接 of 短语、回答 How many / How much；no one（= nobody）只指人、绝不接 of、专门回答 Who。',
         'other 四象限口诀：有 the 特指剩余全（单数 the other 常用 one... the other...，复数 the others）；无 the 泛指不封顶（单数 another 或 another + 数词 + 复数，复数 others 常用 some... others...）。',
       ],
@@ -138,7 +138,7 @@ const TOPICS: Topic[] = [
 
 const DEPENDENCIES: Dependency[] = [
   { from: 'eng.pronouns-cases', to: 'eng.indefinite-pronouns', strength: 'hard', reason: '理解代词在句中替代名词作主语或宾语的功能是掌握复合不定代词与范围不定代词（both of them / neither of us 接宾格）的基础', verify: V },
-  { from: 'eng.there-be-quantifiers', to: 'eng.indefinite-pronouns', strength: 'hard', reason: 'some/any 在肯定句、否定疑问句与礼貌邀请句（Would you like something...?）中的语境分工直接迁移至 something/anything 系列复合不定代词', verify: V },
+  { from: 'eng.there-be-quantifiers', to: 'eng.indefinite-pronouns', strength: 'hard', reason: 'some/any 在肯否疑与礼貌邀请句中的语境分工以及 many/much 的可数/不可数双赛道基础，直接延伸至 something/anything 复合不定代词与 few/a few/little/a little 肯否定语气辨析', verify: V },
   { from: 'eng.present-simple-3sg', to: 'eng.indefinite-pronouns', strength: 'hard', reason: 'everyone / everybody / everything / nobody / neither of... 作主语时谓语动词一律用第三人称单数形式', verify: V },
   { from: 'eng.pronouns-cases', to: 'eng.reflexive-pronouns', strength: 'hard', reason: '反身代词第一二人称由形容词性物主代词加 -self/-selves（myself/ourselves/yourselves），第三人称由宾格加 -self/-selves（himself/themselves，严防 *hisself/*theirselves）', verify: V },
 ];
@@ -226,7 +226,7 @@ const QUESTIONS: Question[] = [
     pitfall_summary:
       '一看到“都不合身”和后面的 of them 就条件反射选 none，忘了先核查前文的数量到底是 two（用 neither）还是 three or more（用 none）。',
     core_understanding:
-      '英语范围代词具有严格的“二元 vs 多元”边界：2 的世界里只有 both / neither / either / the other；≥3 的世界才启用 all / none / every / another。',
+      '英语范围代词要先分清维度：both / neither / either 严守“两者（=2）”，all / none / every 用于“三者及以上（≥3）”；而 the other / the others 取决于“封闭集合剩余全部”（剩最后 1 个用 the other——两者中的另一个最典型，三者及以上中的最后一个也用 the other；剩多个用 the others），another 则表未封顶/未清零的泛指“再一个、另一个”。',
     extension_tip:
       '变式追问：如果把题干中的 two winter coats 改成 five winter coats，第一空该把 neither 换成哪个词？（答案：换成 none，因为五件属于三者及以上“都不”。）',
     math_check: {
@@ -404,7 +404,7 @@ const QUESTIONS: Question[] = [
       { id: 'R1', label: 'both（两者都，作主语配复数谓语）' },
       { id: 'R2', label: 'No one（只指人、不接 of，专答 Who 问句）' },
       { id: 'R3', label: 'none（三者及以上都不，可接 of 短语）' },
-      { id: 'R4', label: 'the other（特指两者中的另一个）' },
+      { id: 'R4', label: 'the other（特指封闭范围内剩下的那一个）' },
       { id: 'R5', label: 'another（三者及以上泛指“再一个、另一个”）' },
     ],
     correct_pairs: [
@@ -417,7 +417,7 @@ const QUESTIONS: Question[] = [
       '先划人数与特征：five runners（5人≥3 + 接 of + 无人放弃）配 none；商店换大号 T 恤（多件中泛指再拿一件）配 another；twin sisters（双胞胎=2人 + 复数 play）配 both；答 Who 问句配 No one。',
     solving_tip: '给左栏每句话标“人数标签”：L1 标“5人+of”，L2 标“商店泛指再一件”，L3 标“双胞胎2人+肯定”，L4 标“Who 问句答语”，再逐个对号入座。',
     explanation:
-      '① L1 配 R3（none）：前文 five runners 确定人数为 5 人（≥3），且顺承句意“全都很拼，他们中没有一人半途放弃”，后接 of them，必须用三者及以上的全否定代词 none。\n② L2 配 R5（another）：顾客在服装店试衣服嫌小，店里不止两件衣服，请求店员“再拿另一件 L 码的看看”属于三者及以上泛指“再一个”+ 单数代词 one，故配 another（干扰项 R4 the other 仅用于总共只有两件时）。\n③ L3 配 R1（both）：twin sisters（双胞胎姐妹）精准确定人数为 2 人，顺承肯定且谓语动词 play 用复数原形，故配“两者都” both。\n④ L4 配 R2（No one）：问句以 Who 开头询问“是谁开的门”，答语后无 of 短语，表示“没有人”，必须配 No one。',
+      '① L1 配 R3（none）：前文 five runners 确定人数为 5 人（≥3），且顺承句意“全都很拼，他们中没有一人半途放弃”，后接 of them，必须用三者及以上的全否定代词 none。\n② L2 配 R5（another）：顾客在服装店试衣服嫌小，店里不止两件衣服，请求店员“再拿另一件 L 码的看看”属于三者及以上泛指“再一个”+ 单数代词 one，故配 another（干扰项 R4 the other 仅用于特指封闭范围内剩下的唯一一件，而商店选衣库存不封顶，故用 another）。\n③ L3 配 R1（both）：twin sisters（双胞胎姐妹）精准确定人数为 2 人，顺承肯定且谓语动词 play 用复数原形，故配“两者都” both。\n④ L4 配 R2（No one）：问句以 Who 开头询问“是谁开的门”，答语后无 of 短语，表示“没有人”，必须配 No one。',
     pitfall_summary:
       '最易在 L2 中误配干扰项 R4（the other）：记住去商店换衣服、在餐馆再来一碗饭，背景库存都是多件泛指，一律用 another 而非 the other！',
     core_understanding:
@@ -632,7 +632,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       'enjoy 是及物动词，后面必须带宾语：喜欢某物说 enjoy the party，单纯表达“某人自己玩得尽兴”不能把 enjoy 悬空，必须补上反身代词宾语 enjoy oneself！',
     extension_tip:
-      '变式追问：如果原句是“Everyone had fun at the camp.”改成“Everyone enjoyed ___...”该填什么？（答案：初中标准填 himself or herself 或口语非正式语境中对应单数概念，若主语改为 All the campers 则填 themselves。）',
+      '变式追问：如果原句是“Everyone had fun at the camp.”改成“Everyone enjoyed ___ at the camp.”该填什么？（答案：填 themselves，即 Everyone enjoyed themselves at the camp.；正式书面语中也可写 himself or herself。若主语改为 All the campers，同样填 themselves。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'have a wonderful time = enjoy oneself，主语We对应第一人称复数反身代词ourselves',

@@ -36,7 +36,7 @@ export const SUBJECT_META: Record<
 > = {
   math: {
     name: '数学',
-    subtitle: '小学三–六年级 → 初中七–九年级',
+    subtitle: '小学一–六年级 → 初中七–九年级',
     heroPainPoint: '初中二次函数、分式方程、圆与三角函数老丢分？根源常常卡在小学的小数运算律、通分比例、移项变号或平行线全等导角。',
     recommendedEntryIds: [
       { id: 'alg.vieta-quad-modeling', label: '初三代数建模：韦达定理与二次函数利润最值（九年级）' },
@@ -98,7 +98,7 @@ export const MODULE_META: Record<
     subject: 'math',
   },
   linear_func: {
-    title: '坐标系与一次函数',
+    title: '坐标系、函数的概念与一次函数',
     stageLabel: '初中 · 七/八年级',
     badgeClass: 'bg-teal-50 text-teal-800 border-teal-200',
     subject: 'math',
@@ -116,31 +116,31 @@ export const MODULE_META: Record<
     subject: 'math',
   },
   fraction: {
-    title: '公倍数、分数运算与比和比例',
-    stageLabel: '小学 · 五/六年级',
+    title: '分数初步与运算、公倍数、比和正反比例',
+    stageLabel: '小学 · 三–六年级',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     subject: 'math',
   },
   num_dec_ops: {
-    title: '整数小数运算律、因数质数、字母与百分数',
-    stageLabel: '小学 · 四–六年级',
+    title: '整数小数四则与运算律、常见量、因数质数、负数与百分数',
+    stageLabel: '小学 · 一–六年级',
     badgeClass: 'bg-lime-50 text-lime-800 border-lime-200',
     subject: 'math',
   },
   geometry: {
-    title: '几何图形：长方圆体、平行全等、四边形、圆与三角函数',
+    title: '几何图形：运动与位置、平行全等、四边形、旋转与圆、三视图',
     stageLabel: '小学三年级 → 初中九年级',
     badgeClass: 'bg-purple-50 text-purple-800 border-purple-200',
     subject: 'math',
   },
   stat_prob: {
-    title: '统计图表、方差箱线图与树状图概率',
+    title: '统计调查与直方图、方差箱线图与树状图概率',
     stageLabel: '小学六年级 → 初中九年级',
     badgeClass: 'bg-fuchsia-50 text-fuchsia-800 border-fuchsia-200',
     subject: 'math',
   },
   eng_clauses: {
-    title: '三大从句与疑问转陈述语序',
+    title: '三大从句、It 形式主语从句与句子类型综合',
     stageLabel: '初中 · 七–九年级',
     badgeClass: 'bg-indigo-50 text-indigo-800 border-indigo-200',
     subject: 'english',
@@ -153,12 +153,12 @@ export const MODULE_META: Record<
   },
   eng_foundation: {
     title: '代词、名词单复数、be/助动词、句型骨架与比较等级',
-    stageLabel: '小学四年级 → 初中八年级',
+    stageLabel: '小学四年级 → 初中九年级',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     subject: 'english',
   },
   phy_mechanics: {
-    title: '力学主线：单位 · 速度密度 · 压强浮力 · 功与滑轮效率',
+    title: '力学主线：单位测量 · 力与牛顿第一定律 · 压强浮力 · 功与滑轮效率',
     stageLabel: '初中 · 八年级',
     badgeClass: 'bg-amber-50 text-amber-800 border-amber-200',
     subject: 'physics',

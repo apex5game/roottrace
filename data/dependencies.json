@@ -1145,6 +1145,182 @@
     }
   },
   {
+    "from": "num.add-sub-within-100",
+    "to": "num.mul-table-div-remainder",
+    "strength": "hard",
+    "reason": "乘法本质是相同加数连加，乘加乘减及有余数除法竖式求余数（被除数减去商与除数的乘积）均依赖 100 以内加减法基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.mul-table-div-remainder",
+    "to": "num.factors-primes",
+    "strength": "soft",
+    "reason": "五年级因数与倍数定义建立在整数除法“商是整数且没有余数（余数为 0）”之上，找因数也直接依赖乘法口诀成对枚举",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.add-sub-within-100",
+    "to": "num.multidigit-mul-div-1digit",
+    "strength": "hard",
+    "reason": "多位数乘一位数连续进位累加以及除数是一位数除法竖式中每一步求余数的减法，均依赖 100 以内进退位加减运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.mul-table-div-remainder",
+    "to": "num.multidigit-mul-div-1digit",
+    "strength": "hard",
+    "reason": "多位数乘除一位数的每一步逐位乘积与试商求余，都是表内乘法口诀和“余数小于除数”规则的循环运用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.multidigit-mul-div-1digit",
+    "to": "num.int-ops-laws",
+    "strength": "hard",
+    "reason": "四年级整数四则混合运算与运算律简算（如 125×8、25×4 及多位数脱式计算）以熟练掌握多位数乘除法笔算为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.multidigit-mul-div-1digit",
+    "to": "num.large-numbers-mul-2digit",
+    "strength": "hard",
+    "reason": "三位数乘两位数竖式本质是把两位数拆成“几个一”和“几个十”，分别执行两次三位数乘一位数后再错位相加",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.large-numbers-mul-2digit",
+    "to": "num.decimals-meaning-ops",
+    "strength": "soft",
+    "reason": "小数乘小数“先按整数乘法算出积，再根据因数小数位数点小数点”直接复用多位数乘两位数的竖式笔算与积的变化规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.large-numbers-mul-2digit",
+    "to": "rat.sci-notation-real-roots",
+    "strength": "hard",
+    "reason": "初中用科学记数法表示含“万”“亿”的大数（如 13.5 亿 = 1.35×10⁹）及近似数精确到万位/百位判定，直接依赖小学四位分级大数改写与四舍五入基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.add-sub-within-100",
+    "to": "num.units-length-mass-time",
+    "strength": "hard",
+    "reason": "断尺非零刻度相减求长度、24 时计时法加减 12 以及分针跨整点借 1 时当 60 分求经过时间，均依赖 100 以内进退位加减运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.mul-table-div-remainder",
+    "to": "num.units-length-mass-time",
+    "strength": "soft",
+    "reason": "计算有几个星期零几天（除以 7 求商和余数）以及用年份除以 4 判断平年闰年，直接用到表内乘除法与有余数除法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.units-length-mass-time",
+    "to": "geo.rect-perim-area",
+    "strength": "soft",
+    "reason": "计算长方形和正方形周长、面积及相邻面积单位 100 进制推导，以厘米、分米、米长度单位及 10 进制换算为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.units-length-mass-time",
+    "to": "num.decimals-meaning-ops",
+    "strength": "soft",
+    "reason": "五年级小数与复名数高低级单位互化（如 1 米 45 厘米 = 1.45 米、2.5 千克 = 2500 克）必须熟记长度与质量单位进率",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.add-sub-within-100",
+    "to": "frac.intro-fractions-decimals",
+    "strength": "hard",
+    "reason": "一位小数小数点对齐的进位加法与退位减法（含整数补 .0 退位减一位小数）直接复用整数进退位笔算加减法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.mul-table-div-remainder",
+    "to": "frac.intro-fractions-decimals",
+    "strength": "hard",
+    "reason": "分数初步认识建立在“平均分”之上，求一堆物体（如 15 块糖）的几分之几是多少必须先除以分母求每份数、再乘分子",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.intro-fractions-decimals",
+    "to": "frac.meaning",
+    "strength": "hard",
+    "reason": "三年级把单个图形或多个物体平均分认识几分之几及同分母加减，是五年级抽象出单位“1”与分数和除法关系的直观起点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.intro-fractions-decimals",
+    "to": "num.decimals-meaning-ops",
+    "strength": "hard",
+    "reason": "借助元角分与米分米理解十分之几写成 0.x 及一位小数点对齐加减，是四五年级扩展到三位小数计数单位与小数乘除法的先修基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "from": "num.int-ops-laws",
     "to": "num.decimals-meaning-ops",
     "strength": "hard",
@@ -1343,6 +1519,160 @@
     }
   },
   {
+    "from": "geo.perp-parallel-triangle4",
+    "to": "geo.motion-sym-trans-rot",
+    "strength": "hard",
+    "reason": "在方格纸上补全轴对称图形（过已知点向对称轴作垂线取等距对称点）和将线段绕定点旋转 90°（构造互相垂直且相等的对应边），均直接依赖垂直概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.rect-perim-area",
+    "to": "geo.motion-sym-trans-rot",
+    "strength": "soft",
+    "reason": "运用平移割补法把曲折或不规则图形转化为长方形求周长与面积，需要先掌握长方形和正方形的周长面积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.motion-sym-trans-rot",
+    "to": "geo.symmetry-perp-bisector",
+    "strength": "hard",
+    "reason": "小学在方格纸上识别对称轴、找等距对称点及判断平行四边形无对称轴，是初中八年级演绎证明轴对称与垂直平分线性质的直观几何基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.angle-measure",
+    "to": "geo.ordered-pairs-direction",
+    "strength": "hard",
+    "reason": "用方向和距离确定位置需要准确量画北偏东 30° 等方向角，并利用直角 90° 互余关系完成“北偏东 30°”与“东偏北 60°”的等价转换",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.motion-sym-trans-rot",
+    "to": "geo.ordered-pairs-direction",
+    "strength": "soft",
+    "reason": "探究图形在方格纸上左右或上下平移后各顶点有序数对 (列, 行) 的增减规律，建立在方格平移对应点追踪之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.ordered-pairs-direction",
+    "to": "func.coord-point",
+    "strength": "hard",
+    "reason": "六年级第一象限方格图（含 0 刻度原点）的“先列后行”有序数对 (a, b) 与平移坐标变化，是七年级扩展到四象限平面直角坐标系 (x, y) 的直接前身",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.decimals-meaning-ops",
+    "to": "num.negative-numbers-intro",
+    "strength": "hard",
+    "reason": "在带箭头的直线上标读 -1.5、-0.4 等负小数以及计算以标准值为基准的小数质量误差（如 500 - 0.5 = 499.5），依赖小数的意义与加减运算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.meaning",
+    "to": "num.negative-numbers-intro",
+    "strength": "soft",
+    "reason": "在直线上找 -1/2、-3/4 等负分数的位置，需要先理解把 0 左侧的单位长度平均分成若干份的分数意义",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.negative-numbers-intro",
+    "to": "rat.number-line-sign",
+    "strength": "hard",
+    "reason": "六年级用正负数表示相反意义的量、0 的分界属性以及在带箭头直线上比较负数大小，是七年级正式建立有理数、数轴三要素与相反数的直接先修课",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.ratio-proportion",
+    "to": "frac.direct-inverse-proportion",
+    "strength": "hard",
+    "reason": "判断正比例（比值一定）以及用正比例列比例式、按比例尺求实际距离，均建立在比值计算与比例基本性质“外项积等于内项积”解比例之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "num.letters-percent",
+    "to": "frac.direct-inverse-proportion",
+    "strength": "soft",
+    "reason": "用字母关系式 y/x = k（一定）与 xy = k（一定）刻画正比例和反比例，需要运用用字母表示数与数量关系的抽象能力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.direct-inverse-proportion",
+    "to": "func.concept-eval",
+    "strength": "soft",
+    "reason": "小学正比例关系 y/x = k（一定）及其从原点出发的直线型图象，是初中八年级正比例函数 y = kx 与一次函数概念的算术原型",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.direct-inverse-proportion",
+    "to": "func.inverse-quadratic",
+    "strength": "soft",
+    "reason": "小学反比例关系 xy = k（乘积一定）直接对应初中九年级反比例函数 y = k/x（k≠0）的等积本质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "frac.direct-inverse-proportion",
+    "to": "geo.similar-triangles",
+    "strength": "soft",
+    "reason": "六年级图形按 k:1 放大缩小时“内角不变、对应边与周长比为 k、面积比为 k²”，是九年级相似多边形与相似三角形性质的直观先导",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "from": "num.int-ops-laws",
     "to": "num.classic-models-chicken-tree",
     "strength": "hard",
@@ -1461,6 +1791,83 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "stat.avg-bar-line-pie",
+    "to": "stat.survey-histogram",
+    "strength": "hard",
+    "reason": "七年级统计调查中由扇形百分比计算圆心角（360°×百分比）以及条形图与扇形图联读求样本容量，直接建立在小学条形、折线、扇形统计图解读基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "stat.survey-histogram",
+    "to": "stat.data-analysis",
+    "strength": "hard",
+    "reason": "八年级对分组频数分布表或直方图计算组中值加权平均数、定位中位数所在分组区间，需要先掌握抽样样本容量与频数分布直方图的分组规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "stat.survey-histogram",
+    "to": "stat.probability",
+    "strength": "soft",
+    "reason": "九年级用大量重复试验中的“频率 = 频数 ÷ 试验总次数”稳定估计随机事件的概率，直接沿用七年级频数与频率的统计定义",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "func.coord-point",
+    "to": "func.general-concept-graph",
+    "strength": "hard",
+    "reason": "描点法画函数图象以及从函数图象上的点 (x, y) 读取对应自变量与函数值，必须先掌握平面直角坐标系点的坐标读写",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "alg.quad-radicals-pure",
+    "to": "func.general-concept-graph",
+    "strength": "soft",
+    "reason": "求含二次根式的函数（如 y = √(x - 2)）的自变量取值范围，需要运用二次根式被开方数大于或等于 0 的有意义条件",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "alg.rational-expr-eq",
+    "to": "func.general-concept-graph",
+    "strength": "soft",
+    "reason": "求含分式的函数（如 y = 1/(x - 3)）的自变量取值范围，需要运用分式分母不等于 0 的有意义条件",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "func.general-concept-graph",
+    "to": "func.concept-eval",
+    "strength": "hard",
+    "reason": "八年级学习正比例函数与一次函数之前，必须先理解常量与变量、“每一个 x 对应唯一 y”的一般函数定义及函数三种表示法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
     }
   },
   {
@@ -1838,6 +2245,116 @@
     }
   },
   {
+    "from": "geo.congruent-triangles",
+    "to": "geo.rotation-central-symmetry",
+    "strength": "hard",
+    "reason": "旋转前后的图形全等，利用对应线段相等（OA = OA'、OB = OB'）和旋转角相等构造 SAS 全等三角形是解决共顶点旋转问题的核心方法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.symmetry-perp-bisector",
+    "to": "geo.rotation-central-symmetry",
+    "strength": "hard",
+    "reason": "辨析轴对称图形与中心对称图形，以及对比关于 x 轴、y 轴对称与关于原点对称 (-x, -y) 的坐标符号规律，均以轴对称和坐标对称性质为先修对比基准",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.rotation-central-symmetry",
+    "strength": "soft",
+    "reason": "旋转中对应点与旋转中心连线相等（OA = OA'）必然形成等腰或等边三角形，求对应点连线 AA' 长度或旋转扫过线段关系常需结合勾股定理计算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.circle-chord-tangent",
+    "to": "geo.incircle-regular-polygon",
+    "strength": "hard",
+    "reason": "切线长定理推导、三角形内切圆“连内心与切点得垂直半径”以及正多边形外接圆半径与边心距垂径直角三角形，直接建立在圆的切线性质和垂径定理之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.symmetry-perp-bisector",
+    "to": "geo.incircle-regular-polygon",
+    "strength": "hard",
+    "reason": "准确区分三角形内心（三条角平分线交点，到三边距离相等）与外心（三边垂直平分线交点，到三顶点距离相等），依赖角平分线与垂直平分线的轨迹性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.incircle-regular-polygon",
+    "strength": "soft",
+    "reason": "在正三角形、正方形、正六边形的“外接圆半径 R — 边心距 r — 半边长 a/2”特征直角三角形中，用勾股定理 R² = r² + (a/2)² 及“30° 角所对直角边等于斜边一半”互求边长、边心距与面积；求直角三角形内切圆半径前也需先用勾股定理求斜边",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.solids-cuboid-cylinder",
+    "to": "geo.projection-three-views",
+    "strength": "hard",
+    "reason": "根据三视图标注的长、宽、高或直径尺寸还原长方体、圆柱、圆锥后计算表面积与体积，直接依赖小学六年级立体图形表面积与体积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.similar-triangles",
+    "to": "geo.projection-three-views",
+    "strength": "soft",
+    "reason": "同一时刻太阳平行投影“物高与影长成正比”以及路灯中心投影中人高、灯高与影长的定量计算，本质都是构造相似直角三角形列比例式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.circle-chord-tangent",
+    "to": "geo.projection-three-views",
+    "strength": "soft",
+    "reason": "由圆锥的三视图（主视图等腰三角形与俯视图带圆心的圆）求圆锥侧面展开扇形面积 S = πrl，需要结合勾股定理求母线 l 及圆锥侧面积公式",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "geo.isosceles-pythagorean",
+    "to": "geo.projection-three-views",
+    "strength": "soft",
+    "reason": "由圆锥三视图求母线 l = √(r² + h²)、由直角三角形俯视图求底面斜边以及组合体表面积计算，均需运用勾股定理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
     "from": "alg.radicals-quadratic-eq",
     "to": "alg.vieta-quad-modeling",
     "strength": "hard",
@@ -2132,6 +2649,138 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "eng.present-simple-3sg",
+    "to": "eng.adverbs-freq-alt-questions",
+    "strength": "hard",
+    "reason": "频度副词（always/usually/often/seldom/never）最常与一般现在时搭配，插入实义动词前时若主语是第三人称单数，动词仍须保持三单 -s/-es 变形（如 He often plays / She never eats）",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.be-vs-aux-do",
+    "to": "eng.adverbs-freq-alt-questions",
+    "strength": "hard",
+    "reason": "频度副词“be 动词之后、实义动词之前”的位置规则以及选择疑问句句首选用 Is/Are 还是 Do/Does，均直接依赖 be 动词与助动词 do/does 的分工",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.wh-family-questions",
+    "to": "eng.adverbs-freq-alt-questions",
+    "strength": "soft",
+    "reason": "针对频度副词和次数短语（twice a week）准确选用 How often 提问，并区分 How many times / How long / How soon，是特殊疑问词家族辨析的直接深化",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.formal-it-structures",
+    "to": "eng.it-that-subject-clauses",
+    "strength": "hard",
+    "reason": "九年级上册 Unit 2 将 It is adj. (of/for sb.) to do 与 It is/was adj. that 从句并列讲授，两者共享形式主语 It 后置真正主语的句法机制，且常需根据空格后是不定式还是完整分句互相辨析转换",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.object-clause",
+    "to": "eng.it-that-subject-clauses",
+    "strength": "soft",
+    "reason": "形式主语 It 引导的主语从句（It is clear/said that... vs It is uncertain whether...）在引导词 that/whether 选择、陈述语序和主从时态呼应上与宾语从句规则相通",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.passive-voice",
+    "to": "eng.it-that-subject-clauses",
+    "strength": "soft",
+    "reason": "高频报道类主语从句 It is said / believed / reported / known that... 的主句谓语本身采用一般现在时被动语态结构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.it-that-subject-clauses",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "soft",
+    "reason": "在九年级下册语篇句子类型统计中，识别含 It is said/amazing that... 主语从句的句子属于主从复合句而非简单句，需要先掌握形式主语 that 从句结构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.sentence-skeleton",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "hard",
+    "reason": "判断一个句子是简单句（含并列主语或并列谓语但只有一套主谓框架）还是并列句/复合句（两套及以上主谓结构），核心基本功是拆解简单句的主谓宾/主系表骨架",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.exclamative-and-conjunctions",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "hard",
+    "reason": "准确识别 and/but/or/so 连接的并列句，并在复合句中排查 although...but 与 because...so 双连词共现错误，直接建立在并列连词与让步连词辨析之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.adverbial-clause",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "hard",
+    "reason": "区分由 when/if/unless/because/although 引导状语从句的主从复合句，并完成“祈使句 + and/or + will 并列句”与“If 条件复合句”互换，以状语从句为必会基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.object-clause",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "hard",
+    "reason": "在真实语篇中识别含 that（常省略）、if/whether、whom 等宾语从句的复合句（如 I wonder if... / I believe (that)...），必须先掌握宾语从句结构",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "eng.relative-clause",
+    "to": "eng.sentence-types-synthesis",
+    "strength": "hard",
+    "reason": "识别含 who/which/that/whose 定语从句（含省略关系代词如 friends they love and miss）的主从复合句，并以非谓语后置定语简单句作对比，依赖定语从句基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
     }
   },
   {
@@ -2484,6 +3133,61 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "phy.length-time-relativity",
+    "to": "phy.force-effects-spring-scale",
+    "strength": "hard",
+    "reason": "弹簧测力计认清量程与分度值读数、计算弹簧伸长量 ΔL = L - L₀，以及通过参照物判断物体运动快慢或方向（运动状态）是否发生改变，均以刻度尺读数和运动描述为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "phy.force-effects-spring-scale",
+    "to": "phy.force-gravity-friction",
+    "strength": "hard",
+    "reason": "探究重力大小跟质量的关系（用弹簧测力计测钩码重力）与测量滑动摩擦力，都必须先掌握力的三要素、弹力产生条件和弹簧测力计的使用方法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "phy.force-effects-spring-scale",
+    "to": "phy.newton-first-law-inertia",
+    "strength": "hard",
+    "reason": "理解“力是改变物体运动状态的原因而非维持运动的原因”，必须先分清力的作用效果中“运动状态改变（速度大小或方向变化）”与“运动状态不变（静止或匀速直线运动）”",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "phy.speed-ratio",
+    "to": "phy.newton-first-law-inertia",
+    "strength": "hard",
+    "reason": "探究阻力对小车运动影响实验中比较速度减小的快慢，以及判断外力全部消失瞬间物体以当时速度做匀速直线运动还是因 v = 0 保持静止，依赖匀速直线运动与速度概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
+    }
+  },
+  {
+    "from": "phy.newton-first-law-inertia",
+    "to": "phy.two-force-balance",
+    "strength": "hard",
+    "reason": "从牛顿第一定律（不受力时保持静止或匀速直线运动）过渡到现实中受平衡力作用时合力等效为零、同样保持静止或匀速直线运动，并严格区分相互作用力与一对平衡力",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-09"
     }
   },
   {

@@ -231,6 +231,36 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
     expect(simPhyNew.report.remediationSteps[0].topicId).toBe('phy.unit-conversion');
   });
 
+  it('P0/P1 Textbook Gap Closure Chains: G8 Function -> G6 Ordered Pairs, G4 Ops -> G1 Add/Sub, G9 Sentence Types -> G6 Skeleton, G8 Balance -> Force & Spring Scale', () => {
+    // 1. Grade 8 Linear Function Graph -> General Function -> Coord Point -> Grade 6 Ordered Pairs & Direction
+    const simFuncPos = runSimulatedStudent(dataset, 'func.graph-properties', [
+      'geo.ordered-pairs-direction',
+    ]);
+    expect(simFuncPos.report.rootWeakTopicIds).toContain('geo.ordered-pairs-direction');
+    expect(simFuncPos.report.remediationSteps[0].topicId).toBe('geo.ordered-pairs-direction');
+
+    // 2. Grade 4 Bracketed Ops Laws -> G3 Multidigit Mul/Div -> G1 Add/Sub within 100
+    const simPrimBase = runSimulatedStudent(dataset, 'num.int-ops-laws', [
+      'num.add-sub-within-100',
+    ]);
+    expect(simPrimBase.report.rootWeakTopicIds).toContain('num.add-sub-within-100');
+    expect(simPrimBase.report.remediationSteps[0].topicId).toBe('num.add-sub-within-100');
+
+    // 3. Grade 9 English Sentence Types Synthesis -> Grade 6 Sentence Skeleton
+    const simEngSent = runSimulatedStudent(dataset, 'eng.sentence-types-synthesis', [
+      'eng.sentence-skeleton',
+    ]);
+    expect(simEngSent.report.rootWeakTopicIds).toContain('eng.sentence-skeleton');
+    expect(simEngSent.report.remediationSteps[0].topicId).toBe('eng.sentence-skeleton');
+
+    // 4. Grade 8 Two-Force Balance -> Newton's First Law & Gravity/Friction -> Force Effects & Spring Scale
+    const simPhyForce = runSimulatedStudent(dataset, 'phy.two-force-balance', [
+      'phy.force-effects-spring-scale',
+    ]);
+    expect(simPhyForce.report.rootWeakTopicIds).toContain('phy.force-effects-spring-scale');
+    expect(simPhyForce.report.remediationSteps[0].topicId).toBe('phy.force-effects-spring-scale');
+  });
+
   it('Rapid guessing (< 2.5s) never triggers ancestor pruning, and pruning never crosses soft edges', () => {
     let rapidSession = createDiagnosticSession(dataset, 'phy.electric-power');
     rapidSession = submitDiagnosticAnswer(
@@ -304,9 +334,9 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 verified questions per topic (125 topics, 1125 total) with full 5-dimension deep explanations', () => {
-    expect(dataset.topics).toHaveLength(125);
-    expect(dataset.questions).toHaveLength(1125);
+  it('provides 9 verified questions per topic (145 topics, 1305 total) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(145);
+    expect(dataset.questions).toHaveLength(1305);
 
     for (const topic of dataset.topics) {
       const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);

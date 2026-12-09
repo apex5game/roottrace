@@ -73,6 +73,16 @@ import { TOPIC_PACK as PHY_MECH8B_EXTRA_PACK } from './seed/physics-mech8b-extra
 import { TOPIC_PACK as PHY_HEAT9_ENGINE_PACK } from './seed/physics-heat9-engine-pack.ts';
 import { TOPIC_PACK as PHY_ELEC9_CHARGE_EXP_PACK } from './seed/physics-elec9-charge-exp-pack.ts';
 import { TOPIC_PACK as PHY_MAG9_MODERN_PACK } from './seed/physics-mag9-modern-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G12_BASE_PACK } from './seed/math-prim-g12-base-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G34_MULTIDIGIT_PACK } from './seed/math-prim-g34-multidigit-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G3_UNITS_FRAC_PACK } from './seed/math-prim-g3-units-frac-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G56_MOTION_POS_PACK } from './seed/math-prim-g56-motion-pos-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G6_NEG_PROP_PACK } from './seed/math-prim-g6-neg-prop-pack.ts';
+import { TOPIC_PACK as MATH_MID78_STAT_FUNC_PACK } from './seed/math-mid78-stat-func-pack.ts';
+import { TOPIC_PACK as MATH_MID9_ROT_CIRCLE_PACK } from './seed/math-mid9-rot-circle-pack.ts';
+import { TOPIC_PACK as MATH_MID9_PROJECTION_VIEWS_PACK } from './seed/math-mid9-projection-views-pack.ts';
+import { TOPIC_PACK as ENG_MID79_FREQ_SENT_PACK } from './seed/english-mid79-freq-sent-pack.ts';
+import { TOPIC_PACK as PHY_MECH8B_FORCE_NEWTON1_PACK } from './seed/physics-mech8b-force-newton1-pack.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(__dirname, '../data');
@@ -81,36 +91,46 @@ const dataDir = path.resolve(__dirname, '../data');
 const checkOnly = process.argv.includes('--check');
 
 const allPacks: SeedTopicPack[] = [
-  // Mathematics packs (14)
+  // Mathematics packs (22)
+  MATH_PRIM_G12_BASE_PACK,
+  MATH_PRIM_G34_MULTIDIGIT_PACK,
+  MATH_PRIM_G3_UNITS_FRAC_PACK,
   MATH_PRIM_OPS_PACK,
   MATH_PRIM_ALG_NUM_PACK,
   MATH_PRIM_GEO1_PACK,
   MATH_PRIM_GEO2_PACK,
+  MATH_PRIM_G56_MOTION_POS_PACK,
+  MATH_PRIM_G6_NEG_PROP_PACK,
   MATH_PRIM_MODEL_STAT_PACK,
   MATH_MID7_REAL_INEQ_PACK,
   MATH_MID78_GEO_PACK,
+  MATH_MID78_STAT_FUNC_PACK,
   MATH_MID8_ALG_PACK,
   MATH_ALG8_PACK,
   MATH_MID8_QUADRILATERAL_PACK,
   MATH_QUAD9_PACK,
   MATH_GEO9_PACK,
   MATH_MID9_CIRCLE_TRIG_PACK,
+  MATH_MID9_ROT_CIRCLE_PACK,
+  MATH_MID9_PROJECTION_VIEWS_PACK,
   MATH_MID9_QUAD_STAT_PACK,
-  // English packs (10)
+  // English packs (11)
   ENG_PRIM_PHONICS_ART_PACK,
   ENG_PRIM_RULES_NUM_PACK,
   ENG_PRIM_PREP_WH_PACK,
   ENG_FOUND_EXTRA_PACK,
   ENG_MID7_CONT_PACK,
+  ENG_MID79_FREQ_SENT_PACK,
   ENG_MID8_PRONOUNS_PACK,
   ENG_MID8_RESULT_WORD_PACK,
   ENG_CLAUSE_EXTRA_PACK,
   ENG_MID9_IT_MODALS_PACK,
   ENG_MID9_SVA_USEDTO_PACK,
-  // Physics packs (9)
+  // Physics packs (10)
   PHY_MEAS_SOUND_PACK,
   PHY_PHASE_THERMAL1_PACK,
   PHY_OPTICS_LENS_PACK,
+  PHY_MECH8B_FORCE_NEWTON1_PACK,
   PHY_WORK_PACK,
   PHY_MECH8B_EXTRA_PACK,
   PHY_HEAT9_ENGINE_PACK,
@@ -255,11 +275,11 @@ const questions: Question[] = [
 
 const manifest: Manifest = {
   dataset_id: 'roottrace-k12-multi-subject',
-  data_version: '0.0.3-beta',
-  updated_at: '2026-12-08',
+  data_version: '0.0.4-beta',
+  updated_at: '2026-12-09',
   license: 'CC-BY-4.0',
   chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理）',
-  description: `覆盖义务教育数学（小学整数小数运算律/分数比例 → 初中实数整式/方程不等式组/一次反比例二次函数/四边形圆与锐角三角函数/箱线图与树状图概率）、英语（自然拼读/冠词介词代词 → 六大核心时态/被动语态/非谓语与情态推测 → 主谓一致/形式主语It与三大从句）、物理（八九年级全22章：测量与声光透镜 · 物态变化与比热容热机 · 力学压强浮力滑轮 · 欧姆电功率电磁感应与核能）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,
+  description: `覆盖义务教育数学（小学一–六年级加减乘除/常见量/分数小数正反比例/图形运动与数对负数 → 初中实数整式/方程不等式组/函数概念与一次反比例二次函数/四边形旋转圆三视图与锐角三角函数/直方图箱线图与树状图概率）、英语（自然拼读/冠词介词代词/频度副词与选择疑问句 → 六大核心时态/被动语态/非谓语与情态推测 → 主谓一致/形式主语It从句/三大从句与句子结构综合）、物理（八九年级全22章：测量与声光透镜 · 物态变化与比热容热机 · 力与牛顿第一定律/压强浮力滑轮 · 欧姆电功率电磁感应与核能）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,
 };
 
 const validation = validateRawDataset({

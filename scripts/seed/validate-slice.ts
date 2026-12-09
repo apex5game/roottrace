@@ -643,6 +643,27 @@ async function main() {
       { id: 'phy.va-experiment-bulb-curve', subject: 'physics', grade: 9 },
       { id: 'phy.electromagnetism-motor-gen', subject: 'physics', grade: 9 },
       { id: 'phy.em-waves-nuclear-energy', subject: 'physics', grade: 9 },
+      // Stage 4: P0+P1 curriculum gap closure (20 new topics)
+      { id: 'num.add-sub-within-100', subject: 'math', grade: 1 },
+      { id: 'num.mul-table-div-remainder', subject: 'math', grade: 2 },
+      { id: 'num.multidigit-mul-div-1digit', subject: 'math', grade: 3 },
+      { id: 'num.large-numbers-mul-2digit', subject: 'math', grade: 4 },
+      { id: 'num.units-length-mass-time', subject: 'math', grade: 3 },
+      { id: 'frac.intro-fractions-decimals', subject: 'math', grade: 3 },
+      { id: 'geo.motion-sym-trans-rot', subject: 'math', grade: 5 },
+      { id: 'geo.ordered-pairs-direction', subject: 'math', grade: 6 },
+      { id: 'num.negative-numbers-intro', subject: 'math', grade: 6 },
+      { id: 'frac.direct-inverse-proportion', subject: 'math', grade: 6 },
+      { id: 'stat.survey-histogram', subject: 'math', grade: 7 },
+      { id: 'func.general-concept-graph', subject: 'math', grade: 8 },
+      { id: 'geo.rotation-central-symmetry', subject: 'math', grade: 9 },
+      { id: 'geo.incircle-regular-polygon', subject: 'math', grade: 9 },
+      { id: 'geo.projection-three-views', subject: 'math', grade: 9 },
+      { id: 'eng.adverbs-freq-alt-questions', subject: 'english', grade: 7 },
+      { id: 'eng.it-that-subject-clauses', subject: 'english', grade: 9 },
+      { id: 'eng.sentence-types-synthesis', subject: 'english', grade: 9 },
+      { id: 'phy.force-effects-spring-scale', subject: 'physics', grade: 8 },
+      { id: 'phy.newton-first-law-inertia', subject: 'physics', grade: 8 },
     ];
     const packIds = new Set(pack.topics.map((t) => t.id));
     const stubTopics: Topic[] = siblingStubs

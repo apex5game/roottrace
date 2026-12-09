@@ -67,58 +67,59 @@
 
 ---
 
-## 三、缺口清单（课本有、题库没有）
+## 三、缺口清单与 P0/P1 补齐进展（2026-12-09 第三轮扩展：125 讲 → 145 讲 · 1,125 题 → 1,305 题）
 
 优先级：**P0** 必补（核心且是后续内容的先修）；**P1** 建议补；**P2** 可选。
 
-### 3.1 小学数学（当前 G1、G2 为 0 讲，G3 仅 1 讲）
+> **2026-12-09 更新**：下表所列**全部 P0 与 P1 缺口（小学数学 +10 讲 · 初中数学 +5 讲 · 初中英语 +3 讲 · 初中物理 +2 讲，共 +20 讲 · +64 条先修边 · +180 题）**已对照 `课本/` 真实电子教材目录与语法/实验正文，通过 10 个独立扩展包（`scripts/seed/*-pack.ts`）全量补齐并通过自动化核验；全库规模达 **145 讲（数学 76 · 英语 37 · 物理 32）· 314 条先修边 · 1,305 道八题型深度精讲题**。仅余 P2 可选拓展项留待后续按需增补。
 
-| 优先级 | 章节（2024 版目录） | 建议挂在哪些知识点之前 |
+### 3.1 小学数学（P0 + P1 共 10 讲已全部补齐）
+
+| 优先级 | 章节（2024 / 2022 版目录） | 状态与对应新增节点 ID |
 | :---: | :--- | :--- |
-| P0 | 一上～二下：20 以内加减法、100 以内加减法（口算、笔算） | `num.int-ops-laws` |
-| P0 | 二上～二下：表内乘法、表内除法、有余数的除法 | `num.int-ops-laws`、`num.factors-primes` |
-| P0 | 三上、三下：多位数乘一位数、除数是一位数的除法 | `num.int-ops-laws`、`num.decimals-meaning-ops` |
-| P0 | 四上：万以上数的认识（亿以内）、多位数乘两位数 | `rat.sci-notation-real-roots` |
-| P1 | 三上：分数的初步认识；三下：小数的初步认识 | `frac.meaning`、`num.decimals-meaning-ops` |
-| P1 | 二上：厘米和米；三上：毫米、分米和千米；二下：认识时间；三下：年、月、日 | `phy.unit-conversion`（跨学科） |
-| P1 | 三下：生活中的运动现象；四下、五上：图形的运动（对称、平移、旋转） | `geo.symmetry-perp-bisector` |
-| P1 | 六上：确定位置（数对） | `func.coord-point` |
-| P1 | 六上：生活中的负数（六下：负数） | `rat.number-line-sign` |
-| P1 | 六下：比例（正比例、反比例、比例尺） | `func.concept-eval`、`func.inverse-quadratic` |
-| P2 | 三上、四下、五下：观察物体；五上：可能性；五下：找次品；六下：鸽巢问题；四上：加法模型和乘法模型 | — |
+| P0 | 一上～二下：20 以内加减法、100 以内加减法（口算、笔算） | ✅ 已补齐：`num.add-sub-within-100`（G1，`math-prim-g12-base-pack.ts`；2024 版一下已含两位数笔算加减） |
+| P0 | 二上～二下：表内乘法、表内除法、有余数的除法 | ✅ 已补齐：`num.mul-table-div-remainder`（G2，`math-prim-g12-base-pack.ts`） |
+| P0 | 三上、三下：多位数乘一位数、除数是一位数的除法 | ✅ 已补齐：`num.multidigit-mul-div-1digit`（G3，`math-prim-g34-multidigit-pack.ts`） |
+| P0 | 四上：万以上数的认识（亿以内与亿以上）、多位数乘两位数 | ✅ 已补齐：`num.large-numbers-mul-2digit`（G4，`math-prim-g34-multidigit-pack.ts`） |
+| P1 | 三上：分数的初步认识；三下：小数的初步认识 | ✅ 已补齐：`frac.intro-fractions-decimals`（G3，`math-prim-g3-units-frac-pack.ts`） |
+| P1 | 二上：厘米和米；三上：毫米、分米和千米与质量单位；二下：认识时间；三下：年、月、日 | ✅ 已补齐：`num.units-length-mass-time`（G3，`math-prim-g3-units-frac-pack.ts`；图谱暂不设跨学科边，未直连物理 `phy.unit-conversion`） |
+| P1 | 三下：生活中的运动现象；四下、五上：图形的运动（对称、平移、旋转） | ✅ 已补齐：`geo.motion-sym-trans-rot`（G5，`math-prim-g56-motion-pos-pack.ts`） |
+| P1 | 六上：确定位置（数对与方向距离） | ✅ 已补齐：`geo.ordered-pairs-direction`（G6，`math-prim-g56-motion-pos-pack.ts`） |
+| P1 | 六上：生活中的负数（六下：负数） | ✅ 已补齐：`num.negative-numbers-intro`（G6，`math-prim-g6-neg-prop-pack.ts`） |
+| P1 | 六下：比例（正比例、反比例、比例尺、图形放大与缩小） | ✅ 已补齐：`frac.direct-inverse-proportion`（G6，`math-prim-g6-neg-prop-pack.ts`） |
+| P2 | 三上、四下、五下：观察物体；五上：可能性；五下：找次品；六下：鸽巢问题 | 待后续按需选补（其中四上加法模型与乘法模型已融入 `num.large-numbers-mul-2digit`） |
 
 > 注意：2024 版四上目录中没有《除数是两位数的除法》（旧版在四上）；新版四下尚未进入课本库，无法确认其位置。
 
-### 3.2 初中数学
+### 3.2 初中数学（P0 + P1 共 5 讲已全部补齐）
 
-| 优先级 | 章节 | 说明 |
+| 优先级 | 章节 | 状态与对应新增节点 ID |
 | :---: | :--- | :--- |
-| P0 | 九上第二十八章《旋转》（图形的旋转、中心对称） | 2024 新增到九上，题库完全没有 |
-| P0 | 八下第二十二章《函数》（函数的概念与表示） | 现有一次函数讲次直接从“一次函数”开始，缺一般函数概念 |
-| P1 | 七下第十二章《数据的收集、整理与描述》（统计调查、直方图） | 目前没有对应讲次；可作为 `stat.data-analysis` 的先修 |
-| P1 | 九下第二十九章《投影与视图》（旧版） | 课本库中为 2013 版，新版位置待确认 |
-| P1 | 九上 30.2《三角形的内切圆》、30.3《正多边形与圆》 | `geo.circle-chord-tangent` 未覆盖 |
-| P2 | 七下 7.3《定义、命题、定理》、7.4《平移》；八上 13.2《与三角形有关的线段》（中线、高、角平分线）；七下 10.4《三元一次方程组的解法》；九下 27.3《位似》 | — |
+| P0 | 九上第二十八章《旋转》（图形的旋转、中心对称、关于原点对称坐标） | ✅ 已补齐：`geo.rotation-central-symmetry`（G9，`math-mid9-rot-circle-pack.ts`） |
+| P0 | 八下第二十二章《函数》（函数的概念、自变量取值范围与函数图象） | ✅ 已补齐：`func.general-concept-graph`（G8，`math-mid78-stat-func-pack.ts`） |
+| P1 | 七下第十二章《数据的收集、整理与描述》（统计调查、直方图） | ✅ 已补齐：`stat.survey-histogram`（G7，`math-mid78-stat-func-pack.ts`） |
+| P1 | 九下第二十九章《投影与视图》（2013 审定版：平行/中心投影、三视图） | ✅ 已补齐：`geo.projection-three-views`（G9，`math-mid9-projection-views-pack.ts`） |
+| P1 | 九上 30.1 切线长定理、30.2《三角形的内切圆》、30.3《正多边形与圆》 | ✅ 已补齐：`geo.incircle-regular-polygon`（G9，`math-mid9-rot-circle-pack.ts`） |
+| P2 | 七下 7.3《定义、命题、定理》、7.4《平移》；八上 13.2《与三角形有关的线段》（中线、高、角平分线）；七下 10.4《三元一次方程组的解法》；九下 27.3《位似》 | 待后续按需选补 |
 
-### 3.3 初中英语（对照 2024 版各单元 Grammar 栏）
+### 3.3 初中英语（对照 2024 版各单元 Grammar 栏，P0 + P1 共 3 讲已全部补齐）
 
-| 优先级 | 单元与语法 | 说明 |
+| 优先级 | 单元与语法 | 状态与对应新增节点 ID |
 | :---: | :--- | :--- |
-| P0 | 九下 Unit 1：Simple, compound, and complex sentences（简单句、并列句、复合句） | 题库没有句子类型的专项 |
-| P1 | 七下 Unit 3：Adverbs of frequency（频度副词） | 只在一般现在时中零星出现 |
-| P1 | 七下 Unit 4：Alternative questions（选择疑问句） | 没有专项 |
-| P1 | 九上 Unit 2：It is / was … that … | `eng.formal-it-structures` 只讲了不定式，没讲 that 从句 |
-| P2 | 8 上 Unit 8：Zero conditional（零条件句） | `eng.adverbial-clause` 只覆盖第一条件句 |
+| P0 | 九下 Unit 1：Simple, compound, and complex sentences（简单句、并列句、复合句） | ✅ 已补齐：`eng.sentence-types-synthesis`（G9，`english-mid79-freq-sent-pack.ts`） |
+| P1 | 七下 Unit 3：Adverbs of frequency（频度副词） & Unit 4：Alternative questions（选择疑问句） | ✅ 已补齐：`eng.adverbs-freq-alt-questions`（G7，`english-mid79-freq-sent-pack.ts`） |
+| P1 | 九上 Unit 2：It is / was … that …（形式主语 It 引导的 that 主语从句） | ✅ 已补齐：`eng.it-that-subject-clauses`（G9，`english-mid79-freq-sent-pack.ts`） |
+| P2 | 8 上 Unit 8：Zero conditional（零条件句） | 待后续按需选补 |
 
-### 3.4 初中物理（2024 版 22 章）
+### 3.4 初中物理（2024 版 22 章，P1 共 2 讲已全部补齐）
 
-各章主干均已覆盖。仍可补充：
+各章主干均已覆盖：
 
-| 优先级 | 节 | 说明 |
+| 优先级 | 节 | 状态与对应新增节点 ID |
 | :---: | :--- | :--- |
-| P1 | 八下 8.1《牛顿第一定律》（惯性） | 目前分散在二力平衡等讲次的题目中，没有独立教案 |
-| P1 | 八下 7.1《力》、7.2《弹力》（力的三要素、示意图、力的作用是相互的、弹簧测力计） | 部分内容在 `phy.force-gravity-friction` 中 |
-| P2 | 八上 1.4《速度的测量》、5.2《生活中的透镜》、6.4《密度的应用》；九全 16.1《电压》、18.1《电能 电功》 | 散见于题目，无独立教案 |
+| P1 | 八下 8.1《牛顿第一定律》（阻力影响实验、牛顿第一定律、惯性辨析） | ✅ 已补齐：`phy.newton-first-law-inertia`（G8，`physics-mech8b-force-newton1-pack.ts`） |
+| P1 | 八下 7.1《力》、7.2《弹力》（力的作用效果与三要素、相互性、弹力与弹簧测力计） | ✅ 已补齐：`phy.force-effects-spring-scale`（G8，`physics-mech8b-force-newton1-pack.ts`） |
+| P2 | 八上 1.4《速度的测量》、5.2《生活中的透镜》、6.4《密度的应用》；九全 16.1《电压》、18.1《电能 电功》 | 散见于题目，可选拓展 |
 
 ---
 

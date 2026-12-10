@@ -10,7 +10,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'eq.word-problem-linear',
     subject: 'math',
-    name: '一元一次方程实际应用建模',
+    name: '用一元一次方程解决实际问题',
     grade: 7,
     stage: '初中',
     module: 'linear_eq',
@@ -62,7 +62,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'eq.system-2var',
     subject: 'math',
-    name: '二元一次方程组与加减代入消元',
+    name: '二元一次方程组的解法（代入消元与加减消元）',
     grade: 7,
     stage: '初中',
     module: 'linear_eq',
@@ -114,7 +114,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'eq.linear-inequality',
     subject: 'math',
-    name: '一元一次不等式与乘除负数变向',
+    name: '一元一次不等式的解法',
     grade: 7,
     stage: '初中',
     module: 'linear_eq',
@@ -267,7 +267,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'func.concept-eval',
     subject: 'math',
-    name: '一次函数概念与自变量/函数值双向计算',
+    name: '一次函数的概念与求函数值',
     grade: 8,
     stage: '初中',
     module: 'linear_func',
@@ -287,7 +287,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
         '判断点 (a, b) 是否在图像上：把 x = a 代入，算出的结果等于 b，点就在图像上。',
       ],
       pitfall: '代入负数 x = -3/2 时没加括号，把 (-2) × (-3/2) 的符号算错。',
-      parent_tip: '孩子一听“函数”就紧张时，可以告诉他：“已知 x 求 y，和七年级学过的代数式求值是同一个算法。”帮孩子放下心理负担。',
+      parent_tip: '孩子一听“函数”就紧张时，可以告诉孩子：“已知 x 求 y，和七年级学过的代数式求值是同一个算法。”帮孩子放下心理负担。',
       worked_example: {
         problem: '已知一次函数 $y = -3x + 5$：（1）当 $x = -2$ 时，求函数值 $y$；（2）当 $y = -4$ 时，求自变量 $x$；（3）判断点 $A(4, -7)$ 是否在这个函数的图像上。',
         walkthrough: [
@@ -339,7 +339,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
         '求与两坐标轴的交点：求与 y 轴的交点令 x = 0，得 (0, b)；求与 x 轴的交点令 y = 0，解方程 kx + b = 0。',
       ],
       pitfall: '把象限口诀记混，或者把与 y 轴的交点 (0, 3) 写成 (3, 0)。',
-      parent_tip: '不要让孩子死背“k 正 b 负过一、三、四象限”这类口诀，请他用“先定 b 的位置，再看 k 的方向”画草图来判断。',
+      parent_tip: '不要让孩子死背“k 正 b 负过一、三、四象限”这类口诀，请孩子用“先定 b 的位置，再看 k 的方向”画草图来判断。',
       worked_example: {
         problem: '已知一次函数 $y = 2x + 6$：（1）判断 $y$ 随 $x$ 的增大怎样变化；（2）画草图判断它的图像经过哪些象限；（3）求图像与 $y$ 轴、$x$ 轴的交点坐标。',
         walkthrough: [
@@ -421,7 +421,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'func.intersection-application',
     subject: 'math',
-    name: '一次函数与方程/不等式交点综合',
+    name: '一次函数与方程、不等式',
     grade: 8,
     stage: '初中',
     module: 'linear_func',
@@ -472,7 +472,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'func.piecewise-linear',
     subject: 'math',
-    name: '分段一次函数与阶梯计费应用',
+    name: '分段函数与阶梯计费',
     grade: 8,
     stage: '初中',
     module: 'linear_func',
@@ -647,7 +647,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
         '结合相交线找角：两直线相交时，相对的对顶角相等，相邻拼成直线的邻补角之和为 180°。',
       ],
       pitfall: '把互余（和为 90°）和互补（和为 180°）记反。',
-      parent_tip: '帮孩子记住“余九十，补一百八”，遇到角度的文字题就鼓励他设未知数列方程。',
+      parent_tip: '帮孩子记住“余九十，补一百八”，遇到角度的文字题就鼓励孩子设未知数列方程。',
       worked_example: {
         problem: '直线 $AB$ 与直线 $CD$ 相交于点 $O$。已知 $\\angle AOC$ 的补角比它的余角的 $4$ 倍多 $15^\\circ$，求 $\\angle AOC$ 和它的对顶角 $\\angle BOD$ 的度数。',
         walkthrough: [
@@ -678,7 +678,7 @@ export const MATH_TOPICS_PART2: Topic[] = [
   {
     id: 'geo.parallel-lines',
     subject: 'math',
-    name: '平行线的判定与性质（三线八角）',
+    name: '平行线的判定与性质（同位角、内错角、同旁内角）',
     grade: 7,
     stage: '初中',
     module: 'geometry',

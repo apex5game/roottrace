@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.work-power-mech',
     subject: 'physics',
-    name: '力学中的功（W=Fs）不做功判定与机械功率（P=W/t=Fv）',
+    name: '功（W=Fs）与功率（P=W/t）',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',
@@ -80,7 +80,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.lever-pulley-efficiency',
     subject: 'physics',
-    name: '杠杆力臂平衡（F₁l₁=F₂l₂）、滑轮组与机械效率',
+    name: '杠杆平衡条件（F₁l₁=F₂l₂）、滑轮组与机械效率',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',

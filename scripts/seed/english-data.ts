@@ -15,7 +15,7 @@ export const ENGLISH_TOPICS: Topic[] = [
     stage: '小学',
     module: 'eng_foundation',
     standard: '区分主格（I/he/they）、宾格（me/him/them）、形容词性与名词性物主代词（my/mine）',
-    curriculum_ref: '英语课标（2022）一级至二级语法：人教PEP版（2024）三上至四上（主宾格与形物代、四上 Unit 6 初识 mine）、人教PEP版五下 Unit 5《Whose dog is it?》（物主代词全表）及人教版初中（2024）七上 Unit 1、七下 Unit 3',
+    curriculum_ref: '英语课标（2022）一级至二级语法：人教PEP版（2024）三上至四上（主宾格与形容词性物主代词、四上 Unit 6 初识 mine）、人教PEP版五下 Unit 5《Whose dog is it?》（物主代词全表）及人教版初中（2024）七上 Unit 1、七下 Unit 3',
     mastery: '动词、介词后面自觉用宾格；分清“my + 名词”（形容词性物主代词）与单独使用的 mine（名词性物主代词）',
     study_guide: {
       concept_plain: '英语里的“我、你、他”换个位置就要换个形式：当主语（通常在谓语动词前面）用主格（I / he / they）；在动词或介词（to, for, with）后面当宾语用宾格（me / him / them）。表示“谁的”时，后面紧跟名词用 my / her 等形容词性物主代词；后面没有名词、单独使用时用 mine / hers 等名词性物主代词。',
@@ -71,7 +71,7 @@ export const ENGLISH_TOPICS: Topic[] = [
     study_guide: {
       concept_plain: '英语名词分两类：能一个一个数的叫“可数名词”，单数前面要有 a / an / the / my 等限定词，两个及以上要变复数；像水（water）、空气（air）、牛奶（milk）、面包（bread）、纸（paper）、家庭作业（homework）这样没法按个数的叫“不可数名词”，不能加 a / an，也不能加 -s，作主语时谓语用单数。',
       core_rules: [
-        '不可数名词“三不”规则：前面不加 a / an，词尾不加复数 -s，作主语时谓语一律用单数（is / has / 动词三单）。',
+        '不可数名词“三不”规则：前面不加 a / an，词尾不加复数 -s，作主语时谓语一律用单数（is / has / 动词第三人称单数形式）。',
         '不可数名词计量公式：数词 + 量词（大于 1 时量词变复数）+ of + 不可数名词原形（如 three cups of tea，two pieces of paper）。',
         '高频不规则复数口诀：男女脚牙元音换（man→men, woman→women, foot→feet, tooth→teeth），孩子加 ren 老鼠变 mice（child→children, mouse→mice），羊鹿单复同形（sheep, deer）。',
       ],
@@ -82,7 +82,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '可数名词变复数：一般加 -s；以 s, x, ch, sh 结尾加 -es（box → boxes）；辅音字母 + y 结尾变 y 为 i 加 -es（city → cities）；不规则复数要背熟（child → children, man → men, woman → women, tooth → teeth, foot → feet），sheep、deer 单复数同形。',
       ],
       pitfall: '最容易看走眼的三个不可数名词：paper（纸；“一张纸”要说 a piece of paper，不能说 a paper）、homework（家庭作业；词尾不能加 -s）、bread（面包；不能加 a 或 -s）。',
-      parent_tip: "让孩子用英语说“一张白纸”。如果说成 a white paper，提醒他 paper 是不可数名词，要说 a piece of white paper。",
+      parent_tip: "让孩子用英语说“一张白纸”。如果说成 a white paper，提醒孩子 paper 是不可数名词，要说 a piece of white paper。",
       worked_example: {
         problem: '用括号内的正确形式填空：① There are three ______ (watch) on Grandpa’s desk. ② My little brother lost two front ______ (tooth) last month. ③ What ______ (a fine / fine) weather it is today!',
         walkthrough: [
@@ -135,7 +135,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '没有实义动词（只有形容词 happy、名词 a student、介词短语 at home）→ 必须用 am / is / are。',
       ],
       pitfall: '受中文“我是喜欢英语的”影响，写出“I am like English”；或把疑问句写成“Are you have a pen?”。',
-      parent_tip: '问孩子：“Are you like music? 错在哪？”如果他能指出 like 是实义动词、不能和 Are 搭配，应改成 Do you like music?，说明这一关已经过了。',
+      parent_tip: '问孩子：“Are you like music? 错在哪？”如果孩子能指出 like 是实义动词、不能和 Are 搭配，应改成 Do you like music?，说明这一关已经过了。',
       worked_example: {
         problem: '把下面两句分别改成否定句和一般疑问句：① Lucy’s mum works in a hospital. ② Lucy’s mum is very busy.',
         walkthrough: [
@@ -167,7 +167,7 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.sentence-skeleton',
     subject: 'english',
-    name: '简单句基本骨架（主谓宾 vs 主系表）与词性对位',
+    name: '简单句的基本结构（主谓宾与主系表）',
     grade: 6,
     stage: '小学',
     module: 'eng_foundation',
@@ -231,7 +231,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       concept_plain: '一般现在时用来说“平时的习惯”和“太阳东升西落这类客观事实”。主语是第三人称单数（不是 I，也不是 you，而是 he / she / it、一个人名或一样东西，不可数名词也算）时，肯定句的动词要加 -s / -es；一旦请出助动词 does / doesn’t，这个 -s 就被它“拿走”了，后面的动词要还原成原形。',
       core_rules: [
         '三单主语判定法：非你（you）、非我（I）、非复数——单个的人名/称呼、he / she / it、单数可数名词及不可数名词，都算第三人称单数。',
-        '动词三单变形口诀：一般直接加 -s；s / x / ch / sh / o 结尾加 -es；“辅音字母 + y”改 y 为 i 加 -es（have 特殊变 has）。',
+        '动词第三人称单数形式变形口诀：一般直接加 -s；s / x / ch / sh / o 结尾加 -es；“辅音字母 + y”改 y 为 i 加 -es（have 特殊变 has）。',
         '“助动词照妖镜”规则：句中只要出现 does 或 doesn’t，三单尾巴已被吸走，后面的实义动词一律打回原形。',
       ],
       steps: [
@@ -264,6 +264,10 @@ export const ENGLISH_TOPICS: Topic[] = [
         {
           question: '“Fresh water ___ (come / comes) from that mountain.”主语 Fresh water 没加 a，动词该不该用三单？',
           answer: '该用三单 comes。water 是不可数名词，不可数名词作主语时一律视为第三人称单数。',
+        },
+        {
+          question: '“Tom, clean your desk.”和“Tom cleans his desk every day.”为什么一个用 clean，一个用 cleans？',
+          answer: '看人名后面有没有逗号：第一句有逗号，Tom 是被叫的人（称呼语），后面是对他说的祈使句，动词用原形 clean；第二句没有逗号，Tom 是第三人称单数主语，说的是平时的习惯，动词要加 -s 变成 cleans。',
         },
       ],
     },
@@ -484,7 +488,7 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.non-finite-verbs',
     subject: 'english',
-    name: '非谓语动词（to do 不定式与 doing 动名词）',
+    name: '动词不定式（to do）与动名词（doing）',
     grade: 8,
     stage: '初中',
     module: 'eng_tense_voice',
@@ -537,12 +541,12 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.wh-question-order',
     subject: 'english',
-    name: '特殊疑问句与“疑问语序转陈述语序”',
-    grade: 7,
+    name: '特殊疑问句改成陈述语序（宾语从句）',
+    grade: 9,
     stage: '初中',
     module: 'eng_clauses',
-    standard: '掌握 what/where/when/why/how 特殊疑问句结构，并能熟练将其还原为“引导词 + 主语 + 谓语”陈述语序',
-    curriculum_ref: "人教版初中英语（2024）七年级上册 Unit 6 与七年级下册 Unit 1 特殊疑问句；作为九年级上册 Unit 4 宾语从句语序的先修；英语课标（2022）二级至三级句法",
+    standard: '能把 what / where / when / why / how 等特殊疑问句放到 know、tell、wonder 等动词后面，改成“疑问词 + 主语 + 谓语”的陈述语序',
+    curriculum_ref: "人教版初中英语（2024）九年级上册 Unit 4 特殊疑问词引导的宾语从句（语序部分）；特殊疑问句本身在七年级上册 Unit 6、七年级下册 Unit 1 学过；英语课标（2022）三级句法",
     mastery: '能把“Where does he live?”准确还原为“where he lives”，把“What is she doing?”还原为“what she is doing”',
     anchor: true,
     study_guide: {
@@ -591,7 +595,7 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.object-clause',
     subject: 'english',
-    name: '宾语从句三要素（引导词 · 陈述语序 · 时态呼应）',
+    name: '宾语从句（引导词、语序与时态）',
     grade: 9,
     stage: '初中',
     module: 'eng_clauses',
@@ -643,7 +647,7 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.adverbial-clause',
     subject: 'english',
-    name: '时间与条件状语从句（“主将从现”核心规则）',
+    name: '时间与条件状语从句（主句用将来时，从句用现在时）',
     grade: 8,
     stage: '初中',
     module: 'eng_clauses',
@@ -696,7 +700,7 @@ export const ENGLISH_TOPICS: Topic[] = [
   {
     id: 'eng.relative-clause',
     subject: 'english',
-    name: '定语从句（先行词与关系代词 who / which / that / whose）',
+    name: '定语从句（who / which / that / whose）',
     grade: 9,
     stage: '初中',
     module: 'eng_clauses',
@@ -806,6 +810,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['Mine'],
     case_sensitive: false,
     placeholder: '输入一个英文单词',
+    misconception_hint: '空格后面直接跟动词 is、没有名词 umbrella，不能填形容词性物主代词 my，要用能单独作主语的名词性物主代词！',
     explanation: '空格后面直接是动词 is，没有名词，根据“无名用名”，用名词性物主代词 Mine（= My umbrella）。',
     core_understanding: 'mine = my + 前面提到过的名词。后面没有名词时，不能只写 my。',
     math_check: { kind: 'rule_verified', rule_note: 'nominal possessive Mine (= my umbrella) stands alone as subject; determiner my needs a following noun' },
@@ -884,6 +889,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['children'],
     case_sensitive: false,
     placeholder: '输入复数形式',
+    misconception_hint: '小心不规则复数陷阱：child 变复数不能直接加 -s 写成 childs，它的特殊复数词尾要加 -ren！',
     explanation: '前面有 Three，要用复数。child 是不规则名词，复数是 children（不是 childs）。',
     core_understanding: '必背不规则复数：child → children，tooth → teeth，foot → feet，mouse → mice，man → men，woman → women。',
     math_check: { kind: 'rule_verified', rule_note: 'irregular plural: child → children' },
@@ -1072,6 +1078,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['carefully'],
     case_sensitive: false,
     placeholder: '输入变形后的单词',
+    misconception_hint: '空格用来修饰实义动作 listen to（怎样听讲），不能直接照抄形容词 careful，必须加 -ly 变为副词！',
     explanation: '空格修饰动作 listen to（听），要用副词，把形容词 careful 加 -ly 变成 carefully。',
     core_understanding: '形容词修饰名词或作表语（说明“什么样”），副词（常以 -ly 结尾）修饰动词（说明“怎么做”）。',
     math_check: { kind: 'rule_verified', rule_note: 'adverb carefully modifies action verb listen' },
@@ -1156,6 +1163,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['studies'],
     case_sensitive: false,
     placeholder: '输入一个英文单词',
+    misconception_hint: '主语 My cousin 是第三人称单数，且 study 以“辅音字母 d + y”结尾，变三单要先改 y 为 i 再加 -es（不能写 studys）！',
     explanation: 'every weekend 提示一般现在时，主语 My cousin 是第三人称单数；study 以“辅音字母 d + y”结尾，变三单时把 y 改为 i 再加 es，即 studies。（对比：play 以“元音字母 a + y”结尾，直接加 s：plays。）',
     core_understanding: '动词以 y 结尾变三单：辅音字母 + y，改 y 为 i 加 es（study → studies，fly → flies）；元音字母 + y，直接加 s（play → plays，buy → buys）。',
     math_check: { kind: 'rule_verified', rule_note: 'consonant + y: study → studies for 3sg subject' },
@@ -1241,6 +1249,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['bought'],
     case_sensitive: false,
     placeholder: '输入一个英文单词',
+    misconception_hint: 'two days ago 提示一般过去时：buy 是不规则动词（不能加 -ed），且过去式里没有字母 r（别和 bring → brought 混了）！',
     explanation: 'two days ago（两天前）提示一般过去时。buy 的过去式是不规则的 bought（注意不要和 bring → brought 混淆）。',
     core_understanding: '易混词对比记：有 r 的 bring（带来）→ brought，没有 r 的 buy（买）→ bought。',
     math_check: { kind: 'rule_verified', rule_note: 'past tense of buy is bought (irregular)' },
@@ -1339,6 +1348,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['rain'],
     case_sensitive: false,
     placeholder: '输入动词形式',
+    misconception_hint: 'be going to 后面必须直接跟动词原形！不要因为主语是 It 就给 rain 加 -s，也不要受 Look! 干扰写成 raining。',
     explanation: 'be going to 后面接动词原形，填 rain。看到“乌云密布”这种明显迹象、预示马上要发生的事，常用 be going to。',
     core_understanding: '不管前面是 will、can、should 还是 be going to，后面的动词都用原形。',
     math_check: { kind: 'rule_verified', rule_note: 'be going to + base verb rain' },
@@ -1429,6 +1439,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['since'],
     case_sensitive: false,
     placeholder: '填 since 或 for',
+    misconception_hint: '看清空格后面的 2015 是过去的“时间点（起始年份）”而不是“时间段”，接过去时间点要用表示“自从……以来”的词！',
     explanation: '2015 是一个过去的时间点（起点），用 since（自从 2015 年以来）；如果后面是一段时间（如 ten years），才用 for。',
     core_understanding: '分清 since 和 for：since + 时间点（自从某时起），for + 时间段（长达多久）。',
     math_check: { kind: 'rule_verified', rule_note: 'since + point in time (2015); for + period' },
@@ -1585,6 +1596,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     accepted_answers: ['seeing'],
     case_sensitive: false,
     placeholder: '输入一个英文单词',
+    misconception_hint: '短语 look forward to（期待）末尾的 to 是介词而不是不定式符号，介词后面的动词必须用 V-ing 形式！',
     explanation: 'look forward to（期待）中的 to 是介词，不是不定式符号（例如也可以说 look forward to the holiday）。介词后面接动词要用 -ing 形式，所以填 seeing。',
     core_understanding: '初中常见的“介词 to”短语：look forward to doing（期待）、pay attention to doing（注意）、be used to doing（习惯于）。',
     math_check: { kind: 'rule_verified', rule_note: 'look forward to: preposition to + gerund seeing' },
@@ -1796,7 +1808,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     steps: [
       { id: 's1', label: '第 1 步（选定引导词）：原问句是没有特殊疑问词的一般疑问句，合并到 asked 后表示询问“是否”，选用连词 if（或 whether）作引导词。' },
       { id: 's2', label: '第 2 步（转换从句语序）：原问句含有过去时助动词 did，直接保留 did 放在主语 Leo 前面不动，拼成 if did Leo finish the science report。' },
-      { id: 's3', label: '第 3 步（核查主从时态）：主句谓语 asked 是一般过去时，且完成报告发生在过去，确认从句保持过去时态，不改用一般现在时。' },
+      { id: 's3', label: '第 3 步（核查主从时态）：主句谓语 asked 是一般过去时，且完成报告发生在过去，确认从句保持过去时态 finished（更严格的转述也可用过去完成时 had finished），不改用一般现在时。' },
       { id: 's4', label: '第 4 步（合句定标点）：整句主干 Miss Zhao asked… 是陈述句，句末问号改为句号，写出 “Miss Zhao asked if did Leo finish the science report.”' },
     ],
     error_step_id: 's2',
@@ -1808,7 +1820,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     ],
     correct_option: 'B',
     misconception_hint: '一般疑问句变宾语从句时，除了加 if / whether，原句借来提问的助动词 did 还能留在主语前面吗？删掉 did 后动词要怎么变？',
-    explanation: '第 1 步选 if/whether 正确；最早出错在第 2 步（s2）：宾语从句必须改为“引导词 + 主语 + 谓语”的陈述语序，原句提问借用的助动词 did 必须删掉，同时结合主句过去时 asked 把实义动词 finish 变为过去式 finished，即 Miss Zhao asked if Leo finished the science report. 故选 B。',
+    explanation: '第 1 步选 if/whether 正确；最早出错在第 2 步（s2）：宾语从句必须改为“引导词 + 主语 + 谓语”的陈述语序，原句提问借用的助动词 did 必须删掉，同时结合主句过去时 asked 把实义动词 finish 变为过去式 finished，即 Miss Zhao asked if Leo finished the science report.（更严格的转述写成 had finished 也正确）故选 B。',
     core_understanding: '一般疑问句变宾语从句三步规则：① 补引导词 if / whether；② 删提问助动词 do/does/did 改陈述语序；③ 依“主过从过”还原实义动词时态，句末跟主句用句号。',
     math_check: { kind: 'rule_verified', rule_note: 's1 (if/whether for yes/no question) is valid; first error is s2 keeping interrogative auxiliary did before subject Leo instead of statement order + past verb finished' },
     verify: V,

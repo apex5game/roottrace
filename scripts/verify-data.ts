@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import katex from 'katex';
-import { validateRawDataset } from '../src/schema/index.ts';
+import { ALL_SUBJECT_IDS, validateRawDataset } from '../src/schema/index.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = process.argv[2]
@@ -34,14 +34,19 @@ console.log('=========================================================');
 console.log(' RootTrace Multi-Subject Data, Graph & Math Audit Report');
 console.log('=========================================================');
 console.log(`Data directory : ${dataDir}`);
+const activeSubjects = ALL_SUBJECT_IDS.filter((s) => result.stats.bySubject[s].topics > 0);
 console.log(
-  `Topics         : ${result.stats.topics.total} total (math=${result.stats.bySubject.math.topics}, english=${result.stats.bySubject.english.topics}, physics=${result.stats.bySubject.physics.topics})`,
+  `Topics         : ${result.stats.topics.total} total (${activeSubjects
+    .map((s) => `${s}=${result.stats.bySubject[s].topics}`)
+    .join(', ')})`,
 );
 console.log(
   `Dependencies   : ${result.stats.dependencies.total} total (hard=${result.stats.hardEdges}, soft=${result.stats.softEdges})`,
 );
 console.log(
-  `Questions      : ${result.stats.questions.total} total (math=${result.stats.bySubject.math.questions}, english=${result.stats.bySubject.english.questions}, physics=${result.stats.bySubject.physics.questions})`,
+  `Questions      : ${result.stats.questions.total} total (${activeSubjects
+    .map((s) => `${s}=${result.stats.bySubject[s].questions}`)
+    .join(', ')})`,
 );
 console.log(
   `Question Types : ${Object.entries(result.stats.byQuestionType)
@@ -316,6 +321,35 @@ for (const te of typeMixErrors) {
   console.log(`❌ ERROR [QUESTION_TYPE_MIX] ${te}`);
 }
 
+// Learning order: the study list shows topics in file order, so within a subject
+// every prerequisite must come before the topic that needs it, and grades must
+// never step backwards.
+const orderErrors: string[] = [];
+{
+  const rawTopics = Array.isArray(topics) ? (topics as Array<Record<string, unknown>>) : [];
+  const rawDeps = Array.isArray(dependencies) ? (dependencies as Array<Record<string, unknown>>) : [];
+  const pos = new Map(rawTopics.map((t, i) => [String(t.id), i]));
+  for (const d of rawDeps) {
+    const pf = pos.get(String(d.from));
+    const pt = pos.get(String(d.to));
+    if (pf !== undefined && pt !== undefined && pf > pt) {
+      orderErrors.push(`prerequisite ${String(d.from)} is listed after ${String(d.to)}`);
+    }
+  }
+  const lastGrade = new Map<string, number>();
+  for (const t of rawTopics) {
+    const s = String(t.subject);
+    const g = Number(t.grade);
+    if (g < (lastGrade.get(s) ?? 0)) {
+      orderErrors.push(`${String(t.id)} (grade ${g}) is listed after a higher-grade ${s} topic`);
+    }
+    lastGrade.set(s, Math.max(g, lastGrade.get(s) ?? 0));
+  }
+}
+for (const oe of orderErrors) {
+  console.log(`❌ ERROR [LEARNING_ORDER] ${oe}`);
+}
+
 if (result.issues.length > 0) {
   for (const issue of result.issues) {
     const icon = issue.severity === 'error' ? '❌ ERROR' : '⚠️ WARN ';
@@ -324,7 +358,8 @@ if (result.issues.length > 0) {
   console.log('---------------------------------------------------------');
 }
 
-const extraErrorCount = depthErrors.length + lessonErrors.length + typeMixErrors.length;
+const extraErrorCount =
+  depthErrors.length + lessonErrors.length + typeMixErrors.length + orderErrors.length;
 if (!result.valid || extraErrorCount > 0) {
   console.error(
     `❌ Dataset validation FAILED with ${

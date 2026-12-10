@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'num.factors-primes',
     subject: 'math',
-    name: '因数与倍数、2/5/3倍数特征与质数合数',
+    name: '因数与倍数、2/3/5 的倍数特征与质数合数',
     grade: 5,
     stage: '小学',
     module: 'num_dec_ops',
@@ -65,7 +65,7 @@ const TOPICS: Topic[] = [
   {
     id: 'num.letters-percent',
     subject: 'math',
-    name: '用字母表示数、数量关系与百分数折扣利率应用',
+    name: '用字母表示数与百分数的应用',
     grade: 6,
     stage: '小学',
     module: 'num_dec_ops',
@@ -486,7 +486,7 @@ const QUESTIONS: Question[] = [
     solving_tip: '紧扣字母简写四条规则：“数字在前”“$1$ 要省略”“只省乘号不省加减除”“区分 $a^2 = a \\times a$ 与 $2a = 2 \\times a$”。',
     explanation:
       '① 审选项 A：$1$ 与任何字母相乘都要省去 $1$ 写作 $a$，数与字母相乘数字必须置前写作 $8m$，故 A 错误；② 审选项 B：$a^2 = a \\times a$（两个 $a$ 相乘），$2a = a + a = 2 \\times a$（两个 $a$ 相加），取 $a = 3$ 代入得 $a^2 = 9 \\neq 2a = 6$，意义与一般数值均不同，故 B 错误；③ 审选项 C：含字母式子中只有乘号能省略，加号 $x + 5$ 绝不能改写成 $5x$，且单价 $\\times$ 数量 $= 6b$ 元，故 C 错误；④ 审选项 D：篮球有 $x$（即 $1x$）个，足球有 $3x$ 个，根据乘法分配律一共是 $x + 3x = (1 + 3)x = 4x$ 个，简写与数量关系均完全正确。故选 D。',
-    pitfall_summary: '初学者最容易在计算 $x + 3x$ 时漏掉前面 $x$ 隐藏的系数 $1$ 而错算成 $3x$，或者误以为 $a=2$ 时 $2^2 = 2 \\times 2$ 就推广成永远相等。',
+    pitfall_summary: '初学者最容易在计算 $x + 3x$ 时漏掉前面 $x$ 隐藏的系数 $1$ 而错算成 $3x$，或者看到 $a=2$ 时 $a^2 = 2 \\times 2 = 4$ 恰好等于 $2a = 2 + 2 = 4$，就误以为 $a^2$ 与 $2a$ 永远相等。',
     core_understanding: '小学阶段的 $x + 3x = (1 + 3)x = 4x$ 用的是乘法分配律（$1$ 个 $x$ 加 $3$ 个 $x$ 等于 $4$ 个 $x$），它正是七年级整式“合并同类项”最直接的生长点！',
     extension_tip: '追问孩子：“还是 D 选项的条件，足球比篮球**多**多少个？用最简式子怎么表示？”（答案：$3x - x = (3 - 1)x = 2x$ 个！）',
     math_check: {

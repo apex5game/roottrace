@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.trapezoid-circle-area',
     subject: 'math',
-    name: '梯形与组合图形面积、圆的周长与圆及圆环面积',
+    name: '梯形与组合图形面积、圆的周长和面积',
     grade: 6,
     stage: '小学',
     module: 'geometry',
@@ -77,7 +77,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.solids-cuboid-cylinder',
     subject: 'math',
-    name: '长方体正方体与圆柱圆锥的表面积、体积及排水法',
+    name: '长方体、正方体、圆柱与圆锥的表面积和体积',
     grade: 6,
     stage: '小学',
     module: 'geometry',

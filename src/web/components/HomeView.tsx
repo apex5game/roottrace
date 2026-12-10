@@ -16,7 +16,7 @@ import {
 import type { SubjectId, Topic } from '../../schema/index.ts';
 import type { DiagnosticReport, DiagnosticSession } from '../../engine/index.ts';
 import { isVerifyEligible } from '../../engine/index.ts';
-import { DATASET, MODULE_META, SUBJECT_META } from '../dataset.ts';
+import { DATASET, MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../dataset.ts';
 
 interface HomeViewProps {
   activeSession: DiagnosticSession | null;
@@ -75,7 +75,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8">
         <div className="flex flex-wrap items-center gap-2 text-xs font-bold text-teal-800">
           <span className="rounded-full border border-teal-200 bg-teal-50 px-3 py-1">
-            数学 · 英语 · 物理 三科查漏补缺
+            {VISIBLE_SUBJECT_IDS.map((s) => SUBJECT_META[s].name).join(' · ')}{' '}
+            {VISIBLE_SUBJECT_IDS.length} 科查漏补缺
           </span>
           <span className="rounded-full bg-stone-100 px-3 py-1 text-slate-600">
             共 {DATASET.topics.length} 个核心知识点 · {DATASET.questions.length} 道题（每题附详解）
@@ -92,7 +93,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         {/* Subject Switcher Pills */}
         <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-stone-100 pt-5">
           <span className="text-xs font-bold text-slate-600">第一步 · 选择学科：</span>
-          {(['math', 'english', 'physics'] as const).map((subId) => {
+          {VISIBLE_SUBJECT_IDS.map((subId) => {
             const s = SUBJECT_META[subId];
             const isSelected = selectedSubject === subId;
             return (

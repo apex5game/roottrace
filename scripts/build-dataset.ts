@@ -58,6 +58,7 @@ import { TOPIC_PACK as ENG_FOUND_EXTRA_PACK } from './seed/english-found-extra-p
 import { TOPIC_PACK as ENG_CLAUSE_EXTRA_PACK } from './seed/english-clause-extra-pack.ts';
 import { TOPIC_PACK as ENG_PRIM_PHONICS_ART_PACK } from './seed/english-prim-phonics-art-pack.ts';
 import { TOPIC_PACK as ENG_PRIM_RULES_NUM_PACK } from './seed/english-prim-rules-num-pack.ts';
+import { LEARNING_SEQUENCE } from './seed/learning-order.ts';
 import { TOPIC_PACK as ENG_PRIM_PREP_WH_PACK } from './seed/english-prim-prep-wh-pack.ts';
 import { TOPIC_PACK as ENG_MID7_CONT_PACK } from './seed/english-mid7-cont-pack.ts';
 import { TOPIC_PACK as ENG_MID8_PRONOUNS_PACK } from './seed/english-mid8-pronouns-pack.ts';
@@ -83,6 +84,43 @@ import { TOPIC_PACK as MATH_MID9_ROT_CIRCLE_PACK } from './seed/math-mid9-rot-ci
 import { TOPIC_PACK as MATH_MID9_PROJECTION_VIEWS_PACK } from './seed/math-mid9-projection-views-pack.ts';
 import { TOPIC_PACK as ENG_MID79_FREQ_SENT_PACK } from './seed/english-mid79-freq-sent-pack.ts';
 import { TOPIC_PACK as PHY_MECH8B_FORCE_NEWTON1_PACK } from './seed/physics-mech8b-force-newton1-pack.ts';
+// Chemistry packs (8)
+import { TOPIC_PACK as CHEM_U1_U2_PACK } from './seed/chem-u1-u2-pack.ts';
+import { TOPIC_PACK as CHEM_U2B_U3A_PACK } from './seed/chem-u2b-u3a-pack.ts';
+import { TOPIC_PACK as CHEM_U3B_U4A_PACK } from './seed/chem-u3b-u4a-pack.ts';
+import { TOPIC_PACK as CHEM_U4B_U5_PACK } from './seed/chem-u4b-u5-pack.ts';
+import { TOPIC_PACK as CHEM_U6_U7_PACK } from './seed/chem-u6-u7-pack.ts';
+import { TOPIC_PACK as CHEM_U8_PACK } from './seed/chem-u8-pack.ts';
+import { TOPIC_PACK as CHEM_U9_U10A_PACK } from './seed/chem-u9-u10a-pack.ts';
+import { TOPIC_PACK as CHEM_U10B_U11_PACK } from './seed/chem-u10b-u11-pack.ts';
+// Biology packs (9)
+import { TOPIC_PACK as BIO_G7A_CELLS_PACK } from './seed/bio-g7a-cells-pack.ts';
+import { TOPIC_PACK as BIO_G7A_HIERARCHY_PLANTS_PACK } from './seed/bio-g7a-hierarchy-plants-pack.ts';
+import { TOPIC_PACK as BIO_G7A_ANIMALS_MICROBES_PACK } from './seed/bio-g7a-animals-microbes-pack.ts';
+import { TOPIC_PACK as BIO_G7B_PLANT_LIFE_PACK } from './seed/bio-g7b-plant-life-pack.ts';
+import { TOPIC_PACK as BIO_G7B_HUMAN_NUTR_CIRC_PACK } from './seed/bio-g7b-human-nutr-circ-pack.ts';
+import { TOPIC_PACK as BIO_G7B_EXCR_G8A_NERVOUS_PACK } from './seed/bio-g7b-excr-g8a-nervous-pack.ts';
+import { TOPIC_PACK as BIO_G8A_HEALTH_ECO_PACK } from './seed/bio-g8a-health-eco-pack.ts';
+import { TOPIC_PACK as BIO_G8B_REPRO_GENETICS_PACK } from './seed/bio-g8b-repro-genetics-pack.ts';
+import { TOPIC_PACK as BIO_G8B_EVOL_BIODIV_PACK } from './seed/bio-g8b-evol-biodiv-pack.ts';
+// Geography packs (7)
+import { TOPIC_PACK as GEOG_G7A_EARTH_MAPS_PACK } from './seed/geog-g7a-earth-maps-pack.ts';
+import { TOPIC_PACK as GEOG_G7A_WORLD_GENERAL_PACK } from './seed/geog-g7a-world-general-pack.ts';
+import { TOPIC_PACK as GEOG_G7B_ASIA_NEIGHBORS_PACK } from './seed/geog-g7b-asia-neighbors-pack.ts';
+import { TOPIC_PACK as GEOG_G7B_HEMISPHERES_POLAR_PACK } from './seed/geog-g7b-hemispheres-polar-pack.ts';
+import { TOPIC_PACK as GEOG_G8A_CHINA_LAND_ENV_PACK } from './seed/geog-g8a-china-land-env-pack.ts';
+import { TOPIC_PACK as GEOG_G8A_RESOURCES_ECONOMY_PACK } from './seed/geog-g8a-resources-economy-pack.ts';
+import { TOPIC_PACK as GEOG_G8B_REGIONS_PACK } from './seed/geog-g8b-regions-pack.ts';
+// History packs (9)
+import { TOPIC_PACK as HIST_G7A_ANCIENT1_PACK } from './seed/hist-g7a-ancient1-pack.ts';
+import { TOPIC_PACK as HIST_G7AB_ANCIENT2_PACK } from './seed/hist-g7ab-ancient2-pack.ts';
+import { TOPIC_PACK as HIST_G7B_ANCIENT3_PACK } from './seed/hist-g7b-ancient3-pack.ts';
+import { TOPIC_PACK as HIST_G8A_MODERN1_PACK } from './seed/hist-g8a-modern1-pack.ts';
+import { TOPIC_PACK as HIST_G8A_MODERN2_PACK } from './seed/hist-g8a-modern2-pack.ts';
+import { TOPIC_PACK as HIST_G8B_CONTEMPORARY1_PACK } from './seed/hist-g8b-contemporary1-pack.ts';
+import { TOPIC_PACK as HIST_G8B9A_NEWERA_WORLD1_PACK } from './seed/hist-g8b9a-newera-world1-pack.ts';
+import { TOPIC_PACK as HIST_G9AB_WORLD2_PACK } from './seed/hist-g9ab-world2-pack.ts';
+import { TOPIC_PACK as HIST_G9B_WORLD3_PACK } from './seed/hist-g9b-world3-pack.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(__dirname, '../data');
@@ -137,6 +175,43 @@ const allPacks: SeedTopicPack[] = [
   PHY_ELEC9_CHARGE_EXP_PACK,
   PHY_HEAT_SAFETY_PACK,
   PHY_MAG9_MODERN_PACK,
+  // Chemistry packs (8)
+  CHEM_U1_U2_PACK,
+  CHEM_U2B_U3A_PACK,
+  CHEM_U3B_U4A_PACK,
+  CHEM_U4B_U5_PACK,
+  CHEM_U6_U7_PACK,
+  CHEM_U8_PACK,
+  CHEM_U9_U10A_PACK,
+  CHEM_U10B_U11_PACK,
+  // Biology packs (9)
+  BIO_G7A_CELLS_PACK,
+  BIO_G7A_HIERARCHY_PLANTS_PACK,
+  BIO_G7A_ANIMALS_MICROBES_PACK,
+  BIO_G7B_PLANT_LIFE_PACK,
+  BIO_G7B_HUMAN_NUTR_CIRC_PACK,
+  BIO_G7B_EXCR_G8A_NERVOUS_PACK,
+  BIO_G8A_HEALTH_ECO_PACK,
+  BIO_G8B_REPRO_GENETICS_PACK,
+  BIO_G8B_EVOL_BIODIV_PACK,
+  // Geography packs (7)
+  GEOG_G7A_EARTH_MAPS_PACK,
+  GEOG_G7A_WORLD_GENERAL_PACK,
+  GEOG_G7B_ASIA_NEIGHBORS_PACK,
+  GEOG_G7B_HEMISPHERES_POLAR_PACK,
+  GEOG_G8A_CHINA_LAND_ENV_PACK,
+  GEOG_G8A_RESOURCES_ECONOMY_PACK,
+  GEOG_G8B_REGIONS_PACK,
+  // History packs (9)
+  HIST_G7A_ANCIENT1_PACK,
+  HIST_G7AB_ANCIENT2_PACK,
+  HIST_G7B_ANCIENT3_PACK,
+  HIST_G8A_MODERN1_PACK,
+  HIST_G8A_MODERN2_PACK,
+  HIST_G8B_CONTEMPORARY1_PACK,
+  HIST_G8B9A_NEWERA_WORLD1_PACK,
+  HIST_G9AB_WORLD2_PACK,
+  HIST_G9B_WORLD3_PACK,
 ];
 
 const rawTopicsPool: Topic[] = [
@@ -148,7 +223,7 @@ const rawTopicsPool: Topic[] = [
 ];
 
 const MODULE_ORDER: ChainModule[] = [
-  // Mathematics (60 topics)
+  // Mathematics (76 topics)
   'num_dec_ops',
   'fraction',
   'rational',
@@ -157,22 +232,36 @@ const MODULE_ORDER: ChainModule[] = [
   'quad_func_alg',
   'geometry',
   'stat_prob',
-  // English (34 topics)
+  // English (37 topics)
   'eng_foundation',
   'eng_tense_voice',
   'eng_clauses',
-  // Physics (30 topics)
+  // Physics (32 topics)
   'phy_mechanics',
   'phy_optics_waves',
   'phy_thermal_energy',
   'phy_electricity',
+  // Chemistry (16 topics)
+  'chem_matter_micro',
+  'chem_elements_reactions',
+  'chem_metals_solutions',
+  'chem_acids_bases_society',
+  // Biology (18 topics)
+  'bio_cells_diversity',
+  'bio_plants_ecology',
+  'bio_human_health',
+  'bio_genetics_evolution',
+  // Geography (17 topics)
+  'geo_earth_maps',
+  'geo_world_general',
+  'geo_world_regions',
+  'geo_china',
+  // History (18 topics)
+  'hist_ancient_china',
+  'hist_modern_china',
+  'hist_contemporary_china',
+  'hist_world',
 ];
-
-const topics: Topic[] = MODULE_ORDER.flatMap((mod) =>
-  rawTopicsPool
-    .filter((t) => t.module === mod)
-    .sort((a, b) => a.grade - b.grade),
-);
 
 const dependencies: Dependency[] = [
   ...MATH_DEPENDENCIES,
@@ -180,6 +269,73 @@ const dependencies: Dependency[] = [
   ...PHYSICS_DEPENDENCIES,
   ...allPacks.flatMap((p) => p.dependencies),
 ];
+
+/**
+ * Learning order shown to students: per subject, a topological order over ALL
+ * prerequisite edges (hard + soft) so a prerequisite never appears after the
+ * topic that needs it. Ties are broken by grade, then `LEARNING_SEQUENCE`
+ * (`scripts/seed/learning-order.ts`), so the list climbs grade by grade and
+ * follows the textbook term order within each grade.
+ */
+function orderTopicsForLearning(pool: Topic[], deps: Dependency[]): Topic[] {
+  const moduleRank = new Map(MODULE_ORDER.map((m, i) => [m, i]));
+  const baseline = MODULE_ORDER.flatMap((mod) =>
+    pool.filter((t) => t.module === mod).sort((a, b) => a.grade - b.grade),
+  );
+  const baseRank = new Map(baseline.map((t, i) => [t.id, i]));
+  const byId = new Map(baseline.map((t) => [t.id, t]));
+  const seqRank = new Map(LEARNING_SEQUENCE.map((id, i) => [id, i]));
+  const missing = baseline.filter((t) => !seqRank.has(t.id)).map((t) => t.id);
+  const unknown = LEARNING_SEQUENCE.filter((id) => !byId.has(id));
+  const dupes = LEARNING_SEQUENCE.filter((id, i) => LEARNING_SEQUENCE.indexOf(id) !== i);
+  if (missing.length || unknown.length || dupes.length) {
+    console.error('❌ scripts/seed/learning-order.ts is out of sync with the topics:');
+    if (missing.length) console.error(`  missing: ${missing.join(', ')}`);
+    if (unknown.length) console.error(`  unknown: ${unknown.join(', ')}`);
+    if (dupes.length) console.error(`  duplicated: ${dupes.join(', ')}`);
+    process.exit(1);
+  }
+  const inDegree = new Map(baseline.map((t) => [t.id, 0]));
+  const adj = new Map<string, string[]>();
+  for (const d of deps) {
+    if (!byId.has(d.from) || !byId.has(d.to)) continue;
+    inDegree.set(d.to, (inDegree.get(d.to) ?? 0) + 1);
+    adj.set(d.from, [...(adj.get(d.from) ?? []), d.to]);
+  }
+  const key = (t: Topic) => [
+    t.grade,
+    seqRank.get(t.id) ?? 9999,
+    moduleRank.get(t.module) ?? 99,
+    baseRank.get(t.id) ?? 9999,
+  ];
+  const cmp = (a: string, b: string) => {
+    const ka = key(byId.get(a)!);
+    const kb = key(byId.get(b)!);
+    for (let i = 0; i < ka.length; i += 1) if (ka[i] !== kb[i]) return ka[i] - kb[i];
+    return 0;
+  };
+  const ready = baseline.filter((t) => inDegree.get(t.id) === 0).map((t) => t.id);
+  const ordered: Topic[] = [];
+  while (ready.length > 0) {
+    ready.sort(cmp);
+    const cur = ready.shift()!;
+    ordered.push(byId.get(cur)!);
+    for (const nxt of adj.get(cur) ?? []) {
+      const deg = (inDegree.get(nxt) ?? 1) - 1;
+      inDegree.set(nxt, deg);
+      if (deg === 0) ready.push(nxt);
+    }
+  }
+  if (ordered.length !== baseline.length) {
+    console.error('❌ Prerequisite graph has a cycle; cannot build a learning order');
+    process.exit(1);
+  }
+  // Keep subjects in their fixed MODULE_ORDER sequence across all 7 subjects.
+  const subjects = [...new Set(baseline.map((t) => t.subject))];
+  return subjects.flatMap((s) => ordered.filter((t) => t.subject === s));
+}
+
+const topics: Topic[] = orderTopicsForLearning(rawTopicsPool, dependencies);
 
 const baseQuestions: Question[] = [
   ...MATH_QUESTIONS_PART1,
@@ -275,11 +431,11 @@ const questions: Question[] = [
 
 const manifest: Manifest = {
   dataset_id: 'roottrace-k12-multi-subject',
-  data_version: '0.0.4-beta',
-  updated_at: '2026-12-09',
+  data_version: '0.0.5-beta',
+  updated_at: '2026-12-10',
   license: 'CC-BY-4.0',
-  chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理）',
-  description: `覆盖义务教育数学（小学一–六年级加减乘除/常见量/分数小数正反比例/图形运动与数对负数 → 初中实数整式/方程不等式组/函数概念与一次反比例二次函数/四边形旋转圆三视图与锐角三角函数/直方图箱线图与树状图概率）、英语（自然拼读/冠词介词代词/频度副词与选择疑问句 → 六大核心时态/被动语态/非谓语与情态推测 → 主谓一致/形式主语It从句/三大从句与句子结构综合）、物理（八九年级全22章：测量与声光透镜 · 物态变化与比热容热机 · 力与牛顿第一定律/压强浮力滑轮 · 欧姆电功率电磁感应与核能）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,
+  chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）',
+  description: `覆盖义务教育七门学科——数学（小学一–六年级至初中七–九年级）、英语（小学四–六年级至初中七–九年级）、物理（初中八–九年级全22章）、化学（初中九年级上下册全11单元：微观构成 · 方程式 · 金属溶液 · 酸碱盐与化学可持续发展）、生物（初中七–八年级全4册6单元：细胞类群 · 植物生活 · 人体生理 · 生态与遗传进化）、地理（初中七–八年级全4册22章：地球地图 · 世界地理 · 中国地理与四大区域）、历史（初中七–九年级全6册：中国古代史 · 中国近现代史 · 世界历史）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,
 };
 
 const validation = validateRawDataset({

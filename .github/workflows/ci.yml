@@ -35,6 +35,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Verify seed sources match generated dataset
+        run: pnpm exec tsx scripts/build-dataset.ts --check
+
       - name: Audit knowledge graph & exact math answers
         run: pnpm run verify:data
 

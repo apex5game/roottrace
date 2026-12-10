@@ -406,6 +406,65 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                           </div>
                         )}
 
+                      {step.retestQuestion &&
+                        step.retestQuestion.question_type === 'match_pairs' && (
+                          <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                            <div className="space-y-1">
+                              <div className="text-[11px] font-bold text-slate-500">左侧条目：</div>
+                              {step.retestQuestion.left_items.map((it, i) => (
+                                <div
+                                  key={it.id}
+                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
+                                >
+                                  <strong>{i + 1}.</strong> <MathText text={it.label} />
+                                </div>
+                              ))}
+                            </div>
+                            <div className="space-y-1">
+                              <div className="text-[11px] font-bold text-slate-500">右侧备选项：</div>
+                              {step.retestQuestion.right_options.map((opt, i) => (
+                                <div
+                                  key={opt.id}
+                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
+                                >
+                                  <strong>{String.fromCharCode(65 + i)}.</strong>{' '}
+                                  <MathText text={opt.label} />
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
+                      {step.retestQuestion &&
+                        step.retestQuestion.question_type === 'error_spot' && (
+                          <div className="mt-2 space-y-2">
+                            <div className="space-y-1">
+                              <div className="text-[11px] font-bold text-rose-800">
+                                推导步骤（找出最先出错的一步）：
+                              </div>
+                              {step.retestQuestion.steps.map((st, i) => (
+                                <div
+                                  key={st.id}
+                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
+                                >
+                                  <strong>第 {i + 1} 步：</strong>
+                                  <MathText text={st.label} />
+                                </div>
+                              ))}
+                            </div>
+                            <div className="grid gap-1.5 sm:grid-cols-2">
+                              {step.retestQuestion.correction_options.map((opt) => (
+                                <div
+                                  key={opt.key}
+                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
+                                >
+                                  <strong>订正 {opt.key}.</strong> <MathText text={opt.label} />
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        )}
+
                       {isAnsOpen && step.retestQuestion && (
                         <div className="mt-3">
                           <QuestionSolutionCard question={step.retestQuestion} />

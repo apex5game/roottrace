@@ -40,7 +40,16 @@ export const VerifyMetadataSchema = z
   });
 export type VerifyMetadata = z.infer<typeof VerifyMetadataSchema>;
 
-export const SubjectSchema = z.enum(['math', 'english', 'physics']);
+export const ALL_SUBJECT_IDS = [
+  'math',
+  'english',
+  'physics',
+  'chemistry',
+  'biology',
+  'geography',
+  'history',
+] as const;
+export const SubjectSchema = z.enum(ALL_SUBJECT_IDS);
 export type SubjectId = z.infer<typeof SubjectSchema>;
 
 export const ChainModuleSchema = z.enum([
@@ -62,6 +71,26 @@ export const ChainModuleSchema = z.enum([
   'phy_electricity',
   'phy_optics_waves',
   'phy_thermal_energy',
+  // Chemistry
+  'chem_matter_micro',
+  'chem_elements_reactions',
+  'chem_metals_solutions',
+  'chem_acids_bases_society',
+  // Biology
+  'bio_cells_diversity',
+  'bio_plants_ecology',
+  'bio_human_health',
+  'bio_genetics_evolution',
+  // Geography
+  'geo_earth_maps',
+  'geo_world_general',
+  'geo_world_regions',
+  'geo_china',
+  // History
+  'hist_ancient_china',
+  'hist_modern_china',
+  'hist_contemporary_china',
+  'hist_world',
 ]);
 export type ChainModule = z.infer<typeof ChainModuleSchema>;
 

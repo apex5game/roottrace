@@ -65,7 +65,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.perp-parallel-triangle4',
     subject: 'math',
-    name: '平行与垂直、点到直线距离、图形作高与三角形三边关系',
+    name: '平行与垂直、画高与三角形三边关系',
     grade: 4,
     stage: '小学',
     module: 'geometry',
@@ -367,7 +367,7 @@ const QUESTIONS: Question[] = [
     explanation: '① 配对 L1（长方形面积）：根据 $S = a \\times b$，得 $8 \\times 5 = 40\\text{ (cm}^2\\text{)}$，对应 `R3`。\n② 配对 L2（长边靠墙围篱笆）：一条 $8\\text{ m}$ 的长边靠墙不围，只需算 $1$ 条长加 $2$ 条宽，$8 + 5 \\times 2 = 18\\text{ (m)}$，对应 `R5`。\n③ 配对 L3（面积单位换算）：平方分米化平方厘米乘进率 $100$，$5 \\times 100 = 500\\text{ (cm}^2\\text{)}$，对应 `R1`（排除误乘 $10$ 的干扰项 `R4`）。\n④ 配对 L4（已知周长和长反求宽）：先算长与宽之和 $26 \\div 2 = 13\\text{ (cm)}$，再减长 $13 - 8 = 5\\text{ (cm)}$，对应 `R2`。',
     pitfall_summary: '一是把 $5\\text{ dm}^2$ 错配成 $50\\text{ cm}^2$；二是求 L2 靠墙篱笆时误把宽边靠墙算成 $8 \\times 2 + 5 = 21\\text{ m}$ 或四边全算成 $26\\text{ m}$。',
     core_understanding: '每道题不仅要对得上“数字”，更要对得上“单位”：面积配平方单位，边长与篱笆长配长度单位，养成“数与单位捆绑核验”的好习惯。',
-    extension_tip: '变式追问：如果右侧干扰项 `$50\\text{ cm}^2$` 是某个单位换算的正确答案，原题应该怎么问？（答案：例如“把 $5000\\text{ mm}^2$ 换算成 $\\text{cm}^2$”，因为 $1\\text{ cm}^2 = 100\\text{ mm}^2$，$5000 \\div 100 = 50\\text{ cm}^2$。）',
+    extension_tip: '变式追问：如果右侧干扰项 `$50\\text{ cm}^2$` 是某个单位换算的正确答案，原题应该怎么问？（答案：例如“把一张 $1\\text{ dm}^2$ 的正方形纸对折剪成同样大的两半，每一半是多少 $\\text{cm}^2$？”因为 $1\\text{ dm}^2 = 100\\text{ cm}^2$，$100 \\div 2 = 50\\text{ cm}^2$。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'L1: 8×5=40 cm²->R3；L2: 8+5×2=18 m->R5；L3: 5×100=500 cm²->R1；L4: 26÷2-8=5 cm->R2',

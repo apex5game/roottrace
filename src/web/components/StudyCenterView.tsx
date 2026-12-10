@@ -20,6 +20,7 @@ import {
   MODULE_META,
   QUESTION_TYPE_LABELS,
   SUBJECT_META,
+  VISIBLE_SUBJECT_IDS,
 } from '../dataset.ts';
 import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
@@ -164,7 +165,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
         {/* Subject Tabs + Filters */}
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-stone-100 pt-4">
           <div className="flex flex-wrap items-center gap-2">
-            {(['math', 'english', 'physics'] as const).map((subId) => {
+            {VISIBLE_SUBJECT_IDS.map((subId) => {
               const sMeta = SUBJECT_META[subId];
               const count = DATASET.topics.filter((t) => t.subject === subId).length;
               const qCount = DATASET.questions.filter((q) => {
@@ -243,7 +244,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
                       <span>
                         {t.stage} · {t.grade}年级
                       </span>
-                      <span>{MODULE_META[t.module].title.slice(0, 6)}</span>
+                      <span>{MODULE_META[t.module].shortTitle}</span>
                     </div>
                     <div className="mt-0.5 text-sm font-bold">{t.name}</div>
                   </button>

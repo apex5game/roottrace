@@ -16,7 +16,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.there-be-quantifiers',
     subject: 'english',
-    name: 'There be 句型“就近原则”与数量词（some/any/many/much）',
+    name: 'There be 句型与数量词（some / any / many / much）',
     grade: 5,
     stage: '小学',
     module: 'eng_foundation',
@@ -229,7 +229,7 @@ const QUESTIONS: Question[] = [
         key: 'C',
         label: 'has; is',
         misconception:
-          '典型的中式英语错误：There be 存现句在任何情况下都不能把系动词 be 换成实义动词 have / has，英语中没有 There has 的说法。',
+          '典型的中式英语错误：There be 存现句表示“某处有某物”时，不能把系动词 be 换成实义动词 have / has（*There has a dictionary 是错的；初中现在完成时里的 There has been 中，has 只是助动词，核心仍是 be）。',
       },
       {
         key: 'D',
@@ -265,7 +265,7 @@ const QUESTIONS: Question[] = [
     role: 'confirm',
     question_type: 'fill_blank',
     prompt:
-      '根据名词可数性与句意，从 many / much / a lot 中选出唯一恰当的一项填入空格：There isn’t ______ orange juice left in the pitcher, so Mum is making more.',
+      '根据名词可数性与句意，从 many / much / a lot 中选出唯一恰当的一项填入空格：There isn’t ______ orange juice left in the bottle, so Mum is making more.',
     accepted_answers: ['much'],
     case_sensitive: false,
     placeholder: '输入 many / much / a lot 之一',
@@ -274,7 +274,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '先圈出空格后面被修饰的核心名词 orange juice（橙汁，不可数名词）：一查可不可数排除 many，二查 a lot 后面有没有 of！',
     explanation:
-      '① 先理解句意：“水壶里没剩多少橙汁了，所以妈妈正在多榨一些。”\n' +
+      '① 先理解句意：“瓶子里没剩多少橙汁了，所以妈妈正在多榨一些。”\n' +
       '② 第一步过“可数筛子”：空格修饰的核心名词是 orange juice（橙汁），属于液体类不可数名词（前面的 isn’t 也提示了单数），而 many 只能修饰可数名词复数，先排除 many。\n' +
       '③ 第二步查 a lot 的语法限制：a lot 是副词短语（常跟在动词后，如 Thanks a lot），缺少介词 of 绝对不能直接放在名词前面（必须说 a lot of orange juice）。\n' +
       '④ 在否定句 There isn’t... 中修饰不可数名词 orange juice，唯一正确的数量词是 much，故填 much。',
@@ -531,16 +531,16 @@ const QUESTIONS: Question[] = [
     misconception_hint:
       '前两句用 There be“近视眼就近原则”只盯紧挨空格的第一个名词（警惕中式英语干扰项 There has！）；后两句看紧跟在疑问词后面的名词是可数复数 crayons 还是不可数 water！',
     solving_tip:
-      '先把一眼假的干扰项 has（英语绝无 There has）踢出局；前两句看“第一顺位名词”分 is / are，后两句看“可数复数 vs 不可数”分 many / much！',
+      '先把一眼假的干扰项 has（There be 表示“有”时绝不能写成 There has）踢出局；前两句看“第一顺位名词”分 is / are，后两句看“可数复数 vs 不可数”分 many / much！',
     explanation:
-      '① l1 配 is（r2）：并列主语中紧挨着 There be 的第一个名词是单数 a dictionary（一本词典），按就近原则用单数系动词 is（绝不能选干扰项 r3 has，英语没有 There has）。\n' +
+      '① l1 配 is（r2）：并列主语中紧挨着 There be 的第一个名词是单数 a dictionary（一本词典），按就近原则用单数系动词 is（绝不能选干扰项 r3 has，表示“某处有”不能说 *There has a dictionary）。\n' +
       '② l2 配 are（r5）：紧挨着 There be 的第一个名词是复数 two tomatoes（两个西红柿），按就近原则用复数系动词 are（不受后面 an egg 影响）。\n' +
       '③ l3 配 many（r1）：紧跟疑问词的名词 crayons（蜡笔）是可数名词复数（后面也有 are there 印证），提问可数复数的数量固定用 How many。\n' +
       '④ l4 配 much（r4）：紧跟疑问词的名词 water（水）是不可数名词（后面也有 is there 印证），提问不可数名词的量固定用 How much。',
     pitfall_summary:
       '两大常见失误：一是在 l1 看到单数“有一本词典”就误选了中式英语干扰项 has（拼出 *There has a dictionary）；二是在 l1 把“1 本词典 + 2 个笔记本 = 3 样文具”加总后跟 l2 配反了 is 和 are。',
     core_understanding:
-      '一张配对题串起本讲四大支柱：① 存现句永远姓“be”不姓“have/has”；② 并列主语永远听“排第一位的名词”指挥（a dictionary → is，two tomatoes → are）；③ 问数量双轨分流——How many + 可数复数 + are there? vs How much + 不可数名词 + is there?。',
+      '一张配对题串起本讲四大支柱：① 存现句的核心动词是“be”，表示“有”时不能用 have/has 代替（初中 There has been 里的 has 只是现在完成时的助动词）；② 并列主语永远听“排第一位的名词”指挥（a dictionary → is，two tomatoes → are）；③ 问数量双轨分流——How many + 可数复数 + are there? vs How much + 不可数名词 + is there?。',
     extension_tip:
       '家长追问：“如果把第 2 句碗里食物的顺序调过来，说成‘碗里有一个鸡蛋和两个西红柿：There ______ an egg and two tomatoes in the bowl.’，这时该配 is 还是 are？”——答案：改配 is！（排第一位的名词变成了单数 an egg）。',
     math_check: {
@@ -667,7 +667,7 @@ const QUESTIONS: Question[] = [
       '三步确定：① 看动作 plays table tennis 选副词 well 作底板；② 看标志词 than before 变不规则比较级 better；③ 检查比较级前面的修饰语严禁用 very 或 more！',
     explanation:
       '① 先理解句意：“跟着教练训练两个月后，凯文乒乓球打得比以前好多了。”\n' +
-      '② 第一步定底板与比较等级：空格修饰实义动作“打乒乓球（plays table tennis）”，底板是副词 well；句末“than before（比以前）”是明确的两者比较信号，well 的不规则比较级是 better（瞬间排除保留原级的 D 项和叠床架屋造出双重比较 more better 的 C 项）。\n' +
+      '② 第一步定底板与比较等级：空格修饰实义动作“打乒乓球（plays table tennis）”，底板是副词 well；句末“than before（比以前）”是明确的两者比较信号，well 的不规则比较级是 better（瞬间排除保留原级的 D 项和重复叠加造出双重比较 more better 的 C 项）。\n' +
       '③ 第二步筛比较级修饰语：要表达“好得多”，英语规定原级修饰词 very 不能修饰比较级（排除 B 项 very better），必须选用比较级程度修饰语 much（或 far / even / a lot）。\n' +
       '④ 连读核对：“plays table tennis much better than before”，结构地道严谨，故选 A。',
     pitfall_summary:
@@ -860,7 +860,7 @@ const QUESTIONS: Question[] = [
       '① 先理解句意：“你检查试卷越仔细，你犯的错误就会越少。”全句采用经典的双比较级句式“The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语”（越……，就越……），且前半句用一般现在时 check、后半句用将来时 will make 也符合“主将从现”规律。\n' +
       '② 核查前半句词性：把比较级还原到谓语后面即“you check your test paper more carefully”——修饰实义动作 check（检查）必须用多音节副词比较级 more carefully（不能用形容词 more careful），前半句完全正确！\n' +
       '③ 核查后半句可数性：后半句紧跟的名词 mistakes（错误）是可数名词复数，表示“更少的错误”必须使用 few 的比较级 fewer（不能误用修饰不可数名词的 less），后半句“the fewer mistakes you will make”同样完全正确！\n' +
-      '④ 三处细节零瑕疵，故判断为正确（true）。',
+      '④ 三处细节都没有错误，故判断为正确（true）。',
     pitfall_summary:
       '这是一道专门检验孩子基本功够不够硬的“真对题”：平时做惯了找错题的孩子，一看到长句就总想挑毛病，很容易误以为该用 The more careful（混淆形副）或 the less mistakes（混淆可数不可数比较级）而误判为 false！',
     core_understanding:
@@ -942,10 +942,10 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 先理解句意：“萨姆在第一盘国际象棋比赛中表现糟糕，因为太紧张，他在第二盘下得甚至更糟了。”\n' +
       '② 确定比较等级：句中把“第一盘（in the first chess game）”与“第二盘（in the second one）”进行两者对比，且空格前有典型的比较级程度修饰语 even（甚至更……），因此必须填副词比较级。\n' +
-      '③ 调用不规则变形规则：虽然绝大多数以 -ly 结尾的方式副词（如 carefully → more carefully）在前面加 more 变比较级，但 badly（糟糕地）属于高频不规则副词——它与形容词 bad / ill 共享同一组不规则变形：bad / badly → worse → worst（英语中既没有 badlier，也不用 more badly）。\n' +
+      '③ 调用不规则变形规则：虽然绝大多数以 -ly 结尾的方式副词（如 carefully → more carefully）在前面加 more 变比较级，但 badly（糟糕地）属于高频不规则副词——它与形容词 bad / ill 共享同一组不规则变形：bad / badly → worse → worst（英语中没有 badlier；more badly 只在 need / want 等少数搭配里偶尔出现，考试中“下得更糟”统一用 worse）。\n' +
       '④ 代入验算：“he played even worse in the second one”，不规则词形与比较级修饰语搭配精准，故填 worse。',
     pitfall_summary:
-      '八年级学生最容易在以 -ly 结尾的副词上栽两个跟头：一是仿照 early → earlier 凭空自造出错词 badlier；二是套用多音节副词公式写出 more badly，忘了 badly 和 well 一样必须走不规则变形通道！',
+      '八年级学生最容易在以 -ly 结尾的副词上栽两个跟头：一是仿照 early → earlier 凭空自造出错词 badlier；二是套用多音节副词公式写成两个词的 more badly，忘了 badly 和 well 一样常用不规则比较级 worse（本题也限填一词）！',
     core_understanding:
       '把以 -ly 结尾的词分清“四条专属赛道”就永不混淆：① badly / well 走不规则赛道（比较级直接变 worse / better，最高级 worst / best）；② early 是天生原词，走“辅音 + y 改 i”赛道（earlier / earliest）；③ friendly / lovely 是“名词 + ly”形容词；④ 其余常规“形容词 + ly”副词（carefully / fluently / quietly）一律走 more / most 赛道！',
     extension_tip:
@@ -953,7 +953,7 @@ const QUESTIONS: Question[] = [
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'two-game comparison (first vs second) + comparative intensifier even + irregular adverb badly → comparative worse (never badlier or more badly)',
+        'two-game comparison (first vs second) + comparative intensifier even + irregular adverb badly → comparative worse (badlier does not exist; more badly is rare and ruled out by the one-word limit)',
     },
     verify: V,
   },
@@ -1015,7 +1015,7 @@ const QUESTIONS: Question[] = [
       {
         id: 'l3',
         label:
-          'Although Mia is two years younger than her sister, she already dances as ______ as her.',
+          'Although Mia is two years younger than her sister, she already dances as ______ as her sister does.',
       },
       {
         id: 'l4',

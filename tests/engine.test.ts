@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import {
+  ALL_SUBJECT_IDS,
   ManifestSchema,
   TopicSchema,
   DependencySchema,
@@ -11,6 +12,7 @@ import {
   type Question,
   type RootTraceDataset,
 } from '../src/schema/index.ts';
+import { MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../src/web/dataset.ts';
 import {
   buildDiagnosticReport,
   buildIndexedGraph,
@@ -261,6 +263,60 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
     expect(simPhyForce.report.remediationSteps[0].topicId).toBe('phy.force-effects-spring-scale');
   });
 
+  it('New Junior-High Subjects (Chemistry · Biology · Geography · History): root-cause localization & chronological soft-edge pruning soundness work end-to-end', () => {
+    // 1. Chemistry: Grade 9 Salts & Metathesis -> Acids/Bases & Valence/Formulas -> Molecules/Atoms
+    const simChem = runSimulatedStudent(dataset, 'chem.salts-metathesis-fertilizers', [
+      'chem.molecules-atoms-ions',
+    ]);
+    expect(simChem.session.status).toBe('completed');
+    expect(simChem.report.subject).toBe('chemistry');
+    expect(simChem.report.rootWeakTopicIds).toContain('chem.molecules-atoms-ions');
+    expect(simChem.report.remediationSteps[0].topicId).toBe('chem.molecules-atoms-ions');
+
+    // 2. Biology: Grade 8 Mendelian Genetics -> Grade 7 Cell Division & Hierarchy -> Cell Structure & Life
+    const simBio = runSimulatedStudent(dataset, 'bio.genes-inheritance-mendel', [
+      'bio.cell-structure-life',
+    ]);
+    expect(simBio.session.status).toBe('completed');
+    expect(simBio.report.subject).toBe('biology');
+    expect(simBio.report.rootWeakTopicIds).toContain('bio.cell-structure-life');
+    expect(simBio.report.remediationSteps[0].topicId).toBe('bio.cell-structure-life');
+
+    // 3. Geography: Grade 8 Qinling-Huaihe & Northern China -> China Terrain/Climate -> China Territory -> Lat/Lon & Hemispheres
+    const simGeog = runSimulatedStudent(dataset, 'geog.china-divide-north', [
+      'geog.earth-latlon-hemispheres',
+    ]);
+    expect(simGeog.session.status).toBe('completed');
+    expect(simGeog.report.subject).toBe('geography');
+    expect(simGeog.report.rootWeakTopicIds).toContain('geog.earth-latlon-hemispheres');
+    expect(simGeog.report.remediationSteps[0].topicId).toBe('geog.earth-latlon-hemispheres');
+
+    // 4a. Chinese History: chronological soft edges prevent unsound pruning of earlier dynasties when later era is mastered,
+    // while failing an era probes its 1-hop soft prerequisite without blaming Ancient History
+    const simHistMastered = runSimulatedStudent(dataset, 'hist.new-era-national-rejuvenation', []);
+    expect(simHistMastered.session.status).toBe('completed');
+    expect(simHistMastered.report.inferredMasteredTopicIds).toHaveLength(0);
+
+    const simHistCn = runSimulatedStudent(dataset, 'hist.reform-opening-socialism-road', [
+      'hist.reform-opening-socialism-road',
+      'hist.prc-founding-socialist-system',
+    ]);
+    expect(simHistCn.session.status).toBe('completed');
+    expect(simHistCn.report.subject).toBe('history');
+    expect(simHistCn.report.rootWeakTopicIds).toContain('hist.reform-opening-socialism-road');
+    expect(simHistCn.session.nodeStates['hist.prc-founding-socialist-system']?.status).toBe('weak');
+
+    // 4b. World History: failing Cold War localizes cleanly and probes World Wars via soft edge without pruning Ancient World
+    const simHistWorld = runSimulatedStudent(dataset, 'hist.cold-war-multipolar-modern', [
+      'hist.cold-war-multipolar-modern',
+      'hist.world-wars-interwar-order',
+    ]);
+    expect(simHistWorld.session.status).toBe('completed');
+    expect(simHistWorld.report.subject).toBe('history');
+    expect(simHistWorld.report.rootWeakTopicIds).toContain('hist.cold-war-multipolar-modern');
+    expect(simHistWorld.session.nodeStates['hist.world-wars-interwar-order']?.status).toBe('weak');
+  });
+
   it('Rapid guessing (< 2.5s) never triggers ancestor pruning, and pruning never crosses soft edges', () => {
     let rapidSession = createDiagnosticSession(dataset, 'phy.electric-power');
     rapidSession = submitDiagnosticAnswer(
@@ -332,11 +388,30 @@ describe('Answer-form grading details', () => {
     expect(
       gradeQuestionSubmission(dirQ, { kind: 'fill_blank', rawInput: '乙 -> 甲', responseMs: 8000 }, 0).isCorrect,
     ).toBe(true);
+
+    // Outer quotes/guillemets and %-adjacent spacing are normalized cleanly
+    const salineQ = byId('q.bio.cell-structure-life.2');
+    expect(
+      gradeQuestionSubmission(salineQ, { kind: 'fill_blank', rawInput: '0.9% 生理盐水', responseMs: 8000 }, 0)
+        .isCorrect,
+    ).toBe(true);
+    const southSouthQ = byId('q.geog.population-culture-development.2');
+    expect(
+      gradeQuestionSubmission(southSouthQ, { kind: 'fill_blank', rawInput: '“南南合作”', responseMs: 8000 }, 0)
+        .isCorrect,
+    ).toBe(true);
+    const nh3Q = byId('q.chem.salts-metathesis-fertilizers.2');
+    expect(
+      gradeQuestionSubmission(nh3Q, { kind: 'fill_blank', rawInput: 'nh3', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(false);
+    expect(
+      gradeQuestionSubmission(nh3Q, { kind: 'fill_blank', rawInput: 'NH3', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(true);
   });
 
-  it('provides 9 verified questions per topic (145 topics, 1305 total) with full 5-dimension deep explanations', () => {
-    expect(dataset.topics).toHaveLength(145);
-    expect(dataset.questions).toHaveLength(1305);
+  it('provides 9 verified questions per topic (214 topics, 1926 total) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(214);
+    expect(dataset.questions).toHaveLength(1926);
 
     for (const topic of dataset.topics) {
       const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
@@ -386,6 +461,26 @@ describe('Answer-form grading details', () => {
       expect(prompts, `${topic.id} worked_example must not copy a question`).not.toContain(
         sg!.worked_example!.problem.trim(),
       );
+    }
+  });
+
+  it('wires all 7 subjects, recommended entries, and modules cleanly into UI metadata', () => {
+    expect(VISIBLE_SUBJECT_IDS).toEqual([...ALL_SUBJECT_IDS]);
+    const topicById = new Map(dataset.topics.map((t) => [t.id, t]));
+    for (const subId of ALL_SUBJECT_IDS) {
+      const meta = SUBJECT_META[subId];
+      expect(meta.recommendedEntryIds.length).toBeGreaterThanOrEqual(4);
+      for (const rec of meta.recommendedEntryIds) {
+        const topic = topicById.get(rec.id);
+        expect(topic, `Recommended entry ${rec.id} for ${subId}`).toBeDefined();
+        expect(topic!.subject).toBe(subId);
+      }
+      for (const mod of meta.modules) {
+        expect(MODULE_META[mod].subject).toBe(subId);
+      }
+    }
+    for (const topic of dataset.topics) {
+      expect(SUBJECT_META[topic.subject].modules).toContain(topic.module);
     }
   });
 });

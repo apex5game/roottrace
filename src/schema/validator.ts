@@ -389,6 +389,10 @@ export function validateRawDataset(raw: {
     math: { topics: 0, questions: 0 },
     english: { topics: 0, questions: 0 },
     physics: { topics: 0, questions: 0 },
+    chemistry: { topics: 0, questions: 0 },
+    biology: { topics: 0, questions: 0 },
+    geography: { topics: 0, questions: 0 },
+    history: { topics: 0, questions: 0 },
   };
   const byQuestionType: Record<string, number> = {};
 

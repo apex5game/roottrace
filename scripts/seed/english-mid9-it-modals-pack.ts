@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.formal-it-structures',
     subject: 'english',
-    name: '形式主语与形式宾语 It 句型（It is adj. of/for sb to do 与 find/make it adj. to do）',
+    name: 'It 作形式主语和形式宾语（It is … to do / find it … to do）',
     grade: 9,
     stage: '初中',
     module: 'eng_clauses',
@@ -88,20 +88,20 @@ const TOPICS: Topic[] = [
     curriculum_ref:
       "英语课标（2022）三级语法；人教版（2024）八年级上册 Unit 2（Can / Could 礼貌请求）、八年级下册 Unit 2（should / could 提建议）、九年级下册 Unit 2《A Look into the Past》语法：Modal verbs for possibilities",
     mastery:
-      '能依据上下文证据强度准确选用 must（100%一定）、may/might/could（30%~60%可能，非过去时）与 can\'t（0%绝不可能，严禁误用只表禁止的 mustn\'t）；准确区分 belong to + 宾格/人名 与 be + 所有格/名物代；对 Could I...? 委婉请求坚持用 can / can\'t 明确作答',
+      '能依据上下文证据强度准确选用 must（100%一定）、may/might/could（30%~60%可能，非过去时）与 can\'t（0%绝不可能，严禁误用只表禁止的 mustn\'t）；准确区分 belong to + 宾格/人名 与 be + 所有格/名词性物主代词；对 Could I...? 委婉请求坚持用 can / can\'t 明确作答',
     study_guide: {
       concept_plain:
         "情态动词可以表示推测，语气由强到弱：有充分证据、很肯定时，用 must（一定）；不太确定时，用 may、might 或 could（也许、可能）——这里的 might、could 不表示过去，只是语气更不确定；有充分证据、肯定不是时，用 can't（不可能）。注意：表示“一定不是”不能用 mustn't，mustn't 表示“禁止”，不用于推测。另外，回答用 Could I…? 提出的请求时，用 can 回答（Yes, you can.）。",
       core_rules: [
         '可能性推测三阶梯度公式：100% 有确凿证据肯定推测（“一定/准是”）→ must + 动词原形（或 be doing 表此刻正在做）；30%~60% 不确定推测（“可能/也许”，否定“可能不”用 may not / might not）→ may / might / could + 原形（或 be doing）；0% 有反证否定推测（“绝不可能”）→ can\'t + 原形（或 be doing）！',
         '最重要的规则：“肯定推测找 must，否定推测找 can\'t；mustn\'t 永远只表‘严禁/不许’，绝不表‘不可能’！”（例如：那个人不可能是张老师，他去北京出差了 → That man can\'t be Mr. Zhang. 绝不能写 mustn\'t be！）。',
-        '物品归属权同义转换双结构：物 + must / might / can\'t + belong to + 人名 / 代词宾格（me / him / her / us / them）⇄ 物 + must / might / can\'t + be + 名词所有格（Carla\'s） / 名词性物主代词（mine / his / hers / ours / theirs）。牢记 belong to 既无被动语态也无进行时，后面绝不加 \'s 或名物代！',
+        '物品归属权同义转换双结构：物 + must / might / can\'t + belong to + 人名 / 代词宾格（me / him / her / us / them）⇄ 物 + must / might / can\'t + be + 名词所有格（Carla\'s） / 名词性物主代词（mine / his / hers / ours / theirs）。牢记 belong to 既无被动语态也无进行时，后面绝不加 \'s 或名词性物主代词！',
         '委婉请求许可“问虚答实”规则：用 Could I borrow your camera? 提问时，Could 仅用来软化语气表客气礼貌（不是过去时！）；同意许可必须回归干脆明确的现在时 Yes, you can. / Of course you can.（严禁答 *Yes, you could.!），委婉拒绝常答 Sorry, you can\'t. I\'m using it.',
       ],
       steps: [
         '第一步读上下文抓“证据温度”：看见 I\'m sure / her name is on it / hasn\'t slept all night 等强证据锁 100% 档 must；看见 I\'m not sure / have no idea / maybe 等犹豫词锁不确定档 may / might / could；看见 flew to Beijing / hates sweet food / lost it yesterday 等排他反证锁 0% 档 can\'t。',
         '第二步定情态动词后的动词结构：推测静态身份、特征或归属用“情态动词 + be / belong to / know”；推测说话这一刻正在发生的画面用“情态动词 + be + V-ing”（如 He must be running to catch a bus）。',
-        '第三步严查归属句尾巴：空格前是 belong to 时，后面只准放“人名或宾格代词（Carla / her）”；空格前是系动词 be 时，后面必须放“所有格或名物代（Carla\'s / hers）”，同时一眼划掉任何 *is belonged to 或 *belongs（情态动词后必用原形）。',
+        '第三步严查归属句尾巴：空格前是 belong to 时，后面只准放“人名或宾格代词（Carla / her）”；空格前是系动词 be 时，后面必须放“所有格或名词性物主代词（Carla\'s / hers）”，同时一眼划掉任何 *is belonged to 或 *belongs（情态动词后必用原形）。',
         '第四步区分“礼貌请求”与“规章禁令”：见到 Could I...? 问许可，答语里凡是带 could 的选项直接淘汰，选 can / Sorry, you can\'t；只有见到交通法规、考场实验室禁令时才选 mustn\'t。',
       ],
       pitfall:
@@ -247,9 +247,9 @@ const QUESTIONS: Question[] = [
     options: [
       {
         key: 'A',
-        label: 'to cry; to practice',
+        label: 'to cry; practice',
         misconception:
-          '第一空踩中了形式主语头号特例陷阱：It is no use / no good 后面必须接动名词 V-ing（crying），不能接动词不定式 to cry。',
+          '两空都错了：It is no use / no good 后面习惯接动名词 V-ing（crying），不用不定式 to cry；It is a good idea 后面要接不定式 to practice，不能只写动词原形 practice。',
       },
       {
         key: 'B',
@@ -272,9 +272,9 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '对比两个形式主语开头：第一句出现了特例信号词“no use”，第二句是常规名词句型“a good idea”，分开确定 doing 与 to do！',
     explanation:
-      '① 读懂对话语境：“——昨天的足球赛我踢丢了两个必进球！——振作起来！为过去的失误哭泣是没有用的。放学后和我们一起练传球是个好主意。”\n② 突破第一空（It is no use...）：在初中形式主语 It 句型家族中，“It is no use / no good + V-ing（做某事没用/没好处）”是必须单独牢记的动名词特例，源于英语谚语 It is no use crying over spilt milk，因此第一空必须填 crying（排除 A、C）。\n③ 突破第二空（It is a good idea...）：当表语为 a good idea / one\'s duty / one\'s turn 或常规形容词时，句末真正主语一律用动词不定式 to do，因此第二空填 to practice（排除 B）。\n④ 对比验证：前句 no use crying，后句 a good idea to practice，故选 D。',
+      '① 读懂对话语境：“——昨天的足球赛我踢丢了两个必进球！——振作起来！为过去的失误哭泣是没有用的。放学后和我们一起练传球是个好主意。”\n② 突破第一空（It is no use...）：在初中形式主语 It 句型家族中，“It is no use / no good + V-ing（做某事没用/没好处）”是需要单独记住的动名词特例，源于英语谚语 It is no use crying over spilt milk，地道常用的说法是接 doing，因此第一空填 crying（排除 A、C）。\n③ 突破第二空（It is a good idea...）：当表语为 a good idea / one\'s duty / one\'s turn 或常规形容词时，句末真正主语一律用动词不定式 to do，因此第二空填 to practice（排除 A、B）。\n④ 对比验证：前句 no use crying，后句 a good idea to practice，故选 D。',
     pitfall_summary:
-      '很多同学背熟了“形式主语 It 后面都接 to do”，一见到 It is... 就直接选不定式（误选 A），结果在高频常考特例 It\'s no use / no good doing 上栽了跟头。',
+      '很多同学背熟了“形式主语 It 后面都接 to do”，第一空一见到 It is... 就直接选不定式 to cry（误选 A 或 C），结果在高频常考特例 It\'s no use / no good doing 上栽了跟头。',
     core_understanding:
       '形式主语非谓语速记口诀：“常规形容词、好主意（a good idea）、轮到谁（one\'s turn）接 to do；遇到没用没好处、白费时间（no use / no good / a waste of time）等特例接 doing！”',
     extension_tip:
@@ -840,7 +840,7 @@ const QUESTIONS: Question[] = [
     left_items: [
       {
         id: 'l1',
-        label: 'Her student ID card is inside the wallet, so it ______ belong to Helen.',
+        label: 'Helen\'s student ID card is inside the wallet, so it ______ belong to her.',
       },
       {
         id: 'l2',

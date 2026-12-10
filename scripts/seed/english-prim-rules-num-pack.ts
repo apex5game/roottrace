@@ -7,34 +7,41 @@ const V: VerifyMetadata = {
   date: '2026-12-08',
 };
 
+// 2026-12-10 核查时重写的内容（还没有经过老师双人复核）
+const V_AUDIT: VerifyMetadata = {
+  status: 'blind_solved',
+  reviewer: 'roottrace-curriculum-audit',
+  date: '2026-12-10',
+};
+
 const TOPICS: Topic[] = [
   {
     id: 'eng.imperatives-and-rules',
     subject: 'english',
-    name: "祈使句（Do / Be / Don't be / Let's / No + V-ing）与公共规则表达",
+    name: '祈使句与规则表达',
     grade: 4,
     stage: '小学',
     module: 'eng_foundation',
-    standard: "掌握肯定与否定祈使句（Do / Be + 形容词 / Don't + 动词原形 / Let's / No + V-ing 或名词）结构及含称呼语逗号陷阱辨析",
+    standard: "掌握肯定与否定祈使句（动词原形 / Be + 形容词 / Don't + 动词原形 / Let's / No + V-ing 或名词）结构，能区分句首动词原形（clean / be）与 to do、V-ing、is/are 的用法及含称呼语逗号陷阱",
     curriculum_ref: '英语课标（2022）一级至二级句法：人教PEP版（2024）四下 Units 1–2《Class rules / Family rules》及初中（2024）七下 Unit 2',
-    mastery: "熟练使用动词原形与 Be + 形容词表达指令规则，否定句严守 Don't be + 形容词不漏 be，精准区分含逗号称呼语祈使句与三单陈述句及公共标志 No + V-ing/名词",
+    mastery: "熟练使用动词原形与 Be + 形容词表达指令规则，否定句严守 Don't be + 形容词不漏 be，能看人名后有没有逗号，分清祈使句（Tom, be quiet!）和人名作主语的句子（Tom is quiet.），会写 No + V-ing/名词 的公共标志",
     study_guide: {
       concept_plain:
         "祈使句用来提出请求、命令或建议，对象是“你”或“你们”，所以通常省略主语 you，以动词原形开头（如 Open the window, please.）；后面是形容词时要用 Be 开头（如 Be quiet!）。否定形式在前面加 Don't 或 Never（形容词前要保留 be：Don't be late!）。表示“我们一起做”用 Let's + 动词原形，否定是 Let's not + 动词原形。公共场所的禁止标语常用 No + V-ing 或名词（如 No swimming! No photos!）。",
       core_rules: [
-        '肯定祈使两大句型：实义动词原形打头（Open the window, please. 严禁加 -s 或用 V-ing 作谓语）；形容词前必加原形 Be（Be quiet! / Be careful!）。',
+        '肯定祈使两大句型：实义动词原形打头（Open the window, please. 严禁用 to do 或 V-ing 作谓语）；形容词前必加原形 Be（Be quiet! / Be careful!，不用 is / are）。',
         "否定祈使规则口诀：句首一律用 Don't（或 Never）+ 动词原形；遇到 late / noisy / afraid 等形容词时必带原形 be（Don't be late! 绝不能漏掉 be）。",
         "提议句与公共警示牌：Let's / Let me 后接动词原形，否定式为 Let's not + 动词原形；公共场所禁止标牌用 No + V-ing 动名词或名词（No swimming! / No photos!）。",
-        '称呼语“一逗定乾坤”：人名后有逗号是喊人听令的祈使句，动词用原形（Tom, clean your desk.）；无逗号则人名是三单主语，谓语按时态变三单（Tom cleans his desk every day.）。',
+        '称呼语看逗号：人名后有逗号，是在当面叫这个人，后面是祈使句，动词用原形（Tom, clean your desk. / Tom, be quiet!）；人名后没有逗号，人名就是句子的主语，这就不是祈使句了（如 Tom is quiet. 汤姆很安静）。',
       ],
       steps: [
         '第一步看句首与逗号判句型：若句首没有主语，或句首人名后紧跟逗号（如 Tom, ___）及礼貌词 please，立即确定为祈使句。',
-        '第二步辨核心词词性定原形：表具体动作直接填实义动词原形（去 -s、去 to、去 -ing）；表状态性质的形容词（quiet, careful, late）前必须补原形 Be。',
+        '第二步辨核心词词性定原形：表具体动作直接填实义动词原形（不用 to do、不用 -ing）；表状态性质的形容词（quiet, careful, late）前必须补原形 Be（不用 is / are）。',
         "第三步套否定与提议公式：表达“不要/绝对别”用 Don't 或 Never + 动词原形（形容词前必写 Don't be）；Let's 变否定直接在 Let's 后加 not + 动词原形。",
         '第四步查公共标牌拼写：看到句首警示词 No，后面接名词复数/不可数名词（No photos / No food）或 V-ing 形式，同时检查双写尾辅音（swim → swimming，run → running）。',
       ],
       pitfall:
-        "最容易丢分的三大陷阱：① 否定祈使句遇到形容词漏掉 be，错写成 *Don't late! 或 *Don't noisy!（正确必须是 Don't be late! / Don't be noisy!）；② 把带逗号的称呼语当成主语，错写成 *Tom, cleans your desk.；③ 误把 *Let's don't go 当正确否定（应为 Let's not go）。",
+        "最容易丢分的三大陷阱：① 否定祈使句遇到形容词漏掉 be，错写成 *Don't late! 或 *Don't noisy!（正确必须是 Don't be late! / Don't be noisy!）；② 把带逗号的称呼语当成主语，错写成 *Tom, is quiet!（应为 Tom, be quiet!）；③ 误把 *Let's don't go 当正确否定（应为 Let's not go）。",
       parent_tip:
         "问孩子：“上课别迟到”是 Don't late 还是 Don't be late？能说出“late 是形容词，Don't 后面要接动词原形，所以要加 be”，就掌握了祈使句最容易错的地方。",
       worked_example: {
@@ -44,21 +51,21 @@ const TOPICS: Topic[] = [
           "审句首信号：① Tina 后有逗号，是对 Tina 发出的否定祈使句；noisy 是形容词，Don't 后必须跟动词原形 be → don't be。",
           '判肯定祈使：② 句尾有 please 且全句无主语，属于肯定祈使句句首，用动词原形且首字母大写 → Put。',
           '套公共警示牌：③ 湖边标牌以 No 开头，表“禁止垂钓”用 No + V-ing 动名词 → fishing。',
-          '复核防错：检查 ① 没有漏写 be，② 没有加 -s 或写成 Putting，完全符合祈使句规则。',
+          '复核防错：检查 ① 没有漏写 be 或误用 is/are，② 没有误写成 To put 或 Putting，完全符合祈使句规则。',
         ],
         answer: "① don't be　② Put　③ fishing",
       },
       mistake_contrast: {
-        wrong: "Kevin, closes the window quickly, and don't careless with the glass!",
-        correct: "Kevin, close the window quickly, and don't be careless with the glass!",
+        wrong: "Kevin, is careful with the glass, and don't noisy in the classroom!",
+        correct: "Kevin, be careful with the glass, and don't be noisy in the classroom!",
         analysis:
-          "第一处 Kevin 后面有逗号，说明 Kevin 只是被呼唤的对象（称呼语），整句是省略主语 you 的祈使句，必须用动词原形 close 而非三单 closes；第二处 careless（粗心的）是形容词，助动词 don't 后面必须接动词原形 be 构成 don't be careless，漏掉 be 导致句子缺少谓语动词。",
+          "第一处 Kevin 后面有逗号，说明 Kevin 只是被呼唤的对象（称呼语），整句是省略主语 you 的祈使句，形容词 careful 前要用原形 be，不能用 is；第二处 noisy（吵闹的）也是形容词，don't 后面必须接动词原形 be 构成 don't be noisy，漏掉 be 导致句子缺少谓语动词。",
       },
       quick_checks: [
         {
-          question: '“Tom, clean your desk.”和“Tom cleans his desk every day.”为什么一个用 clean，一个用 cleans？',
+          question: '“Tom, be quiet!”和“Tom is quiet.”为什么一个用 be，一个用 is？',
           answer:
-            '关键看人名后面的逗号：第一句有逗号，Tom 是称呼语，后面是对 Tom 说的祈使句（省略主语 you），所以用原形 clean；第二句无逗号，Tom 是第三人称单数主语，一般现在时谓语必须加 -s 变成 cleans。',
+            '关键看人名后面的逗号：第一句有逗号，Tom 是被叫的人（称呼语），后面是对 Tom 说的祈使句（省略主语 you），所以用原形 be；第二句没有逗号，Tom 是句子的主语，这句话是在说 Tom 很安静，be 动词用 is。',
         },
         {
           question: "想表达“咱们别在这儿大声喧哗”和牌子上的“禁止游泳”，英语分别怎么说？",
@@ -67,12 +74,12 @@ const TOPICS: Topic[] = [
         },
       ],
     },
-    verify: V,
+    verify: V_AUDIT,
   },
   {
     id: 'eng.numbers-ordinals-possessive',
     subject: 'english',
-    name: "基数词与序数词变形、确数概数（hundred/hundreds of）及名词所有格（'s 共有与各有）",
+    name: '基数词、序数词与名词所有格',
     grade: 5,
     stage: '小学',
     module: 'eng_foundation',
@@ -96,7 +103,7 @@ const TOPICS: Topic[] = [
         "第四步定所有格撇号位置与名词单复数：先看拥有者词尾是否自带复数 -s（自带 -s 只加 '，否则加 's）；遇到 A and B 结构，看后面被修饰名词是单数（共有 → A and B's）还是复数（各有 → A's and B's）。",
       ],
       pitfall:
-        "四大高频失分重灾区：① 拼写错写成 *nineth（未去 e）、*twelveth（未把 ve 变 f）、*fourty（多写 u）；② 物主代词与 the 叠床架屋写成 *his the ninth birthday；③ 确数概数混搭成 *three hundreds trees 或 *three hundred of trees；④ 节日所有格错写成 *Teacher's Day 或 *Childrens' Day。",
+        "四大高频失分重灾区：① 拼写错写成 *nineth（未去 e）、*twelveth（未把 ve 变 f）、*fourty（多写 u）；② 物主代词与 the 重复叠加写成 *his the ninth birthday；③ 确数概数混搭成 *three hundreds trees 或 *three hundred of trees；④ 节日所有格错写成 *Teacher's Day 或 *Childrens' Day。",
       parent_tip:
         "问孩子：“三百棵树”和“成百上千棵树”怎么说？（three hundred trees；hundreds of trees）“露西和莉莉共用的卧室”和“露西和莉莉各自的卧室”怎么写？（Lucy and Lily's bedroom；Lucy's and Lily's bedrooms）都说对，说明数词和所有格的规则清楚了。",
       worked_example: {
@@ -191,42 +198,42 @@ const QUESTIONS: Question[] = [
     role: 'confirm',
     question_type: 'choice',
     prompt:
-      '对比下列两个句子，选出形式完全正确的一项：\n① "Eric, ______ your desk before leaving school!"\n② "Eric ______ his desk every Friday afternoon."',
+      '对比下列两个句子，选出形式完全正确的一项：\n① "Eric, ______ quiet in the reading room!"\n② "Eric ______ quiet in the reading room."',
     options: [
       {
         key: 'A',
-        label: 'cleans; cleans',
-        misconception: '第①句忽略了 Eric 后的逗号，误把称呼语当成三单主语而给祈使句动词加了 -s',
+        label: 'is; is',
+        misconception: '第①句忽略了 Eric 后的逗号：有逗号是在叫 Eric、要他安静，这是祈使句，形容词前要用原形 be，不能用 is',
       },
       {
         key: 'B',
-        label: 'clean; clean',
-        misconception: '第②句 Eric 后无逗号，作一般现在时第三人称单数主语，谓语动词漏加了 -s',
+        label: 'be; be',
+        misconception: '第②句 Eric 后没有逗号，Eric 是句子的主语，这句是在说 Eric 怎么样、不是叫他做事，be 动词要用 is',
       },
       {
         key: 'C',
-        label: 'cleaning; cleans',
-        misconception: '第①句误用现在分词 V-ing 直接充当祈使句谓语，肯定祈使句必须用动词原形开头',
+        label: 'are; is',
+        misconception: '想到祈使句省略的主语是 you，就套用 you are 写成了 are；祈使句里形容词前要用原形 be',
       },
       {
         key: 'D',
-        label: 'clean; cleans',
+        label: 'be; is',
       },
     ],
     correct_option: 'D',
-    solving_tip: '盯紧句首人名 Eric 后面“有没有逗号”以及句末感叹号/时间状语 every Friday afternoon。',
+    solving_tip: '盯紧句首人名 Eric 后面“有没有逗号”，再看句末是感叹号还是句号：有逗号、感叹号，是在叫 Eric 做事。',
     explanation:
-      '① 看第①句：人名 Eric 后面紧跟逗号，句尾是感叹号且物主代词用的是 your（你的），说明 Eric 只是当面喊人的“称呼语”，真正主语是被省略的 you，属于肯定祈使句，必须填动词原形 clean。\n② 看第②句：Eric 后面没有逗号，物主代词对应为 his（他的），且有一般现在时标志 every Friday afternoon，说明 Eric 是全句的第三人称单数主语，谓语动词必须用三单形式 cleans。\n③ 两相对照，“有逗是祈使用原形，无逗是主语看三单”，故选 D。',
-    pitfall_summary: '一看到句首出现单数人名就条件反射选三单 -s，是四至七年级最高频的“假主语”审题陷阱；人名后的逗号就是区分称呼语和主语的分水岭。',
+      '① 看第①句：人名 Eric 后面紧跟逗号，句末是感叹号，说明是在当面叫 Eric、要他安静。这是省略了主语 you 的祈使句，quiet 是形容词，前面要用动词原形 be。\n② 看第②句：Eric 后面没有逗号，Eric 就是句子的主语，这句话是在说“Eric 在阅览室里很安静”，be 动词要跟着主语 Eric 用 is。\n③ 两相对照：有逗号是在叫人做事，用原形 be；没有逗号是在说这个人怎么样，用 is，故选 D。',
+    pitfall_summary: '一看到句首有人名，就把人名当成主语、跟着用 is，这是最常见的审题错误。人名后面有没有逗号，是分清“叫人做事”和“说这个人怎么样”的关键。',
     core_understanding:
-      '英语中“称呼语（Vocative）”独立于主谓结构之外，用逗号隔开，不影响动词形式；只有真正充当句子主语的名词才决定谓语动词的人称和数。',
+      '被叫的人名（称呼语）用逗号和后面的句子隔开，它不是句子的主语，不影响后面动词的形式；人名后面没有逗号时，人名才是句子的主语。',
     extension_tip:
       '追问变式：若把第①句改成“别把书包忘在课桌里”，该怎么对 Eric 说？（答案：Eric, don\'t leave your schoolbag in the desk!）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: '含逗号称呼语的祈使句（动词原形）与无逗号三单主语一般现在时陈述句对比核验',
+      rule_note: '含逗号称呼语的祈使句（Be + 形容词）与人名作主语的陈述句（is + 形容词）对比核验',
     },
-    verify: V,
+    verify: V_AUDIT,
   },
   {
     id: 'q.eng.imperatives-and-rules.3',
@@ -263,7 +270,7 @@ const QUESTIONS: Question[] = [
     misconception_hint: "Let's 祈使句变否定时，直接在 Let's 后面加 not + 动词原形（Let's not play...），不能把 Let's 和 don't 叠在一起写成 *Let's don't！",
     solving_tip: "重点检查以 Let's 开头的提议祈使句变否定句时的专属位置——究竟加 not 还是加 don't。",
     explanation:
-      "① 拆解结构：Let's 是 Let us 的缩写，本身已经是动词原形 Let 开头的祈使句，后面接宾语 us 和不带 to 的不定式（动词原形 play）作宾语补足语。\n② 核对否定规则：表达“咱们别做某事”时，标准句法是在宾语 ’s（us）与后面的动词原形之间直接加否定词 not，即 \"Let's not play football on the playground.\"\n③ 诊断病因：原句把一般否定祈使句的 don't 硬塞到 Let's 后面写出 *Let's don't play，属于两种否定模板杂糅的典型病句，故判断为错误（false）。",
+      "① 拆解结构：Let's 是 Let us 的缩写，本身已经是动词原形 Let 开头的祈使句，后面接宾语 us 和不带 to 的不定式（动词原形 play）作宾语补足语。\n② 核对否定规则：表达“咱们别做某事”时，标准句法是在宾语 ’s（us）与后面的动词原形之间直接加否定词 not，即 \"Let's not play football on the playground.\"\n③ 诊断病因：原句把一般否定祈使句的 don't 硬塞到 Let's 后面写出 *Let's don't play，属于两种否定模板混搭的典型病句，故判断为错误（false）。",
     pitfall_summary: "很多同学背熟了“否定祈使句加 don't”，就机械迁移到 Let's 后面造出 *Let's don't... 或多加 to 造出 *Let's not to...。",
     core_understanding:
       "在 Let + 宾语 + 动词原形 结构中，若否定的是后面要做的动作（“提议不去踢球”），否定词 not 直接否定补语原形（Let's not + 动词原形）。",
@@ -313,7 +320,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'B',
         label: 'Walking on the stone path, please!',
-        misconception: '误用动名词/现在分词 Walking 单独作祈使句谓语，句尾有 please 的肯定祈使句应以原形 Walk 开头',
+        misconception: '误用 V-ing 形式 Walking 开头；句尾有 please、让别人做事的肯定祈使句应以动词原形 Walk 开头',
       },
       {
         key: 'C',
@@ -331,9 +338,9 @@ const QUESTIONS: Question[] = [
       '① A 项正确：Never + 动词原形 run 是语气更强烈的否定祈使句（“课间绝不要在走廊奔跑”）。\n② B 项错误：句尾带 please 且表达指令“请走石板路”，肯定祈使句必须以动词原形 Walk 开头，Walking 不能独立充当祈使句谓语。\n③ C 项正确：No + 名词复数 photos 是博物馆最地道的公共禁止标语（“禁止拍照”）。\n④ D 项正确：Let + 人称代词宾格 me + 动词原形 help 符合提议/主动帮忙的祈使结构。综上选 A、C、D。',
     pitfall_summary: '最容易误选 B 或漏选 C：看到 No swimming 以为 No 后面只能加 V-ing 而漏选 No photos；其实 No + 名词（No photos / No food / No littering）同样是课标核心公共警示语。',
     core_understanding:
-      '区分“动名词作主语的陈述句（Walking on the path is safe.）”与“无主语的祈使句（Walk on the path, please!）”：前者后面还有谓语动词 is，后者本身就需要动词原形作谓语。',
+      '本讲学的句型里，V-ing 只出现在 No + V-ing 这类禁止标牌中（No running!）；要让别人做事，句子开头直接用动词原形（Walk on the path, please!）。',
     extension_tip:
-      '追问变式：如果去掉 B 项末尾的“, please!”，怎么在“Walking on the stone path”后面加两个词，让它变成动名词作主语的正确陈述句？（答案：Walking on the stone path is safe.）',
+      '追问变式：如果要做一块“禁止在草地上走”的标牌，英语怎么写？（答案：No walking on the grass! 标牌用 No + V-ing。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'Never+原形、No+名词复数、Let+宾格+原形正确性与 *V-ing+please 病句辨析核验',
@@ -423,7 +430,7 @@ const QUESTIONS: Question[] = [
       },
       {
         id: 'step2',
-        label: '第二步（点名提醒值日生关机）："Jack, turns off all the computers after class!"',
+        label: '第二步（点名提醒值日生关机）："Jack, turning off all the computers after class!"',
       },
       {
         id: 'step3',
@@ -438,13 +445,13 @@ const QUESTIONS: Question[] = [
     correction_options: [
       {
         key: 'A',
-        label: '改为 "Jack, turning off all the computers after class!"',
-        misconception: '现在分词 turning 不能单独充当祈使句谓语，带称呼语的祈使句必须使用动词原形',
+        label: '改为 "Jack, to turn off all the computers after class!"',
+        misconception: 'to turn off 是带 to 的不定式，不能单独用来让别人做事，带称呼语的祈使句必须使用动词原形',
       },
       {
         key: 'B',
-        label: '改为 "Jack, don\'t turns off all the computers after class!"',
-        misconception: "既违背了提醒值日生下课关机的原意，且助动词 don't 后也绝不能用三单形式 turns",
+        label: '改为 "Jack, don\'t turning off all the computers after class!"',
+        misconception: "既把“要关机”改成了“不要关机”，意思反了；而且 don't 后面也要用动词原形 turn，不能用 turning",
       },
       {
         key: 'C',
@@ -457,20 +464,20 @@ const QUESTIONS: Question[] = [
       },
     ],
     correct_option: 'C',
-    misconception_hint: '逐条检查四类祈使结构：Jack 后面紧跟逗号，说明 Jack 是被喊话的称呼语而非第三人称单数主语，后面的动词绝不能加 -s！',
+    misconception_hint: '逐条检查四类祈使结构：Jack 后面紧跟逗号，说明是在叫 Jack 做事，后面是祈使句，动词要用原形 turn off，不能用 V-ing 形式 turning off！',
     solving_tip: '按步骤排查每一句的开头结构：Please + 原形、人名逗号 + 原形、No + V-ing、Don\'t be + 形容词，看哪一步破坏了原形规则。',
     explanation:
-      '① 核查第一步：Please + 动词原形 keep + 宾语 + 形容词宾补，语法完全正确。\n② 核查第二步（发现最早错误）：句首 Jack 后有逗号且句尾是感叹号，属于对着值日生 Jack 当面发指令的祈使句（省略主语 you），动词短语必须用原形 turn off；写成 turns off 是把称呼语误当成了一般现在时三单主语。\n③ 核查第三、四步：No + V-ing 并列结构（No eating or drinking）以及 Don\'t be + 形容词 careless 均完全正确。\n④ 比对订正项：只有 C 项还原为动词原形 turn off，故错误步骤为 step2，正确订正选 C。',
-    pitfall_summary: '不少同学在 D 项上犯迷糊：刚背完“Don\'t be late / Be quiet”，结果连实义动词 turn off 前面也乱塞一个 be，切记“实义动词单枪匹马上原形，形容词才请 Be 帮忙”。',
+      '① 核查第一步：Please + 动词原形 keep + 宾语 + 形容词宾补，语法完全正确。\n② 核查第二步（发现最早错误）：句首 Jack 后有逗号且句尾是感叹号，属于对着值日生 Jack 当面发指令的祈使句（省略主语 you），动词短语必须用原形 turn off；V-ing 形式 turning off 不能直接作祈使句谓语。\n③ 核查第三、四步：No + V-ing 并列结构（No eating or drinking）以及 Don\'t be + 形容词 careless 均完全正确。\n④ 比对订正项：A 误用 to turn off，B 句意弄反且 don\'t 后误用 turning，D 多加了 be，只有 C 项还原为动词原形 turn off，故错误步骤为 step2，正确订正选 C。',
+    pitfall_summary: '不少同学看到第三步标牌 No eating 用了 -ing，就把当面叫人做事的祈使句也写成 turning off；或者在 D 项上连实义动词 turn off 前面也乱塞一个 be，切记“标牌 No 后接 V-ing，当面指令实义动词直接上原形，形容词才请 Be 帮忙”。',
     core_understanding:
       '这四步恰好串联起本节全部四大核心句式：① Please + Do；② 称呼语, + Do；③ No + V-ing；④ Don\'t be + 形容词。掌握这四块拼图就能应对所有规则类写作与语法题。',
     extension_tip:
-      '追问变式：如果去掉第二步里的逗号和感叹号，加上 every Friday，句子该怎么写才对？（答案：Jack turns off all the computers after class every Friday. 此时 Jack 是三单主语。）',
+      '追问变式：如果想让第二步的提醒更礼貌，可以怎么改？（答案：Jack, please turn off all the computers after class. 加上 please 后，动词仍然用原形 turn off。）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: '四步微机室规则全句型排查：定位 step2 称呼语逗号后误用三单动词并还原为动词原形 turn off',
+      rule_note: '四步微机室规则全句型排查：定位 step2 称呼语逗号后的祈使句误用 V-ing（turning off），还原为动词原形 turn off',
     },
-    verify: V,
+    verify: V_AUDIT,
   },
 
   // =========================================================================
@@ -507,7 +514,7 @@ const QUESTIONS: Question[] = [
     correct_option: 'C',
     solving_tip: "第一空同时查“12 变序数词拼写 + 空前已有 Leo's 要不要 the”；第二空查“40 岁”用基数词且有没有字母 u。",
     explanation:
-      "① 分析第一空：“第十二个生日”必须用序数词；twelve 变序数词遵循“ve 要用 f 替再加 th”，拼作 twelfth（排除 B）。同时空前已有名词所有格 Leo's 作限定词，序数词前的定冠词 the 必须去掉（排除 A）。\n② 分析第二空：“……岁（基数词 + years old）”用基数词表达年龄数量；“四十”的标准拼写是 forty，不含字母 u（排除 D 的 *fourty）。\n③ 两空合一核验：Leo's twelfth birthday 与 forty years old 拼写和语法均零瑕疵，故选 C。",
+      "① 分析第一空：“第十二个生日”必须用序数词；twelve 变序数词遵循“ve 要用 f 替再加 th”，拼作 twelfth（排除 B）。同时空前已有名词所有格 Leo's 作限定词，序数词前的定冠词 the 必须去掉（排除 A）。\n② 分析第二空：“……岁（基数词 + years old）”用基数词表达年龄数量；“四十”的标准拼写是 forty，不含字母 u（排除 D 的 *fourty）。\n③ 两空合一核验：Leo's twelfth birthday 与 forty years old 拼写和语法都没有错误，故选 C。",
     pitfall_summary: '这道题把考场三大高频错误浓缩在一起：① *Leo\'s the twelfth（多 the）；② *twelveth（没把 ve 变 f）；③ *fourty（多字母 u）。',
     core_understanding:
       '英语名词短语的“中心限定词槽位”只能放一个词：定冠词 the、形容词性物主代词（my/his）和名词所有格（Leo\'s）属于互斥的中心限定词，谁先占位，the 就必须让位。',
@@ -642,7 +649,7 @@ const QUESTIONS: Question[] = [
     options: [
       {
         key: 'A',
-        label: 'My grandparents live on the nineth floor of that apartment.',
+        label: 'My grandparents live on the nineth floor of that apartment building.',
         misconception: 'nine 变序数词违背了“九去 e”规则，多保留了字母 e，正确拼写应为 ninth',
       },
       {
@@ -729,7 +736,7 @@ const QUESTIONS: Question[] = [
       { left_id: 'L3', right_id: 'R1' },
       { left_id: 'L4', right_id: 'R4' },
     ],
-    misconception_hint: "注意剔除干扰项 R2（*Womens' 和 *eightth 两处全错：不规则复数 women 加 's，eight 变序数词八去 t 写作 eighth）！",
+    misconception_hint: "注意去掉干扰项 R2（*Womens' 和 *eightth 两处全错：不规则复数 women 加 's，eight 变序数词八去 t 写作 eighth）！",
     solving_tip: '先通过单复数 study / studies 精准区分“合用一间”与“各自两间”，再检验复数时间所有格与不规则复数节日＋序数词拼写。',
     explanation:
       "① 先识破淘汰干扰项 R2：women 是不以 s 结尾的不规则复数，所有格绝不能写 *Womens'；且 eight 变序数词遵循“八去 t”，绝不能双写 t 拼成 *eightth。\n② L1“两姐妹合用的一间书房”：单数共有只在后一人 Lily 加 's，后接单数名词 study → R3（Lucy and Lily's study）。\n③ L2“各自拥有的两间书房”：各自拥有分别加 's，且 study（辅音字母 + y）变复数 studies → R5（Lucy's and Lily's studies）。\n④ L3“步行十五分钟的路程”：fifteen minutes 以复数 -s 结尾，所有格只加撇号 ' → R1（fifteen minutes' walk）。\n⑤ L4“三月八日国际妇女节”：Women's Day 与 March the eighth 拼写完全正确 → R4。",

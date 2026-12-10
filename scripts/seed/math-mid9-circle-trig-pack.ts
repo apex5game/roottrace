@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.circle-chord-tangent',
     subject: 'math',
-    name: '圆的垂径定理、圆周角定理、切线判定与扇形弧长面积',
+    name: '圆：垂径定理、圆周角、切线与扇形',
     grade: 9,
     stage: '初中',
     module: 'geometry',
@@ -77,7 +77,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.trig-right-triangle',
     subject: 'math',
-    name: '锐角三角函数（sin/cos/tan特殊角）与解直角三角形仰俯角坡度应用',
+    name: '锐角三角函数与解直角三角形',
     grade: 9,
     stage: '初中',
     module: 'geometry',
@@ -244,7 +244,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 提取已知量：扇形圆心角 $n = 120^\\circ$，半径 $R = 30\\text{ cm}$，圆周率近似值 $\\pi = 3.14$。\n② 写出扇形面积公式：$S = \\frac{n\\pi R^2}{360}$。\n③ 先约分简化运算：$\\frac{120}{360} = \\frac{1}{3}$，再与 $R^2 = 30 \\times 30 = 900$ 相乘得 $\\frac{1}{3} \\times 900 = 300$。\n④ 代入 $\\pi = 3.14$ 得 $S = 300 \\times 3.14 = 942\\text{ cm}^2$。用第二公式验算：先算弧长 $l = \\frac{120 \\times 3.14 \\times 30}{180} = 62.8\\text{ cm}$，再算 $S = \\frac{1}{2}lR = \\frac{1}{2} \\times 62.8 \\times 30 = 942\\text{ cm}^2$，结果完全一致。',
     pitfall_summary:
-      '常见失误一是把扇形面积公式的分母 $360$ 误写成弧长公式的分母 $180$，导致结果翻倍成 $1884$；失误二是忘了对半径 $30$ 平方，算成了弧长数值。',
+      '常见失误一是把扇形面积公式的分母 $360$ 误写成弧长公式的分母 $180$，导致结果翻倍成 $1884$；失误二是忘了对半径 $30$ 平方，算成 $\\frac{120 \\times 3.14 \\times 30}{360} = 31.4$，这个数既不是面积，也只是弧长 $62.8\\text{ cm}$ 的一半。',
     core_understanding:
       '圆心角为 $n^\\circ$ 的扇形占整个圆的 $\\frac{n}{360}$，因此它的弧长占圆周长 $2\\pi R$ 的 $\\frac{n}{360}$，面积占圆面积 $\\pi R^2$ 的 $\\frac{n}{360}$，不必死记硬背。',
     extension_tip:
@@ -862,7 +862,7 @@ const QUESTIONS: Question[] = [
     pitfall_summary:
       '“从上方看下方的俯角”永远等于“从下方看上方的仰角”（因为两条水平线平行，它们是一对内错角）！做题时直接把俯角度数转移到底部水平角 $\\angle PAH$ 上，100% 不会标反。',
     core_understanding:
-      '仰角和俯角之所以统一以“水平线”为 $0^\\circ$ 基准，是因为经纬仪、水准仪和无人机云台都是利用重力水平陀螺仪校零的，抬头为正（仰角），低头为负（俯角）。',
+      '仰角和俯角都是从水平线量起的正角：视线在水平线上方时，视线与水平线的夹角叫仰角；视线在水平线下方时，叫俯角。本题的俯角 $30^\\circ$ 是视线 $PA$ 与过点 $P$ 的水平线的夹角，而不是与铅垂线 $PH$ 的夹角。',
     extension_tip:
       '变式追问：若这架保持 $60\\text{ m}$ 高度不变的无人机朝目标点 $A$ 正上方水平飞行一段距离到达点 $P\'$ 后，测得点 $A$ 的俯角变为 $60^\\circ$，无人机水平飞行了多少米？（答案：此时新水平距离为 $\\frac{60}{\\tan 60^\\circ} = 20\\sqrt{3}\\text{ m}$，故水平飞行了 $60\\sqrt{3} - 20\\sqrt{3} = 40\\sqrt{3}\\text{ m}$）',
     math_check: {

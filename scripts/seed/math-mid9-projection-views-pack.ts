@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.projection-three-views',
     subject: 'math',
-    name: '投影（平行投影与中心投影）与几何体三视图',
+    name: '投影与三视图',
     grade: 9,
     stage: '初中',
     module: 'geometry',

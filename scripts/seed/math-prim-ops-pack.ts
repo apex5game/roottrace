@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'num.int-ops-laws',
     subject: 'math',
-    name: '四则混合运算顺序（括号）与五大运算律简算',
+    name: '四则混合运算与运算律',
     grade: 4,
     stage: '小学',
     module: 'num_dec_ops',
@@ -75,7 +75,7 @@ const TOPICS: Topic[] = [
   {
     id: 'num.decimals-meaning-ops',
     subject: 'math',
-    name: '小数的意义性质、小数点移位与小数乘除四则运算',
+    name: '小数的意义与小数四则运算',
     grade: 5,
     stage: '小学',
     module: 'num_dec_ops',

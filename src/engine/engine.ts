@@ -156,8 +156,8 @@ export function gradeQuestionSubmission(
         throw new Error(`Submission kind "fill_blank" does not match question "${question.id}"`);
       }
       const normalize = (s: string) => {
-        // Unify full-width characters (１８ / Ａ / ＋), curly apostrophes, and spacing
-        // around math operators so "3a + 3", "3a＋3" and "3a+3" grade identically.
+        // Unify full-width characters (１８ / Ａ / ＋), curly apostrophes, outer quotes/guillemets,
+        // and spacing around math operators/% so "3a + 3", "0.9% 生理盐水", and "“南南合作”" grade identically.
         const trimmed = s
           .normalize('NFKC')
           .replace(/[‘’`´]/g, "'")
@@ -166,8 +166,10 @@ export function gradeQuestionSubmission(
           .replace(/[⩾≧]/g, '≥')
           .replace(/->/g, '→')
           .trim()
+          .replace(/^(?:["“'‘《]+)(.+?)(?:["”'’》]+)$/, '$1')
+          .trim()
           .replace(/\s+/g, ' ')
-          .replace(/\s*([+\-*/=×÷()<>≤≥→])\s*/g, '$1');
+          .replace(/\s*([+\-*/%=×÷()<>≤≥→])\s*/g, '$1');
         return (question.case_sensitive ?? false) ? trimmed : trimmed.toLowerCase();
       };
       const userNorm = normalize(submission.rawInput);

@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '① 在三单主语加了频度副词后忘记给实义动词加 -s（误写为 *She never eat junk food.）；② 把 hardly ever / never 与 doesn\'t 叠用造成双重否定错误；③ 看到选择疑问句以 Do you... 或 Is he... 开头，顺口用 Yes 或 No 回答。',
       parent_tip:
-        '用早餐场景用英语问孩子：“Would you like bread or eggs for breakfast?”如果孩子脱口而出“Yes”，就笑着提醒他：“问你选面包还是鸡蛋，说 Yes 我该给你端哪样呢？”再让孩子把“爸爸很少喝咖啡”说出来，检查有没有说对 Dad seldom drinks coffee（注意 drinks 的 -s）。',
+        '用早餐场景用英语问孩子：“Would you like bread or eggs for breakfast?”如果孩子脱口而出“Yes”，就笑着提醒孩子：“问你选面包还是鸡蛋，说 Yes 我该给你端哪样呢？”再让孩子把“爸爸很少喝咖啡”说出来，检查有没有说对 Dad seldom drinks coffee（注意 drinks 的 -s）。',
       worked_example: {
         problem:
           '按要求完成填空与选择：① Peter ______ (often / play) badminton after school, and he ______ (always / be) full of energy. ② — ______ ______ does your grandma go to the morning market? — Twice a week. ③ — Would you like warm milk↗ or soy milk↘ for breakfast? — ______ (Yes, I\'d like warm milk. / Soy milk, please.)',
@@ -79,7 +79,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.it-that-subject-clauses',
     subject: 'english',
-    name: '形式主语 It 引导的 that 主语从句',
+    name: 'It is … that … 句型（主语从句）',
     grade: 9,
     stage: '初中',
     module: 'eng_clauses',
@@ -105,7 +105,7 @@ const TOPICS: Topic[] = [
         '第四步核对从句陈述语序与时态：确认 that / whether 后面的从句没有把 will / is / does 倒装到主语前；若主句是过去时 It was...，从句一般相应退为过去类时态（科学事实与客观真理除外）。',
       ],
       pitfall:
-        '① 受汉语“那真是太神奇了 / 这很明显”影响，把句首形式主语 It 误写成 That 或 This；② 把“It is amazing that + 句子”和“It is amazing for sb. to do”杂糅成 *It is amazing for him that won the prize；③ 在 uncertain / doubtful 后面仍惯性填 that，或把 whether 从句写成疑问倒装语序。',
+        '① 受汉语“那真是太神奇了 / 这很明显”影响，把句首形式主语 It 误写成 That 或 This；② 把“It is amazing that + 句子”和“It is amazing for sb. to do”混搭成 *It is amazing for him that won the prize；③ 在 uncertain / doubtful 后面仍惯性填 that，或把 whether 从句写成疑问倒装语序。',
       parent_tip:
         '拿课本原句模型考孩子两句话的差别：“It is amazing ___ a tiny seed can grow into a tall tree.”和“It is amazing ___ us to see the tall tree.”分别填什么？孩子能说出“第一句后面是个完整句子填 that，第二句后面是 to see 不定式填 for”，再追问一句“能把开头的 It 换成 That 吗？（不能，形式主语只用 It）”，就完全掌握了。',
       worked_example: {
@@ -485,7 +485,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 诊断 A 项（正确）：采用“特殊疑问句 + 逗号 + A, B, or C?”标准三选一结构，答语直接择一礼貌回答“Orange juice, please.”而未用 Yes/No，完全规范。\n② 诊断 B 项（错误）：hardly ever（几乎从不）自带否定含义，前面又加了否定助动词 doesn\'t，造成双重否定病句；正确写法是删去 doesn\'t 并把动词变为三单：My younger brother hardly ever eats sweet snacks...。\n③ 诊断 C 项（错误）：问句含 tall or of medium height，属于选择疑问句，答语开头误用了 Yes，应删去 Yes 直接回答 She is tall.。\n④ 诊断 D 项（正确）：频度副词 seldom（很少）与 usually（通常）均位于实义动词之前，未叠加多余否定词，且三单主语 Grandpa / he 后面的动词 watches 与 takes 均准确变为了三单形式。综上，正确选项为 A、D。',
     pitfall_summary:
-      'B 项是书面表达与改错题的高频失分点：学生知道“不吃甜食”要用 doesn\'t eat，想换成高级词 hardly ever 时却忘了把前面的 doesn\'t 删掉并恢复动词三单 eats。',
+      'B 项是书面表达与改错题的高频失分点：学生知道“不吃甜食”要用 doesn\'t eat，想换成高级词 hardly ever 时却忘了把前面的 doesn\'t 删掉并恢复动词第三人称单数形式 eats。',
     core_understanding:
       '三个自带“否定光环”的频度词：never（0%，从不）、hardly ever（约 5%，几乎从不）、seldom（约 10%，很少）——它们一出场，句中就不再需要 not / don\'t / doesn\'t，但三单动词词尾 -s/-es 必须保留！',
     extension_tip:
@@ -600,7 +600,7 @@ const QUESTIONS: Question[] = [
       },
       {
         id: 'l2',
-        label: '— ______ have you been to the City Science Museum this term? — Three times.',
+        label: '— ______ did you go to the City Science Museum last term? — Three times.',
       },
       {
         id: 'l3',
@@ -630,7 +630,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '前三题紧盯答语特征锁疑问词（带周期 a week → 频率；纯次数 → 多少次；For + 时间段 → 多久）；第四题抓“cola or sweet iced tea”和“只喝温水”锁“两者都不”！',
     explanation:
-      '① 配对第 1 题（l1 → r3）：答语 Twice a week（一周两次）表示规律性的动作频率，提问“多久整理一次书桌”用 How often。\n② 配对第 2 题（l2 → r5）：答语 Three times（三次）仅回答本学期去过科学馆的累计次数，不带时间周期，提问“去过多少次”用 How many times。\n③ 配对第 3 题（l3 → r1）：答语 For twenty minutes（持续二十分钟）表示每天下午跳绳的时长，提问持续多长时间用 How long。\n④ 配对第 4 题（l4 → r4）：问句用 or 提供可乐与甜冰茶两种饮料供选择，答话人说“喝温水就好”，说明两种含糖饮料都不要；选择疑问句不能选带 No 的 r2（No, I would not），而应用表示“两者都不”的代词 Neither 礼貌婉拒。',
+      '① 配对第 1 题（l1 → r3）：答语 Twice a week（一周两次）表示规律性的动作频率，提问“多久整理一次书桌”用 How often。\n② 配对第 2 题（l2 → r5）：答语 Three times（三次）仅回答上学期去科学馆的累计次数，不带时间周期，提问“去了多少次”用 How many times。\n③ 配对第 3 题（l3 → r1）：答语 For twenty minutes（持续二十分钟）表示每天下午跳绳的时长，提问持续多长时间用 How long。\n④ 配对第 4 题（l4 → r4）：问句用 or 提供可乐与甜冰茶两种饮料供选择，答话人说“喝温水就好”，说明两种含糖饮料都不要；选择疑问句不能选带 No 的 r2（No, I would not），而应用表示“两者都不”的代词 Neither 礼貌婉拒。',
     pitfall_summary:
       '最容易出错的是第 4 题误配干扰项 r2（No, I would not）——中文说“不了，谢谢”，但在英语选择疑问句“A or B?”中不能答 No，拒选两项要用 Neither, thanks.。',
     core_understanding:
@@ -1115,7 +1115,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '逐一对照形式主语四步法：第 1 步定过去时合理；一读到第 2 步“用指示代词充当形式主语写出 That was amazing...”，立刻抓出最典型的中式代词偷换错误！',
     explanation:
-      '① 核查第 1 步（正确）：描述过去某次具体事件及其在当时引起的惊叹，主句与从句统一采用一般过去时合理自然。\n② 定位最早出错步骤（s2）：第 2 步将句首形式主语写成了指示代词 That（*That was amazing that...）。在英语语法中，无论后置的真正主语是不定式还是主语从句，句首充当形式主语的占位词只能是人称代词 It，绝不能用指示代词 This 或 That。\n③ 核查第 3、4 步与备选改法：第 3 步选连词 that、第 4 步用陈述语序写出完整从句均正确；修改方案中，A 项错换 This，C 项错用形容人感受的 amazed，D 项杂糅了 for sb. 与 that 从句，唯有 B 项准确改为 It was amazing...，合起来即 It was amazing that the ten-year-old girl repaired the broken radio by herself.。\n④ 结论确认：最早出错步骤为 s2，正确修改方案为 B。',
+      '① 核查第 1 步（正确）：描述过去某次具体事件及其在当时引起的惊叹，主句与从句统一采用一般过去时合理自然。\n② 定位最早出错步骤（s2）：第 2 步将句首形式主语写成了指示代词 That（*That was amazing that...）。在英语语法中，无论后置的真正主语是不定式还是主语从句，句首充当形式主语的占位词只能是人称代词 It，绝不能用指示代词 This 或 That。\n③ 核查第 3、4 步与备选改法：第 3 步选连词 that、第 4 步用陈述语序写出完整从句均正确；修改方案中，A 项错换 This，C 项错用形容人感受的 amazed，D 项混搭了 for sb. 与 that 从句，唯有 B 项准确改为 It was amazing...，合起来即 It was amazing that the ten-year-old girl repaired the broken radio by herself.。\n④ 结论确认：最早出错步骤为 s2，正确修改方案为 B。',
     pitfall_summary:
       '如果把这句话拆成两句独立的话，先说“The ten-year-old girl repaired the broken radio.”，第二句单独感叹“That was amazing!（那真令人惊叹！）”是完全正确的；但只要合并成带主语从句的一句话，句首就必须把 That 换成形式主语 It！',
     core_understanding:
@@ -1191,7 +1191,7 @@ const QUESTIONS: Question[] = [
     question_type: 'fill_blank',
     prompt:
       '将下面的“祈使句 + or + 将来时”并列句改写为同义的 If 条件状语复合句（填入三个英文单词，否定助动词用缩写形式）：Wear a warm coat, or you will catch a cold in the night wind. = ______ ______ ______ wear a warm coat, you will catch a cold in the night wind.',
-    accepted_answers: ["If you don't", 'If you do not'],
+    accepted_answers: ["If you don't"],
     case_sensitive: false,
     placeholder: "输入三个英文单词，如 If you don't",
     misconception_hint:

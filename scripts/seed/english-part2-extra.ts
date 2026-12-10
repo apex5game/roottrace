@@ -165,7 +165,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '不要一看见 to 就填原形！先圈出完整短语 looking forward to，检验这里的 to 到底是“不定式符号”还是“介词”。',
       explanation:
-        '① 读懂句意：“我们都非常期待在夏令营见到你！”\n② 辨明 to 的身份：在短语 look forward to（盼望、期待）中，to 不是不定式符号，而是一个真正的介词——因为我们平时也可以直接接名词说 look forward to the holiday（期待假期）。\n③ 应用介词规则：英语中所有介词（in / on / for / without / 介词 to）后面如果接动词，必须变成动名词 -ing 形式。\n④ 检查拼写：see 直接加 -ing 变成 seeing（双 e 不去 e），填入句中 looking forward to seeing you 完全正确。',
+        '① 读懂句意：“我们都非常期待在夏令营见到你！”\n② 辨明 to 的身份：在短语 look forward to（盼望、期待）中，to 不是不定式符号，而是一个真正的介词——因为我们平时也可以直接接名词说 look forward to the holiday（期待假期）。\n③ 应用介词规则：绝大多数介词（in / on / for / without / 介词 to 等）后面如果接动词，要变成动名词 -ing 形式（but、except 等极少数介词除外，初中阶段了解即可）。\n④ 检查拼写：see 直接加 -ing 变成 seeing（双 e 不去 e），填入句中 looking forward to seeing you 完全正确。',
       pitfall_summary:
         '90% 的错因都是见到 to 条件反射填动词原形 see，把介词 to 误当成了 want to do 里面的不定式符号 to。',
       core_understanding:
@@ -317,7 +317,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '把直接引语一般疑问句合并成宾语从句，按“一补 if/whether、二删助动词改陈述语序、三按主过从过变时态、四跟主句定句号”逐条扫描！',
       explanation:
-        '① 核验第 1 步（s1 正确）：原问句 “Did Leo finish the science report?” 是没有特殊疑问词的一般疑问句，合入 Miss Zhao asked 后表询问“是否”，必须补入引导词 if 或 whether（绝不能用陈述连词 that）。\n② 定位最早错步（s2 出错）：宾语从句规则是使用“引导词 + 主语 + 谓语”的陈述语序！原问句里的 did 只是临时借来提问的过去时助动词，转回陈述语序时必须删掉 did，同时把过去时标记还给实义动词 finish 变成过去式 finished；小泽保留 did Leo finish 仍为疑问语序。\n③ 核验第 3、4 步与修正结果：主句 asked 为过去时，从句保持过去时态呼应，且整句以陈述句主句开头，句末改用句号；按 B 项将第 2 步修正为 if Leo finished the science report 后，整句 “Miss Zhao asked if Leo finished the science report.” 三要素全部达标。',
+        '① 核验第 1 步（s1 正确）：原问句 “Did Leo finish the science report?” 是没有特殊疑问词的一般疑问句，合入 Miss Zhao asked 后表询问“是否”，必须补入引导词 if 或 whether（绝不能用陈述连词 that）。\n② 定位最早错步（s2 出错）：宾语从句规则是使用“引导词 + 主语 + 谓语”的陈述语序！原问句里的 did 只是临时借来提问的过去时助动词，转回陈述语序时必须删掉 did，同时把过去时标记还给实义动词 finish 变成过去式 finished；小泽保留 did Leo finish 仍为疑问语序。\n③ 核验第 3、4 步与修正结果：主句 asked 为过去时，从句保持过去时态呼应，且整句以陈述句主句开头，句末改用句号；按 B 项将第 2 步修正为 if Leo finished the science report（按更严格的转述规则也可写成过去完成时 if Leo had finished…，初中阶段两种都算对）后，整句 “Miss Zhao asked if Leo finished the science report.” 三要素全部达标。',
       pitfall_summary:
         '一般疑问句合并为宾语从句的两大重灾区：一是光记得在开头加 if / whether，后面却把原问句的 did Leo finish 原封不动抄下来；二是删了助动词 did 后忘了把 finish 变成过去式 finished（误选 C）或叠出 did finished（误选 D）。',
       core_understanding:
@@ -930,11 +930,11 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       misconception_hint:
         '“警告某人不要做某事”是 warn sb. not to do sth.：注意否定词 not 应该站在不定式符号 to 的前面还是后面，绝不能加助动词 don’t！',
       solving_tip:
-        '先认准谓语动词 warned 和宾语 us 构成“warn sb. (not) to do sth.”宾补结构；再记死不定式否定规则——not 永远站在 to 的最前头！',
+        '先认准谓语动词 warned 和宾语 us 构成“warn sb. (not) to do sth.”宾补结构；再记住不定式否定的标准写法——not 站在 to 的前头！',
       explanation:
-        '① 读懂句意：“班主任警告我们冬天不要在湖面的薄冰上滑冰。”\n② 识别宾语补足语结构：全句已有过去时谓语动词 warned（警告），us 是宾语，空格处需用动词不定式作宾语补足语（warn sb. to do sth.），符合“一句一谓语”原则。\n③ 套用不定式否定公式：非谓语动词（不定式 to do）变否定时，绝对不能借用助动词 don’t / didn’t（不能写 don’t skate 或 don’t to skate），也不能把 not 塞进 to 和动词中间（不能写 to not skate），必须把否定词 not 直接放在 to 前面，即 not to skate。\n④ 代入核验：warned us not to skate on the thin ice 符合八年级核心句式规范，故填 not to skate。',
+        '① 读懂句意：“班主任警告我们冬天不要在湖面的薄冰上滑冰。”\n② 识别宾语补足语结构：全句已有过去时谓语动词 warned（警告），us 是宾语，空格处需用动词不定式作宾语补足语（warn sb. to do sth.），符合“一句一谓语”原则。\n③ 套用不定式否定公式：非谓语动词（不定式 to do）变否定时，绝对不能借用助动词 don’t / didn’t（不能写 don’t skate 或 don’t to skate），标准写法是把否定词 not 直接放在 to 前面，即 not to skate（把 not 夹在 to 和动词中间的 to not skate 属于不规范的口语写法，考试中不采用）。\n④ 代入核验：warned us not to skate on the thin ice 符合八年级核心句式规范，故填 not to skate。',
       pitfall_summary:
-        '八年级学生写这道题有三类高频病句：① 受祈使句 “Don’t skate!” 影响直接填成 warned us don’t skate；② 把 not 放错位置写成 to not skate；③ 漏掉不定式符号 to 只写了 not skate。',
+        '八年级学生写这道题有三类高频病句：① 受祈使句 “Don’t skate!” 影响直接填成 warned us don’t skate；② 写成不规范的 to not skate（考试按错处理）；③ 漏掉不定式符号 to 只写了 not skate。',
       core_understanding:
         '把八年级下册常考的“嘱咐/请求/警告某人（不要）做某事”家族一次打包：tell / ask / warn / advise / allow / encourage + sb. + (not) to do sth.！记住祈使句 `"Don’t + 原形!"` 转间接宾补结构时，一律把 `Don’t` 变身为 `not to`！',
       extension_tip:
@@ -983,7 +983,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       role: 'practice',
       question_type: 'match_pairs',
       prompt:
-        '非谓语动词高频语境配对：请根据上下文语义和语法规则，为左侧每个句子匹配唯一正确的非谓语动词形式（右侧含 1 个语序错误的干扰项）：',
+        '非谓语动词高频语境配对：请根据上下文语义和语法规则，为左侧每个句子匹配唯一正确的非谓语动词形式（右侧含 1 个错误干扰项）：',
       left_items: [
         {
           id: 'l1',
@@ -1006,7 +1006,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { id: 'r1', label: 'closing' },
         { id: 'r2', label: 'not to swim' },
         { id: 'r3', label: 'having' },
-        { id: 'r4', label: 'to not swim' },
+        { id: 'r4', label: 'don’t swim' },
         { id: 'r5', label: 'to close' },
       ],
       correct_pairs: [
@@ -1016,13 +1016,13 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { left_id: 'l4', right_id: 'r3' },
       ],
       misconception_hint:
-        '一辨 remember 后接 to do（未做）与 doing（已做过）；二查不定式的否定词 not 放在 to 的前面还是后面；三记介词 without 后必接动名词。',
+        '一辨 remember 后接 to do（未做）与 doing（已做过）；二查不定式的否定是 not to do 还是误用了助动词 don’t；三记介词 without 后必接动名词。',
       solving_tip:
-        '前两句先看“关窗”这个动作到底做了没有来区分 to close 与 closing；第 3 句抓不定式否定语序；第 4 句圈出介词 without 直接选出动名词！',
+        '前两句先看“关窗”这个动作到底做了没有来区分 to close 与 closing；第 3 句抓不定式的否定形式；第 4 句圈出介词 without 直接选出动名词！',
       explanation:
-        '① 配对第 1 句（l1 → r5）：before you leave home（出门前）说明窗户此刻还没关，叮嘱“记得要去关窗（未做）”用 remember to do，配 to close。\n② 配对第 2 句（l2 → r1）：five minutes ago 结合“为什么现在却开着”说明五分钟前已经关过窗了，“记得做过某事（已做）”用 remember doing，配 closing。\n③ 配对第 3 句（l3 → r2）：“警告某人不要做某事”固定句型为 warn sb. not to do sth.，否定词 not 必须站在不定式符号 to 的前面，配 not to swim（排除错误语序干扰项 r4 to not swim）。\n④ 配对第 4 句（l4 → r3）：without（没有）是介词，介词后面接动词一律用动名词 -ing 形式，配 having。',
+        '① 配对第 1 句（l1 → r5）：before you leave home（出门前）说明窗户此刻还没关，叮嘱“记得要去关窗（未做）”用 remember to do，配 to close。\n② 配对第 2 句（l2 → r1）：five minutes ago 结合“为什么现在却开着”说明五分钟前已经关过窗了，“记得做过某事（已做）”用 remember doing，配 closing。\n③ 配对第 3 句（l3 → r2）：“警告某人不要做某事”固定句型为 warn sb. not to do sth.，否定词 not 直接放在不定式符号 to 的前面，配 not to swim（排除干扰项 r4 don’t swim：warn 后面接的是不定式宾补，不能借用助动词 don’t）。\n④ 配对第 4 句（l4 → r3）：without（没有）是介词，介词后面接动词一律用动名词 -ing 形式，配 having。',
       pitfall_summary:
-        '两大高频失分点：① 不读时间线索就把两句 remember 的选项配反；② 给动词不定式加否定时，误把 not 塞进 to 和动词中间选了干扰项 to not swim。',
+        '两大高频失分点：① 不读时间线索就把两句 remember 的选项配反；② 给动词不定式加否定时，受祈使句“Don’t swim!”影响误选了干扰项 don’t swim。',
       core_understanding:
         '非谓语三条规则：① remember / forget + to do（还没做）vs + doing（已做过）；② 不定式变否定永远是 not to do（not 站在 to 前面）；③ 介词（without / for / of）后必跟 doing。',
       extension_tip:
@@ -1303,7 +1303,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       pitfall_summary:
         '最容易在 B 项和 E 项出错：B 项因为 put 的原形和过去式同形，有些同学没意识到 did 必须删掉；E 项则是忽略了介词 about 后禁用 if。',
       core_understanding:
-        '九年级宾语从句检查清单：① 语序永远“主语在前谓语在后”（疑问词本身作主语除外）；② 主过从过，唯独客观真理永葆一般现在时；③ 介词后、or not 旁、to do 前，只认 whether 不认 if。',
+        '九年级宾语从句检查清单：① 语序永远“主语在前谓语在后”（疑问词本身作主语除外）；② 主过从过，唯独客观真理始终用一般现在时；③ 介词后、or not 旁、to do 前，只认 whether 不认 if。',
       extension_tip:
         '家长追问：把 B 项改正确后为什么是 “Do you know where Mom put the spare keys?” 而不是 puts？（答：原问句用的是过去助动词 did，说明“放钥匙”发生在过去，put 的过去式还是 put，所以不加 -s！）',
       math_check: {
@@ -1533,7 +1533,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       pitfall_summary:
         '做 if ... doesn’t 转 unless 同义句改写时，十个错题里有七个都是删掉了 doesn’t 却顺手照抄后面的动词原形，忘了把第三人称单数词尾还给动词！',
       core_understanding:
-        '同义改写公式：If + 三单主语 + doesn’t + 动词原形 ⇔ Unless + 三单主语 + 动词三单形式（-s / -es）！两头转换都要盯着三单尾巴。',
+        '同义改写公式：If + 三单主语 + doesn’t + 动词原形 ⇔ Unless + 三单主语 + 动词第三人称单数形式（-s / -es）！两头转换都要盯着三单尾巴。',
       extension_tip:
         '家长追问：反过来，把 “Unless Mary studies hard, she won’t make progress.” 改回用 If 引导的句子，studies 要怎么变？（答：If Mary doesn’t study hard, she won’t make progress. 加上 doesn’t 后，studies 要打回原形 study！）',
       math_check: {

@@ -544,7 +544,7 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
       '③ 确定正确选项：复数主语 They 配 are going to，后面接原形 have，C 项完全正确。\n' +
       '④ 自检替换：本句若改用 will，只能直接说“They will have a picnic...”，绝不能加 going to，故选 C。',
     pitfall_summary:
-      '口语连读时 are 常弱读成 /ə/，孩子写句子时极易把 be 动词漏掉直接写成“They going to have...”；或者贪多求全，写出“will going to”这种叠床架屋的杂糅病句。',
+      '口语连读时 are 常弱读成 /ə/，孩子写句子时极易把 be 动词漏掉直接写成“They going to have...”；或者贪多求全，写出“will going to”这种重复叠加的混搭病句。',
     core_understanding:
       '一般将来时的“两条平行车道”各走各路，绝不并线：① 车道一：will + 动词原形（所有人称一律用 will）；② 车道二：am / is / are + going to + 动词原形（三件套缺一不可，且 be 必须随主语变身：I am / 单数 is / 复数与 you 用 are）。',
     extension_tip:
@@ -638,7 +638,7 @@ const EXTRA_QUESTIONS: Question[] = [
     explanation:
       '① 先理解句意：“我的跳绳是绿色的，艾米的跳绳是粉色的——所以椅子上那根粉色的（跳绳）是她的。”\n' +
       '② 区分“她”与“她的”：括号内给出的主格 she 意为“她（人）”，而椅子上的粉色跳绳不可能“是艾米这个人”，而是“艾米的跳绳”，因此需要用物主代词。\n' +
-      '③ 判断“形物代”还是“名物代”：空格位于系动词 is 之后、句末句号之前，后面不再重复写名词 skipping rope；根据“有名用形（her rope），无名用名（hers）”规则，必须在 her 词尾加 -s 填名词性物主代词 hers。\n' +
+      '③ 判断“形容词性物主代词”还是“名词性物主代词”：空格位于系动词 is 之后、句末句号之前，后面不再重复写名词 skipping rope；根据“有名用形（her rope），无名用名（hers）”规则，必须在 her 词尾加 -s 填名词性物主代词 hers。\n' +
       '④ 自检等式还原：把 hers 拆回 her skipping rope 代入句末，语义与语法完全匹配，故填 hers。',
     pitfall_summary:
       '小学阶段最常见的两类失误：一是按中文“是她的”漏写末尾字母 s 只填了 her；二是多此一举在 hers 后面加撇号写成 her’s（记住英语所有物主代词永远不带撇号 ’）！',
@@ -754,7 +754,7 @@ const EXTRA_QUESTIONS: Question[] = [
     pitfall_summary:
       '最容易配反的是第 3、4 句（混淆 their 与 theirs，在单数 is 前误配 their 或 they），以及在第 2 句看到复数 cousins 就盲目选反身代词 themselves，忽略了做面条的主语其实是 Mum。',
     core_understanding:
-      '同一人称的“代词五兄弟”（they / them / their / theirs / themselves）各司其职：主格管主语、宾格管动介宾语、形物代贴紧名词、名物代独立顶替“形物代 + 名词”（单复数随所代名词而定）、反身代词只在“主语和宾语是同一人/同一群人”时出场。',
+      '同一人称的“代词五兄弟”（they / them / their / theirs / themselves）各司其职：主格管主语、宾格管动介宾语、形容词性物主代词贴紧名词、名词性物主代词独立顶替“形容词性物主代词 + 名词”（单复数随所代名词而定）、反身代词只在“主语和宾语是同一人/同一群人”时出场。',
     extension_tip:
       '家长追问：“怎么改写第 2 句，才能让多余的干扰项 themselves 派上用场？”——改成 My cousins cooked noodles for themselves.（当做饭的人和吃面的人都是表兄妹自己时，就必须用 themselves 了！）。',
     math_check: {
@@ -807,7 +807,7 @@ const EXTRA_QUESTIONS: Question[] = [
     pitfall_summary:
       '孩子逛“英语农场”最常犯两个相反的错误：该保持不变的 sheep 忍不住给它加上了 -s（写成 sheeps）；该加 -es 的 tomato / potato 却偷懒只加了一个 -s（写成 tomatos / potatos）。',
     core_understanding:
-      '把小学 PEP 农场与日常高频特殊复数对照记牢：① 动物单复同形三伙伴——sheep（绵羊）、deer（小鹿）、fish（指数几条鱼时，如 three fish）；② 以 o 结尾分两队——有生命的农作物代表 tomatoes（西红柿）、potatoes（土豆）加 -es，而无生命的日常物品 photos（照片）、zoos（动物园）、pianos（钢琴）直接加 -s！',
+      '把小学 PEP 农场与日常高频特殊复数对照记牢：① 动物单复同形三伙伴——sheep（绵羊）、deer（小鹿）、fish（指数几条鱼时，如 three fish）；② 以 o 结尾的名词：小学重点记牢 tomatoes（西红柿）、potatoes（土豆）加 -es（初中再加 heroes 英雄），其余常见词如 photos（照片）、zoos（动物园）、pianos（钢琴）、radios（收音机）直接加 -s！',
     extension_tip:
       '家长追问：“我们在动物园给两只小鹿和一些土豆拍了照片：two ______ (deer), some ______ (potato) and many ______ (photo)，三个词分别怎么变？”——答案：two deer（单复同形）、some potatoes（加 -es）、many photos（直接加 -s）！',
     math_check: {
@@ -863,7 +863,7 @@ const EXTRA_QUESTIONS: Question[] = [
       '先圈出数量词 many 确定可数名词复数；再盯住 leaf 末尾的字母 f，调用“以 f 或 fe 结尾改 f/fe 为 v 再加 -es”的变形口诀！',
     explanation:
       '① 先理解句意：“秋天里，许多黄叶从我们校园的高树上飘落下来。”\n' +
-      '② 确认复数需求：空格前有明确修饰可数名词复数的限定词 many（许多），且句子的谓语动词是复数原形 fall（而非三单 falls），因此可数名词 leaf（树叶）必须变为复数。\n' +
+      '② 确认复数需求：空格前有明确修饰可数名词复数的限定词 many（许多），且句子的谓语动词是复数原形 fall（而不是第三人称单数 falls），因此可数名词 leaf（树叶）必须变为复数。\n' +
       '③ 套用 -f/-fe 结尾变形规则：以字母 f 或 fe 结尾的常见名词（如 leaf 树叶、knife 小刀、shelf 书架、wolf 狼），变复数时不能直接加 -s，必须先把末尾的 f（或 fe）改为字母 v，再加 -es，因此 leaf 变为 leaves。\n' +
       '④ 自检拼写：l-e-a-v-e-s（绝不是 leafs），代入句中“many yellow leaves fall...”读音与拼写均准确无误。',
     pitfall_summary:
@@ -1261,7 +1261,7 @@ const EXTRA_QUESTIONS: Question[] = [
     pitfall_summary:
       '这道题专治“只认 -ly 标签”的机械做题习惯：A 项的 looked 隔着 happily 才出现 at，粗心的孩子没往后看到 at 就误判 A 错；C 项的 hard 和 late 没有 -ly，孩子又容易误以为不是副词而漏选 C。',
     core_understanding:
-      '简单句词性对位的最高境界是“看结构，不迷信 -ly”：① 紧盯“look + 形容词”与“look (adv.) + at + 宾语”的结构分野，哪怕副词插在 look 和 at 中间，只要有 at + 宾语它就是实义动作；② 熟记 fast, hard, late, early 四大常用“不带 -ly 的真副词”（friendly, lovely 反而是带 -ly 的形容词！）。',
+      '简单句词性对位的最高境界是“看结构，不迷信 -ly”：① 紧盯“look + 形容词”与“look (adv.) + at + 宾语”的结构分野，哪怕副词插在 look 和 at 中间，只要有 at + 宾语它就是实义动作；② 熟记 fast, hard, late, early 四个“形副同形”词——它们不是由形容词加 -ly 变来的，本身既是形容词又是副词（early 虽然以 -ly 结尾，也属于这一类）；而 friendly, lovely 虽带 -ly 却是形容词！',
     extension_tip:
       '家长追问：“friendly（友好的）末尾也有 -ly，它是副词吗？能直接说 Miss Li speaks friendly 吗？”——不能！名词加 -ly（friend → friendly，love → lovely）是形容词，修饰动作要说 in a friendly way。',
     math_check: {
@@ -1452,7 +1452,7 @@ const EXTRA_QUESTIONS: Question[] = [
     pitfall_summary:
       '五年级三单拼写题里错误率最高的就是 y 结尾家族：要么忘了改 y 直接写成 carrys / flys；要么记混规则把“元音 + y”的 stays / enjoys 也错改成了 staies / enjoies。',
     core_understanding:
-      '把五年级常考的“-y 结尾动词三单双通道”对比记死：① 辅音字母 + y → 改 y 为 i 加 -es（carry → carries 携带，fly → flies 飞/放风筝，worry → worries 担心，try → tries 尝试）；② 元音字母（a/e/i/o/u）+ y → 直接加 -s（play → plays，stay → stays，buy → buys，enjoy → enjoys）！',
+      '把五年级常考的“-y 结尾动词第三人称单数形式双通道”对比记死：① 辅音字母 + y → 改 y 为 i 加 -es（carry → carries 携带，fly → flies 飞/放风筝，worry → worries 担心，try → tries 尝试）；② 元音字母（a/e/i/o/u）+ y → 直接加 -s（play → plays，stay → stays，buy → buys，enjoy → enjoys）！',
     extension_tip:
       '家长追问：“同样以 y 结尾，‘这只小鸟飞得很高：The little bird ______ (fly) high.’和‘我哥哥每周六买水果：My brother ______ (buy) fruit on Saturdays.’分别怎么拼写？”——答案：fly 是辅音 l + y，变 flies；buy 是元音 u + y，直接加 s 变 buys！',
     math_check: {
@@ -1701,7 +1701,7 @@ const EXTRA_QUESTIONS: Question[] = [
     misconception_hint:
       '前 3 步的时态判断、Did 后还原（caught → catch）和简略否定回答都对吗？重点检查第 4 步里高频动词 take 的过去式到底是不是规则加 -ed！',
     solving_tip:
-      '按步骤做“过去时全链路体检”：第 1 步看时间词，第 2、3 步查“Did 提问还原 + didn’t 简答”，第 4 步查肯定句里的 take 属不属于不规则动词！',
+      '按步骤做“过去时逐项检查”：第 1 步看时间词，第 2、3 步查“Did 提问还原 + didn’t 简答”，第 4 步查肯定句里的 take 属不属于不规则动词！',
     explanation:
       '① 核查第 1、2、3 步（全部正确）：two hours ago 是一般过去时标志；实义动词过去式 caught（原形 catch）变一般疑问句用“Did + 主语 + 动词原形 catch?”，否定简答用“No, he didn’t.”，前三步严丝合缝。\n' +
       '② 定位最早错步——第 4 步（s4）：小航正确判断出肯定句没有 did、动词需用过去式，却误把高频不规则动词 take 当成规则动词造出了假词 taked！\n' +

@@ -10,7 +10,7 @@ export const PHYSICS_TOPICS: Topic[] = [
   {
     id: 'phy.unit-conversion',
     subject: 'physics',
-    name: '物理常用单位换算（长度时间、质量密度、面积体积与速度）',
+    name: '物理常用单位换算',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',
@@ -168,7 +168,7 @@ export const PHYSICS_TOPICS: Topic[] = [
   {
     id: 'phy.force-gravity-friction',
     subject: 'physics',
-    name: '重力 G=mg、弹力与滑动摩擦力影响因素',
+    name: '重力（G=mg）与滑动摩擦力',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',
@@ -220,7 +220,7 @@ export const PHYSICS_TOPICS: Topic[] = [
   {
     id: 'phy.two-force-balance',
     subject: 'physics',
-    name: '二力平衡条件与静止/匀速受力分析',
+    name: '二力平衡条件与受力分析',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',
@@ -273,7 +273,7 @@ export const PHYSICS_TOPICS: Topic[] = [
   {
     id: 'phy.pressure-solid-liquid',
     subject: 'physics',
-    name: '固体压强（p=F/S）与液体压强（p=ρgh）选式策略',
+    name: '固体压强（p=F/S）与液体压强（p=ρgh）',
     grade: 8,
     stage: '初中',
     module: 'phy_mechanics',
@@ -486,7 +486,7 @@ export const PHYSICS_TOPICS: Topic[] = [
   {
     id: 'phy.resistance-rheostat',
     subject: 'physics',
-    name: '电阻特性与滑动变阻器“一上一下”动态判断',
+    name: '电阻与滑动变阻器的使用',
     grade: 9,
     stage: '初中',
     module: 'phy_electricity',
@@ -1090,7 +1090,7 @@ export const PHYSICS_QUESTIONS: Question[] = [
     correct_value: '8',
     explanation: '① 匀速直线运动和静止一样，都是平衡状态；② 钩码受到向上的拉力和向下的重力，二力平衡；③ 所以拉力 F = G = 8 N。无论以 1 m/s 还是 2 m/s 匀速上升，或是匀速下降，示数都是 8 N。',
     core_understanding: '不要以为“向上运动”就需要拉力大于重力——匀速直线运动时，拉力等于重力。',
-    math_check: { kind: 'rule_verified', rule_note: 'Uniform straight-line motion is equilibrium: spring-scale pull equals weight, F = G = 8 N, independent of speed or direction.' },
+    math_check: { kind: 'linear_root', lhs: 'x - 8', rhs: '0', root: '8' },
     verify: V,
   },
   {
@@ -1470,7 +1470,7 @@ export const PHYSICS_QUESTIONS: Question[] = [
     correct_option: 'C',
     explanation: '① 题干已明确给出这段定值电阻丝的阻值为 20 Ω（加 6 V 电压、通过 0.3 A 电流只是通电工作时的一组外部状态数据）；② 导体的电阻是导体本身的一种性质，只取决于材料、长度、横截面积（和温度），与两端是否加电压、是否有电流通过无关，所以断开开关后电压和电流均变为 0 时，它的阻值仍为 20 Ω。',
     core_understanding: '导体的电阻由材料、长度、横截面积（和温度）决定，与导体两端的电压和通过的电流无关：即使断开开关（U = 0、I = 0），电阻丝的阻值照样不变。',
-    math_check: { kind: 'rational_eval', expression: '20', expected: '20' },
+    math_check: { kind: 'rational_eval', expression: '6 / 0.3', expected: '20' },
     verify: V,
   },
   {

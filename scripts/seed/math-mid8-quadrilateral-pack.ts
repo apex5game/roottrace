@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.polygon-parallelogram',
     subject: 'math',
-    name: '多边形内角和外角和、平行四边形性质判定与中位线定理',
+    name: '多边形内角和、平行四边形与三角形中位线',
     grade: 8,
     stage: '初中',
     module: 'geometry',
@@ -78,7 +78,7 @@ const TOPICS: Topic[] = [
   {
     id: 'geo.rect-rhombus-square',
     subject: 'math',
-    name: '矩形（直角三角形斜边中线）、菱形与正方形的性质和判定',
+    name: '矩形、菱形与正方形的性质和判定',
     grade: 8,
     stage: '初中',
     module: 'geometry',
@@ -887,7 +887,7 @@ const QUESTIONS: Question[] = [
     pitfall_summary:
       '`L4` 极易误配干扰项 `R2`（$60\\text{ cm}^2$）：算出直角边 $OB = 12\\text{ cm}$ 后，忘了它只是半条对角线，直接拿 $\\frac{1}{2} \\times 10 \\times 12 = 60$ 交卷；`L3` 则容易不看“对角线”三字误算成 $6^2 = 36\\text{ cm}^2$。',
     core_understanding:
-      '`L2` 的“含 $60^\\circ$（或 $120^\\circ$）菱形”与 `q.1` 的“对角线夹角 $60^\\circ$ 矩形”互为姊妹模型：两者内部都藏着两个全等的等边三角形和四个含 $30^\\circ$ 角的直角三角形，三边关系全都是 $1 : \\sqrt{3} : 2$。',
+      '`L2` 的“含 $60^\\circ$（或 $120^\\circ$）菱形”与 `q.1` 的“对角线夹角 $60^\\circ$ 矩形”是一对相似的模型：两者内部都藏着两个全等的等边三角形和四个含 $30^\\circ$ 角的直角三角形，三边关系全都是 $1 : \\sqrt{3} : 2$。',
     extension_tip:
       '家长追问：“在 `L2` 那个边长 $5\\text{ cm}$、内角 $60^\\circ$ 的菱形中，较短对角线是 $5\\text{ cm}$，那它的较长对角线和菱形面积分别是多少？”（答：半短对角线为 $\\frac{5}{2}\\text{ cm}$，由勾股定理得半长对角线为 $\\frac{5\\sqrt{3}}{2}\\text{ cm}$，故较长对角线为 $5\\sqrt{3}\\text{ cm}$，面积为 $\\frac{1}{2} \\times 5 \\times 5\\sqrt{3} = \\frac{25\\sqrt{3}}{2}\\text{ cm}^2$！）',
     math_check: {

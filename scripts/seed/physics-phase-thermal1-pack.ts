@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.temp-melting-boiling',
     subject: 'physics',
-    name: '温度计体温计读数、晶体非晶体熔化凝固图像与水沸腾实验',
+    name: '温度计读数、熔化凝固与水的沸腾',
     grade: 8,
     stage: '初中',
     module: 'phy_thermal_energy',
@@ -75,7 +75,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.phase-six-changes',
     subject: 'physics',
-    name: '蒸发液化（“白气”成因）、升华凝华及六种物态变化吸放热辨析',
+    name: '汽化液化、升华凝华与六种物态变化的吸放热',
     grade: 8,
     stage: '初中',
     module: 'phy_thermal_energy',
@@ -435,7 +435,7 @@ const QUESTIONS: Question[] = [
     ],
     misconception_hint: '特别注意区分 R4 和 R5：水“剧烈沸腾时”上下水温一致，气泡是由小变大（R5）；由大变小（R4）是水“沸腾前”的现象！',
     solving_tip:
-      '先抓标志词快速锚定：海波有水平段 $\\rightarrow$ 晶体（R3）；石蜡变软变稀 $\\rightarrow$ 非晶体（R1）；高压锅 $\\rightarrow$ 增压提沸点（R2）；最后精细甄别沸腾时的气泡（R5 vs R4）。',
+      '先抓标志词快速锚定：海波有水平段 $\\rightarrow$ 晶体（R3）；石蜡变软变稀 $\\rightarrow$ 非晶体（R1）；高压锅 $\\rightarrow$ 增压提沸点（R2）；最后精细分辨沸腾时的气泡（R5 vs R4）。',
     explanation:
       '① 配 `L1 -> R3`：海波属于晶体，有固定的熔点（$48\\,^\\circ\\text{C}$），熔化水平段处于固液共存态，持续吸热但温度不变。\n② 配 `L2 -> R1`：石蜡（同松香、玻璃、沥青）属于非晶体，没有固定熔点，吸热过程中温度持续攀升，无水平温度平台。\n③ 配 `L3 -> R5`：题目明确指出水“剧烈沸腾时”，整杯水均处于沸点，内部大量水汽化进入气泡且上升过程液体压强减小，故气泡**由小变大**（R5）；干扰项 R4 描述的是沸腾前下热上冷的情形。\n④ 配 `L4 -> R2`：高原大气压低，普通敞口锅水不到 $90\\,^\\circ\\text{C}$ 就沸腾导致夹生饭；高压锅密封增大锅内气压，把水沸点提高到 $110\\sim 120\\,^\\circ\\text{C}$ 从而快速煮熟食物。',
     pitfall_summary:
@@ -651,7 +651,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '对称迁移：反过来，拿 $0\\,^\\circ\\text{C}$ 的冰冰敷冷镇食品，效果远比用同质量 $0\\,^\\circ\\text{C}$ 的冷水好——因为 $0\\,^\\circ\\text{C}$ 的冰先**熔化**成 $0\\,^\\circ\\text{C}$ 的水就能额外吸收大量的热！',
     extension_tip:
-      '变式追问：夏天海鲜市场保鲜鱼虾时，为什么铺 $0\\,^\\circ\\text{C}$ 的碎冰块比直接泡在 $0\\,^\\circ\\text{C}$ 的冰水里制冷效果更好？（答案：$0\\,^\\circ\\text{C}$ 的冰熔化成 $0\\,^\\circ\\text{C}$ 的水需要额外吸收大量熔化热，保鲜时间更持久！）',
+      '变式追问：夏天海鲜市场保鲜鱼虾时，为什么铺 $0\\,^\\circ\\text{C}$ 的碎冰块比直接泡在 $0\\,^\\circ\\text{C}$ 的水里制冷效果更好？（答案：$0\\,^\\circ\\text{C}$ 的冰熔化成 $0\\,^\\circ\\text{C}$ 的水还要额外吸收大量的热（熔化吸热），保鲜时间更持久！）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '100℃水蒸气接触皮肤先液化成100℃液态水放出大量液化热，再降温放热，故比同质量100℃开水烫伤更严重(True)',

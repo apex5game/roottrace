@@ -18,6 +18,7 @@ import {
   QUESTION_TYPE_LABELS,
   SUBJECT_META,
   VERIFY_STATUS_META,
+  VISIBLE_SUBJECT_IDS,
 } from '../dataset.ts';
 import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
@@ -306,8 +307,8 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
             </p>
           </div>
 
-          <div className="flex items-center gap-1.5">
-            {(['math', 'english', 'physics'] as const).map((subId) => (
+          <div className="flex flex-wrap items-center gap-1.5">
+            {VISIBLE_SUBJECT_IDS.map((subId) => (
               <button
                 key={subId}
                 type="button"
@@ -603,6 +604,56 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                         <strong>{opt.key}.</strong> <MathText text={opt.label} />
                       </div>
                     ))}
+                  </div>
+                )}
+
+                {q.question_type === 'step_order' && (
+                  <div className="grid gap-1">
+                    {q.items.map((it) => (
+                      <div key={it.id} className="text-slate-700">
+                        • <MathText text={it.label} />
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {q.question_type === 'match_pairs' && (
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    <div className="space-y-1 text-slate-700">
+                      {q.left_items.map((it, i) => (
+                        <div key={it.id}>
+                          <strong>{i + 1}.</strong> <MathText text={it.label} />
+                        </div>
+                      ))}
+                    </div>
+                    <div className="space-y-1 text-slate-700">
+                      {q.right_options.map((opt, i) => (
+                        <div key={opt.id}>
+                          <strong>{String.fromCharCode(65 + i)}.</strong>{' '}
+                          <MathText text={opt.label} />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {q.question_type === 'error_spot' && (
+                  <div className="space-y-1.5 text-slate-700">
+                    <div className="space-y-1">
+                      {q.steps.map((st, i) => (
+                        <div key={st.id}>
+                          <strong>第 {i + 1} 步：</strong>
+                          <MathText text={st.label} />
+                        </div>
+                      ))}
+                    </div>
+                    <div className="grid gap-1 border-t border-stone-200/70 pt-1.5">
+                      {q.correction_options.map((opt) => (
+                        <div key={opt.key}>
+                          <strong>订正 {opt.key}.</strong> <MathText text={opt.label} />
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 )}
 

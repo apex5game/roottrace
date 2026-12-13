@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.subject-verb-agreement',
     subject: 'english',
-    name: '主谓一致三大原则（就近一致 · with/as well as就远一致 · 意义一致）',
+    name: '主谓一致',
     grade: 9,
     stage: '初中',
     module: 'eng_foundation',
@@ -19,7 +19,7 @@ const TOPICS: Topic[] = [
     curriculum_ref: "英语课标（2022）三级句法；人教版（2024）九年级上册 Unit 8《More than a Game》语法：Subject-verb agreement",
     mastery: '遇到 either...or / neither...nor / not only...but also / There be 自觉按紧邻主语定单复数（含疑问句句首倒装）；遇到 with / together with / as well as / except 自觉剥离修饰语看前主语；精准区分 the number of（单数）与 a number of（复数）及时间距离金钱整体单数、the+形容词复数等特殊规则',
     study_guide: {
-      concept_plain: "谓语动词的单复数要和主语保持一致：主语是单数，用 is、was、has 或动词三单形式；主语是复数，用 are、were、have 或动词原形。主语比较复杂时，有三条常用规则：① 就近原则：either…or、neither…nor、not only…but also、There be 等结构中，谓语和离它最近的主语一致；② 主语后面带有 with、as well as、together with、except 等引出的短语时，谓语和前面的主语一致；③ 意义一致：根据主语表达的意思是整体还是个体来决定单复数，不只看词尾有没有 -s。",
+      concept_plain: "谓语动词的单复数要和主语保持一致：主语是单数，用 is、was、has 或动词第三人称单数形式；主语是复数，用 are、were、have 或动词原形。主语比较复杂时，有三条常用规则：① 就近原则：either…or、neither…nor、not only…but also、There be 等结构中，谓语和离它最近的主语一致；② 主语后面带有 with、as well as、together with、except 等引出的短语时，谓语和前面的主语一致；③ 意义一致：根据主语表达的意思是整体还是个体来决定单复数，不只看词尾有没有 -s。",
       core_rules: [
         '就近一致四大结构：There be...、either A or B、neither A nor B、not only A but also B 连接主语时，谓语单复数只跟离它最近的那个主语对齐（一般疑问句动词提至句首时同样看紧邻主语！）。',
         '就远一致剥离规则：主语 A 后带有 with / together with / along with / as well as / except / besides / including / like + B 时，用括号剥离该短语，谓语永远只跟核心主语 A 对齐（对比 both A and B 永远用复数！）。',
@@ -30,7 +30,7 @@ const TOPICS: Topic[] = [
         '第一步：先扫并列与介词信号词——找句中有无 There be、either...or、neither...nor、not only...but also（触发就近一致），或 with、together with、along with、as well as、except、besides（触发就远剥离）。',
         '第二步：圈出唯一有投票权的主语——就近结构直接圈紧挨谓语动词的那个名词（注意疑问句 Is/Are either A or B... 中紧挨动词的是 A）；就远结构把介词短语打括号划掉，只圈句首真正的主语 A。',
         '第三步：核查意义一致与特殊主语——若无上述连接结构，检查是否为时间/距离/金钱整体、physics/news、the number of、动名词/不定式（判单数），或 a number of、the + 形容词、both A and B（判复数）；遇到分数/百分数/most of 则圈 of 后面的核心名词判单复数。',
-        '第四步：结合时间状语确定最终词形——确定主语单复数后，再看 now / every day / yesterday / since 等时态标志，准确落到 is/are、was/were、has/have 或实义动词三单/原形上。',
+        '第四步：结合时间状语确定最终词形——确定主语单复数后，再看 now / every day / yesterday / since 等时态标志，准确落到 is/are、was/were、has/have 或实义动词第三人称单数形式/原形上。',
       ],
       pitfall: '四大最高频失分错误：① 把 A as well as B 或 A together with B 当成 A and B，误把人数相加用复数；② 混淆 the number of（单数）与 a number of（复数）；③ 一般疑问句“Is there a pen and two rulers...?”看到后面有复数就误填 Are；④ 看到 physics、news、twenty kilometers 词尾带 -s 就误当复数。',
       parent_tip: "请孩子填空：“The teacher with twenty students ___ here.”和“Not only the teacher but also twenty students ___ here.”能答出 is 和 are，并说出“with 后面的部分不影响谓语；not only…but also 看离谓语最近的主语”，就掌握了主谓一致的主要规则。",
@@ -119,7 +119,7 @@ const TOPICS: Topic[] = [
 ];
 
 const DEPENDENCIES: Dependency[] = [
-  { from: 'eng.present-simple-3sg', to: 'eng.subject-verb-agreement', strength: 'hard', reason: '判定复杂主语是单数还是复数后，准确选择 is/are、was/were、has/have 或实义动词三单/原形，落脚点仍是主谓单复数形态变形', verify: V },
+  { from: 'eng.present-simple-3sg', to: 'eng.subject-verb-agreement', strength: 'hard', reason: '判定复杂主语是单数还是复数后，准确选择 is/are、was/were、has/have 或实义动词第三人称单数形式/原形，落脚点仍是主谓单复数形态变形', verify: V },
   { from: 'eng.there-be-quantifiers', to: 'eng.subject-verb-agreement', strength: 'hard', reason: 'either...or...、neither...nor...、not only...but also... 连接并列主语时的“就近一致”与 There be 句型的就近原则同属一套句法机制', verify: V },
   { from: 'eng.indefinite-pronouns', to: 'eng.subject-verb-agreement', strength: 'hard', reason: '复合不定代词、each/neither 单数一致以及分数/百分数/all/some + of + 名词由名词可数单复数决定谓语，直接依赖不定代词与名词体系', verify: V },
   { from: 'eng.past-simple-irregular', to: 'eng.used-to-habit-contrast', strength: 'hard', reason: 'used to do 表示过去常做而现在不再做的习惯，其否定句（didn\'t use to do）与一般疑问句（Did...use to do?）严格遵循一般过去时借 did 还原 use 的规则', verify: V },
@@ -403,7 +403,7 @@ const QUESTIONS: Question[] = [
     topic_id: 'eng.subject-verb-agreement',
     role: 'practice',
     question_type: 'error_spot',
-    prompt: '【分步找错】小宇在解答综合语法题“—______ (Be) either Leo or his parents at home right now? —No. Leo, with his parents, ______ (have) been in Hangzhou since Tuesday.”时写下了四步推导，请找出他**最早出错**的一步并选出正确订正：',
+    prompt: '【分步找错】小宇在解答综合语法题“—______ (Be) either Leo or his sister at home right now? —No. Leo, with his sister and parents, ______ (have) been in Hangzhou since Tuesday.”时写下了四步推导，请找出他**最早出错**的一步并选出正确订正：',
     steps: [
       {
         id: 'step1',
@@ -411,11 +411,11 @@ const QUESTIONS: Question[] = [
       },
       {
         id: 'step2',
-        label: '第二步（推导第一空答案）：either Leo or his parents 中后面的主语 his parents 是复数，因此句首的 be 动词应与复数对齐，填 Are。',
+        label: '第二步（推导第一空答案）：either Leo or his sister 一共提到了利奥和姐姐两个人，因此句首的 be 动词应按复数填 Are。',
       },
       {
         id: 'step3',
-        label: '第三步（识别答句原则）：答句主语 Leo 后带有介词短语 with his parents，适用“就远一致”原则，括起剥离后核心主语为单数 Leo。',
+        label: '第三步（识别答句原则）：答句主语 Leo 后带有介词短语 with his sister and parents，适用“就远一致”原则，括起剥离后核心主语为单数 Leo。',
       },
       {
         id: 'step4',
@@ -426,34 +426,34 @@ const QUESTIONS: Question[] = [
     correction_options: [
       {
         key: 'A',
-        label: '一般疑问句把 be 动词提到了句首，此时离句首动词最近的主语是紧随其后的单数人名 Leo 而非句中的 his parents，按就近一致第一空应填单数 Is。',
+        label: 'either...or... 意为“不是……就是……”，只指两人中的一个；Leo 和 his sister 都是单数，不管按就近原则看哪一个，第一空都应填单数 Is。',
       },
       {
         key: 'B',
-        label: 'either...or... 表示“两者择一”，不论两个主语是单数还是复数、在陈述句还是疑问句中，谓语动词永远只能用单数 Is。',
-        misconception: '误把 either...or... 当成“永远用单数”：在陈述句“Either Leo or his parents are...”中紧挨谓语的是复数 parents，就必须用复数 are。',
+        label: '第一空保留 Are，同时把第二空也改成复数 have，让问句和答句前后统一。',
+        misconception: '第一空本身就错了；答句中的 with his sister and parents 只是附加成分，要剥离后看核心主语单数 Leo，第二空必须用 has。',
       },
       {
         key: 'C',
-        label: 'either Leo or his parents 涉及利奥和父母共三个人，无论一般疑问句还是陈述句都表达复数意义，第一空应保留 Are 并把第二空也改为 have。',
-        misconception: '同时混淆了两条规则：既把 either...or... 误当成 both...and... 相加，又忽略了答句 with his parents 必须剥离看单数 Leo。',
+        label: 'either Leo or his sister 和 both Leo and his sister 意思一样，都表示两个人都在，所以第一空保留 Are 没错。',
+        misconception: '把 either...or...（两人中的一个）误当成 both...and...（两人都）；只有 both...and... 连接主语时才用复数。',
       },
       {
         key: 'D',
-        label: '问句后半句答语用了现在完成时 since Tuesday，所以问句第一空不能用一般现在时，必须填过去时复数系动词 Were。',
-        misconception: '忽略了问句自身明确的时间标志 right now（询问此刻是否在家），且仍未发现句首动词紧邻的是单数主语 Leo。',
+        label: '问句后半句答语用了现在完成时 since Tuesday，所以问句第一空不能用一般现在时，必须填过去时系动词 Was。',
+        misconception: '忽略了问句自身明确的时间标志 right now（询问此刻是否在家），问句应该用一般现在时 Is。',
       },
     ],
     correct_option: 'A',
-    misconception_hint: '背口诀不能死记“either A or B 永远看 B”！“就近一致”的字面本义是“谁离谓语动词物理距离最近就看谁”——一般疑问句动词跑到句首了，谁离它最近？',
-    solving_tip: '重点检查一般疑问句语序变化带来的“最近主语易位”：当 Be 动词移到 either Leo or his parents 最前面时，看看它紧挨着谁！',
-    explanation: '① 定位最早错步：第一步识别原则和时态完全正确，错误最早出现在**第二步（step2）**。② 剖析错因：很多同学机械背诵“either A or B 看 B”，却忘了这只是陈述句（Either A or B + 谓语）里的位置关系；一旦变成一般疑问句“______ (Be) either Leo or his parents...?”，be 动词提到了句首，此时物理距离紧挨着 be 动词的主语变成了前面的单数主语 A（Leo），而不是远在后面的 B（his parents）！因此按真正的“就近一致”，第一空必须填单数 Is。③ 核验后续步骤：第三步剥离 with his parents 确定单数 Leo、第四步结合 since Tuesday 填单数助动词 has 均完全正确。故最早出错的是 step2，正确订正选 A。',
-    pitfall_summary: '切记不要把“就近一致”背成“就后一致”！陈述句谓语在主语后面，所以最近的是 B；一般疑问句（或倒装句）助动词/系动词移到主语前面，最近的就是 A！',
-    core_understanding: '“就近原则（Principle of Proximity）”的底层机制是英语线性语流中的局部一致（Local Agreement）：动词总是与语流中紧邻它的那个名词短语触发形态同化。',
+    misconception_hint: 'either A or B 说的是“A 和 B 中的一个”，不是两个人加在一起！当 A、B 都是单数时，谓语该用单数还是复数？',
+    solving_tip: '先看 either...or... 连接的两个主语各是单数还是复数：Leo、his sister 都是单数，句首的 be 动词就只能用单数！',
+    explanation: '① 定位最早错步：第一步判断原则和时态都正确，错误最早出现在**第二步（step2）**。② 剖析错因：小宇把 either Leo or his sister 当成了“两个人一起”，按复数填了 Are。其实 either A or B 的意思是“不是 A 就是 B”，只指其中一个人；谓语与离它最近的主语一致，而这里 Leo 和 his sister 都是单数，不管看哪一个，第一空都必须填单数 Is。③ 核验后续步骤：第三步剥离 with his sister and parents 确定核心主语是单数 Leo，第四步结合 since Tuesday 填单数助动词 has，均完全正确。故最早出错的是 step2，正确订正选 A。',
+    pitfall_summary: '最常见的错误是把 either A or B 当成两个人相加而用复数；它只表示“两人中的一个”，和表示“两人都”的 both A and B 不一样。',
+    core_understanding: 'either...or... / neither...nor... / not only...but also... 连接主语时，谓语与离它最近的主语保持一致；两个主语都是单数时，谓语一定用单数。',
     extension_tip: '变式追问：如果把问句改成陈述句“Either Leo or his parents ______ at home right now.”，这时候该填 is 还是 are？（答：填 are，因为陈述句里谓语在后面，离它最近的主语变成了复数 his parents！）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: 'step2 fails inverted proximity: Is either Leo (nearest singular) or his parents...; step3-4 correct -> Is; has',
+      rule_note: 'step2 wrongly treats either...or as plural; both subjects (Leo, his sister) are singular -> Is; step3-4 correct -> has',
     },
     verify: V,
   },

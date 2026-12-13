@@ -26,12 +26,12 @@ const TOPICS: Topic[] = [
         "不定代词用来泛指人、物或数量。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围与少量：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none（none 可接 of、答 How many/much；no one 只指人、不接 of、答 Who）；修饰或指代少量时，可数复数用 a few（有几个，肯定）/ few（几乎没有，否定），不可数用 a little（有一点，肯定）/ little（几乎没有，否定）。③ other 的用法：特指封闭范围剩下的唯一一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
       core_rules: [
         '复合不定代词三规则：肯与礼邀（Would you like / Could I have）用 some-，否疑用 any-；定语（形容词 + to do）必须后置；作主语谓语一律用三单。',
-        '范围与少量肯否矩阵：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none；【少量四胞胎】可数复数 a few（有）/ few（几乎无），不可数 a little（有）/ little（几乎无）——“有 a 就有，无 a 几乎无”。',
+        '范围与少量肯定否定对照表：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none；【少量四胞胎】可数复数 a few（有）/ few（几乎无），不可数 a little（有）/ little（几乎无）——“有 a 就有，无 a 几乎无”。',
         'none 与 no one 分水岭：none 指人或物、可接 of 短语、回答 How many / How much；no one（= nobody）只指人、绝不接 of、专门回答 Who。',
         'other 四象限口诀：有 the 特指剩余全（单数 the other 常用 one... the other...，复数 the others）；无 the 泛指不封顶（单数 another 或 another + 数词 + 复数，复数 others 常用 some... others...）。',
       ],
       steps: [
-        '第一步（判复合不定代词句式与语序）：看句型是肯定/礼貌邀请（选 some-）还是否定/普通疑问（选 any-），再检查修饰它的形容词和 to do 是否严格排在代词后面，作主语时谓语确定单数（is / was / has / 动词三单）。',
+        '第一步（判复合不定代词句式与语序）：看句型是肯定/礼貌邀请（选 some-）还是否定/普通疑问（选 any-），再检查修饰它的形容词和 to do 是否严格排在代词后面，作主语时谓语确定单数（is / was / has / 动词第三人称单数形式）。',
         '第二步（划范围人数“2”还是“≥3”）：找题干里的数量信号词（twin, parents, two sides, between 确定“2”，在 both / neither / either 中选；three, all my classmates, among 确定“≥3”，在 all / none / another 中选）。',
         '第三步（核对肯否语义与问答暗号）：根据转折词 but / and 判断是“都”还是“都不”；若是简短答语，回看问句开头——问 Who 选 No one，问 How many / How much 或后接 of 短语必选 None。',
         '第四步（定 other 家族“特指 vs 泛指、单数 vs 复数”）：题干给出明确总数且指“其余全部”必加 the（剩 1 个填 the other，剩多个填 the others）；没给封顶范围表“再换/再来一个”填 another，泛指“另一些人/物”且后面无名词填 others。',
@@ -88,7 +88,7 @@ const TOPICS: Topic[] = [
       concept_plain:
         "反身代词表示“某人自己”。当动作的执行者和承受者是同一个人（或同一群人）时，宾语要用反身代词，如 He hurt himself. 单数加 -self，复数加 -selves。第一、二人称由形容词性物主代词构成：myself、yourself、ourselves、yourselves；第三人称由宾格构成：himself、herself、itself、themselves。注意没有 hisself 和 theirselves 这样的词。",
       core_rules: [
-        '八词构词双轨口诀：一二人称“形物代”打底（myself, ourselves, yourself, yourselves），第三人称“宾格”打底（himself, herself, itself, themselves——严禁写 *hisself / *theirselves！）。',
+        '八词构词双轨口诀：一二人称“形容词性物主代词”打底（myself, ourselves, yourself, yourselves），第三人称“宾格”打底（himself, herself, itself, themselves——严禁写 *hisself / *theirselves！）。',
         '单复词尾与呼语规则：单数加 -self，复数去 f 变 -selves；祈使句看呼语人数——对一人（Tom, ...）用 yourself，对多人（Boys and girls, / Kids, / Class, ...）必用 yourselves！',
         '句法触发与禁区：动作承受者与逻辑主语“同人用反身，异人用宾格”（She hurt herself vs She helped him）；反身代词可作同位语加强语气（I myself did it），但绝不能单独或并列作主语（严禁 *Tom and myself went...）！',
         '六大高频必背搭配：by oneself（独自 = alone，对比 for oneself 亲自/为自己）、enjoy oneself（玩得开心）、teach oneself / learn... by oneself（自学）、help oneself/yourselves to + 食物（随便吃喝）、dress oneself（自己穿衣）、lose oneself in（沉迷于）。',

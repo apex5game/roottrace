@@ -8,7 +8,7 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
-    chunkSizeWarningLimit: 4500,
+    chunkSizeWarningLimit: 7000,
     rollupOptions: {
       output: {
         manualChunks: {

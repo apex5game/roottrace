@@ -22,7 +22,7 @@ const TOPICS: Topic[] = [
       concept_plain:
         "元音字母 a、e、i、o、u 在单词里常有两种读音：在重读开音节中（如 cake、bike、home、cute，词尾的 e 不发音；或单词以元音结尾，如 he、she），通常读字母本身的音 /eɪ/、/iː/、/aɪ/、/əʊ/、/juː/；在重读闭音节中（元音后面跟着辅音，如 cat、bed、big、box、bus），通常读短音 /æ/、/e/、/ɪ/、/ɒ/、/ʌ/。th、wh、ea、oo、ow 这些字母组合各有两种常见读音，可以借助代表词来记。这些是常见规律，也有例外。",
       core_rules: [
-        '开闭音节口诀：末尾魔法 e 不出声，前面元音读本名（cake /eɪ/, he /iː/, bike /aɪ/, home /əʊ/, cute /juː/）；辅音关门闭音节，元音改读短促音（cat /æ/, bed /e/, big /ɪ/, box /ɒ/, bus /ʌ/）。',
+        '开闭音节口诀：词尾的 e 不发音，前面元音读本名（cake /eɪ/, he /iː/, bike /aɪ/, home /əʊ/, cute /juː/）；辅音关门闭音节，元音改读短促音（cat /æ/, bed /e/, big /ɪ/, box /ɒ/, bus /ʌ/）。',
         'th 与 wh 辨音口诀：th 在数词、形容词、学科名中多发清音 /θ/（three, thin, maths），在代词和亲属词中多发浊音 /ð/（this, that, mother）；wh 遇 o 读 /h/（who, whose），其余常读 /w/（what, where, when）。',
         'oo 长短音速记口诀：“好（good）脚（foot）看（look）书（book）做饭（cook）”全读短音 /ʊ/，其余高频词（food, room, zoo, school）多读长音 /uː/。',
         'ea 与 ow 双音对比：ea 常读长音 /iː/（tea, read, clean），遇“头顶面包看天气保健康”（head, bread, weather, healthy）读短音 /e/；ow 在雪窗黄（snow, window, yellow）读 /əʊ/，在牛花下（cow, flower, down）读 /aʊ/。',
@@ -71,7 +71,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.articles-demonstratives',
     subject: 'english',
-    name: '冠词（a/an音素判别、the特指与零冠词规则）及指示代词（this/that/these/those）',
+    name: '冠词（a / an / the）与指示代词（this / that / these / those）',
     grade: 5,
     stage: '小学',
     module: 'eng_foundation',
@@ -168,8 +168,8 @@ const QUESTIONS: Question[] = [
     correct_option: 'C',
     solving_tip: '紧盯每个单词的词尾结构：有“元音 + 辅音 + 不发音 e”或单音节词尾元音的是开音节（读字母本名），单辅音封尾的是闭音节（读短音）。',
     explanation:
-      '① 分析 A 项：cake 词尾有魔法 e，元音 a 读本名 /eɪ/；cat 被辅音 t 关门，是闭音节读 /æ/，读音不同。\n② 分析 B 项：she 是绝对开音节，e 读 /iː/；bed 是闭音节，e 读 /e/，读音不同。\n③ 分析 C 项：home 与 nose 均为“o + 辅音 + 不发音 e”的重读开音节，元音字母 o 都读字母本名 /əʊ/，完全相同！\n④ 分析 D 项：bike 中 i 读 /aɪ/，pig 中 i 读 /ɪ/，一长一短不同。因此选 C。',
-    pitfall_summary: '切忌只看到两个单词都含有同一个元音字母就认为读音相同，必须先看词尾是否有不发音的魔法 e 来区分开闭音节。',
+      '① 分析 A 项：cake 词尾有不发音的 e，元音 a 读本名 /eɪ/；cat 被辅音 t 关门，是闭音节读 /æ/，读音不同。\n② 分析 B 项：she 是绝对开音节，e 读 /iː/；bed 是闭音节，e 读 /e/，读音不同。\n③ 分析 C 项：home 与 nose 均为“o + 辅音 + 不发音 e”的重读开音节，元音字母 o 都读字母本名 /əʊ/，完全相同！\n④ 分析 D 项：bike 中 i 读 /aɪ/，pig 中 i 读 /ɪ/，一长一短不同。因此选 C。',
+    pitfall_summary: '切忌只看到两个单词都含有同一个元音字母就认为读音相同，必须先看词尾是否有不发音的 e 来区分开闭音节。',
     core_understanding: '五大元音字母在重读开音节中读“字母本名音”（/eɪ/、/iː/、/aɪ/、/əʊ/、/juː/），在重读闭音节中读对应的短元音（/æ/、/e/、/ɪ/、/ɒ/、/ʌ/）。',
     extension_tip: '变式追问：box 和 dog 中的字母 o 读音相同吗？答案：相同，两者都是重读闭音节，字母 o 均读短音 /ɒ/。',
     math_check: {
@@ -277,7 +277,7 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['use'],
     case_sensitive: false,
     placeholder: '请从备选词中填写一个英文单词',
-    misconception_hint: 'duck 和 bus 都是辅音封尾的重读闭音节（u 发短音 /ʌ/）；找词尾有不发音魔法 e 的重读开音节词！',
+    misconception_hint: 'duck 和 bus 都是辅音封尾的重读闭音节（u 发短音 /ʌ/）；找词尾有不发音的 e 的重读开音节词！',
     solving_tip: '先看配对箭头方向“闭音节短音 → 开音节本名音”，再在备选词里确定带有“u + 辅音 + 不发音 e”结构的单词。',
     explanation:
       '① 找准题干规律：箭头左侧 cat /æ/、big /ɪ/、dog /ɒ/、bus /ʌ/ 全是重读闭音节短音；箭头右侧 cake /eɪ/、bike /aɪ/、nose /əʊ/ 全是含不发音词尾 e 的重读开音节，元音读字母本名。\n② 逐一筛查备选词：duck /dʌk/ 和 bus /bʌs/ 都是被辅音封尾的重读闭音节，元音 u 发短音 /ʌ/。\n③ 确定唯一正解：use /juːz/（或作名词 /juːs/）符合“u + 辅音 s + 不发音 e”的重读开音节结构（与 cute 同类），元音 u 发字母本名 /juː/，故填 use。',
@@ -468,7 +468,7 @@ const QUESTIONS: Question[] = [
     explanation:
       '① 第一空 `hour`：hour /ˈaʊə(r)/ 首字母 h 不发音，第一个音素是双元音 /aʊ/，故填 `an`（half an hour 半小时）。\n② 第二空 `old tree`：old /əʊld/ 第一个音素是双元音 /əʊ/，故填 `an`。\n③ 第三空 `umbrella`：umbrella /ʌmˈbrelə/ 在闭音节中首字母 u 发短元音 /ʌ/（元音音素），故填 `an`。\n④ 第四空 `useful book`：useful /ˈjuːsfl/ 虽然以元音字母 u 开头，但第一个音素是半元音（辅音音素）/j/，故必须填 `a`。四空依次为 `an; an; an; a`，选 A。',
     pitfall_summary: '最常见的失分就是死背“见到 a/e/i/o/u 用 an，见到辅音字母用 a”的伪口诀，在 hour、umbrella、useful 面前把 a 和 an 填反。',
-    core_understanding: '英语设置 an 的语音学初衷是为了避免“元音 a + 元音音素开头词”连读时气流打架，因此评判标准永远是“发音首音素”而非书面首字母。',
+    core_understanding: '选 a 还是 an 只看后一个词的首音素：元音音素前用 an（读起来更顺口），辅音音素前用 a；评判标准永远是“发音首音素”而非书面首字母。',
     extension_tip: '变式拓展：把第四空的 useful book 换成 uniform（校服），前面该填 a 还是 an？答案：填 a（a uniform，首音素也是 /j/）！（初中还会遇到 honest /ˈɒnɪst/ 用 an、one-way /ˈwʌnweɪ/ 用 a，规则完全一样。）',
     math_check: {
       kind: 'rule_verified',
@@ -530,7 +530,7 @@ const QUESTIONS: Question[] = [
         label: '______ old man in ______ English club（一位在英语俱乐部里的老人）',
         misconception: 'old /əʊld/ 以元音音素 /əʊ/ 开头，English /ˈɪŋɡlɪʃ/ 以元音音素 /ɪ/ 开头，两空都必须填 an 而不是 a！',
       },
-      { key: 'D', label: '______ university near ______ small lake（小湖旁的一所大学，两空均填 a）' },
+      { key: 'D', label: '______ university near ______ small lake（小湖旁的一所大学）' },
     ],
     correct_options: ['A', 'B', 'D'],
     misconception_hint: '不要被开头的元音字母 u 骗了！读出第一个音素：凡是开头读 /j/（如“优”）或普通辅音的，统统属于辅音音素，必须用 a！',
@@ -555,12 +555,12 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['They'],
     case_sensitive: false,
     placeholder: '请填写一个英文代词',
-    misconception_hint: '回答 What are these / those? 时，英语规则严禁照抄 These / Those 作答语主语，必须用对应的人称代词第三人称复数主格代替！',
+    misconception_hint: '回答 What are these / those? 时，课本的规范答法不照抄 These / Those，而是换用第三人称复数主格人称代词作答语主语！',
     solving_tip: '盯住问句主语指示代词 `those`（复数）：记住问答转换口诀“单数 this/that 答语换 it，复数 these/those 答语一律换 they”。',
     explanation:
-      '① 识别问句结构：问句 `What are those near the river?` 使用了远指复数指示代词 `those` 询问“河边那些是什么”。\n② 套用指示代词答语转换规则：英语为避免生硬重复指示词，规定对 `this / that` 提问时答语主语必须换成单数人称代词 `it`；对 `these / those` 提问时答语主语必须换成复数人称代词 `they`（句首大写为 `They`）。\n③ 核对主谓一致：`They` 搭配后文的系动词 `are` 与复数表语 `white geese` 完全匹配，故填 `They`。',
-    pitfall_summary: '受中文“—那些是什么？—那些是白鹅”逐字直译影响，超半数小学生会脱口写出错误的 `Those are white geese.`。',
-    core_understanding: '指示代词（this/that/these/those）负责“第一次把听话人的目光引向目标”，一旦双方视线已经确定，答句中就必须切换为人称代词（it/they）承接指代。',
+      '① 识别问句结构：问句 `What are those near the river?` 使用了远指复数指示代词 `those` 询问“河边那些是什么”。\n② 套用指示代词答语的规范答法：为避免生硬重复指示词，课本规范是对 `this / that` 提问时答语主语换成单数人称代词 `it`；对 `these / those` 提问时答语主语换成复数人称代词 `they`（句首大写为 `They`）。（口语中也能听到 Those are...，但考试和课本规范答法用 They。）\n③ 核对主谓一致：`They` 搭配后文的系动词 `are` 与复数表语 `white geese` 完全匹配，故填 `They`。',
+    pitfall_summary: '受中文“—那些是什么？—那些是白鹅”逐字直译影响，超半数小学生会脱口写出不符合课本规范答法的 `Those are white geese.`。',
+    core_understanding: '指示代词（this/that/these/those）负责“第一次把听话人的目光引向目标”，一旦双方视线已经确定，规范的答句就切换为人称代词（it/they）承接指代。',
     extension_tip: '变式追问：如果问句改成单数“What is that near the river?”，答句“______ is a white goose.”该填什么？答案：填 It！',
     math_check: {
       kind: 'rule_verified',
@@ -641,7 +641,7 @@ const QUESTIONS: Question[] = [
     question_type: 'match_pairs',
     prompt: '请为左侧四个英语句子的横线处，从右侧配对**唯一正确的冠词或零冠词选项**（右侧含 1 个干扰项）：',
     left_items: [
-      { id: 'L1', label: 'My cousin hopes to study at ______ university in Shanghai.' },
+      { id: 'L1', label: 'My cousin is ______ university student in Shanghai.' },
       { id: 'L2', label: 'Please wait for me! I only need half ______ hour.' },
       { id: 'L3', label: 'Grandpa can play ______ erhu wonderfully at the party.' },
       { id: 'L4', label: 'Our classmates often play ______ basketball after lunch.' },
@@ -662,10 +662,10 @@ const QUESTIONS: Question[] = [
     misconception_hint: '重点分辨 L1 与 L2：university 开头读辅音 /j/，hour 开头 h 不发音读元音 /aʊ/；L3 乐器与 L4 球类遵循“乐器加 the、球类零冠词”！',
     solving_tip: '先做对比最鲜明的“文体组合”（L3 乐器 erhu vs L4 球类 basketball），再用“听首音素法”拆解“单数泛指组合”（L1 university vs L2 hour）。',
     explanation:
-      '① 配对 L1：泛指“一所大学”，`university` /ˌjuːnɪˈvɜːsəti/ 首音素是半元音（辅音音素）/j/，必须用不定冠词 `a`，故 L1 配 R3。\n② 配对 L2：表示“半小时”，`hour` /ˈaʊə(r)/ 首字母 h 不发音，首音素是双元音 /aʊ/，必须用不定冠词 `an`（half an hour），故 L2 配 R4。\n③ 配对 L3：`erhu`（二胡）属于乐器名词，演奏中西乐器前一律必加定冠词 `the`（play the erhu），故 L3 配 R1。\n④ 配对 L4：`basketball` 属于球类运动名词，球类运动前严格执行零冠词规则（play basketball），故 L4 配 R5（R2 复数指示代词 these 无法修饰上述单数或球类搭配，为干扰项）。',
+      '① 配对 L1：表示“一名大学生”（a university student），紧挨冠词的 `university` /ˌjuːnɪˈvɜːsəti/ 首音素是半元音（辅音音素）/j/，必须用不定冠词 `a`，故 L1 配 R3。\n② 配对 L2：表示“半小时”，`hour` /ˈaʊə(r)/ 首字母 h 不发音，首音素是双元音 /aʊ/，必须用不定冠词 `an`（half an hour），故 L2 配 R4。\n③ 配对 L3：`erhu`（二胡）属于乐器名词，演奏中西乐器前一律必加定冠词 `the`（play the erhu），故 L3 配 R1。\n④ 配对 L4：`basketball` 属于球类运动名词，球类运动前严格执行零冠词规则（play basketball），故 L4 配 R5（R2 复数指示代词 these 无法修饰上述单数或球类搭配，为干扰项）。',
     pitfall_summary: '最容易把 L1 和 L2 配反：看到 university 的 u 就配 an，看到 hour 的 h 就配 a——时刻提醒自己“冠词只认耳中音，不认纸上字”。',
     core_understanding: '这四道配对浓缩了冠词考点的四大支柱：辅音音素泛指用 a、元音音素泛指用 an、乐器特指类别用 the、球棋三餐抽象活动用零冠词。',
-    extension_tip: '拓展追问：如果 L1 在 university 前加上形容词 old（一所历史悠久的大学：______ old university），该配 a 还是 an？答案：改配 an！因为紧挨冠词的词变成了 old /əʊld/（元音音素开头）！',
+    extension_tip: '拓展追问：如果把 L1 的空格后面换成 old university（一所历史悠久的大学：______ old university），该配 a 还是 an？答案：改配 an！因为紧挨冠词的词变成了 old /əʊld/（元音音素开头）！',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'L1 university (/j/) -> R3 (a); L2 hour (/aʊ/) -> R4 (an); L3 erhu -> R1 (the); L4 basketball -> R5 (zero); R2 distractor; scrambled',
@@ -715,20 +715,20 @@ const QUESTIONS: Question[] = [
       {
         key: 'D',
         label: '第三步订正：—What are these under the chair? —These are my new shoes.',
-        misconception: '即使把远指 those 换成近指 these，回答 What are these? 时也同样严禁答 These are...，一律必须用 They are... 作答。',
+        misconception: '即使把远指 those 换成近指 these，回答 What are these? 时课本的规范答法同样是 They are...，而不是照抄 These are...。',
       },
     ],
     correct_option: 'C',
     misconception_hint: '重点检查两组问答（第一步和第三步）的答句主语：第一步用 it 回答了 Is this...?，那第三步回答 What are those? 能照抄 Those 吗？',
     solving_tip: '按步扫描“冠词音素、所有格互斥、指示代词答语替换、乐器球类对比”四大检查点，尤其盯紧问答句的答语第一个词！',
     explanation:
-      '① 核验第一步：`umbrella` 首音素为 /ʌ/（元音音素），用 `an umbrella` 正确；`Is this...?` 肯定答语用 `Yes, it is.` 替换 `this`，完全正确。\n② 核验第二步：独一无二的太阳用 `the sun`；名词前已有所有格 `Lucy’s` 不再加冠词；`old` 首音素为 /əʊ/ 用 `an old doctor`，完全正确。\n③ 找出第三步错误：问句 `What are those under the chair?` 没问题，但答句写成了 `Those are my new shoes.`——违反了“对 these / those 提问时答语必须换用人称代词 `They are...`（严禁答 `These / Those are...`）”的规则！\n④ 核验第四步：`After lunch`（三餐零冠词）、`plays the piano`（乐器加 the）、`plays football`（球类零冠词）全部正确。故最早出错的是 step3，正确订正为 C。',
-    pitfall_summary: '写答句时顺手照搬问句主语（问 What’s this? 答 This is...；问 What are those? 答 Those are...）是小学四年级到初中入门最高发的习惯性失误。',
+      '① 核验第一步：`umbrella` 首音素为 /ʌ/（元音音素），用 `an umbrella` 正确；`Is this...?` 肯定答语用 `Yes, it is.` 替换 `this`，完全正确。\n② 核验第二步：独一无二的太阳用 `the sun`；名词前已有所有格 `Lucy’s` 不再加冠词；`old` 首音素为 /əʊ/ 用 `an old doctor`，完全正确。\n③ 找出第三步错误：问句 `What are those under the chair?` 没问题，但答句写成了 `Those are my new shoes.`——没有按课本的规范答法“对 these / those 提问时答语换用人称代词 `They are...`”来写（口语中偶尔也能听到 Those are...，但本题考查的是规范答法）！\n④ 核验第四步：`After lunch`（三餐零冠词）、`plays the piano`（乐器加 the）、`plays football`（球类零冠词）全部正确。故最早出错的是 step3，正确订正为 C。',
+    pitfall_summary: '写答句时顺手照搬问句主语（问 What’s this? 答 This is...；问 What are those? 答 Those are...），不符合课本的规范答法，是小学四年级到初中入门最高发的习惯性失分点。',
     core_understanding: '英语问答讲究“指代递进”：问句用指示代词（this/that/these/those）指向空间目标，答句用人称代词（it/they）回指该目标，同时在名词前坚守“my 与冠词不共存”原则。',
     extension_tip: '综合追问：把第三步改成一般疑问句“—Are those your new shoes?”，否定回答该怎么说？答案：—No, they aren’t.（同样必须用 they，不能用 those）！',
     math_check: {
       kind: 'rule_verified',
-      rule_note: 'step1, step2, step4 valid; step3 answers "What are those...?" with "Those are..." instead of mandatory "They are..." -> fix C',
+      rule_note: 'step1, step2, step4 valid; step3 answers "What are those...?" with "Those are..." instead of textbook-standard "They are..." -> fix C',
     },
     verify: V,
   },

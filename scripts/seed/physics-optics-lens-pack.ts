@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.light-reflection-refraction',
     subject: 'physics',
-    name: '光的直线传播、反射定律与平面镜成像实验、折射规律与色散',
+    name: '光的直线传播、反射、平面镜成像与折射',
     grade: 8,
     stage: '初中',
     module: 'phy_optics_waves',
@@ -80,7 +80,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.convex-lens-eye',
     subject: 'physics',
-    name: '凸透镜成像规律（三区间两分界点与动态分析）及近视远视矫正',
+    name: '凸透镜成像规律与近视、远视的矫正',
     grade: 8,
     stage: '初中',
     module: 'phy_optics_waves',
@@ -451,7 +451,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '太阳光谱从红光外侧到紫光外侧是一个连续的电磁波谱家族：可见光按波长不同产生色彩与色散（三原色红绿蓝可合成任意可见色觉），两侧的红外线与紫外线各具独特能量效应。',
     extension_tip:
-      '家长追问：医院里的紫外线消毒灯工作时会发出淡淡的紫光，人眼看到的这束淡紫光就是紫外线本身吗？（答案：不是！紫外线是不可见光，灯管发出的淡紫光是伴随产生的普通紫光，专门用来提示人们“紫外线灯正在工作，请勿直视以防灼伤眼睛”。）',
+      '家长追问：医院里的紫外线消毒灯工作时会发出淡淡的紫光，人眼看到的这束淡紫光就是紫外线本身吗？（答案：不是！紫外线是不可见光，灯管发出的淡紫光是灯管在发出紫外线的同时附带发出的少量可见紫光，看到它说明灯正在工作，切勿直视以防灼伤眼睛。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '彩虹与三棱镜属光的色散(L1-R4)，屏幕色光三原色为红绿蓝(L2-R5)，遥控测温属红外线(L3-R1)，验钞杀菌属紫外线(L4-R3)，R2颜料三原色为干扰项',

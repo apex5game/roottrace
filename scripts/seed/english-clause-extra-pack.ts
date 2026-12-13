@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.past-continuous-when-while',
     subject: 'english',
-    name: '过去进行时（was/were doing）与 when/while 长短动作搭配',
+    name: '过去进行时（was / were doing）与 when / while',
     grade: 8,
     stage: '初中',
     module: 'eng_tense_voice',
@@ -78,7 +78,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.exclamative-and-conjunctions',
     subject: 'english',
-    name: '感叹句（What vs How）与并列/让步连词（although 不配 but）',
+    name: '感叹句（What / How）与连词（and / but / although）',
     grade: 8,
     stage: '初中',
     module: 'eng_clauses',
@@ -286,7 +286,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'choice',
     prompt:
-      '对比时间状语选择正确的一项：— Did you see Clara at the community center yesterday afternoon? — Yes. She ______ old people use smartphones at 3:00 p.m., and she ______ all the tables before leaving.',
+      '对比时间状语选择正确的一项：— Did you see Clara at the community center yesterday afternoon? — Yes. She ______ old people use smartphones at 3:00 p.m., and then she ______ all the tables and went home at five.',
     options: [
       {
         key: 'A',
@@ -296,13 +296,13 @@ const QUESTIONS: Question[] = [
         key: 'B',
         label: 'helped; was cleaning',
         misconception:
-          '把两处时间信号弄反了：第一空有精确时刻 at 3:00 p.m. 应用过去进行时，第二空 before leaving 表示离开前已完成的动作应用一般过去时。',
+          '把两处时间信号弄反了：第一空有精确时刻 at 3:00 p.m. 应用过去进行时，第二空 and then … and went home 表示先擦完桌子、再回家的先后动作，应用一般过去时。',
       },
       {
         key: 'C',
         label: 'was helping; was cleaning',
         misconception:
-          '第二空“离开前把所有桌子擦干净了”陈述的是昨天下午已经做完的完整事实，并非某一刻正在进行，不能也用过去进行时。',
+          '第二空“之后把所有桌子擦干净，然后五点回家”陈述的是昨天下午已经做完的完整事实，并非某一刻正在进行，不能也用过去进行时。',
       },
       {
         key: 'D',
@@ -313,9 +313,9 @@ const QUESTIONS: Question[] = [
     ],
     correct_option: 'A',
     solving_tip:
-      '同一段过去经历里出现了两个不同颗粒度的时间词：第一空紧盯精确点 at 3:00 p.m.，第二空紧盯表示完结事实的 before leaving！',
+      '同一段过去经历里出现了两个不同范围大小的时间词：第一空紧盯精确点 at 3:00 p.m.，第二空紧盯表示先后顺序的 and then … and went home！',
     explanation:
-      '① 读懂对话：“——昨天下午你在社区中心见到克拉拉了吗？——见到了。下午三点整她正在帮老人使用智能手机，而且离开前她把所有桌子都擦干净了。”\n② 突破第一空：句中给出了昨天下午的精确时刻点 at 3:00 p.m.，描述说话人当时看到她“正在做”的场景，用过去进行时；主语 She 是单数，填 was helping（排除 B、D）。\n③ 突破第二空：before leaving（离开之前）结合 all the tables，说明“擦完所有桌子”是昨天下午离开前已经彻底完成的客观事实，应用一般过去时 cleaned（排除 C）。\n④ 对比小结：同一天发生的事，“某点正在做”用 was helping，“做完了某事”用 cleaned，故选 A。',
+      '① 读懂对话：“——昨天下午你在社区中心见到克拉拉了吗？——见到了。下午三点整她正在帮老人使用智能手机，之后她把所有桌子都擦干净，五点就回家了。”\n② 突破第一空：句中给出了昨天下午的精确时刻点 at 3:00 p.m.，描述说话人当时看到她“正在做”的场景，用过去进行时；主语 She 是单数，填 was helping（排除 B、D）。\n③ 突破第二空：and then（然后）和 and went home at five（五点回了家）说明“擦完所有桌子”和“回家”是一件接一件完成的动作，擦完桌子才回家，应用一般过去时 cleaned（排除 C）。\n④ 对比小结：同一天发生的事，“某点正在做”用 was helping，“做完了某事”用 cleaned，故选 A。',
     pitfall_summary:
       '不少同学做并列句时容易“一刀切”——要么看问句是 Did you see 就全选过去式，要么看第一空是进行时就把第二空也顺手选成 was cleaning。',
     core_understanding:
@@ -325,7 +325,7 @@ const QUESTIONS: Question[] = [
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'exact past point (yesterday afternoon + at 3:00 p.m.) -> singular was helping; completed past action before leaving -> past simple cleaned',
+        'exact past point (yesterday afternoon + at 3:00 p.m.) -> singular was helping; completed action in a sequence (and then ... and went home) -> past simple cleaned',
     },
     verify: V,
   },
@@ -826,7 +826,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '不要一看见 Although 后面有个表转折语气的词就喊错！先分清主句里的 still 是不是连词 but，再查句末的 work 可不可数！',
     explanation:
-      '① 检验前半句连词搭配（正确）：英语严禁把从属连词 Although 与并列连词 but 叠用，但句中主句使用的是 still（仍然）——still 是**副词**而非连词，并不承担连接分句的语法功能，在英语里 “Although ..., ... still ...” 是非常地道的标准搭配！\n② 检验后半句感叹结构（正确）：由并列连词 and 引出的感叹分句 “what fine work she did” 中，括掉主谓 `(she did)` 后中心词是 work（工作、作业成果）；work 作此义时是不可数名词（可数同义词是 job，作品才可数），前面不加冠词 a，直接用 what fine work 完全合乎语法。\n③ 综合判定：全句无任何语法瑕疵，故判断为“正确（true）”。',
+      '① 检验前半句连词搭配（正确）：英语严禁把从属连词 Although 与并列连词 but 叠用，但句中主句使用的是 still（仍然）——still 是**副词**而非连词，并不承担连接分句的语法功能，在英语里 “Although ..., ... still ...” 是非常地道的标准搭配！\n② 检验后半句感叹结构（正确）：由并列连词 and 引出的感叹分句 “what fine work she did” 中，括掉主谓 `(she did)` 后中心词是 work（工作、作业成果）；work 作此义时是不可数名词（可数同义词是 job，作品才可数），前面不加冠词 a，直接用 what fine work 完全合乎语法。\n③ 综合判定：全句没有任何语法错误，故判断为“正确（true）”。',
     pitfall_summary:
       '很多背规则过猛的同学容易出现两处“矫枉过正”的误判：① 把合法的副词 still 冤枉成了违禁连词 but；② 把不可数名词 work 和可数名词 job 混淆，误以为漏了冠词 a。',
     core_understanding:
@@ -916,7 +916,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '不要只看空格后面第一个形容词就瞎选！每句务必从句末把“主语 + 谓语”用括号框死，看括号左边最后一个词到底是名词还是形容词！',
     explanation:
-      '① 配对第 1 句（l1 → r3）：括掉主谓 `(the climbers met near the mountain top)`，剩下名词短语 `terrible weather`；weather（天气）是不可数名词，不能加 a/an，配 What。\n② 配对第 2 句（l2 → r1）：括掉形式主谓及不定式 `(it was to camp in the desert)`，剩下 `unusual experience`；experience 表“经验”不可数，但此处表“一次露营经历”是可数单数名词，且 unusual 以元音音素 /ʌ/ 开头，配 What an。\n③ 配对第 3 句（l3 → r5）：括掉主谓 `(Leo shared at our class meeting)`，剩下 `creative idea`；idea 是可数单数名词，且 creative 以辅音音素 /k/ 开头，配 What a（排除错误杂糅干扰项 r4 How a）。\n④ 配对第 4 句（l4 → r2）：句中 `the poster (designed by Group Two)` 整体是主语，`looks` 是系动词谓语；把整串主谓括掉后，前面只剩一个形容词 `creative` 作 looks 的表语，没有中心名词，故配 How！',
+      '① 配对第 1 句（l1 → r3）：括掉主谓 `(the climbers met near the mountain top)`，剩下名词短语 `terrible weather`；weather（天气）是不可数名词，不能加 a/an，配 What。\n② 配对第 2 句（l2 → r1）：括掉形式主谓及不定式 `(it was to camp in the desert)`，剩下 `unusual experience`；experience 表“经验”不可数，但此处表“一次露营经历”是可数单数名词，且 unusual 以元音音素 /ʌ/ 开头，配 What an。\n③ 配对第 3 句（l3 → r5）：括掉主谓 `(Leo shared at our class meeting)`，剩下 `creative idea`；idea 是可数单数名词，且 creative 以辅音音素 /k/ 开头，配 What a（排除错误混搭干扰项 r4 How a）。\n④ 配对第 4 句（l4 → r2）：句中 `the poster (designed by Group Two)` 整体是主语，`looks` 是系动词谓语；把整串主谓括掉后，前面只剩一个形容词 `creative` 作 looks 的表语，没有中心名词，故配 How！',
     pitfall_summary:
       '最精彩也最易错的对比在第 3、4 句和第 2 句：① 第 4 句看到 the poster 是名词就误以为填 What，没发现 the poster 其实是系动词 looks 的主语；② 第 2 句死背 experience 不可数，忘了它表“一次经历”时是可数名词。',
     core_understanding:

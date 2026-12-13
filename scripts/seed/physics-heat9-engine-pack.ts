@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.internal-energy-specific-heat',
     subject: 'physics',
-    name: '分子动理论、温度·热量·内能辨析与比热容吸放热计算（Q=cmΔt）',
+    name: '分子动理论、内能与比热容（Q=cmΔt）',
     grade: 9,
     stage: '初中',
     module: 'phy_thermal_energy',
@@ -76,7 +76,7 @@ const TOPICS: Topic[] = [
   {
     id: 'phy.heat-engine-efficiency',
     subject: 'physics',
-    name: '四冲程汽油机循环（转速换算）、燃料热值（Q=mq）与热机/炉灶热效率综合',
+    name: '汽油机四个冲程、燃料热值（Q=mq）与热机效率',
     grade: 9,
     stage: '初中',
     module: 'phy_thermal_energy',

@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'alg.powers-poly-mul',
     subject: 'math',
-    name: '幂的四大运算法则（含零指数与负整数指数幂）与整式乘除',
+    name: '幂的运算与整式的乘除',
     grade: 8,
     stage: '初中',
     module: 'quad_func_alg',
@@ -72,7 +72,7 @@ const TOPICS: Topic[] = [
   {
     id: 'alg.quad-radicals-pure',
     subject: 'math',
-    name: '二次根式有意义条件、最简二次根式与四则混合运算',
+    name: '二次根式及其运算',
     grade: 8,
     stage: '初中',
     module: 'quad_func_alg',
@@ -138,7 +138,7 @@ const DEPENDENCIES: Dependency[] = [
   { from: 'alg.powers-poly-mul', to: 'alg.mul-formulas-factor', strength: 'soft', reason: '平方差公式与完全平方公式是多项式乘多项式（16.2）的特殊高频结构，逆向提公因式亦依赖同底数幂除法', verify: V },
   { from: 'rat.sci-notation-real-roots', to: 'alg.quad-radicals-pure', strength: 'hard', reason: '二次根式 √a（a≥0）的概念与 (√a)²=a 直接建立在七年级下册算术平方根的定义之上', verify: V },
   { from: 'alg.mul-formulas-factor', to: 'alg.quad-radicals-pure', strength: 'hard', reason: '二次根式混合运算中的平方差巧算（如 (√5+√2)(√5-√2)=3）与分母化简直接调用乘法公式', verify: V },
-  { from: 'alg.quad-radicals-pure', to: 'alg.radicals-quadratic-eq', strength: 'soft', reason: '八年级下册系统的最简二次根式化简与加减乘除是九年级一元二次方程求根公式化简根式的直接前置基础', verify: V },
+  { from: 'alg.quad-radicals-pure', to: 'alg.radicals-quadratic-eq', strength: 'hard', reason: '用直接开平方法 $(x + n)^2 = p$ 或求根公式 $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ 解一元二次方程时，化简无理根 $\\sqrt{b^2 - 4ac}$ 直接调用八年级最简二次根式化简法则', verify: V },
 ];
 
 const QUESTIONS: Question[] = [

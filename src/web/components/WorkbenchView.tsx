@@ -21,6 +21,7 @@ import {
   QUESTION_TYPE_LABELS,
   SUBJECT_META,
   VERIFY_STATUS_META,
+  VISIBLE_SUBJECT_IDS,
 } from '../dataset.ts';
 import {
   loadWorkbenchState,
@@ -184,7 +185,7 @@ export const WorkbenchView: React.FC = () => {
               一线教师题库把关与盲解工作台
             </h1>
             <p className="mt-1 text-xs leading-relaxed text-slate-600">
-              欢迎数学、英语、物理老师帮忙把关知识点顺序与题目质量！不需要懂编程，选好章节做一遍题，底部即可一键复制审题记录。
+              欢迎{VISIBLE_SUBJECT_IDS.map((s) => SUBJECT_META[s].name).join('、')}老师帮忙把关知识点顺序与题目质量！不需要懂编程，选好章节做一遍题，底部即可一键复制审题记录。
             </p>
           </div>
 
@@ -224,7 +225,7 @@ export const WorkbenchView: React.FC = () => {
         <div className="mt-5 space-y-3 border-t border-stone-100 pt-4">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-bold text-slate-600">学科：</span>
-            {(['math', 'english', 'physics'] as const).map((subId) => (
+            {VISIBLE_SUBJECT_IDS.map((subId) => (
               <button
                 key={subId}
                 type="button"

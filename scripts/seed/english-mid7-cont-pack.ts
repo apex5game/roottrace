@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.present-continuous',
     subject: 'english',
-    name: '现在进行时（am/is/are + V-ing 四类拼写变形）与一般现在时对比',
+    name: '现在进行时（am / is / are + 动词 -ing）',
     grade: 6,
     stage: '小学',
     module: 'eng_tense_voice',
@@ -75,7 +75,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.verb-patterns-starter',
     subject: 'english',
-    name: '高频基础动词与花费句型搭配（would like to do / be good at doing / spend·take·cost·pay）',
+    name: '常用动词搭配与花费句型（spend / take / cost / pay）',
     grade: 7,
     stage: '初中',
     module: 'eng_tense_voice',
@@ -102,7 +102,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '四大高频失分陷阱：① 把“花时间做某事”混搭成“I spent an hour to finish the poster.”（spend 后只能接 (in) doing，只有 It takes/took sb... 才接 to do！）；② 回答“Would you like to go...?”时漏掉末尾的 to 写成“Yes, I’d love.”；③ 把 had better 的否定写成“had better not to do”或“hadn’t better do”；④ 把 cost 的过去式误写为 costed。',
       parent_tip:
-        '让孩子把“做这顿晚餐花了妈妈四十分钟”分别用 Mum 开头和 It 开头各说一句英语：如果他能流利说出“Mum spent forty minutes cooking dinner.”和“It took Mum forty minutes to cook dinner.”，说明动词形态与花费句型骨架已经掌握。',
+        '让孩子把“做这顿晚餐花了妈妈四十分钟”分别用 Mum 开头和 It 开头各说一句英语：如果孩子能流利说出“Mum spent forty minutes cooking dinner.”和“It took Mum forty minutes to cook dinner.”，说明动词形态与花费句型骨架已经掌握。',
       worked_example: {
         problem:
           '用括号内动词的适当形式或恰当的花费动词填空：① — Would you like ______ (go) cycling by the lake? — Yes, I’d love ______. ② How about ______ (ask) Clara for advice? She does well in ______ (design) class newspapers. ③ Yesterday that canvas backpack ______ Leo eighty yuan, and it took him ten minutes ______ (walk) back home.',
@@ -421,7 +421,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '通过把去 e（writing）、重读闭音节双写（cutting）、非重读闭音节不双写（listening）与静态动词例外（wants）放在同一组对比，能一次性加固现在进行时的全部边界条件。',
     extension_tip:
-      '变式追问：如果在 L4 中不用 want，改用本包第 2 个知识点的礼貌短语 would like，句子“he ___ a glass of cold water”该填什么？（答案：would like；would 没有人称三单变化，后直接跟名词短语。）',
+      '变式追问：如果在 L4 中不用 want，改用礼貌短语 would like（想要），句子“he ___ a glass of cold water”该填什么？（答案：would like；would 没有人称三单变化，后直接跟名词短语。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'L1->R5(去e), L2->R3(双写t), L3->R1(复数are+首音节重读不双写), L4->R2(静态动词wants); R4为干扰项且顺序已打乱',
@@ -571,7 +571,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'choice',
     prompt:
-      '单项选择：It’s raining heavily outside. You’d better ______ out right now. Why not ______ at home and how about ______ chess with Grandpa?',
+      '单项选择：It’s raining heavily outside. You’d better ______ out right now. Why not ______ at home? How about ______ chess with Grandpa?',
     options: [
       {
         key: 'A',

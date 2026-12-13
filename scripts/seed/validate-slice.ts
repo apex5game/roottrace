@@ -571,7 +571,7 @@ async function main() {
       ...PHYSICS_TOPICS,
     ];
     // Stubs for sibling packs being authored concurrently so isolated pack checks know their subject & grade
-    const siblingStubs: Array<{ id: string; subject: Topic['subject']; grade: number }> = [
+    const siblingStubs: Array<{ id: string; subject: Topic['subject']; grade: number; module?: Topic['module'] }> = [
       // Existing 14 pack topics
       { id: 'alg.mul-formulas-factor', subject: 'math', grade: 8 },
       { id: 'alg.rational-expr-eq', subject: 'math', grade: 8 },
@@ -664,6 +664,79 @@ async function main() {
       { id: 'eng.sentence-types-synthesis', subject: 'english', grade: 9 },
       { id: 'phy.force-effects-spring-scale', subject: 'physics', grade: 8 },
       { id: 'phy.newton-first-law-inertia', subject: 'physics', grade: 8 },
+      // Stage 5: Junior High Chemistry (16 topics, G9)
+      { id: 'chem.changes-and-lab-basics', subject: 'chemistry', grade: 9, module: 'chem_matter_micro' },
+      { id: 'chem.air-oxygen-properties', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.oxygen-lab-preparation', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.molecules-atoms-ions', subject: 'chemistry', grade: 9, module: 'chem_matter_micro' },
+      { id: 'chem.elements-periodic-intro', subject: 'chemistry', grade: 9, module: 'chem_matter_micro' },
+      { id: 'chem.water-purification-electrolysis', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.valence-chemical-formulas', subject: 'chemistry', grade: 9, module: 'chem_matter_micro' },
+      { id: 'chem.mass-conservation-equations', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.carbon-oxides-co2-prep', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.combustion-fuels-energy', subject: 'chemistry', grade: 9, module: 'chem_elements_reactions' },
+      { id: 'chem.metals-activity-series', subject: 'chemistry', grade: 9, module: 'chem_metals_solutions' },
+      { id: 'chem.iron-smelting-rust-protection', subject: 'chemistry', grade: 9, module: 'chem_metals_solutions' },
+      { id: 'chem.solutions-solubility-percent', subject: 'chemistry', grade: 9, module: 'chem_metals_solutions' },
+      { id: 'chem.acids-bases-neutralization', subject: 'chemistry', grade: 9, module: 'chem_acids_bases_society' },
+      { id: 'chem.salts-metathesis-fertilizers', subject: 'chemistry', grade: 9, module: 'chem_acids_bases_society' },
+      { id: 'chem.health-materials-sustainability', subject: 'chemistry', grade: 9, module: 'chem_acids_bases_society' },
+      // Stage 5: Junior High Biology (18 topics, G7-G8)
+      { id: 'bio.characteristics-microscope', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.cell-structure-life', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.cell-division-hierarchy', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.algae-plants-groups', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.invertebrates-vertebrates', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.microbes-classification', subject: 'biology', grade: 7, module: 'bio_cells_diversity' },
+      { id: 'bio.seed-growth-flowering', subject: 'biology', grade: 7, module: 'bio_plants_ecology' },
+      { id: 'bio.transpiration-photosynthesis-respiration', subject: 'biology', grade: 7, module: 'bio_plants_ecology' },
+      { id: 'bio.human-reproduction-nutrition', subject: 'biology', grade: 7, module: 'bio_human_health' },
+      { id: 'bio.human-respiration-circulation', subject: 'biology', grade: 7, module: 'bio_human_health' },
+      { id: 'bio.human-excretion-urinary', subject: 'biology', grade: 7, module: 'bio_human_health' },
+      { id: 'bio.sensory-nervous-movement', subject: 'biology', grade: 8, module: 'bio_human_health' },
+      { id: 'bio.hormones-infectious-immunity', subject: 'biology', grade: 8, module: 'bio_human_health' },
+      { id: 'bio.ecosystem-foodchain-biosphere', subject: 'biology', grade: 8, module: 'bio_plants_ecology' },
+      { id: 'bio.reproduction-asexual-sexual', subject: 'biology', grade: 8, module: 'bio_genetics_evolution' },
+      { id: 'bio.genes-inheritance-mendel', subject: 'biology', grade: 8, module: 'bio_genetics_evolution' },
+      { id: 'bio.origin-evolution-selection', subject: 'biology', grade: 8, module: 'bio_genetics_evolution' },
+      { id: 'bio.biodiversity-conservation', subject: 'biology', grade: 8, module: 'bio_genetics_evolution' },
+      // Stage 5: Junior High Geography (17 topics, G7-G8)
+      { id: 'geog.earth-latlon-hemispheres', subject: 'geography', grade: 7, module: 'geo_earth_maps' },
+      { id: 'geog.earth-motions-seasons', subject: 'geography', grade: 7, module: 'geo_earth_maps' },
+      { id: 'geog.maps-contour-topography', subject: 'geography', grade: 7, module: 'geo_earth_maps' },
+      { id: 'geog.continents-oceans-plates', subject: 'geography', grade: 7, module: 'geo_world_general' },
+      { id: 'geog.weather-climate-types', subject: 'geography', grade: 7, module: 'geo_world_general' },
+      { id: 'geog.population-culture-development', subject: 'geography', grade: 7, module: 'geo_world_general' },
+      { id: 'geog.asia-environment-human', subject: 'geography', grade: 7, module: 'geo_world_regions' },
+      { id: 'geog.neighbors-jp-sea-in-ru', subject: 'geography', grade: 7, module: 'geo_world_regions' },
+      { id: 'geog.east-hemisphere-regions', subject: 'geography', grade: 7, module: 'geo_world_regions' },
+      { id: 'geog.west-hemisphere-polar', subject: 'geography', grade: 7, module: 'geo_world_regions' },
+      { id: 'geog.china-territory-population', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-terrain-climate-rivers', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-natural-resources', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-economy-beautiful', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-divide-north', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-south-delta-hmt', subject: 'geography', grade: 8, module: 'geo_china' },
+      { id: 'geog.china-northwest-qinghai-tibet', subject: 'geography', grade: 8, module: 'geo_china' },
+      // Stage 5: Junior High History (18 topics, G7-G9)
+      { id: 'hist.prehistory-xia-shang-zhou', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.qin-han-unification-silkroad', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.three-kingdoms-ethnic-fusion', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.sui-tang-prosperity-openness', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.song-yuan-economy-tech', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.ming-qing-consolidation', subject: 'history', grade: 7, module: 'hist_ancient_china' },
+      { id: 'hist.opium-wars-early-modernization', subject: 'history', grade: 8, module: 'hist_modern_china' },
+      { id: 'hist.xinhai-mayfourth-ccp-birth', subject: 'history', grade: 8, module: 'hist_modern_china' },
+      { id: 'hist.united-front-jinggangshan-longmarch', subject: 'history', grade: 8, module: 'hist_modern_china' },
+      { id: 'hist.anti-japanese-liberation-wars', subject: 'history', grade: 8, module: 'hist_modern_china' },
+      { id: 'hist.prc-founding-socialist-system', subject: 'history', grade: 8, module: 'hist_contemporary_china' },
+      { id: 'hist.reform-opening-socialism-road', subject: 'history', grade: 8, module: 'hist_contemporary_china' },
+      { id: 'hist.new-era-national-rejuvenation', subject: 'history', grade: 8, module: 'hist_contemporary_china' },
+      { id: 'hist.world-ancient-medieval', subject: 'history', grade: 9, module: 'hist_world' },
+      { id: 'hist.renaissance-bourgeois-revolutions', subject: 'history', grade: 9, module: 'hist_world' },
+      { id: 'hist.industrial-rev-capitalism-expansion', subject: 'history', grade: 9, module: 'hist_world' },
+      { id: 'hist.world-wars-interwar-order', subject: 'history', grade: 9, module: 'hist_world' },
+      { id: 'hist.cold-war-multipolar-modern', subject: 'history', grade: 9, module: 'hist_world' },
     ];
     const packIds = new Set(pack.topics.map((t) => t.id));
     const stubTopics: Topic[] = siblingStubs
@@ -674,7 +747,13 @@ async function main() {
         name: s.id,
         grade: s.grade,
         stage: s.grade <= 6 ? '小学' : '初中',
-        module: s.subject === 'math' ? 'quad_func_alg' : s.subject === 'english' ? 'eng_foundation' : 'phy_mechanics',
+        module:
+          s.module ??
+          (s.subject === 'math'
+            ? 'quad_func_alg'
+            : s.subject === 'english'
+              ? 'eng_foundation'
+              : 'phy_mechanics'),
         standard: 'stub standard',
         curriculum_ref: "物理课标（2022）电磁学与能量：知道电磁波及其传播速度，了解电磁波的应用；知道核能等能源的分类与可持续发展（人教版（2024）九年级全一册第二十一章《电磁波及其应用》与第二十二章《能源与可持续发展》第1、2节）",
         mastery: 'stub mastery',

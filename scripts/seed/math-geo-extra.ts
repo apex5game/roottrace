@@ -223,7 +223,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       explanation:
         '① 区分“位置关系”与“大小关系”：“$\\angle 1$ 和 $\\angle 2$ 是同位角”只是指出它们在三线八角中处于同一个 $\\text{F}$ 形方位，任意两条不平行的直线被第三条直线所截，同样存在 $4$ 对同位角。\n② 找出缺失的核心前提：平行线的性质定理完整表述是“两直线平行，同位角相等”，没有“两直线平行”这个前提，同位角的大小不一定相等（只有两直线平行时才相等，不平行时则不相等），因此不能直接写 $\\angle 1 = \\angle 2$。\n③ 举反例验证：画一个三角形 $\\triangle ABC$，延长一边，可清楚看到不平行的两条边与第三边所成的同位角一大一小，故小刚的推理不成立。',
       pitfall_summary:
-        '背口诀时图省事只背“同位角相等、内错角相等”，把前半句性命攸关的前提“两直线平行”给吞掉了，导致写证明题时无中生有直接写角相等。',
+        '背口诀时图省事只背“同位角相等、内错角相等”，把前半句最关键的前提“两直线平行”给吞掉了，导致写证明题时无中生有直接写角相等。',
       core_understanding:
         '“同位角、内错角、同旁内角”纯粹是位置名称；“相等”或“互补”则是两直线平行后才拥有的数量特权，位置与大小绝不能混为一谈。',
       extension_tip:
@@ -335,7 +335,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       explanation:
         '① 先找两组已知边的夹角：在 $\\triangle ABC$ 中，边 $AB$ 和边 $BC$ 相交于顶点 $B$，它们的夹角是 $\\angle B$；同理在 $\\triangle DEF$ 中，$DE$ 与 $EF$ 的夹角是 $\\angle E$。\n② 逐项核验补充条件：\n• 补 A（$AC = DF$）：三组边分别相等，满足 $\\text{SSS}$，一定全等；\n• 补 B（$\\angle B = \\angle E$）或补 D（$\\angle B = \\angle E = 90^\\circ$）：都是两组已知边及其夹角对应相等，满足 $\\text{SAS}$，一定全等；\n• 补 C（$\\angle A = \\angle D$）：$\\angle A$ 不是 $AB$ 与 $BC$ 的夹角，而是边 $BC$ 的对角，构成了“两边及其中一边的对角（$\\text{SSA}$）”。\n③ 结论：$\\text{SSA}$ 无法确定唯一三角形（以 $B$ 为圆心、$BC$ 为半径画弧可能与射线 $AC$ 有两个交点，一锐一钝），故仍不能保证全等的是 C。',
       pitfall_summary:
-        '最容易看到“两条边加一个角”就不看位置盲目套用 $\\text{SAS}$！判断是不是夹角有妙招：看两条边 $AB$、$BC$ 共同含有的那个字母 $B$，$\\angle B$ 才是真夹角，$\\angle A$ 和 $\\angle C$ 都不是夹角。',
+        '最容易看到“两条边加一个角”就不看位置盲目套用 $\\text{SAS}$！判断是不是夹角有小方法：看两条边 $AB$、$BC$ 共同含有的那个字母 $B$，$\\angle B$ 才是真夹角，$\\angle A$ 和 $\\angle C$ 都不是夹角。',
       core_understanding:
         '“两边一角”判定全等时，角必须死死夹在两边中间（$\\text{SAS}$）；若角在一边的对面（$\\text{SSA}$），除该对角恰好为直角（$\\text{HL}$）等特例外，一般三角形绝不能判定全等。',
       extension_tip:
@@ -1004,7 +1004,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       core_understanding:
         '“平行线 $+$ 角平分线”与“平行线 $+$ 角度比”是七年级平行线求角的两大高频母题，底层核心都是先把几何位置关系转化为相等或和为 $180^\\circ$ 的数量关系。',
       extension_tip:
-        '家长追问：“在 `l4` 的情境中，如果射线 $FG$ 向上延长交直线 $AB$ 于点 $G$（即点 $G$ 在直线 $AB$ 上），你能看出 $\\triangle EFG$ 是什么特殊三角形吗？”（答：因为 $AB \\parallel CD$，内错角 $\\angle EGF = \\angle GFD = 38^\\circ = \\angle EFG$，两个底角相等，所以 $\\triangle EFG$ 是等腰三角形！）',
+        '家长追问：“在 `l4` 的情境中，如果射线 $FG$ 向上延长交直线 $AB$ 于点 $G$（即点 $G$ 在直线 $AB$ 上），你能说出 $\\angle EGF$ 的度数吗？它和 $\\angle EFG$ 有什么关系？”（答：因为 $AB \\parallel CD$，内错角 $\\angle EGF = \\angle GFD = 38^\\circ$，所以 $\\angle EGF = \\angle EFG = 38^\\circ$。八年级还会学到：这样的三角形是等腰三角形。）',
       math_check: {
         kind: 'rule_verified',
         rule_note:

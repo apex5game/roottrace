@@ -623,7 +623,7 @@ const QUESTIONS: Question[] = [
     core_understanding:
       '切线长定理的精髓在于“折线拉直”——把横截切线段 $CD$ 从切点 $M$ 剪开，左右两半分别外翻贴合到 $CA$ 和 $DB$ 上，三角形周长瞬间化归为两条母切线长之和。',
     extension_tip:
-      '变式追问：在本题情境下，若两条母切线的夹角 $\\angle APB = 50^\\circ$，连结 $OC, OD$，你能求出圆心处张角 $\\angle COD$ 的度数吗？（答案：$\\angle AOB = 130^\\circ$，由连心线平分对应切点圆心角得 $\\angle COD = \\frac{1}{2}\\angle AOB = 65^\\circ$，也是与 $M$ 位置无关的定值！）',
+      '变式追问（换一组数据，和本题的 $5\\text{ cm}$、$13\\text{ cm}$ 无关）：若从圆外另一点 $P$ 引出的两条切线夹角 $\\angle APB = 50^\\circ$，同样作第三条切线交 $PA, PB$ 于点 $C, D$，连结 $OC, OD$，你能求出圆心处张角 $\\angle COD$ 的度数吗？（答案：$\\angle AOB = 130^\\circ$，由连心线平分对应切点圆心角得 $\\angle COD = \\frac{1}{2}\\angle AOB = 65^\\circ$，也是与 $M$ 位置无关的定值！）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'OA⊥PA，PA=PB=√(13²-5²)=12cm，由切线长定理CM=CA、DM=DB，△PCD周长=PA+PB=24cm',

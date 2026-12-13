@@ -11,7 +11,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.result-purpose-clauses',
     subject: 'english',
-    name: '结果与目的状语从句（so...that vs such...that 含数量词特例）与 too...to / enough 转换',
+    name: '结果与目的状语从句（so…that / such…that / too…to）',
     grade: 8,
     stage: '初中',
     module: 'eng_clauses',
@@ -75,7 +75,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.participle-adj-word-form',
     subject: 'english',
-    name: '-ing/-ed 分词形容词（令人… vs 感到…）与高频构词法词缀转换',
+    name: '-ing / -ed 形容词与构词法',
     grade: 8,
     stage: '初中',
     module: 'eng_foundation',
@@ -524,7 +524,7 @@ const QUESTIONS: Question[] = [
     role: 'primary',
     question_type: 'choice',
     prompt:
-      '精准辨析 -ing 与 -ed 分词形容词：Nobody thinks Mr. Clark is a ______ speaker; instead, the students cheered in an ______ voice after his experiment.',
+      '精准辨析 -ing 与 -ed 分词形容词：Nobody thinks Mr. Clark is a ______ speaker; instead, the students cheered in ______ voices after his experiment.',
     options: [
       {
         key: 'A',
@@ -534,7 +534,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'B',
         label: 'boring; exciting',
-        misconception: '第二空修饰人的嗓音（voice），反映的是学生内心“感到激动的”情绪而非“令人激动的”，应填 excited。',
+        misconception: '第二空修饰人的嗓音（voices），反映的是学生内心“感到激动的”情绪而非“令人激动的”，应填 excited。',
       },
       {
         key: 'C',
@@ -548,9 +548,9 @@ const QUESTIONS: Question[] = [
     ],
     correct_option: 'C',
     solving_tip:
-      '跳出“人 -ed、物 -ing”的粗糙口诀！回归本质追问：第一空是“令听众无聊”还是“自己无聊”？第二空 voice 流露的是谁的情绪？',
+      '跳出“人 -ed、物 -ing”的粗糙口诀！回归本质追问：第一空是“令听众无聊”还是“自己无聊”？第二空 voices 流露的是谁的情绪？',
     explanation:
-      '① 剖析第一空：虽然被修饰词 speaker（演讲者）是人，但句意是“没人觉得克拉克先生是个讲课枯燥乏味（令听众感到无聊）的演讲者”，描述一个人具有“令他人产生某种感觉”的特质时必须用 -ing 分词形容词 boring（排除 A、D）。② 剖析第二空：虽然被修饰词 voice（嗓音）表面上看是名词“物”，但人的 voice / look / expression / smile / tears 流露的是人内心的主观情绪——学生们自己“感到激动”从而发出激动的欢呼声，因此必须用 -ed 分词形容词 excited（排除 B）。③ 两空合验：a boring speaker 与 in an excited voice 均为经典高频搭配，故选 C。',
+      '① 剖析第一空：虽然被修饰词 speaker（演讲者）是人，但句意是“没人觉得克拉克先生是个讲课枯燥乏味（令听众感到无聊）的演讲者”，描述一个人具有“令他人产生某种感觉”的特质时必须用 -ing 分词形容词 boring（排除 A、D）。② 剖析第二空：虽然被修饰词 voice（嗓音）表面上看是名词“物”，但人的 voice / look / expression / smile / tears 流露的是人内心的主观情绪——学生们自己“感到激动”从而发出激动的欢呼声，因此必须用 -ed 分词形容词 excited（排除 B）。③ 两空合验：a boring speaker 与 in excited voices 均为经典高频搭配，故选 C。',
     pitfall_summary:
       '只会背“修饰人用 -ed，修饰物用 -ing”的半截口诀，一遇到“修饰人的特质（a boring person）”和“修饰人的表情声音（an excited look/voice）”就全军覆没。',
     core_understanding:
@@ -559,7 +559,7 @@ const QUESTIONS: Question[] = [
       '变式追问：“There was a ___ (surprise) look on Mom’s face when she opened the gift.”填什么？答案：填 surprised（修饰妈妈脸上流露惊讶感受的表情 look，用 -ed）。',
     math_check: {
       kind: 'rule_verified',
-      rule_note: 'a boring speaker (-ing trait affecting others) vs in an excited voice (-ed human emotion reflected in voice)',
+      rule_note: 'a boring speaker (-ing trait affecting others) vs in excited voices (-ed human emotion reflected in voice)',
     },
     verify: V,
   },
@@ -803,7 +803,7 @@ const QUESTIONS: Question[] = [
     ],
     misconception_hint: '注意 -ble 结尾的 terrible 变副词时绝对不能保留 e（排除 R2），且 keep sb + 形容词作宾补！',
     solving_tip:
-      '先判每句空格所需词性（① 副词、② 名词、③ 反义形容词、④ 形容词），再严格过一遍“-ble 去 e 改 y”拼写筛子剔除错误拼写项。',
+      '先判每句空格所需词性（① 副词、② 名词、③ 反义形容词、④ 形容词），再严格过一遍“-ble 去 e 改 y”拼写筛子去掉错误拼写项。',
     explanation:
       '① L1 配 R4（terribly）：felt 为系动词，表语已经是形容词 sorry，空格修饰形容词 sorry（“非常抱歉”）需填副词；terrible 以 -ble 结尾，必须去 e 改 y 拼为 terribly，排除保留了 e 的错误拼写干扰项 R2（terriblely）。② L2 配 R1（achievement）：名词所有格 the team’s 和形容词 great 后缺名词作介词 for 的宾语，动词 achieve 直接加后缀 -ment 变名词 achievement（注意 achieve 本身的不发音 e 在 -ment 前保留！）。③ L3 配 R5（impolite）：“用筷子指人”是不礼貌行为，p 开头的 polite 加否定前缀 im- 变反义形容词 impolite。④ L4 配 R3（healthy）：“keep + 宾语 + 形容词”结构中用形容词作宾语补足语，名词 health 加 -y 变形容词 healthy。',
     pitfall_summary:

@@ -1928,8 +1928,8 @@
   {
     "from": "alg.quad-radicals-pure",
     "to": "alg.radicals-quadratic-eq",
-    "strength": "soft",
-    "reason": "八年级下册系统的最简二次根式化简与加减乘除是九年级一元二次方程求根公式化简根式的直接前置基础",
+    "strength": "hard",
+    "reason": "用直接开平方法 $(x + n)^2 = p$ 或求根公式 $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ 解一元二次方程时，化简无理根 $\\sqrt{b^2 - 4ac}$ 直接调用八年级最简二次根式化简法则",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
@@ -2050,7 +2050,7 @@
     "from": "alg.mul-formulas-factor",
     "to": "alg.radicals-quadratic-eq",
     "strength": "hard",
-    "reason": "用配方法把二次三项式凑成完全平方式 $(x \\pm m)^2$、用因式分解法将一元二次方程降次求解，以及借平方差公式进行分母有理化，均直接依赖乘法公式与因式分解基本功。",
+    "reason": "用配方法把二次三项式凑成完全平方式 $(x \\pm m)^2$，以及用提公因式法、公式法或十字相乘法将一元二次方程因式分解降次求解，均直接依赖乘法公式与因式分解基本功。",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
@@ -2060,8 +2060,8 @@
   {
     "from": "rat.abs-value",
     "to": "alg.radicals-quadratic-eq",
-    "strength": "hard",
-    "reason": "化简二次根式核心性质 $\\sqrt{a^2} = |a|$ 时，必须先转化为绝对值再根据底数 $a$ 的正负去绝对值符号，绝对值代数意义薄弱会直接导致符号出错。",
+    "strength": "soft",
+    "reason": "直接开平方法解 $(x - m)^2 = p\\ (p > 0)$ 时开方取正负双解 $x - m = \\pm\\sqrt{p}$，与绝对值方程 $|x - m| = k$ 由非负对称性拆出正负双解的思想相通。",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
@@ -2996,7 +2996,7 @@
     "from": "eng.present-simple-3sg",
     "to": "eng.subject-verb-agreement",
     "strength": "hard",
-    "reason": "判定复杂主语是单数还是复数后，准确选择 is/are、was/were、has/have 或实义动词三单/原形，落脚点仍是主谓单复数形态变形",
+    "reason": "判定复杂主语是单数还是复数后，准确选择 is/are、was/were、has/have 或实义动词第三人称单数形式/原形，落脚点仍是主谓单复数形态变形",
     "verify": {
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
@@ -3452,6 +3452,1392 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "chem.changes-and-lab-basics",
+    "to": "chem.air-oxygen-properties",
+    "strength": "soft",
+    "reason": "辨析空气中红磷燃烧测氧含量及硫、碳、铁在氧气中燃烧的现象与操作，必须先区分物理变化与化学变化并掌握酒精灯、集气瓶等基本实验规范",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.changes-and-lab-basics",
+    "to": "chem.oxygen-lab-preparation",
+    "strength": "hard",
+    "reason": "组装氧气发生与收集装置直接依赖仪器连接、检查气密性、给试管中固体加热等化学实验基本操作",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.air-oxygen-properties",
+    "to": "chem.oxygen-lab-preparation",
+    "strength": "soft",
+    "reason": "选择排水法或向上排空气法收集氧气以及用带火星木条验满，直接取决于氧气不易溶于水、密度比空气略大和助燃的性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.changes-and-lab-basics",
+    "to": "chem.molecules-atoms-ions",
+    "strength": "soft",
+    "reason": "从微观角度用“分子本身是否改变”解释物理变化与化学变化的本质，必须先在宏观层面准确区分两类变化",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.molecules-atoms-ions",
+    "to": "chem.elements-periodic-intro",
+    "strength": "hard",
+    "reason": "元素定义为质子数（核电荷数）相同的一类原子的总称，读懂元素周期表单元格直接依赖质子数、核外电子数与相对原子质量概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.air-oxygen-properties",
+    "to": "chem.elements-periodic-intro",
+    "strength": "soft",
+    "reason": "将物质细分为单质、化合物与氧化物之前，必须先能在宏观层面区分纯净物与混合物",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.changes-and-lab-basics",
+    "to": "chem.water-purification-electrolysis",
+    "strength": "soft",
+    "reason": "过滤操作的“一贴二低三靠”和液体倾倒引流直接调用化学实验常用仪器操作规范",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.elements-periodic-intro",
+    "to": "chem.water-purification-electrolysis",
+    "strength": "soft",
+    "reason": "由电解水生成氢气和氧气两种单质推导出“水由氢、氧两种元素组成”，依赖化学反应前后元素种类不变及单质化合物分类",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.molecules-atoms-ions",
+    "to": "chem.valence-chemical-formulas",
+    "strength": "hard",
+    "reason": "理解化学式的微观分子原子构成含义及计算相对分子质量，以分子原子概念和相对原子质量为直接基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.elements-periodic-intro",
+    "to": "chem.valence-chemical-formulas",
+    "strength": "hard",
+    "reason": "正确书写单质和化合物的化学式并判断元素组成，必须熟练掌握常见元素符号及其宏微观意义",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.molecules-atoms-ions",
+    "to": "chem.mass-conservation-equations",
+    "strength": "hard",
+    "reason": "质量守恒定律的微观根源是化学反应前后原子的种类、数目和质量均保持不变",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.valence-chemical-formulas",
+    "to": "chem.mass-conservation-equations",
+    "strength": "hard",
+    "reason": "配平化学方程式和根据化学方程式列质量比例式计算，前提是能准确写出化学式并算对相对分子质量与化学计量数的乘积",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.oxygen-lab-preparation",
+    "to": "chem.carbon-oxides-co2-prep",
+    "strength": "soft",
+    "reason": "实验室制取二氧化碳选用固液常温型发生装置和向上排空气法收集，直接沿用氧气实验室制取的装置选择与检验验满思维框架",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.mass-conservation-equations",
+    "to": "chem.carbon-oxides-co2-prep",
+    "strength": "soft",
+    "reason": "正确书写木炭还原氧化铜、二氧化碳与水及澄清石灰水、大理石与稀盐酸反应的化学方程式并进行定量计算，依赖方程式书写与配平规范",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.air-oxygen-properties",
+    "to": "chem.combustion-fuels-energy",
+    "strength": "soft",
+    "reason": "探究燃烧需要氧气并达到着火点的控制变量实验以及燃料充分燃烧调节氧气供给，建立在氧气助燃性与氧化反应基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.carbon-oxides-co2-prep",
+    "to": "chem.combustion-fuels-energy",
+    "strength": "soft",
+    "reason": "理解含碳燃料不充分燃烧产生有毒一氧化碳、二氧化碳灭火器的灭火机理及化石燃料燃烧与碳中和的关系需结合碳氧化物性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.valence-chemical-formulas",
+    "to": "chem.metals-activity-series",
+    "strength": "soft",
+    "reason": "书写铝、锌、铁（置换反应生成+2价亚铁离子）与酸或盐溶液反应产物的化学式，必须熟练掌握金属元素与酸根化合价规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.mass-conservation-equations",
+    "to": "chem.metals-activity-series",
+    "strength": "soft",
+    "reason": "比较等质量镁、铝、锌、铁与足量稀酸反应产生氢气的质量多少及酸足量/金属足量分段图像，直接运用化学方程式中的相对原子质量比例关系",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.mass-conservation-equations",
+    "to": "chem.iron-smelting-rust-protection",
+    "strength": "soft",
+    "reason": "高炉炼铁中含杂质铁矿石与生铁之间的定量换算，核心是先换算出纯净物质量再代入配平的化学方程式按质量比求解",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.carbon-oxides-co2-prep",
+    "to": "chem.iron-smelting-rust-protection",
+    "strength": "hard",
+    "reason": "工业高炉炼铁中焦炭燃烧与二氧化碳高温制一氧化碳、一氧化碳高温夺取氧化铁中的氧以及高炉煤气回收利用防中毒，直接调用碳单质与一氧化碳的可燃性、还原性与毒性",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.metals-activity-series",
+    "to": "chem.iron-smelting-rust-protection",
+    "strength": "soft",
+    "reason": "理解自然界中金银以单质存在而铁铝以化合物存在，以及镀层破损后铁生锈快慢的防护差异，需结合金属活动性顺序",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.changes-and-lab-basics",
+    "to": "chem.solutions-solubility-percent",
+    "strength": "soft",
+    "reason": "配制一定溶质质量分数溶液实验中托盘天平称量固体与量筒量取液体俯仰视偏差分析，直接依赖化学实验基本操作技能",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.water-purification-electrolysis",
+    "to": "chem.solutions-solubility-percent",
+    "strength": "soft",
+    "reason": "粗盐中难溶性杂质去除的溶解、过滤、蒸发结晶三步实验，直接建立在过滤分离难溶固液的操作原理之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.molecules-atoms-ions",
+    "to": "chem.acids-bases-neutralization",
+    "strength": "soft",
+    "reason": "理解酸有相似化学性质是因为在水溶液中解离出氢离子、碱解离出氢氧根离子以及中和反应的微观实质，必须掌握离子概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.mass-conservation-equations",
+    "to": "chem.acids-bases-neutralization",
+    "strength": "soft",
+    "reason": "准确书写稀酸除铁锈、碱溶液吸收二氧化碳和二氧化硫以及酸碱中和反应的化学方程式并做定量分析，依赖化学方程式配平与书写规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.solutions-solubility-percent",
+    "to": "chem.acids-bases-neutralization",
+    "strength": "soft",
+    "reason": "分析浓盐酸挥发与浓硫酸吸水引起的溶质质量分数变化、浓硫酸稀释操作及酸碱加水稀释时的 pH 变化曲线，均以溶液组成与浓度规律为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.valence-chemical-formulas",
+    "to": "chem.salts-metathesis-fertilizers",
+    "strength": "hard",
+    "reason": "交换阴阳离子成分书写复分解反应产物化学式，以及计算化肥如硝酸铵中氮元素的质量分数，必须熟练掌握原子团化合价与化学式定量计算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.acids-bases-neutralization",
+    "to": "chem.salts-metathesis-fertilizers",
+    "strength": "hard",
+    "reason": "判断酸碱盐之间复分解反应能否发生、碳酸盐加酸检验除杂以及铵态氮肥与碱性物质反应失效，均以常见酸和碱的化学性质为直接前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.elements-periodic-intro",
+    "to": "chem.health-materials-sustainability",
+    "strength": "soft",
+    "reason": "辨析人体常量元素与微量元素的生理作用以及依据是否含碳元素区分有机化合物与无机化合物，以元素概念与物质分类为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.combustion-fuels-energy",
+    "to": "chem.health-materials-sustainability",
+    "strength": "soft",
+    "reason": "理解石油化工资源综合利用合成高分子材料、新能源替代化石燃料及绿色化学可持续发展理念，承接燃料燃烧与能源开发知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "chem.salts-metathesis-fertilizers",
+    "to": "chem.health-materials-sustainability",
+    "strength": "soft",
+    "reason": "分析含碳酸氢钠抗酸药中和过多胃酸、误食重金属盐中毒急救以及合理施用化肥农药保护水土环境，直接应用常见酸碱盐与化肥性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.characteristics-microscope",
+    "to": "bio.cell-structure-life",
+    "strength": "soft",
+    "reason": "制作并观察洋葱鳞片叶内表皮细胞和人的口腔上皮细胞临时装片，必须先掌握显微镜对光、调焦、放大倍数计算及气泡与细胞辨认方法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-structure-life",
+    "to": "bio.cell-division-hierarchy",
+    "strength": "hard",
+    "reason": "理解细胞分裂时细胞核内染色体复制均分、动物细胞膜内陷与植物形成新细胞壁的差异，必须以动植物细胞的基本结构为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.algae-plants-groups",
+    "strength": "soft",
+    "reason": "区分藻类无根茎叶分化、苔藓无输导组织、蕨类与种子植物具备发达输导组织及六大器官完整度，依赖植物组织与器官结构层次概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.characteristics-microscope",
+    "to": "bio.invertebrates-vertebrates",
+    "strength": "soft",
+    "reason": "观察比较各类动物适应水生、陆生或飞行环境的形态结构、呼吸与运动特征，建立在生物基本特征与科学观察方法之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.invertebrates-vertebrates",
+    "strength": "soft",
+    "reason": "理解从低等无脊椎动物到高等哺乳动物器官与系统的分化协作，必须掌握动物体“细胞→组织→器官→系统”的结构层次",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-structure-life",
+    "to": "bio.microbes-classification",
+    "strength": "hard",
+    "reason": "区分细菌无成形细胞核（原核）、真菌有成形细胞核（真核）、无叶绿体异养以及病毒无细胞结构，直接以细胞基本结构与功能为对照基准",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.algae-plants-groups",
+    "to": "bio.microbes-classification",
+    "strength": "soft",
+    "reason": "依据有无种子、果皮、根茎叶和输导组织对藻类与植物进行二歧分类，必须先熟练掌握藻类、苔藓、蕨类、裸子与被子植物的特征",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.invertebrates-vertebrates",
+    "to": "bio.microbes-classification",
+    "strength": "soft",
+    "reason": "依据脊柱有无、体温是否恒定及生殖呼吸方式将动物从种到界归类定位，必须先掌握无脊椎动物与脊椎动物各大类群的核心特征",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.seed-growth-flowering",
+    "strength": "soft",
+    "reason": "理解根尖分生区细胞分裂增数与芽的分生组织发育成枝条，以及花、果实、种子作为生殖器官的结构分工，直接调用细胞分裂与植物组织器官知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.algae-plants-groups",
+    "to": "bio.seed-growth-flowering",
+    "strength": "soft",
+    "reason": "分析种子萌发时胚根、胚芽及子叶或胚乳的营养转运变化，必须先熟知双子叶（菜豆）与单子叶（玉米）种子的结构组成",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-structure-life",
+    "to": "bio.transpiration-photosynthesis-respiration",
+    "strength": "soft",
+    "reason": "光合作用在叶绿体中将光能转化为化学能、呼吸作用主要在线粒体中分解有机物释放能量，直接对应细胞中的两大能量转换器",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.seed-growth-flowering",
+    "to": "bio.transpiration-photosynthesis-respiration",
+    "strength": "soft",
+    "reason": "理解根尖成熟区吸水经导管运至叶片散失、光合制造的有机物经筛管运往果实和种子储存，以植株根茎叶花果实的生长发育结构为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-structure-life",
+    "to": "bio.human-reproduction-nutrition",
+    "strength": "soft",
+    "reason": "理解人体消化吸收糖类、脂肪、蛋白质、水和无机盐是为了供给全身细胞生活所需物质与能量，与细胞的生活规律相呼应",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.human-reproduction-nutrition",
+    "strength": "soft",
+    "reason": "理解受精卵经细胞分裂分化发育成胚胎，以及口腔、胃、小肠、肝脏等器官组成消化系统协同工作，以人体四大组织与系统层次为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.transpiration-photosynthesis-respiration",
+    "to": "bio.human-respiration-circulation",
+    "strength": "soft",
+    "reason": "人体呼吸系统吸入并由血液运输到全身组织细胞的氧气，最终在线粒体中参与呼吸作用分解有机物释放生命活动所需能量",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.human-reproduction-nutrition",
+    "to": "bio.human-respiration-circulation",
+    "strength": "soft",
+    "reason": "小肠绒毛毛细血管吸收的葡萄糖、氨基酸等营养物质必须汇入血液循环系统，才能输送到全身各组织器官被利用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.human-respiration-circulation",
+    "to": "bio.human-excretion-urinary",
+    "strength": "soft",
+    "reason": "理解血液经入球小动脉流入肾小球滤过、再经出球小动脉流过肾小管周围毛细血管完成重吸收与氧气消耗（动脉血变静脉血），必须先掌握毛细血管物质交换与体循环规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.sensory-nervous-movement",
+    "strength": "soft",
+    "reason": "理解神经元作为神经组织基本单位，以及一块完整的骨骼肌包含肌腹（肌肉组织）、肌腱（结缔组织）、神经和血管故属于“器官”，依赖组织与器官层次概念",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.human-respiration-circulation",
+    "to": "bio.sensory-nervous-movement",
+    "strength": "soft",
+    "reason": "骨骼肌收缩牵拉骨绕关节完成运动不仅受神经系统支配，还需要消化、呼吸、循环系统协调配合向肌细胞供应营养物质与氧气",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.microbes-classification",
+    "to": "bio.hormones-infectious-immunity",
+    "strength": "soft",
+    "reason": "辨析传染病的病原体（细菌、真菌、病毒、寄生虫）并理解抗生素为何只能杀灭细菌而对病毒性流感无效，必须先掌握细菌与病毒的结构差异",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.human-respiration-circulation",
+    "to": "bio.hormones-infectious-immunity",
+    "strength": "soft",
+    "reason": "理解激素直接进入毛细血管随血液输送、白细胞吞噬病菌防御，以及动脉出血按近心端、静脉出血按远心端止血，直接依赖血液成分与血管血流方向知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.sensory-nervous-movement",
+    "to": "bio.hormones-infectious-immunity",
+    "strength": "soft",
+    "reason": "人体的各项生命活动主要受到神经系统的调节，同时也受到激素调节的影响，神经与激素共同维持内环境协调",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.microbes-classification",
+    "to": "bio.ecosystem-foodchain-biosphere",
+    "strength": "soft",
+    "reason": "理解腐生细菌和真菌在生态系统中扮演分解者角色，将动植物遗体分解成二氧化碳、水和无机盐归还环境，依赖微生物营养方式知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.transpiration-photosynthesis-respiration",
+    "to": "bio.ecosystem-foodchain-biosphere",
+    "strength": "soft",
+    "reason": "绿色植物作为生产者通过光合作用将太阳能固定在有机物中并维持碳氧平衡，是整个生态系统物质循环与能量流动的起点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.invertebrates-vertebrates",
+    "to": "bio.reproduction-asexual-sexual",
+    "strength": "soft",
+    "reason": "比较水螅出芽生殖、两栖动物青蛙体外水中受精与变态发育以及鸟卵适应陆生繁殖的结构，以刺胞、两栖与鸟类的类群特征为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.seed-growth-flowering",
+    "to": "bio.reproduction-asexual-sexual",
+    "strength": "soft",
+    "reason": "区分植物有性生殖（开花传粉受精形成受精卵发育成种子的胚）与无性生殖（扦插、嫁接不经两性生殖细胞结合），以被子植物开花结果过程为基准",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-structure-life",
+    "to": "bio.genes-inheritance-mendel",
+    "strength": "soft",
+    "reason": "建立“细胞核→染色体→DNA→基因”的结构层级关系，起点是细胞核作为遗传信息库的功能定位",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.cell-division-hierarchy",
+    "to": "bio.genes-inheritance-mendel",
+    "strength": "hard",
+    "reason": "对比体细胞分裂染色体复制均分数目不变与形成生殖细胞时成对染色体减半传递，必须先掌握细胞分裂中染色体的变化规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.reproduction-asexual-sexual",
+    "to": "bio.genes-inheritance-mendel",
+    "strength": "soft",
+    "reason": "理解有性生殖中精子和卵细胞作为基因在亲子代间传递的“桥梁”及受精后成对基因恢复，必须以有性生殖受精过程为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.algae-plants-groups",
+    "to": "bio.origin-evolution-selection",
+    "strength": "soft",
+    "reason": "梳理藻类与植物由水生向陆生的进化历程（从原始藻类到原始苔藓、蕨类再到原始种子植物），依赖藻类与各类植物结构及繁殖特征的对比",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.invertebrates-vertebrates",
+    "to": "bio.origin-evolution-selection",
+    "strength": "soft",
+    "reason": "梳理脊椎动物“古代鱼类→两栖类→爬行类→鸟类和哺乳类”的进化树分支关系，必须先掌握五大类脊椎动物的形态结构与生殖特征",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.genes-inheritance-mendel",
+    "to": "bio.origin-evolution-selection",
+    "strength": "soft",
+    "reason": "理解达尔文自然选择学说中“生物普遍产生不定向的可遗传变异，环境进行定向选择并将有利基因逐代积累”，必须以可遗传变异和基因传递为遗传学基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.microbes-classification",
+    "to": "bio.biodiversity-conservation",
+    "strength": "soft",
+    "reason": "评估物种多样性及识别国家级珍稀保护动植物的分类地位，以从种到界的生物分类知识为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.ecosystem-foodchain-biosphere",
+    "to": "bio.biodiversity-conservation",
+    "strength": "soft",
+    "reason": "理解保护栖息环境与生态系统多样性是保护生物多样性的根本措施，以及外来物种入侵破坏食物网平衡，直接建立在生态系统结构与生态安全知识之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.genes-inheritance-mendel",
+    "to": "bio.biodiversity-conservation",
+    "strength": "soft",
+    "reason": "理解物种多样性的实质是基因（遗传）多样性以及利用野生种质资源杂交育种改良作物品种，直接应用基因控制性状与遗传变异原理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "bio.origin-evolution-selection",
+    "to": "bio.biodiversity-conservation",
+    "strength": "soft",
+    "reason": "丰富多彩的生物多样性是数十亿年生物与环境相互作用、长期协同进化的结果",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-latlon-hemispheres",
+    "to": "geog.earth-motions-seasons",
+    "strength": "hard",
+    "reason": "分析太阳直射点在南北回归线（23.5°N～23.5°S）间移动、南北半球季节相反及五带纬度界线，必须先掌握赤道、回归线、极圈与南北纬判读",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-latlon-hemispheres",
+    "to": "geog.maps-contour-topography",
+    "strength": "soft",
+    "reason": "在经纬网地图上依据“经线指示南北、纬线指示东西”定向及估算跨纬度实地距离，直接依赖经纬线形状与方向性质",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-latlon-hemispheres",
+    "to": "geog.continents-oceans-plates",
+    "strength": "soft",
+    "reason": "判断七大洲四大洋在东西半球、南北半球的空间分布以及辨析南极洲与北冰洋“跨经度最广”，必须先掌握经纬网与半球划分规则",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.maps-contour-topography",
+    "to": "geog.continents-oceans-plates",
+    "strength": "soft",
+    "reason": "区分世界五大陆地地形（平原、高原、山地、丘陵、盆地）和海底地形，依赖海拔、相对高度与分层设色地形图判读基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-motions-seasons",
+    "to": "geog.weather-climate-types",
+    "strength": "soft",
+    "reason": "理解南北半球最热月与最冷月相反（北7南1）以及世界气温由低纬向高纬递减，直接源于地球公转季节差异与五带太阳辐射分布",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.maps-contour-topography",
+    "to": "geog.weather-climate-types",
+    "strength": "soft",
+    "reason": "计算山地海拔每升高 100 m 气温约下降 0.6 ℃ 及判别迎风坡地形雨，必须依托等高线海拔与相对高度计算",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.continents-oceans-plates",
+    "to": "geog.weather-climate-types",
+    "strength": "soft",
+    "reason": "分析同纬度海陆冬夏温差、中纬度沿海与内陆降水差异及各大洲气候分布模式，需以全球海陆轮廓格局为空间基底",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.continents-oceans-plates",
+    "to": "geog.population-culture-development",
+    "strength": "soft",
+    "reason": "定位世界四大人口稠密区、三大人种及发达与发展中国家的大洲分布，需要以七大洲四大洋空间分布为载体",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.weather-climate-types",
+    "to": "geog.population-culture-development",
+    "strength": "soft",
+    "reason": "解释湿热雨林、干旱沙漠、寒冷极地为何人口稀疏，以及高脚屋、厚墙小窗等传统民居结构成因，必须以当地气候特征为依据",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-latlon-hemispheres",
+    "to": "geog.asia-environment-human",
+    "strength": "hard",
+    "reason": "从半球位置、经纬度位置和海陆位置三个维度描述亚洲地理位置并辨析“跨纬度最广”与“跨经度最广”，直接应用经纬网与半球判读方法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.maps-contour-topography",
+    "to": "geog.asia-environment-human",
+    "strength": "soft",
+    "reason": "通过亚洲地形图与地形剖面图归纳“中部高、四周低”地势并推导河流呈放射状流向周边海洋，依赖地形图判读与地势决定流向原理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.weather-climate-types",
+    "to": "geog.asia-environment-human",
+    "strength": "soft",
+    "reason": "分析亚洲气候复杂多样、大陆性分布广和季风气候显著三大特征及其旱涝成因，必须先掌握世界气候类型分布与影响因素",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.continents-oceans-plates",
+    "to": "geog.neighbors-jp-sea-in-ru",
+    "strength": "soft",
+    "reason": "解释日本多火山地震的板块交界成因及马六甲海峡沟通太平洋与印度洋的咽喉地位，直接调用六大板块构造与大洲大洋格局知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.asia-environment-human",
+    "to": "geog.neighbors-jp-sea-in-ru",
+    "strength": "soft",
+    "reason": "剖析东南亚与印度热带季风旱雨季对农业的影响以及俄罗斯地形气候对河流航运和铁路选线的制约，是亚洲区域地理综合分析方法的具体应用",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.continents-oceans-plates",
+    "to": "geog.east-hemisphere-regions",
+    "strength": "hard",
+    "reason": "定位西亚“三洲五海之地”、苏伊士运河与好望角石油外运航线及澳大利亚独占一块大陆的海陆格局，依赖七大洲四大洋与洲界分布",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.weather-climate-types",
+    "to": "geog.east-hemisphere-regions",
+    "strength": "hard",
+    "reason": "理解西亚热带沙漠缺水、欧洲西部温带海洋性气候孕育现代畜牧业以及非洲热带草原干湿季迁徙，核心均为气候类型对生产生活的塑造",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-motions-seasons",
+    "to": "geog.west-hemisphere-polar",
+    "strength": "soft",
+    "reason": "在极地俯视图上按“北逆南顺”判断经度与东西方向，并解释我国南极科考选在11月—次年3月（南半球夏季且有极昼），直接调用地球自转与公转规律",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.weather-climate-types",
+    "to": "geog.west-hemisphere-polar",
+    "strength": "soft",
+    "reason": "分析美国五大湖冷湿气候形成乳畜带、巴西亚马孙热带雨林生态功能以及南极比北极更严寒的海陆海拔成因，必须以气候形成原理为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.earth-latlon-hemispheres",
+    "to": "geog.china-territory-population",
+    "strength": "hard",
+    "reason": "分析我国所处东半球、北半球及大部分在北温带无寒带的纬度优势，并解释跨经度超60°带来的东西晨昏时差，必须以经纬网与五带知识为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.population-culture-development",
+    "to": "geog.china-territory-population",
+    "strength": "soft",
+    "reason": "解读我国人口自然增长率变化、老龄化趋势及黑河—腾冲线两侧人口密度差异，延续世界人口统计与分布分析方法",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.maps-contour-topography",
+    "to": "geog.china-terrain-climate-rivers",
+    "strength": "soft",
+    "reason": "读懂中国地形剖面图的三级阶梯海拔高差以及阶梯交界处等高线密集落差大水能丰富的原理，直接依赖地形图与剖面图判读技能",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.weather-climate-types",
+    "to": "geog.china-terrain-climate-rivers",
+    "strength": "hard",
+    "reason": "分析我国1月0℃等温线、年降水量空间递减规律以及五大气候类型中季风气候雨热同期的特征，建立在等值线与气候图判读方法之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-territory-population",
+    "to": "geog.china-terrain-climate-rivers",
+    "strength": "hard",
+    "reason": "定位主要山脉两侧地形区以及长江、黄河干流流经的省级行政区和注入的临海（东海、渤海），必须先熟悉我国疆域与34个省级行政区空间分布",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-territory-population",
+    "to": "geog.china-natural-resources",
+    "strength": "soft",
+    "reason": "理解我国自然资源“总量丰富，但因人口基数大导致人均占有量不足”的基本国情以及广阔管辖海域中的海洋资源开发，与我国疆域和人口国情紧密相连",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-terrain-climate-rivers",
+    "to": "geog.china-natural-resources",
+    "strength": "soft",
+    "reason": "理解耕地、林地、草地与平原山地、季风非季风区的空间对应，以及水资源“夏秋多冬春少、南丰北缺”由降水时空分布决定，必须以中国地形气候河流为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-terrain-climate-rivers",
+    "to": "geog.china-economy-beautiful",
+    "strength": "soft",
+    "reason": "理解400 mm年等降水量线划分“西牧东耕”以及台风、寒潮、洪涝、滑坡泥石流等自然灾害的时空成因，直接取决于我国地形与季风气候格局",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-natural-resources",
+    "to": "geog.china-economy-beautiful",
+    "strength": "soft",
+    "reason": "因地制宜布局农林牧渔业、结合煤铁油气与水资源条件分析四大工业基地优劣势以及推进资源节约美丽中国建设，必须以我国自然资源分布为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-terrain-climate-rivers",
+    "to": "geog.china-divide-north",
+    "strength": "hard",
+    "reason": "掌握秦岭—淮河重合1月0℃等温线与800 mm年等降水量线的多重意义，并分析黄土高原水土流失导致黄河下游形成“地上河”，直接依赖中国气候与黄河水文知识",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-economy-beautiful",
+    "to": "geog.china-divide-north",
+    "strength": "soft",
+    "reason": "对比北方旱地小麦甜菜农业、东北商品粮与重工业转型及水土保持生态治理，建立在中国农业分布、四大工业基地与生态保护基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-terrain-climate-rivers",
+    "to": "geog.china-south-delta-hmt",
+    "strength": "soft",
+    "reason": "分析南方湿热季风气候、长江黄金水道江海联运区位以及台湾岛北回归线穿过与东高西低地形导致河流短急水能丰富，依赖中国地形气候河流主干",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-divide-north",
+    "to": "geog.china-south-delta-hmt",
+    "strength": "hard",
+    "reason": "理解南方红土地水田农业、传统水运聚落与北方地区的系统差异，必须以秦岭—淮河地理分界线及四大地理区域划分为前置参照",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-terrain-climate-rivers",
+    "to": "geog.china-northwest-qinghai-tibet",
+    "strength": "soft",
+    "reason": "解释西北深居内陆山脉阻挡导致干旱与内流河冰雪融水补给，以及青藏地处第一级阶梯海拔高导致高寒并孕育长江黄河澜沧江，均源自中国地形与气候水文原理",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "geog.china-divide-north",
+    "to": "geog.china-northwest-qinghai-tibet",
+    "strength": "hard",
+    "reason": "精准辨析四大地理区域划分的三大主导因素（南北方看气候、西北看降水、青藏看地势海拔）及绿洲农业与河谷农业成因差异，必须以四大区域整体划分逻辑为基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.prehistory-xia-shang-zhou",
+    "to": "hist.qin-han-unification-silkroad",
+    "strength": "soft",
+    "reason": "理解秦朝废除分封制全面推行郡县制创立中央集权制度，以及汉武帝尊崇儒术确立儒学主导地位，必须先掌握西周分封制、商鞅变法县制与百家争鸣儒法思想",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.qin-han-unification-silkroad",
+    "to": "hist.three-kingdoms-ethnic-fusion",
+    "strength": "soft",
+    "reason": "理解东汉末年军阀割据演变为三国鼎立，以及中原先进农耕工具与技术随北人南迁促进江南开发，直接承接秦汉大一统兴衰与北方经济基础",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.three-kingdoms-ethnic-fusion",
+    "to": "hist.sui-tang-prosperity-openness",
+    "strength": "soft",
+    "reason": "理解隋朝结束魏晋南北朝分裂重新统一、大运河贯通南北经济以及科举制打破世家大族门第垄断，必须以魏晋政权分立、江南开发和民族大交融为历史前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.three-kingdoms-ethnic-fusion",
+    "to": "hist.song-yuan-economy-tech",
+    "strength": "soft",
+    "reason": "完整梳理我国古代经济重心从魏晋南北朝江南开发奠基、唐中期开始南移到南宋最终完成的历史长线，需要回溯魏晋江南开发起点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.sui-tang-prosperity-openness",
+    "to": "hist.song-yuan-economy-tech",
+    "strength": "soft",
+    "reason": "理解北宋吸取唐末五代藩镇割据教训采取崇文抑武强化中央集权，以及从隋唐雕版印刷术向北宋毕昇活字印刷术演进，直接承接隋唐制度与科技",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.qin-han-unification-silkroad",
+    "to": "hist.ming-qing-consolidation",
+    "strength": "soft",
+    "reason": "贯通从秦始皇设立丞相到明太祖废除丞相制度的皇权与相权演变主线，以及从西汉西域都护府到清朝伊犁将军的新疆管辖脉络，需关联秦汉起点",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.song-yuan-economy-tech",
+    "to": "hist.ming-qing-consolidation",
+    "strength": "soft",
+    "reason": "理解清朝在元朝澎湖巡检司与宣政院基础上进一步设置台湾府、驻藏大臣强化边疆治理，以及明清废丞相设军机处将中央集权推向顶峰，直接承接宋元制度",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.ming-qing-consolidation",
+    "to": "hist.opium-wars-early-modernization",
+    "strength": "soft",
+    "reason": "分析鸦片战争前清朝封建君主专制腐朽、小农经济与闭关政策导致落后挨打，以及中国从封建社会开始沦为半殖民地半封建社会的剧变，必须以明清政治经济与对外政策为历史基线",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.qin-han-unification-silkroad",
+    "to": "hist.xinhai-mayfourth-ccp-birth",
+    "strength": "soft",
+    "reason": "精准辨析辛亥革命“终结了中国两千多年的君主专制制度（封建帝制）”这一核心史论，需要回溯公元前221年秦始皇创立皇帝制度的历史源头",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.opium-wars-early-modernization",
+    "to": "hist.xinhai-mayfourth-ccp-birth",
+    "strength": "soft",
+    "reason": "理解从洋务运动学器物、戊戌变法辛亥革命学制度到新文化运动学思想文化的探索递进逻辑，以及《辛丑条约》后救亡图存走向新民主主义革命，直接承接前阶段侵华危机与探索教训",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.xinhai-mayfourth-ccp-birth",
+    "to": "hist.united-front-jinggangshan-longmarch",
+    "strength": "soft",
+    "reason": "理解中国共产党诞生后促成国共合作进行北伐推翻北洋军阀统治，并在大革命受挫后独立创建人民军队开辟井冈山道路，以北洋军阀割据和中共成立为直接前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.opium-wars-early-modernization",
+    "to": "hist.anti-japanese-liberation-wars",
+    "strength": "soft",
+    "reason": "理解抗日战争胜利“是近代以来中国人民反抗外敌入侵第一次取得完全胜利”及台湾光复的历史分量，需对照鸦片战争和甲午《马关条约》割让台湾以来的屈辱史实",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.united-front-jinggangshan-longmarch",
+    "to": "hist.anti-japanese-liberation-wars",
+    "strength": "soft",
+    "reason": "理解红军长征保存革命基干力量、由十年内战经西安事变转向第二次国共合作建立抗日民族统一战线及敌后抗日根据地建设，直接承接井冈山道路与长征胜利",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.opium-wars-early-modernization",
+    "to": "hist.prc-founding-socialist-system",
+    "strength": "soft",
+    "reason": "深刻理解1949年中华人民共和国成立结束一百多年半殖民地半封建社会、真正成为独立自主国家的新纪元意义，需要对照1840年鸦片战争以来的近代历史",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.anti-japanese-liberation-wars",
+    "to": "hist.prc-founding-socialist-system",
+    "strength": "soft",
+    "reason": "新政治协商会议召开、开国大典建国以及土地改革和抗美援朝巩固新生人民政权，直接建立在人民解放战争推翻国民党反动统治的胜利基础之上",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.prc-founding-socialist-system",
+    "to": "hist.reform-opening-socialism-road",
+    "strength": "soft",
+    "reason": "理解十一届三中全会实现工作中心向经济建设转移，以及家庭联产承包责任制是在三大改造确立的土地公有制前提下改革经营方式，必须以新中国初期制度建设为前提",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.prc-founding-socialist-system",
+    "to": "hist.new-era-national-rejuvenation",
+    "strength": "soft",
+    "reason": "理解新时代民族区域自治制度的巩固、人民军队强军跨越以及中国特色大国外交对和平共处五项原则的传承发展，植根于新中国初期基本政治制度与外交传统",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.reform-opening-socialism-road",
+    "to": "hist.new-era-national-rejuvenation",
+    "strength": "soft",
+    "reason": "理解中共十八大以来进入新时代、全面建成小康社会实现第一个百年奋斗目标以及“一国两制”下港澳繁荣与大湾区发展，直接承接改革开放综合国力积累与中国特色社会主义道路",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.prehistory-xia-shang-zhou",
+    "to": "hist.world-ancient-medieval",
+    "strength": "soft",
+    "reason": "对比古代埃及、两河流域、古印度等大河农耕文明与古希腊罗马海洋文明的多元特征，可与中华早期农耕文明及文字法制起源形成跨文明参照",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.world-ancient-medieval",
+    "to": "hist.renaissance-bourgeois-revolutions",
+    "strength": "soft",
+    "reason": "理解西欧中世纪晚期城市商品经济发展催生文艺复兴（借弘扬古希腊罗马文化冲击教会神权）与新航路开辟，进而推动英美法确立资本主义制度，必须以古希腊罗马文化与中古西欧庄园城市演变作先修",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.opium-wars-early-modernization",
+    "to": "hist.industrial-rev-capitalism-expansion",
+    "strength": "soft",
+    "reason": "将英国完成第一次工业革命后于1840年发动鸦片战争打开中国市场，以及日本明治维新后走上扩张道路发动甲午侵华战争进行中外时空同步对照",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.renaissance-bourgeois-revolutions",
+    "to": "hist.industrial-rev-capitalism-expansion",
+    "strength": "soft",
+    "reason": "英国率先开展工业革命的政治前提是君主立宪制资产阶级统治的确立与海外殖民资本积累，而工业革命又直接推动了马克思主义诞生及19世纪中期俄美日资本主义扩展",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.anti-japanese-liberation-wars",
+    "to": "hist.world-wars-interwar-order",
+    "strength": "soft",
+    "reason": "理解中国抗日战争作为世界反法西斯战争东方主战场与1942年《联合国家宣言》签署后反法西斯同盟协同作战的关系，实现中外二战史时空贯通",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.industrial-rev-capitalism-expansion",
+    "to": "hist.world-wars-interwar-order",
+    "strength": "soft",
+    "reason": "第二次工业革命后帝国主义国家政治经济发展不平衡直接引发第一次世界大战，一战激化俄国矛盾促成十月革命，而凡尔赛—华盛顿体系矛盾与经济大危机又进一步诱发二战",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.reform-opening-socialism-road",
+    "to": "hist.cold-war-multipolar-modern",
+    "strength": "soft",
+    "reason": "理解2001年中国加入世界贸易组织融入经济全球化浪潮，以及中国综合国力提升成为推动世界多极化格局的重要力量，与我国改革开放进程直接呼应",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "from": "hist.world-wars-interwar-order",
+    "to": "hist.cold-war-multipolar-modern",
+    "strength": "soft",
+    "reason": "二战后期雅尔塔会议奠定战后两极格局与联合国成立框架，美苏从战时盟友转向冷战对峙，以及苏联模式弊端长期积累导致1991年苏联解体冷战结束，均直接承接二战与苏联建设历史",
+    "verify": {
+      "status": "blind_solved",
+      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "date": "2026-12-10"
     }
   }
 ]

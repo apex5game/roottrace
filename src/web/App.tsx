@@ -16,7 +16,7 @@ import {
   type DiagnosticReport,
   type DiagnosticSession,
 } from '../engine/index.ts';
-import { DATASET, REPO_GITHUB_URL } from './dataset.ts';
+import { DATASET, REPO_GITHUB_URL, SUBJECT_META, VISIBLE_SUBJECT_IDS } from './dataset.ts';
 import {
   clearAllLocalData,
   loadActiveSession,
@@ -34,7 +34,15 @@ import { WorkbenchView } from './components/WorkbenchView.tsx';
 
 type ActiveRoute = 'home' | 'quiz' | 'report' | 'study' | 'explorer' | 'workbench';
 
-const topicCountBySubject: Record<SubjectId, number> = { math: 0, english: 0, physics: 0 };
+const topicCountBySubject: Record<SubjectId, number> = {
+  math: 0,
+  english: 0,
+  physics: 0,
+  chemistry: 0,
+  biology: 0,
+  geography: 0,
+  history: 0,
+};
 for (const t of DATASET.topics) topicCountBySubject[t.subject] += 1;
 
 export const App: React.FC = () => {
@@ -144,7 +152,7 @@ export const App: React.FC = () => {
                 RootTrace <span className="font-bold text-teal-800">中小学查漏补缺</span>
               </div>
               <div className="mt-0.5 text-[11px] text-slate-500">
-                数学 · 英语 · 物理｜顺着知识链找到最早的卡点
+                {VISIBLE_SUBJECT_IDS.map((s) => SUBJECT_META[s].name).join(' · ')}｜顺着知识链找到最早的卡点
               </div>
             </div>
           </button>
@@ -301,8 +309,11 @@ export const App: React.FC = () => {
           </div>
           <div className="flex items-center gap-3">
             <span>
-              当前题库：数学 {topicCountBySubject.math} 讲 · 英语 {topicCountBySubject.english} 讲 · 物理{' '}
-              {topicCountBySubject.physics} 讲（共 {DATASET.questions.length} 题，每题附详解）
+              当前题库：
+              {VISIBLE_SUBJECT_IDS.map(
+                (s) => `${SUBJECT_META[s].name} ${topicCountBySubject[s]} 讲`,
+              ).join(' · ')}
+              （共 {DATASET.questions.length} 题，每题附详解）
             </span>
             <a
               href={REPO_GITHUB_URL}

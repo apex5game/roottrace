@@ -22,7 +22,7 @@ const TOPICS: Topic[] = [
       concept_plain:
         "时间介词：in 用于年、月、季节以及泛指的上午、下午、晚上（in the morning）；on 用于具体的某一天，包括星期、日期、节日，以及某一天的上午、下午（on Sunday afternoon、on a cold winter morning）；at 用于具体的时刻（at 7:30、at noon、at night）。方位和方式介词：in front of 指在某物外部的前面，in the front of 指在某物内部的前部；across 指从表面横穿，through 指从内部穿过；between 用于两者之间，among 用于三者或以上之中；by bus 表示乘车方式，前面不加冠词，如果有冠词或物主代词，要说 on a bus、in Dad's car。",
       core_rules: [
-        '时间金字塔口诀：年月季节泛早晚用 in，钟点正午夜晚瞬间用 at，星期几号及带修饰的具体某天早中晚一律用 on！',
+        '时间介词口诀：年月季节泛早晚用 in，钟点正午夜晚瞬间用 at，星期几号及带修饰的具体某天早中晚一律用 on！',
         '内外前排与穿过口诀：无 the 在外（in front of 门外大树），有 the 在内（in the front of 室内讲台）；平面表面横穿用 across（过马路/河面/广场），立体空间内穿用 through（穿森林/窗户/隧道）。',
         '两者多者与交通规则：两者之间 between A and B，三者及以上之中用 among；by + 零冠词交通工具（by subway），一旦有 a / the / one’s 隔开就换 on（大型公交地铁火车或骑车：on a bus）或 in（小型轿车出租车：in my dad’s car），步行固定 on foot。',
       ],
@@ -70,7 +70,7 @@ const TOPICS: Topic[] = [
   {
     id: 'eng.wh-family-questions',
     subject: 'english',
-    name: '特殊疑问词家族精准辨析（Who/Whose, How many/much/often/long/soon 与三大 like 问句）',
+    name: '特殊疑问词的区分（who / whose / how many / how much 等）',
     grade: 7,
     stage: '初中',
     module: 'eng_clauses',
@@ -167,11 +167,11 @@ const QUESTIONS: Question[] = [
       },
     ],
     correct_option: 'C',
-    solving_tip: '按“时间金字塔”逐空判断跨度：第一空看钟点 9:00，第二空看月份 January，第三空重点看 morning 左边的修饰语 a cold snowy！',
+    solving_tip: '按“时间范围大小”逐空判断：第一空看钟点 9:00，第二空看月份 January，第三空重点看 morning 左边的修饰语 a cold snowy！',
     explanation:
-      '① 第一空后面是精确时刻 9:00，小于一天的时间点位于金字塔尖，用介词 at（at 9:00）；\n② 第二空后面是月份 January（一月），属于大于一天的长时段，用介词 in（in January）；\n③ 第三空核心词虽然是 morning，但前面带有形容词修饰语“a cold snowy（一个寒冷下雪的）”，特指具体某一天的早晨，不再是泛指的 in the morning，必须改用介词 on（on a cold snowy morning）。三空合起来选 C。',
+      '① 第一空后面是精确时刻 9:00，小于一天的时间点范围最小，用介词 at（at 9:00）；\n② 第二空后面是月份 January（一月），属于大于一天的长时段，用介词 in（in January）；\n③ 第三空核心词虽然是 morning，但前面带有形容词修饰语“a cold snowy（一个寒冷下雪的）”，特指具体某一天的早晨，不再是泛指的 in the morning，必须改用介词 on（on a cold snowy morning）。三空合起来选 C。',
     pitfall_summary: '最容易掉进 B 选项陷阱：不少同学背熟了 in the morning，一看到 morning 就不看前面的定语直接填 in，凡是有具体日期、星期或特征形容词修饰的早中晚一律用 on。',
-    core_understanding: '英语时间介词由“时间颗粒度”决定：at 对应点（时刻），on 对应日（某一天或具体某天的早中晚），in 对应面（月、季、年及泛指早中晚）。',
+    core_understanding: '英语时间介词由“时间范围大小”决定：at 对应点（时刻），on 对应日（某一天或具体某天的早中晚），in 对应面（月、季、年及泛指早中晚）。',
     extension_tip: '变式追问：如果把第三空改成“______ the morning of January 15th”，该填什么介词？（答案：依然填 on，因为确定到了 1 月 15 日那一天的早晨。）',
     math_check: {
       kind: 'rule_verified',
@@ -210,7 +210,7 @@ const QUESTIONS: Question[] = [
     correct_option: 'B',
     solving_tip: '第一空先画图判断“司机是在公交车肚子里面还是车头外面”；第二空判断“马路是二维表面横穿还是三维内部穿过”。',
     explanation:
-      '① 第一空：公交车司机开车时坐在车厢“内部”的前排驾驶座上，属于大物体内部的前端，必须加定冠词 the，用 in the front of the bus（若不加 the 说 in front of the bus，就变成站在车头外面的马路上挡车了）；\n② 第二空：鸭子排着队过马路，是从平坦的路面“二维表面”从一边走到另一边，用横穿介词 across（walk across the road）；through 只用于森林、窗户、隧道等三维立体内部穿过。\n③ 综合两空，唯一正确的是 B。',
+      '① 第一空：公交车司机开车时坐在车厢“内部”的前排驾驶座上，属于大物体内部的前端，必须加定冠词 the，用 in the front of the bus（若不加 the 说 in front of the bus，就变成站在车头外面的马路上挡车了；地道英语也常说 at the front of the bus，同样表示车厢内部前部）；\n② 第二空：鸭子排着队过马路，是从平坦的路面“二维表面”从一边走到另一边，用横穿介词 across（walk across the road）；through 只用于森林、窗户、隧道等三维立体内部穿过。\n③ 综合两空，唯一正确的是 B。',
     pitfall_summary: 'in front of 与 in the front of 只差一个 the，意思却一内一外截然相反；巧记“有 the 有遮挡（在室内/车内前部），无 the 无遮挡（在室外/车外前方）”。',
     core_understanding: '空间介词的本质是几何拓扑关系：包含关系决定 in front of 是否加 the，维度差异（二维表面 vs 三维腔体）决定用 across 还是 through。',
     extension_tip: '追问检验：如果说“公交车前面停着一辆自行车”，英语该加 the 吗？（答案：不加 the，自行车在公交车外部前方，应说 A bike is in front of the bus。）',
@@ -346,7 +346,7 @@ const QUESTIONS: Question[] = [
       '英语与中文状语顺序相反：句首放主谓（The art teacher stood），接着“先地点、后时间”，且多个时间状语并列时遵循“先小时间（钟点 at 8:30）、后大时间（具体某天上午 on Tuesday morning.）”。',
     solving_tip: '先找大写首字母定主谓开头、找句号定结尾；再按英语规则“地点在前、时间在后，小时间在前、大时间在后”排中间两块！',
     explanation:
-      '① 确定句首主谓结构：s4（The art teacher stood）首字母大写，包含主语“美术老师”和谓语动词“站立”，排在第一位；\n② 安排地点与时间先后：英语标准语序是“先地点状语，后时间状语”，美术老师站在教室内部前排讲台区，因此 s2（in the front of the classroom）紧跟谓语 stood 之后，排第二位；\n③ 排列大小两个时间介词短语：英语时间从小到大排列，精确钟点 s1（at 8:30）跨度更小排在前，具体周二上午 s3（on Tuesday morning.）跨度更大且带句末句号排在最后。完整句子为：The art teacher stood in the front of the classroom at 8:30 on Tuesday morning.',
+      '① 确定句首主谓结构：s4（The art teacher stood）首字母大写，包含主语“美术老师”和谓语动词“站立”，排在第一位；\n② 安排地点与时间先后：英语标准语序是“先地点状语，后时间状语”，美术老师站在教室内部前排讲台区，因此 s2（in the front of the classroom；地道英语也常说 at the front of the classroom，同样表示教室内部前部）紧跟谓语 stood 之后，排第二位；\n③ 排列大小两个时间介词短语：英语时间从小到大排列，精确钟点 s1（at 8:30）跨度更小排在前，具体周二上午 s3（on Tuesday morning.）跨度更大且带句末句号排在最后。完整句子为：The art teacher stood in the front of the classroom at 8:30 on Tuesday morning.',
     pitfall_summary: '最容易受中文语序影响把时间放到地点前面，或者像中文“周二早上八点半”那样把 on Tuesday morning 排在 at 8:30 前面；记住英语时空观总是“从小到大、由近及远”。',
     core_understanding: '此题同时串联了三大核心规则：教室内部前排带 the（in the front of）、钟点配 at + 具体某天上午配 on、英语状语“地点优先于时间，小单位优先于大单位”。',
     extension_tip: '语序自测：把“五一节那天早上七点（7:00 / May 1st）”用英语从小到大排出来怎么说？（答案：at 7:00 on the morning of May 1st 或 at 7:00 on May 1st。）',
@@ -413,7 +413,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: '把第一步改为 On 7:30',
-        misconception: '7:30 是精确钟点时刻，处于时间介词金字塔尖，必须用 at，改成 on 反而是错的',
+        misconception: '7:30 是精确钟点时刻，处于时间范围最小的一层，必须用 at，改成 on 反而是错的',
       },
       {
         key: 'B',
@@ -520,7 +520,7 @@ const QUESTIONS: Question[] = [
     solving_tip: '先给两句答语贴标签：①句“又高又瘦、短卷发”是外貌长相；②句“善良又乐于助人”是性格品质——再去匹配三大 like 问句公式！',
     explanation:
       '① 分析第一组答语“Tall and thin, with short curly hair”：全部在描述看得见的高矮胖瘦与发型外貌，精准对应含感官动词 look 的外貌问句 What does your cousin look like?（注意：绝不能说 How does...look like?，因为介词 like 需要代词 What 作宾语）；\n② 分析第二组答语“Very kind and always ready to help others”：描述的是人物内在性格与品格，应使用“be + like（像……样的人）”结构，即 What is he like?；\n③ 而干扰项中的 What does he like? 里助动词 does 说明 like 是实义动词“喜欢”，只能回答 swimming / music 等喜好。故正确组合为 A。',
-    pitfall_summary: '两大高频易错点：① 严禁拼凑出“How ... look like”这种杂糅错句（要么说 What does he look like?，要么去掉 like 说 How does he look?）；② 区分 is like（像什么人→性格）与 does like（喜欢什么→爱好）。',
+    pitfall_summary: '两大高频易错点：① 严禁拼凑出“How ... look like”这种混搭错句（要么说 What does he look like?，要么去掉 like 说 How does he look?）；② 区分 is like（像什么人→性格）与 does like（喜欢什么→爱好）。',
     core_understanding: '同一个单词 like 拥有双重词性：配 be 动词或 look 时它是介词“像”（问特征属性），配助动词 do/does 时它是及物动词“喜欢”（问喜好对象）。',
     extension_tip: '补全三胞胎：如果答语变成“He likes playing chess and collecting stamps.”，问句该怎么问？（答案：What does he like? 或 What does he like doing?）',
     math_check: {

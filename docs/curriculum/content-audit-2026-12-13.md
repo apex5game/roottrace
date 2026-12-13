@@ -66,3 +66,22 @@
 | `pnpm run typecheck` / `pnpm test` / `pnpm run build` | 通过（24 个测试） |
 
 各科题量：化学 192、生物 216、地理 204、历史 216。数学、英语、物理每讲仍为 9 题。
+
+## 五、合并后的历史随机抽查
+
+v0.0.6-beta 合并后，对历史学科做了两批随机抽查：共 6 讲教案、36 道题，并对全部历史题做了两次全量扫描。
+
+| 问题 | 位置 | 处理 |
+| :--- | :--- | :--- |
+| “两弹一星”解释漏掉导弹 | `q.hist.prc-founding-socialist-system.12` 追问 | 改为“两弹”是核弹和导弹，“一星”是人造地球卫星 |
+| 题干、选项仍是书面腔（句子不长，可读性脚本没扫出） | `q.hist.world-wars-interwar-order` 第 1、3、5–9 题；`q.hist.world-ancient-medieval` 第 1、3 题 | 题干、选项、错因说明改成白话，答案不变 |
+| 解析漏讲一个错误选项 | `q.hist.cold-war-multipolar-modern.1`（A 项） | 补上“序幕是铁幕演说” |
+| 错因里的时间差不准确 | `q.hist.sui-tang-prosperity-openness.10`（C 项） | “约一百年”改为“八十多年”（627 年→713 年） |
+| 解析讲了选项内容但没标字母 | `prehistory-xia-shang-zhou.3`、`renaissance-bourgeois-revolutions.3`、`three-kingdoms-ethnic-fusion.10` | 补上 A/B/C/D，方便对照 |
+
+全量扫描：
+
+- 书面腔关键词扫描（“表述”“交相辉映”“张冠李戴”“迄今已知”等）：修改后为 0 处。
+- 54 道历史单选题的解析逐题检查是否提到全部四个选项：修改后全部提到。
+
+抽到的其余题目答案、干扰项和史实都正确。

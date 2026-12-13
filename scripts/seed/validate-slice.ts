@@ -418,9 +418,20 @@ export function validateTopicPack(
     auditFormattedString(`dep[${d.from}->${d.to}].reason`, d.reason, errors);
   }
 
+  // Each pack topic carries 9 questions by default; expanded topics may carry up to
+  // MAX_QUESTIONS_PER_TOPIC, numbered contiguously (.10, .11, ... are extra practice).
+  const MAX_QUESTIONS_PER_TOPIC = 12;
+  const qCountByTopic = new Map<string, number>();
+  for (const rawQ of pack.questions) {
+    const m = /^q\.(.+)\.(\d+)$/.exec(rawQ?.id ?? '');
+    if (m && packTopicIds.has(m[1]!)) {
+      qCountByTopic.set(m[1]!, Math.max(qCountByTopic.get(m[1]!) ?? 0, Number(m[2])));
+    }
+  }
   const expectedQIds = new Set<string>();
   for (const tid of packTopicIds) {
-    for (let i = 1; i <= 9; i++) expectedQIds.add(`q.${tid}.${i}`);
+    const n = Math.min(MAX_QUESTIONS_PER_TOPIC, Math.max(9, qCountByTopic.get(tid) ?? 9));
+    for (let i = 1; i <= n; i++) expectedQIds.add(`q.${tid}.${i}`);
   }
 
   const seenQIds = new Set<string>();
@@ -500,8 +511,11 @@ export function validateTopicPack(
       (cnt.step_order ?? 0) +
       (cnt.match_pairs ?? 0) +
       (cnt.error_spot ?? 0);
-    if (distinct < 5) errors.push(`${tid}: need >= 5 distinct question types in 9-question pack (got ${distinct})`);
-    if ((cnt.choice ?? 0) > 3) errors.push(`${tid}: too many single-choice questions (${cnt.choice}, max 3 of 9)`);
+    const maxChoice = Math.floor(list.length / 3);
+    if (distinct < 5) errors.push(`${tid}: need >= 5 distinct question types in ${list.length}-question pack (got ${distinct})`);
+    if ((cnt.choice ?? 0) > maxChoice) {
+      errors.push(`${tid}: too many single-choice questions (${cnt.choice}, max ${maxChoice} of ${list.length})`);
+    }
     if (open < 3) errors.push(`${tid}: need >= 3 open/interactive questions (got ${open})`);
     if (!cnt.match_pairs && !cnt.error_spot) {
       errors.push(`${tid}: pack topic must include at least one "match_pairs" or "error_spot" question`);

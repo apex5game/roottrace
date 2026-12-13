@@ -125,7 +125,7 @@ import { TOPIC_PACK as HIST_G9B_WORLD3_PACK } from './seed/hist-g9b-world3-pack.
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(__dirname, '../data');
 
-/** `--check`: validate seed modules only, without writing data/*.json */
+/** `--check`: validate seed modules and fail if data/*.json differs from what they generate, without writing */
 const checkOnly = process.argv.includes('--check');
 
 const allPacks: SeedTopicPack[] = [
@@ -457,21 +457,40 @@ for (const issue of validation.issues) {
   console.warn(`  ⚠️ [${issue.code}] ${issue.location}: ${issue.message}`);
 }
 
+const outputs: Record<string, string> = {
+  'manifest.json': JSON.stringify(manifest, null, 2) + '\n',
+  'topics.json': JSON.stringify(topics, null, 2) + '\n',
+  'dependencies.json': JSON.stringify(dependencies, null, 2) + '\n',
+  'questions.json': JSON.stringify(questions, null, 2) + '\n',
+};
+
 if (checkOnly) {
+  // The app and tests read data/*.json, so the committed files must be exactly
+  // what the seeds generate (line endings ignored for Windows checkouts).
+  const stale = Object.entries(outputs)
+    .filter(([file, expected]) => {
+      const p = path.join(dataDir, file);
+      if (!fs.existsSync(p)) return true;
+      return fs.readFileSync(p, 'utf8').replace(/\r\n/g, '\n') !== expected;
+    })
+    .map(([file]) => file);
+  if (stale.length > 0) {
+    console.error(
+      `❌ data/ is out of sync with the seed sources: ${stale.join(', ')}\n` +
+        '   Run `pnpm run build:data` and commit the regenerated files.',
+    );
+    process.exit(1);
+  }
   console.log(
-    `✅ Seed check passed: ${topics.length} topics, ${dependencies.length} edges, ${questions.length} questions (no files written)`,
+    `✅ Seed check passed: ${topics.length} topics, ${dependencies.length} edges, ${questions.length} questions match data/*.json (no files written)`,
   );
   process.exit(0);
 }
 
 fs.mkdirSync(dataDir, { recursive: true });
-fs.writeFileSync(path.join(dataDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-fs.writeFileSync(path.join(dataDir, 'topics.json'), JSON.stringify(topics, null, 2) + '\n');
-fs.writeFileSync(
-  path.join(dataDir, 'dependencies.json'),
-  JSON.stringify(dependencies, null, 2) + '\n',
-);
-fs.writeFileSync(path.join(dataDir, 'questions.json'), JSON.stringify(questions, null, 2) + '\n');
+for (const [file, content] of Object.entries(outputs)) {
+  fs.writeFileSync(path.join(dataDir, file), content);
+}
 
 console.log(
   `✅ Generated & validated ${topics.length} topics, ${dependencies.length} edges, and ${questions.length} questions in ${dataDir}`,

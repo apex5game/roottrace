@@ -158,6 +158,8 @@ export function gradeQuestionSubmission(
       const normalize = (s: string) => {
         // Unify full-width characters (１８ / Ａ / ＋), curly apostrophes, outer quotes/guillemets,
         // and spacing around math operators/% so "3a + 3", "0.9% 生理盐水", and "“南南合作”" grade identically.
+        // Double quotes and CJK brackets (“” 《》 「」 『』) are stripped from each end on their own, so a
+        // stray "秦岭”" still matches; single quotes only as a matched pair, so "students'" keeps its apostrophe.
         const trimmed = s
           .normalize('NFKC')
           .replace(/[‘’`´]/g, "'")
@@ -166,7 +168,9 @@ export function gradeQuestionSubmission(
           .replace(/[⩾≧]/g, '≥')
           .replace(/->/g, '→')
           .trim()
-          .replace(/^(?:["“'‘《]+)(.+?)(?:["”'’》]+)$/, '$1')
+          .replace(/^["“”《「『]+|["“”》」』]+$/g, '')
+          .trim()
+          .replace(/^'+(.+?)'+$/, '$1')
           .trim()
           .replace(/\s+/g, ' ')
           .replace(/\s*([+\-*/%=×÷()<>≤≥→])\s*/g, '$1');

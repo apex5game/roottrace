@@ -400,6 +400,27 @@ describe('Answer-form grading details', () => {
       gradeQuestionSubmission(southSouthQ, { kind: 'fill_blank', rawInput: '“南南合作”', responseMs: 8000 }, 0)
         .isCorrect,
     ).toBe(true);
+    // Corner brackets and a single stray quote on either end are tolerated too
+    const xinQingNianQ = byId('q.hist.xinhai-mayfourth-ccp-birth.2');
+    for (const rawInput of ['「新青年」', '『新青年』', '“新青年', '新青年”', '《新青年']) {
+      expect(
+        gradeQuestionSubmission(xinQingNianQ, { kind: 'fill_blank', rawInput, responseMs: 8000 }, 0).isCorrect,
+        rawInput,
+      ).toBe(true);
+    }
+    expect(
+      gradeQuestionSubmission(xinQingNianQ, { kind: 'fill_blank', rawInput: '“”', responseMs: 8000 }, 0).isCorrect,
+    ).toBe(false);
+    // A lone trailing apostrophe is meaningful in English (plural possessive) and is NOT stripped
+    const possessiveQ = { ...xinQingNianQ, accepted_answers: ["students'"] } as Question;
+    expect(
+      gradeQuestionSubmission(possessiveQ, { kind: 'fill_blank', rawInput: 'students', responseMs: 8000 }, 0)
+        .isCorrect,
+    ).toBe(false);
+    expect(
+      gradeQuestionSubmission(possessiveQ, { kind: 'fill_blank', rawInput: "students'", responseMs: 8000 }, 0)
+        .isCorrect,
+    ).toBe(true);
     const nh3Q = byId('q.chem.salts-metathesis-fertilizers.2');
     expect(
       gradeQuestionSubmission(nh3Q, { kind: 'fill_blank', rawInput: 'nh3', responseMs: 8000 }, 0).isCorrect,

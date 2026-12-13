@@ -430,13 +430,15 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 verified questions per topic (214 topics, 1926 total) with full 5-dimension deep explanations', () => {
+  it('provides 9 verified questions per topic (12 for chemistry/biology/geography/history; 214 topics, 2133 total) with full 5-dimension deep explanations', () => {
     expect(dataset.topics).toHaveLength(214);
-    expect(dataset.questions).toHaveLength(1926);
+    expect(dataset.questions).toHaveLength(2133);
 
+    const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {
       const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
-      expect(topicQs.length, `Expected 9 questions on ${topic.id}`).toBe(9);
+      const expected = expanded.has(topic.subject) ? 12 : 9;
+      expect(topicQs.length, `Expected ${expected} questions on ${topic.id}`).toBe(expected);
     }
 
     for (const q of dataset.questions) {

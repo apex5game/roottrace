@@ -22,8 +22,8 @@
 ```json
 {
   "dataset_id": "roottrace-k12-multi-subject",
-  "data_version": "0.0.5-beta",
-  "updated_at": "2026-12-10",
+  "data_version": "0.0.6-beta",
+  "updated_at": "2026-12-13",
   "license": "CC-BY-4.0",
   "chain_name": "中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）",
   "description": "数据集说明（由 scripts/build-dataset.ts 自动写入知识点与题目数量）"
@@ -90,7 +90,7 @@
 
 ### 2.4 `data/questions.json` — 原创诊断题与自动验算断言
 
-每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库每节配齐 **9 道题**（`primary` + `confirm` + 7 道多角度 `practice`，全库七科 214 讲共 1926 道），且每道题均包含五维深度精讲字段：
+每个进入诊断的节点至少配备 **2 道已核验原创题**：`role: "primary"`（探查题）与 `role: "confirm"`（确认题）。其余题目使用 `role: "practice"`（举一反三练习题），在精讲中心展示，其中第一道会作为报告卡里的“学完验收题”。当前题库数学、英语、物理每节配齐 **9 道题**（`primary` + `confirm` + 7 道多角度 `practice`），化学、生物、地理、历史每节 **12 道题**（再加 3 道 `practice`，编号 `.10`–`.12`），全库七科 214 讲共 2133 道，且每道题均包含五维深度精讲字段：
 - `solving_tip`：审题破题口（拿到题第一眼抓哪个关键词/信号词、如何切入）
 - `explanation`：分步详细推导与代回验算/巧解步骤（支持多行 `① / ② / ③` 排版与 KaTeX 公式）
 - `pitfall_summary`：高频易错排雷（点破典型错法及规避动作；单选/多选题还会同步展示各干扰项的 `misconception`）

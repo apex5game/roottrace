@@ -280,8 +280,11 @@ for (const [tid, list] of qsByTopic) {
     (cnt.match_pairs ?? 0) +
     (cnt.error_spot ?? 0);
   if (list.length >= 9) {
-    if (distinct < 5) typeMixErrors.push(`${tid}: only ${distinct} distinct question types (need >= 5 in 9-question topic)`);
-    if ((cnt.choice ?? 0) > 4) typeMixErrors.push(`${tid}: ${cnt.choice} single-choice questions (max 4 of 9)`);
+    const maxChoice = Math.max(4, Math.floor(list.length / 3));
+    if (distinct < 5) typeMixErrors.push(`${tid}: only ${distinct} distinct question types (need >= 5 in ${list.length}-question topic)`);
+    if ((cnt.choice ?? 0) > maxChoice) {
+      typeMixErrors.push(`${tid}: ${cnt.choice} single-choice questions (max ${maxChoice} of ${list.length})`);
+    }
     if (open < 3) typeMixErrors.push(`${tid}: only ${open} anti-guess interactive/open questions (need >= 3)`);
     if (!cnt.match_pairs && !cnt.error_spot) {
       typeMixErrors.push(`${tid}: missing new diagnostic type (must include match_pairs or error_spot)`);

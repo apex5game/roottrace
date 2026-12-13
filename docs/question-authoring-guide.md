@@ -15,6 +15,8 @@ RootTrace 的核心复用价值建立在 **CC BY 4.0 干净许可证** 之上。
 
 每道题必须看着 `topics.json` 中的 `mastery`（掌握标准）从零设计：
 
+> 教案和解析的文字要求（短句、少行话、术语第一次出现要解释）见 [`curriculum/writing-style.md`](./curriculum/writing-style.md)。
+
 1. **数字与参数自编**：优先选用能清晰暴露算理漏洞但不过度繁琐的小整数与常见分母（如分母 `2, 3, 4, 6, 8, 9, 12`），拒绝为了难而难的繁杂大数计算。
 2. **诊断型干扰项设计（选择题）**：
    - 每个错误选项都必须对应一个真实的**学生典型错因（`misconception`）**，禁止凑无意义的随机数字！
@@ -24,8 +26,8 @@ RootTrace 的核心复用价值建立在 **CC BY 4.0 干净许可证** 之上。
      - 干扰项 D：最后 `-x = 1` 系数化 1 漏负号得出的错解。
 3. **确认题尽量用“猜不中”的题型**：
    - 数学、物理的 `confirm` 确认题推荐使用 `numeric_or_fraction`；英语推荐 `fill_blank`（词形填空）或 `step_order`（词序排序）。连蒙两题的概率越低，`hard` 祖先剪枝就越可靠。
-4. **每节建议配 9 道题并补齐五维深度精讲**：`primary`（探查）+ `confirm`（确认）用于诊断；另配 7 道 `practice`（举一反三），第一道 `practice` 会作为报告卡里的“学完验收题”。每道题应考查不同角度（实际应用情境、逆向求参、判断正误、多概念辨析、步骤/语序拆解、概念配对、分步找错订正、图像读取），不要只换数字。每道题须写齐 `solving_tip`（审题破题口）、分步 `explanation`（含验算或巧解）、`pitfall_summary`（高频易错排雷）、`core_understanding`（底层核心理解）与 `extension_tip`（家长一句话变式追问与答案）。
-5. **八种题型搭配（`verify:data` 的 `QUESTION_TYPE_MIX` 检查）**：每节 9 道题至少覆盖 **5 种题型**，单选题 `choice` **不超过 4 道**，至少有 **3 道防瞎猜开放/高交互作答题**（`numeric_or_fraction` / `fill_blank` / `step_order` / `match_pairs` / `error_spot`），且每节必须至少包含 1 道 `match_pairs`（配对题）或 `error_spot`（分步找错题）。
+4. **每节建议配 9 道题（最多 12 道）并补齐五维深度精讲**：`primary`（探查）+ `confirm`（确认）用于诊断；另配 7 道 `practice`（举一反三），第一道 `practice` 会作为报告卡里的“学完验收题”。每道题应考查不同角度（实际应用情境、逆向求参、判断正误、多概念辨析、步骤/语序拆解、概念配对、分步找错订正、图像读取），不要只换数字。每道题须写齐 `solving_tip`（审题破题口）、分步 `explanation`（含验算或巧解）、`pitfall_summary`（高频易错排雷）、`core_understanding`（底层核心理解）与 `extension_tip`（家长一句话变式追问与答案）。
+5. **八种题型搭配（`verify:data` 的 `QUESTION_TYPE_MIX` 检查）**：每节至少覆盖 **5 种题型**，单选题 `choice` **不超过 4 道**（扩展包内 9 题不超过 3 道、12 题不超过 4 道），至少有 **3 道防瞎猜开放/高交互作答题**（`numeric_or_fraction` / `fill_blank` / `step_order` / `match_pairs` / `error_spot`），且每节必须至少包含 1 道 `match_pairs`（配对题）或 `error_spot`（分步找错题）。
 6. **七步结构化微教案（`LESSON_DEPTH` 检查）**：每个知识点的 `study_guide` 须包含 `concept_plain`（大白话原理）、`core_rules`（2–4 条公式与必背口诀）、`steps`（3–5 条标准做题步骤）、原创 `worked_example`（例题示范，不得与本节题目重复）、`mistake_contrast`（`❌ 常见错写` vs `✅ 正确写法` + `错因点拨`）、`pitfall`、`parent_tip` 与 `quick_checks`（自我检查快问快答）。
 7. **防“规律猜题”**（选项、配对项与排序卡片按编写顺序原样展示，不会随机打乱）：
    - 单选题正确项应在 A/B/C/D 之间大致均匀分布；`pnpm run verify:data` 会在某个字母占比超过 40% 时给出 `ANSWER_PATTERN` 警告。

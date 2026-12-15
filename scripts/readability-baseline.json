@@ -10,9 +10,9 @@
     "long": 0
   },
   "physics": {
-    "stepLabels": 130,
-    "jargon": 63,
-    "long": 17
+    "stepLabels": 0,
+    "jargon": 0,
+    "long": 0
   },
   "chemistry": {
     "stepLabels": 1,

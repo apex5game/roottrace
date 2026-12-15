@@ -23,30 +23,30 @@ const TOPICS: Topic[] = [
       '见到过去具体时刻（at 8:00 last night / at that time）自觉用 was/were + doing；分清延续性长背景动作（while + was/were doing）与突发瞬间短动作（when + did），以及两个同时进行的持续动作（while ... was/were doing, ... was/were doing）',
     study_guide: {
       concept_plain:
-        "一般过去时表示过去发生的、已完成的动作；过去进行时（was / were + V-ing）表示过去某一时刻正在进行的动作。一句话里有两个过去的动作时：持续时间较长的背景动作用过去进行时，常放在 while 后面；突然发生的短暂动作用一般过去时，常放在 when 后面。两个动作同时持续进行时（“一边……一边……”），常用 while 连接，两边都用过去进行时。",
+        "说“昨晚看了电视”和“昨晚八点正在看电视”，重点不一样。后一句把时间停在了八点，说那时在做什么，这就是过去进行时。如果这时电话响了，可以用 when 把两件事连起来。",
       core_rules: [
-        '过去精确时刻公式：句中出现精确到点的过去时间（at 8:00 last night / at this time yesterday / at that moment / from 7 to 9 last night）→ 用 was / were + V-ing（I / he / she / it 及单数主语用 was，we / you / they 及复数主语用 were）。',
-        '长短动作“背景 + 插曲”口诀：长背景用进行（was / were doing，可配 while 或 when），短突袭用过去（一般过去时 did，只能配 when，绝不能跟在 while 后面）。',
-        '双长并行口诀：两个持续性动作在过去同一时段同时进行（没有谁打断谁）→ 连词用 while，主句和从句都用过去进行时（While Mum was cooking, Dad was washing dishes.）。',
+        '过去进行时用 was 或 were 加动词的 -ing 形式。I、he、she、it 配 was，you、we、they 配 were。',
+        '说正在做某事时突然发生另一件事，常用 when 引出突然发生的事。如 I was reading when the phone rang.',
+        'while 常表示“在……期间”。两件事同时进行，可以说 While I was reading, Mum was cooking.',
       ],
       steps: [
-        '第一步圈时间信号：分清“笼统过去”（yesterday / last night → 一般过去时 did）和“精确到点的过去时刻”（at 9 p.m. last night / at that time → 过去进行时 was / were doing）。',
-        '第二步比动作长短：同句出现两个动作时，先判谁是可持续几分钟到几小时的“长背景”（read, sleep, walk, cook, rain），谁是一秒钟发生的“短插曲”（ring, knock, arrive, go out, fall）。',
-        '第三步配准连词与时态：while 后面只接延续性长动作（while + was / were doing）；瞬间短动作（did）前面只能用 when；若两边都是平行持续的长动作，连词选 while 且两边都用 was / were doing。',
-        '第四步查主谓一致与 -ing 拼写：特别留意第一人称 I 配 was（不是 were），复数并列主语配 were；检查去不发音 e（making / writing）与重读闭音节双写（running / swimming / shopping）。',
+        '先圈出过去的时间，看看是在说当时正在做什么，还是说后来做完了什么。',
+        '再找主语，决定用 was 还是 were。提问时把它放在主语前，否定时在后面加 not。',
+        '找出能持续一段时间的动作。用 while 时，把它放在说这段时间的分句前。',
+        '最后检查突然发生的事有没有用对过去式。如 begin 变 began，ring 变 rang。',
       ],
       pitfall:
-        '① 只看句末的 last night 就盲目填一般过去时，漏看了前面的精确时刻 at 8:00；② 在 while 后面误接瞬间短动作（错写成 while the bell rang 或 while the lights were going out）。',
+        '别把“正在写”写成 I writing，过去进行时还要有 was。也别把到达那一刻说成一段时间，用 When I arrived 更合适。',
       parent_tip:
         "用一句话问孩子：“昨晚停电时，我正在写作业。”哪个动作持续的时间长（正在写作业：was doing homework），哪个是突然发生的（停电：the lights went out）？能分清长短动作，就知道 while 后面通常接持续的动作，when 后面可以接突然发生的动作。",
       worked_example: {
         problem:
           '用括号内动词的适当形式或连词 when / while 填空：① — What ______ you ______ (do) at 7:30 yesterday evening? — I ______ (practice) the violin. ② My brother was riding his bike home ______ it suddenly ______ (begin) to rain heavily. ③ ______ Grandpa was watering the flowers, Grandma ______ (make) tea in the kitchen.',
         walkthrough: [
-          '圈精确时刻定第①题：at 7:30 yesterday evening 确定昨晚七点半正在进行的动作 → 问句主语 you 配 were doing，答句主语 I 配 was practicing（practice 去 e 加 -ing）。',
-          '比动作长短定第②题：“骑车回家（was riding）”是持续背景长动作，“突然开始下大雨”是半路发生的短插曲 → 突发短动作前填连词 when，begin 变不规则过去式 began。',
-          '看平行动作定第③题：“爷爷浇花”与“奶奶泡茶”是同一时段互不打断的两个持续长动作 → 句首填连词 While，主句也用过去进行时 was making。',
-          '复查易错点：人称搭配（you → were，I / Grandma → was）、去 e 加 -ing（practicing / making）以及 begin 的过去式 began 拼写全部准确。',
+          '第一步：昨晚七点半在做什么？主语是 you，问句把 were 放在 you 前，后面填 doing。',
+          '第二步：答句主语是 I，用 was。practice 去掉末尾的 e 再加 ing，写 was practicing。',
+          '第三步：弟弟骑车回家的时候突然开始下雨。用 when 引出这件事，begin 用过去式 began。',
+          '第四步：爷爷浇花和奶奶泡茶同时进行。句首先填 While，奶奶一个人泡茶，用 was making。',
         ],
         answer: '① were；doing；was practicing　② when；began　③ While；was making',
       },
@@ -56,20 +56,20 @@ const TOPICS: Topic[] = [
         correct:
           'When the alarm clock went off at 6:30 this morning, Leo and his brother were still sleeping.',
         analysis:
-          '原句踩中两处典型陷阱：第一，go off（闹钟响起）是瞬间完成的短动作，而连词 while 后面只能接延续性的长动作，必须把 While 改为 When；第二，主句主语 Leo and his brother 是两个人（复数），过去进行时的助动词必须用 were 而不能用单数的 was。',
+          '闹钟响起说的是一个时刻，开头用 When。Leo 和兄弟是两个人，正在睡觉要说 were still sleeping。',
       },
       quick_checks: [
         {
           question:
             '同样说昨晚看纪录片：“I watched a documentary last night.”和“I was watching a documentary at 8 p.m. last night.”表达的意思有什么不同？',
           answer:
-            '第一句用一般过去时 watched，强调整晚把纪录片“看了、看完了”这一事实；第二句带精确时刻 at 8 p.m.，用过去进行时 was watching，只定格昨晚八点整那一刻“正在看”的画面（当时还没看完）。',
+            '第一句只说昨晚看了纪录片。第二句说昨晚八点正在看，当时还没看完。',
         },
         {
           question:
-            '为什么可以说“I was walking to school when I met Mr. Wu.”，却绝对不能说“I was walking to school while I met Mr. Wu.”？',
+            '为什么可以说“I was walking to school when I met Mr. Wu.”，却不说“I was walking to school while I met Mr. Wu.”？',
           answer:
-            '因为 meet（偶遇）是一瞬间发生的非延续性短动作；when 既能接长动作也能接瞬间短动作，而 while 的本意是“在……持续期间”，后面只能接延续性的长动作（如 while I was walking）。',
+            '碰见吴老师说的是那一刻，用 when。要用 while，可以说 I met Mr. Wu while I was walking to school.',
         },
       ],
     },
@@ -91,30 +91,30 @@ const TOPICS: Topic[] = [
       '熟练运用“括掉句末主谓看尾巴”准确选用 What a/an（可数单数）、What（不可数如 weather/news/advice/information/work/fun 或复数）与 How（形容词/副词），避免 although...but... 与 because...so... 中式双连词病句',
     study_guide: {
       concept_plain:
-        "感叹句用 What 还是 How，可以先去掉句末的主语和谓语（如 it is、she runs）来判断：剩下的部分以名词结尾，用 What（可数名词单数前加 a/an，不可数名词和复数名词前不加）；以形容词或副词结尾，用 How。连词方面：英语连接两个分句只用一个连词，中文说“虽然……但是……”“因为……所以……”，英语里 although/though 和 but 不能同时用，because 和 so 也不能同时用。",
+        "看到漂亮的风筝，可以说 What a beautiful kite! 也可以说 How beautiful it is! 前一句感叹的是风筝，后一句强调它有多漂亮。把两件事连起来说，还要看它们之间是因果、转折还是别的关系。",
       core_rules: [
-        '感叹句“断尾定词”口诀：从句末括掉“主语 + 谓语”（若省略主谓则直接看感叹号前最后一个词），括号前最后一个词是名词就用 What，是形容词或副词就用 How！',
-        'What 冠词排查清单：可数单数用 What + a/an + adj. + 单数名词（useful / university 辅音音素 /j/ 开头用 a；honest / unusual 元音音素开头用 an）；复数名词与六大高频不可数名词（weather, news, advice, information, work, fun）前一律不加 a/an！',
-        '复合句“单连词”规则（n 个分句只需 n - 1 个连词）：句中已有让步连词 although / though / even though，主句严禁再用并列连词 but（但可用副词 still / yet）；句中已有原因连词 because / since / as，主句严禁再用结果连词 so。',
+        '感叹名词短语用 What。可数名词单数前要有 a 或 an，如 What a nice day! 复数和不可数名词前不用，如 What nice weather! 和 weather 类似，news、advice、information、fun 和表示“工作”的 work 都不可数。',
+        '只感叹形容词或副词用 How，如 How fast he runs! 后面和陈述句一样，先说谁，再说做什么。',
+        '连接同一对分句时，because 和 so 选一个，although 和 but 也选一个。提醒别人照做用 and 说这样做的结果，用 or 说不这样做的后果。',
       ],
       steps: [
-        '做感叹句第 1 步——“括主谓”：从感叹号往前倒着找出主语和谓语用括号括住，例如 `______ good news (it is)!` 或 `______ fast (the boy runs)!`。',
-        '做感叹句第 2 步——“看尾巴查可数”：括号前只剩形容词或副词 → 直接填 How；括号前以名词收尾 → 确定 What，再查该名词是可数单数（按紧邻词读音加 a 或 an）还是不可数/复数（只填 What，不加冠词）。',
-        '做连词题第 1 步——“扫全句防重连”：落笔前务必扫一眼逗号另一侧的分句！看到 Although / Though 就把选项里的 but 划掉，看到 Because 就把选项里的 so 划掉（反之亦然）。',
-        '做连词题第 2 步——“判逻辑选准词”：转折让步二选一（although 引导从句，或 but 连接后半句）；前因后果二选一（because 接原因，或 so 接结果）；“祈使句 + and / or + 陈述句”中顺承好结果用 and，警告坏结果（“否则”）用 or。',
+        '先找到感叹句的主语和谓语，暂时遮住它们和后面的内容。',
+        '再看前面剩什么。有名词短语想一想 What，只剩形容词或副词就用 How。',
+        '看看名词能不能数。可数名词单数需要 a 或 an，读一读紧接着的词，看开头是不是元音。如 a useful book 和 an honest boy。',
+        '最后读两句话，想清楚意思怎么连。检查有没有把“虽然”和“但是”都译出来。',
       ],
       pitfall:
-        '① 见到 What 感叹句就顺手加 a/an，在不可数名词前频频踩雷（错写 What a fine weather / What a good news / What a great fun，或把 useful 错配成 an useful）；② 只看半句顺着中文习惯选出 Although..., but... 或 Because..., so...。',
+        '别看到 exciting 读音以元音开头就加 an。先看 news 能不能数。也不要把 although 和 but 一起用来连接同一对分句。',
       parent_tip:
         "问孩子两个小问题：把 What a nice day! 里的 day 换成 weather 怎么说？（What nice weather!，weather 不可数，要去掉 a）“虽然雨很大，但比赛继续进行”能同时用 although 和 but 吗？（不能，只能用其中一个）",
       worked_example: {
         problem:
           '按要求填入恰当的感叹词或连词（不填词处写“/”）：① ______ exciting news our coach brought us! ② ______ carefully the nurse looked after the sick child! ③ ______ the mountain road was steep, ______ all the hikers reached the top before noon.',
         walkthrough: [
-          '切主谓解第①题：把句末主语和谓语 `(our coach brought us)` 括掉，前面剩下 `exciting news`，落脚在名词 news 上 → 用 What；news 是不可数名词，绝不能加 an → 只填 What。',
-          '切主谓解第②题：括掉主谓宾 `(the nurse looked after the sick child)`，括号前只剩修饰动作的副词 `carefully` → 直接填 How。',
-          '查连词解第③题：两分句意为“虽然山路很陡，但所有徒步者都在中午前登顶了”，两个分句只能用 1 个连词 → 填“Although（或 Though）；/”，或者填“/；but”，绝不两空都填。',
-          '通读核验：① What exciting news…! ② How carefully…! ③ Although…, all the hikers… 冠词与连词数量完全合乎规范。',
+          '第一步：our coach brought us 前面是 exciting news。news 是不可数名词，不加 a 或 an，填 What。',
+          '第二步：the nurse 前面只剩 carefully，说明护士照顾孩子有多细心，用 How。',
+          '第三步：山路虽然陡，大家却在中午前到了山顶。开头用 Although 或 Though，后面就不填 but。',
+          '第四步：也可以先说山路陡，第一空不填，后面用 but 说大家还是到了山顶。',
         ],
         answer: '① What　② How　③ Although（或 Though）；/（或第一空填 /，第二空填 but）',
       },
@@ -124,20 +124,20 @@ const TOPICS: Topic[] = [
         correct:
           'What useful advice Ms. Wang gave me! Because I followed it, I made rapid progress.',
         analysis:
-          '第一句连犯两处错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。',
+          'advice 不可数，所以去掉 an。后一句已经用 Because 说明原因，直接说结果，不再加 so。',
       },
       quick_checks: [
         {
           question:
             '同样感叹雨下得大，为什么“___ heavy the rain is!”填 How，而“___ heavy rain it is!”却填 What？',
           answer:
-            '用“括主谓”一秒就能分清：第一句括掉主谓 (the rain is)，前面只剩形容词 heavy，所以填 How；第二句括掉主谓 (it is)，前面剩名词短语 heavy rain（rain 是不可数名词），落脚在名词上所以填 What。',
+            '第一句的主语是 the rain，前面只有 heavy，用 How。第二句的主语是 it，前面是名词短语 heavy rain，用 What。',
         },
         {
           question:
             '“Although Grandpa is over seventy, he still goes jogging every morning.”句中既有 although 又有 still，算病句吗？',
           answer:
-            '不算病句，完全正确！still（仍然）是副词而不是连词，它可以和连词 although 正常搭配来加强语气；英语真正禁止的是把连词 although 与并列连词 but 叠用在同一个复合句里。',
+            '没错。still 是“仍然”，不是连接两部分的 but，所以能和 although 一起用。',
         },
       ],
     },
@@ -214,13 +214,13 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'read; went',
         misconception:
-          '第一空“看英语小说”是停电那一刻正在持续的背景长动作，应用过去进行时 was reading，不能用一般过去时 read。',
+          '一看到 last night 就把两件事都写成一般过去时，没说出灯灭时正在读书。',
       },
       {
         key: 'B',
         label: 'was reading; were going',
         misconception:
-          '第二空“灯突然熄灭（go out）”是一瞬间发生的突发短动作，when 从句必须用一般过去时 went，不能用过去进行时。',
+          '以为两个动作发生在同一时间就都用进行时。这里说的是灯突然熄灭的那一刻。',
       },
       {
         key: 'C',
@@ -230,20 +230,20 @@ const QUESTIONS: Question[] = [
         key: 'D',
         label: 'is reading; went',
         misconception:
-          '句末有明确过去时间 last night，背景动作发生在昨晚，be 动词必须用过去式 was 而不能用现在时 is。',
+          '知道在看书，却用了现在的 is。昨晚正在看书要用 was reading。',
       },
     ],
     correct_option: 'C',
     solving_tip:
-      '先对比前后两个动作的“时长”：看小说是早就开始的持续背景，灯灭了是半路突发的瞬间插曲，再结合 last night 确定过去时态！',
+      '想象一下昨晚灯灭的那一刻，林涛在做什么。',
     explanation:
-      '① 读懂句意：“昨晚灯突然熄灭的时候，林涛正在卧室里看一本英语小说。”\n② 分析第一空（长背景）：在停电那一刻，“看小说”这个动作正在持续进行中，作背景长动作要用过去进行时；主语 Lin Tao 是第三人称单数，且发生在 last night，因此填 was reading（排除 A、D）。\n③ 分析第二空（短插曲）：when 引导的从句中有 suddenly（突然），go out（熄灭）是一瞬间完成的短动作，打断了看书过程，必须用一般过去时 went（排除 B）。\n④ 代入验证：Lin Tao was reading ... when the lights suddenly went out 完美符合“长背景 was doing + when + 短突袭 did”结构，故选 C。',
+      '①昨晚灯突然灭了，当时林涛正在看小说。要说 was reading，A 的 read 没说出当时正在看，D 的 is reading 说的是现在。\n②灯是突然灭的，不是慢慢暗下去的。go out 用过去式 went out，不用 B 的 were going out。\n③连起来是 Lin Tao was reading ... when the lights suddenly went out. 选 C。',
     pitfall_summary:
-      '最容易犯两个错误：① 看到句末 last night 就把两空都选成一般过去时（误选 A）；② 以为同一句话前后时态必须一模一样，把瞬间动作“熄灭”也选成了过去进行时（误选 B）。',
+      '别因为是昨晚的事，就把两个动作都写成一般过去时。先问哪个动作当时正在进行。',
     core_understanding:
-      '记住“长背景、短插曲”常用搭配：早就持续的背景画面用 was / were doing，突然闯进来打断它的瞬间动作用 when + 一般过去时 did。',
+      '说过去正在做某事时突然发生了另一件事，可以用 was 或 were 加动词的 -ing 形式，再用 when 引出那件事。',
     extension_tip:
-      '家长追问：如果想把这句话改用连词 while 开头连接，while 应该放在“林涛看小说”前面，还是放在“灯灭了”前面？（答：必须放在长动作前面：While Lin Tao was reading an English novel, the lights suddenly went out.）',
+      '改用 While 开头，先说看书还是灯灭？（答：先说看书。While Lin Tao was reading an English novel, the lights suddenly went out.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -262,17 +262,17 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入两个英文单词，如 was reading',
     misconception_hint:
-      '圈出精确时刻 at 8:00 last night / at that time，再看并列主语 my parents and I 是单数还是复数！',
+      'at that time 指电话打来的时候。再把 my parents and I 换成 we，想想该配 was 还是 were。',
     solving_tip:
-      '先圈出对话里的两个精确过去时刻信号（at 8:00 last night 和 at that time），再数一数主语 my parents and I 一共有几个人，决定用 was 还是 were！',
+      '找出 at that time 指几点，再看遛狗的是几个人。',
     explanation:
-      '① 读懂对话：“——昨晚八点整我给你打电话，但没人接。——抱歉，那时我和爸妈正在河边遛狗。”\n② 确定过去进行时：前句的 at 8:00 last night（昨晚八点整）和答句的 at that time（在那个时刻）都指向过去某一个精确的时间点，强调电话响起那一刻正在进行的动作，必须用“was / were + V-ing”。\n③ 核对主谓一致：很多同学只盯着紧挨空格的 I 就顺手写 was，但真正的主语是并列结构 my parents and I（爸妈和我，复数，相当于 we），因此助动词必须用复数形式 were，后接 walking。\n④ 复查拼写：walk 直接加 -ing 为 walking，填入 were walking 语法与语境完全吻合。',
+      '①at that time 指昨晚八点电话打来时。回答的是当时正在做什么，要用过去进行时。\n②主语不是单独的 I，而是 my parents and I，相当于 we，用 were。\n③walk 直接加 ing，填 were walking，意思是“当时正在遛狗”。',
     pitfall_summary:
-      '这道题有两大高频失分点：① 只看到空格前面紧挨着代词 I，就掉进“就近假象”错填成 was walking；② 漏写助动词 were，只填了一个分词 walking。',
+      '紧挨着空格的是 I，容易顺手填 was。往前多看两个词，别漏掉爸妈。',
     core_understanding:
-      '遇到“A and I”作主语时，它是两个人以上的复数团队（等于 we），过去进行时的助动词一律用 were，不要被贴在空格前的 I 骗了！',
+      '过去某时正在做的事用 was 或 were 加动词的 -ing 形式。几个人一起做用 were。',
     extension_tip:
-      '家长追问：如果把答句主语改成“那时只有我一个人在河边遛狗（Only I ___ walking our dog at that time）”，助动词该换回什么？（答：换回单数助动词 was！因为第一人称单数 I 在过去进行时中固定搭配 was doing。）',
+      '只有我在遛狗，Only I ___ walking our dog at that time. 怎么填？（答：was。主语只剩 I。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -296,32 +296,32 @@ const QUESTIONS: Question[] = [
         key: 'B',
         label: 'helped; was cleaning',
         misconception:
-          '把两处时间信号弄反了：第一空有精确时刻 at 3:00 p.m. 应用过去进行时，第二空 and then … and went home 表示先擦完桌子、再回家的先后动作，应用一般过去时。',
+          '把三点正在帮忙写成了帮过忙，又把后来擦完桌子说成了正在擦。',
       },
       {
         key: 'C',
         label: 'was helping; was cleaning',
         misconception:
-          '第二空“之后把所有桌子擦干净，然后五点回家”陈述的是昨天下午已经做完的完整事实，并非某一刻正在进行，不能也用过去进行时。',
+          '看到下午三点就把后面的事也当成三点正在做，漏看了 then 和 went home。',
       },
       {
         key: 'D',
         label: 'were helping; cleaned',
         misconception:
-          '时态分工选对了，但第一空主语 She 是第三人称单数，过去进行时助动词必须用 was 而非复数的 were。',
+          '想到老人不止一个就用了 were。帮忙的人是 She，应该配 was。',
       },
     ],
     correct_option: 'A',
     solving_tip:
-      '同一段过去经历里出现了两个不同范围大小的时间词：第一空紧盯精确点 at 3:00 p.m.，第二空紧盯表示先后顺序的 and then … and went home！',
+      '找出下午三点正在做的事，再看 then 后发生了什么。',
     explanation:
-      '① 读懂对话：“——昨天下午你在社区中心见到克拉拉了吗？——见到了。下午三点整她正在帮老人使用智能手机，之后她把所有桌子都擦干净，五点就回家了。”\n② 突破第一空：句中给出了昨天下午的精确时刻点 at 3:00 p.m.，描述说话人当时看到她“正在做”的场景，用过去进行时；主语 She 是单数，填 was helping（排除 B、D）。\n③ 突破第二空：and then（然后）和 and went home at five（五点回了家）说明“擦完所有桌子”和“回家”是一件接一件完成的动作，擦完桌子才回家，应用一般过去时 cleaned（排除 C）。\n④ 对比小结：同一天发生的事，“某点正在做”用 was helping，“做完了某事”用 cleaned，故选 A。',
+      '①下午三点，Clara 正在帮老人用手机。She 指一个人，要说 was helping，D 的 were 不对。\n②B 的 helped 只说帮过忙，没有突出三点看到的情景。后来是擦完桌子再回家，按顺序说 cleaned 和 went。\n③C 的 was cleaning 强调当时正在擦，并没说擦完。这里先填 was helping，再填 cleaned，选 A。',
     pitfall_summary:
-      '不少同学做并列句时容易“一刀切”——要么看问句是 Did you see 就全选过去式，要么看第一空是进行时就把第二空也顺手选成 was cleaning。',
+      '别把整段话都当作三点钟的情景。then 说明已经说到后来的事了。',
     core_understanding:
-      '一般过去时与过去进行时的核心分界线不在“是不是昨天”，而在“是不是精确到某一刻正在进行”：精确时刻点定格画面用 was/were doing，完整做完的事件用 did。',
+      '描述过去某时正在做什么用过去进行时。按顺序说做完了哪些事，常用一般过去时。',
     extension_tip:
-      '家长追问：如果把第一句里的“at 3:00 p.m.”删掉，改成“她上周末去社区中心帮了老人们（She ___ old people last weekend）”，该填 was helping 还是 helped？（答：填一般过去时 helped，笼统过去时间陈述做过的事实。）',
+      '只说上周末去社区中心帮了老人，help 用什么形式？（答：helped。这里只说做过这件事。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -341,7 +341,7 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'While the school bell rang, some students were still chatting in the hallway.',
         misconception:
-          'ring（铃响）是瞬间短动作且用了一般过去时 rang，while 后面只能接延续性动作，此处必须把 While 改为 When。',
+          '把“当……时”都译成 While。说铃响的那一刻，这里要用 When。',
       },
       {
         key: 'B',
@@ -351,7 +351,7 @@ const QUESTIONS: Question[] = [
         key: 'C',
         label: 'I writing an email to my pen pal at nine o’clock last Sunday evening.',
         misconception:
-          '严重漏词：分词 writing 不能单独作谓语动词，必须在主语 I 后面加上过去时助动词 was（I was writing）。',
+          '想到“正在写”就写 writing，漏了过去进行时里的 was。',
       },
       {
         key: 'D',
@@ -360,17 +360,17 @@ const QUESTIONS: Question[] = [
     ],
     correct_options: ['B', 'D'],
     misconception_hint:
-      '逐句排查两件事：① while 后面接的是不是延续性进行动作；② 进行时结构里有没有漏掉助动词 was / were！',
+      '看看 while 后的事能不能持续一段时间。还有，写了 writing，前面是不是还要有 was？',
     solving_tip:
-      '用“两把尺子”逐项扫描：第一把尺子查结构完整性（was / were + doing 缺一不可），第二把尺子查连词（while 后面严禁接瞬间动词过去式）！',
+      '先找可以持续一段时间的动作，再看看动词前有没有漏掉 was 或 were。',
     explanation:
-      '① 诊断 A 项（错误）：the school bell rang（上课铃响）是一瞬间结束的短动作，而连词 while 意为“在……持续期间”，后面只能接延续性动作，应改为 When the school bell rang...。\n② 诊断 B 项（正确）：“妈妈准备早饭”和“爸爸收拾野餐篮”是过去同一时段平行持续的两个长动作，用 While 连接且主从句都用过去进行时（was preparing / was packing），非常地道。\n③ 诊断 C 项（错误）：虽有精确时刻 at nine o’clock last Sunday evening，但直接写 I writing 漏掉了必不可少的助动词 was，不成句子。\n④ 诊断 D 项（正确）：“彼得在公交站等车（was waiting）”是长背景，“看见老朋友（when he saw...）”是突发短动作，符合长短动作标准搭配。故正确选项为 B、D。',
+      '①A 说的是铃响那一刻，不是响铃的整段时间。这里把 While 改成 When 更合适。\n②B 中妈妈做早饭，爸爸收拾野餐篮。两件事同时在进行，用 While 连接没错。\n③C 想说当时正在写邮件，I writing 中间漏了 was。\n④D 中 Peter 正在等车时看见了老朋友，用 was waiting 和 when he saw。选 B、D。',
     pitfall_summary:
-      '学生最容易漏看 A 项句首的 While（误以为只要一边过去式、一边过去进行时就一定对，忘了看 while 接的是哪一边），或漏看 C 项缺少助动词 was。',
+      '别把 when 和 while 都当成“当……时”就随意替换。先看后面说的是一段时间还是某一刻。',
     core_understanding:
-      '一句话看透 when 与 while 的脾气：while 是“挑食大王”，只肯领着延续性的长动作（while + was/were doing）；when 是“全能选手”，领长动作、领突发短动作都可以。',
+      'while 常接持续的动作。说突然发生某事的那一刻，通常用 when。',
     extension_tip:
-      '家长追问：如果坚持用 While（不换成 when）来改对 A 项，可以把 While 移到后半句 some students were still chatting 前面吗？（答：可以！While 必须跟着延续性动作 were chatting：While some students were still chatting in the hallway, the school bell rang. 或 The school bell rang while some students were still chatting in the hallway. 如果不坚持用 While，也可以直接把句首的 While 换成 When：When the school bell rang, some students were still chatting in the hallway.）',
+      'A 保留 while 可以怎么改？（答：The school bell rang while some students were still chatting in the hallway.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -389,17 +389,17 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入动词的正确形式',
     misconception_hint:
-      '前半句 While + was cutting 已经是背景长动作了，后半句“门铃突然响起”是突发短动作，注意 ring 是不规则动词！',
+      '切菜是本来就在做的事。门铃突然响了，要用 ring 的过去式，不是过去分词。',
     solving_tip:
-      '先看前半句 While Aunt Mei was cutting... 已经铺好了正在切菜的“长背景”，后半句带了信号词 suddenly（突然），立刻确定一般过去时并回忆 ring 的不规则过去式！',
+      '把 was cutting 和 suddenly 放在一起看，哪个动作突然发生？',
     explanation:
-      '① 读懂句意：“梅姨正在厨房切菜的时候，门铃突然响了。”\n② 判断动作分工：前半句由 While 引导过去进行时 was cutting（持续长背景），主句中的 the doorbell suddenly ___（门铃突然响起）是半路打断背景的瞬间短动作，必须使用一般过去时，绝不能填 was ringing。\n③ 拼写不规则过去式：动词 ring（响铃）属于典型的 A-B-C 型不规则动词（ring — rang — rung），其一般过去式是 rang，不能按规则变化乱加 -ed 写成 ringed，也不能把过去分词 rung 当过去式填进去。\n④ 代入复查：While Aunt Mei was cutting vegetables..., the doorbell suddenly rang 逻辑与拼写均准确无误。',
+      '①梅姨当时正在切菜。While Aunt Mei was cutting vegetables 说的是这段时间。\n②这时门铃突然响了，强调响起的那一刻，用一般过去时，不填 was ringing。\n③ring 表示“铃响”时，过去式是 rang，过去分词才是 rung。填 rang。',
     pitfall_summary:
-      '两大常见失分原因：① 受前半句 was cutting 的惯性影响，后半句也错填成进行时；② 判断出了一般过去时，却把 ring 的过去式错拼成 ringed 或 rung。',
+      '别一看是过去的事就加 ed。铃响的三个形式是 ring、rang、rung。',
     core_understanding:
-      '在过去进行时的复合句里，不规则动词过去式依然是基本功（ring-rang, begin-began, fall-fell, break-broke）：长背景考 was/were doing，短插曲专考不规则过去式！',
+      '说一件事正在进行时发生了另一件事，突然发生的那件事常用一般过去时。',
     extension_tip:
-      '家长追问：顺便抽背三组同规律的“i 变 a 再变 u”不规则动词：sing（唱）和 swim（游泳）的过去式分别是什么？（答：sing → sang，swim → swam，和 ring → rang 完全同一规律！）',
+      '和 ring 变 rang 类似，sing 和 swim 的过去式怎么写？（答：sang 和 swam。都把中间的 i 换成 a。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -416,17 +416,17 @@ const QUESTIONS: Question[] = [
       '【病句辨析】判断下面这句话是否正确：“While Tom arrived at the train station last night, it was raining heavily outside.”',
     correct_boolean: false,
     misconception_hint:
-      '看清楚连词 While 紧跟的动词 arrived（到达）：它是可以持续一段时间的动作，还是一瞬间完成的动作？',
+      'arrived 是指到站那一刻，还是在去车站的路上走了好长时间？',
     solving_tip:
-      '见到句首的 While 立刻往后盯紧它的谓语动词 arrived——问自己：“到达车站”这个动作能持续进行半小时吗？',
+      '比较一下“到达车站”和“下大雨”，哪件事能持续一阵子？',
     explanation:
-      '① 拆解原句结构：后半句 it was raining heavily outside（外面正下着大雨）是持续进行的背景长动作，时态没问题；问题出在前半句的“While Tom arrived...”。\n② 找出核心病灶：arrive（到达）是一个典型的非延续性（瞬间）动词，“踏进车站”那一刻动作就完成了，不能持续；而连词 while 只能引导延续性动词（且通常搭配进行时），绝不能引导瞬间动词的一般过去时 arrived！\n③ 给出正确改法：把句首的 While 改为 When，即“When Tom arrived at the train station last night, it was raining heavily outside.”（或反过来用 while 引导下大雨：Tom arrived at the train station while it was raining heavily.）。\n④ 结论核对：原句连词与瞬间动词搭配错误，故判断为“错误（false）”。',
+      '①雨当时一直在下，it was raining heavily 没有问题。\n②arrived 说的是到站那一刻。while 表示“在……这段时间里”，放在这里不合适。\n③可以说 When Tom arrived at the train station last night, it was raining heavily outside.\n④也可以让 while 接下雨的过程：Tom arrived at the train station while it was raining heavily. 原句错误。',
     pitfall_summary:
-      '很多同学翻译成中文“当汤姆到达车站时”觉得通顺无比，因为中文的“当……时”不区分 when 和 while，结果忽略了英语中 while 拒接瞬间动词的硬性规定。',
+      '去车站的路上要花时间，但 arrive 只指抵达那一刻。别把两者混在一起。',
     core_understanding:
-      '遇到中文的“当……的时候”先别急着写 while！先看从句动词：是 arrive / ring / stop / begin / see 这类瞬间动作时，只能选 when；只有 walk / read / wait / rain 这类持续动作才能用 while。',
+      '说“到达时”常用 when，表示“在下雨期间”可以用 while。',
     extension_tip:
-      '家长追问：如果把前半句改成“汤姆正在去火车站的路上走着时（___ Tom was walking to the train station）”，前面可以用 While 吗？（答：完全可以！was walking 是持续进行的动作，While 和 When 都能用。）',
+      '改成“汤姆正走向车站时”，能用 While 吗？（答：能。Tom was walking to the station 说的是一个过程，用 While 或 When 都可以。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -449,17 +449,17 @@ const QUESTIONS: Question[] = [
     ],
     correct_order: ['c3', 'c4', 'c1', 'c2'],
     misconception_hint:
-      '过去进行时的特殊疑问句主干是“What + were + 主语 + doing + 地点”，最后接 when 引导的突发事件从句！',
+      '问当时在做什么，要把 were 放在 the boys 前面。暴雨开始的时间放在 when 后。',
     solving_tip:
-      '先找大写开头的特殊疑问句排头兵（What + were + 主语），紧接着把拆开的现在分词 doing 拼完整，最后排 when 引导的时间状语从句！',
+      '先排出“男孩们正在做什么”，再加上暴雨开始的时间。',
     explanation:
-      '① 确定句首疑问主干：c3（What were the boys）以大写疑问词 What 开头，且把过去进行时的助动词 were 提到了主语 the boys 前面，构成特殊疑问语序开头，排第 1 位。\n② 补全进行时核心分词：助动词 were 和主语 the boys 后面必须紧跟现在分词 doing 才能构成完整的过去进行时谓语（were ... doing），连同地点状语 on the playground，因此 c4 排第 2 位。\n③ 引出突发时间从句：主句“男孩们正在操场上做什么”搭好后，用连词 when 引出突发事件的主语 the heavy rain，故 c1 排第 3 位。\n④ 收尾谓语与问号：从句主语 the heavy rain 后接一般过去时谓语 suddenly started? 并以问号收尾，故 c2 排第 4 位。整句为：What were the boys doing on the playground when the heavy rain suddenly started?',
+      '①用 What 提问，把 were 放到 the boys 前面，先排 What were the boys。\n②接上 doing on the playground，才说完整“当时在操场上做什么”。\n③when 后面先放 the heavy rain，再放 suddenly started?，表示暴雨突然开始时。\n④顺序是 c3、c4、c1、c2。整句是 What were the boys doing on the playground when the heavy rain suddenly started?',
     pitfall_summary:
-      '容易犯两类语序错误：① 把 when 从句硬塞进 were the boys 和 doing 中间，拆散了主句谓语；② 忘记过去进行时疑问句里 doing 必须留在主语 the boys 后面。',
+      '别把后面的 when 也当成提问。它只交代时间，后面先放主语，再放动词。',
     core_understanding:
-      '过去进行时特殊疑问句模板：“疑问词（What / Where）+ was / were + 主语 + doing (+ 地点) + when 从句？”助动词 was/were 往前跑，分词 doing 留原地！',
+      '问过去正在做什么，可以说 What was 或 What were，再接主语和 doing。',
     extension_tip:
-      '家长追问：如果把这道问句放进宾语从句“老师问暴雨开始时男孩们正在做什么（The teacher asked ___）”，c3 里的 were the boys 要怎么调语序？（答：调回陈述语序 what the boys were doing...，把 were 放回主语后面！）',
+      '把问题接在 The teacher asked 后面，were 放在哪儿？（答：放在 the boys 后，写 The teacher asked what the boys were doing ...）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -506,17 +506,17 @@ const QUESTIONS: Question[] = [
       { left_id: 'l4', right_id: 'r2' },
     ],
     misconception_hint:
-      '重点防住两个易错点：① 第一人称 I 在过去时中配 was 绝不配 were（小心干扰项 were tidying）；② when 后面的突发“灯灭”用一般过去时！',
+      '第一句的 I 要配 was 还是 were？最后一句已经有 waiting，问句开头还缺什么？',
     solving_tip:
-      '每句先看“长动作还是短动作”确定用进行时还是过去式，再用“放大镜”核对主语是单数（I / Emma → was）还是复数（the twins → were）！',
+      '先看主语是谁，再看句子是在提问还是在讲事情。',
     explanation:
-      '① 配对第 1 句（l1 → r4）：有精确过去时刻 At 9:00 last Saturday morning 且被敲门声打断，“整理书架”是持续背景长动作；主语 I 固定搭配单数过去助动词 was，故配 was tidying（排开错误搭配 I 的干扰项 r3 were tidying）。\n② 配对第 2 句（l2 → r1）：While 引导持续长动作“制作火箭模型”，主语 the twins（双胞胎，两个人）是复数名词，助动词用 were，故配 were making。\n③ 配对第 3 句（l3 → r5）：前半句 were listening 是背景长动作，when 引导的后半句中 lamp suddenly ___ out（台灯突然熄灭，go out）是突发瞬间短动作，用一般过去时 went。\n④ 配对第 4 句（l4 → r2）：句末有 at that time yesterday 和问号，主语 Emma 后已有现在分词 waiting，句首缺单数助动词构成一般疑问句，配大写 Was。',
+      '①第 1 句说敲门时我正在整理书架。I 和 was 搭配，选 r4 的 was tidying，不选 r3 的 were tidying。\n②第 2 句说双胞胎当时正在做模型。两个人用 were making，配 r1。\n③第 3 句说听的时候灯突然灭了。go out 用过去式 went out，配 r5。\n④第 4 句问 Emma 昨天那时是不是在等。已有 waiting，句首只缺 Was，配 r2。',
     pitfall_summary:
-      '最容易错的两处：① 受现在时 I 不用 is 的干扰，在过去时里误以为 I 要配 were 而错选 r3（were tidying）；② 没认出 the twins（双胞胎）是复数主语。',
+      '看见过去的时间别急着填完整的过去进行时。若已有 waiting，就只缺 was 或 were。',
     core_understanding:
-      '过去进行时人称速记口诀：“单数和 I 都归 was 管，复数和 you 全归 were 管；一般疑问把 was/were 提句首，突发短动作直接用过去式 did”。',
+      '过去进行时中 I、he、she、it 常配 was，you、we、they 配 were。提问时把 was 或 were 放到主语前。',
     extension_tip:
-      '家长追问：把第 4 句“Was Emma waiting for her piano teacher?”作否定回答，应该怎么答？（答：No, she wasn’t. 用 Was 提问就用 was / wasn’t 回答，不要答成 didn’t！）',
+      '问 Was Emma waiting for her piano teacher? 怎么简短回答？（答：Yes, she was. 或 No, she wasn\'t.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -560,7 +560,7 @@ const QUESTIONS: Question[] = [
         label:
           '把第 3 步改为：保留 while 位置不变，把后面改成进行时 Dad was watching the news while the phone was suddenly ringing.',
         misconception:
-          '“电话突然响起”是打断看新闻的突发短插曲，并非与看新闻平行持续的背景动作，强行改成进行时违背了原句的长短动作逻辑。',
+          '以为把 rang 改成 was ringing 就能接 while，却把突然响起说成了正在响。',
       },
       {
         key: 'B',
@@ -572,29 +572,29 @@ const QUESTIONS: Question[] = [
         label:
           '把第 3 步改为：把 while 移到句首并将从句改为过去式 While Dad watched the news, the phone suddenly rang.',
         misconception:
-          '虽然把 while 移到了看新闻前面，却误把持续背景动作改成了一般过去时 watched，丢掉了昨晚八点“正在看”的过去进行时要求。',
+          '把 while 移到了看新闻前面，却没保留“当时正在看”的意思。',
       },
       {
         key: 'D',
         label:
           '把第 3 步改为：把 while 移到句首并写成 While Dad were watching the news, the phone suddenly rang.',
         misconception:
-          '连词 while 的位置调对了，但主语 Dad 是第三人称单数，助动词必须保持 was，改成复数 were 造成了主谓不一致。',
+          '把 while 放对了，却把 Dad 当成多人。只有爸爸一个人，要用 was。',
       },
     ],
     correct_option: 'B',
     misconception_hint:
-      '前两步长短判断和时态拼写都对，重点检查第 3 步：连词 while 到底应该领着“长背景”还是领着“短插曲”？',
+      '前两步分别写出了正在看新闻和电话突然响起。再想想 while 应该放在哪件事前面。',
     solving_tip:
-      '顺着小宇的推导往下查：第 1 步分清长短、第 2 步定准时态都没毛病，重点盯住第 3 步他把连词 while 贴在了哪个动作前面！',
+      '看看 while 后面接的是看新闻的过程，还是电话响起的那一刻。',
     explanation:
-      '① 核验前两步（s1、s2 均正确）：小宇准确判断出“看新闻”是长背景（Dad was watching the news）、“电话突然响起”是突发短动作（the phone suddenly rang），时态和动词变形完全正确。\n② 定位首错步骤（s3 出错）：连词 while 的核心语法约束是“在……持续期间”，它必须紧贴并引导延续性的长动作从句，绝不能放在瞬间短动作 the phone suddenly rang 前面！小宇受中文“爸爸正看新闻，这时……”的语序影响，误把 while 安在了后半句突发动作前。\n③ 对比修正方案：必须让 while 引导“爸爸正在看新闻”这一长背景从句，主句写突发短动作，即 While Dad was watching the news, the phone suddenly rang（也可写 The phone suddenly rang while Dad was watching the news），对应 B 项；A 项篡改了突发语义，C 项丢了进行时，D 项错用了复数 were。',
+      '①第 1、2 步用 Dad was watching the news 说爸爸正在看新闻，用 the phone suddenly rang 说电话突然响了，都对。\n②第 3 步把 while 放到了电话突然响起之前。这里要说“在爸爸看新闻期间”，while 应该放在 Dad 前。\n③A 把突然响起改成了正在响。C 没说出爸爸当时正在看，D 的 Dad 是一个人，不能配 were。\n④最早错在第 3 步。改成 While Dad was watching the news, the phone suddenly rang. 选 B。',
     pitfall_summary:
-      '这是八年级句型转换题的头号陷阱：学生背熟了“一边进行时、一边过去式”，合并句子时却随便把 while 往两句中间一塞，忘了检查 while 后面跟的到底是长动作还是短动作！',
+      '中文先说“爸爸在看新闻”，再说“这时电话响了”。别把“这时”直接换成 while。',
     core_understanding:
-      '合并句子口诀：“用 when 放短动作前（...was doing when...did），用 while 必放长动作前（While...was doing, ...did）”——连词跟对主人比背时态更关键！',
+      'while 后面说的是持续一段时间的事，这件事不一定排在句子的后半段。',
     extension_tip:
-      '家长追问：如果这道题要求不放句首，必须把 while 放在句子中间合并，应该怎么调换前后两句的顺序？（答：把突发短动作放前面作主句，while 领着长动作放后面：The phone suddenly rang while Dad was watching the news.）',
+      '把 while 放在中间怎么说？（答：The phone suddenly rang while Dad was watching the news.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -620,19 +620,19 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'What a; Although; but',
         misconception:
-          '连踩两处高频易错点：advice 是不可数名词不能加冠词 a；且英语中 although 与 but 绝不能在同一个复合句中同时使用。',
+          '想到一条建议就加了 a，又把“虽然……但是……”两个词都译了出来。advice 不可数，Although 后也不再用 but。',
       },
       {
         key: 'B',
         label: 'What an; Although; /',
         misconception:
-          'advice（建议）是不可数名词，前面不能加任何不定冠词 a/an（即便后接可数单数，useful 以辅音音素 /j/ 开头也不用 an）。',
+          '看见 useful 以 u 开头就选 an。这里 advice 不可数，根本不需要冠词。',
       },
       {
         key: 'C',
         label: 'How; /; but',
         misconception:
-          '第一句括掉主谓 Miss Lin gave us 后，感叹部分 useful advice 的中心词是名词 advice，必须用 What 引导而不能用 How。',
+          '只看见形容词 useful 就选了 How，没注意后面还有名词 advice。',
       },
       {
         key: 'D',
@@ -641,15 +641,15 @@ const QUESTIONS: Question[] = [
     ],
     correct_option: 'D',
     solving_tip:
-      '第一空先把句末主谓“Miss Lin gave us”括掉，看尾巴上的 advice 可不可数；后两空紧盯“虽然……但是……”在英语里能不能同时填两个连词！',
+      '先找 useful 在说什么，再看后两句话是怎样连起来的。',
     explanation:
-      '① 突破第一空（感叹句）：在 “___ useful advice Miss Lin gave us...” 中，从后往前括掉主语和谓语 `(Miss Lin gave us before the debate)`，剩下 `useful advice`，落脚在名词 advice 上，确定 What（排除 C）；又因为 advice（建议）是经典不可数名词，前面严禁加 a 或 an，只填 What（排除 A、B）。\n② 突破后两空（让步连词）：答句前后两个分句“起初我们很紧张”与“最终赢得了一等奖”构成让步转折关系；根据英语“两个分句只需一个连接词”规则，句首填了从属连词 Although，主句前就绝不能再填并列连词 but，必须留空（/）。\n③ 综合核验：What useful advice...! 与 Although..., we won... 全部合乎课标句法规范，故选 D。',
+      '①Miss Lin gave us 前面是 useful advice，感叹的是“多有用的建议”。有名词 advice，用 What，不用 C 的 How。\n②advice 不可数，不能因为中文说“一条建议”就加 a 或 an，A、B 都不对。\n③起初很紧张，最后却获了一等奖。前面用了 Although，后面就不再加 but。填 What、Although，最后一空不填，选 D。',
     pitfall_summary:
-      '最容易被 useful 迷惑：很多同学光顾着想“useful 开头是用 a 还是 an”，却忘了先看后面的中心名词 advice 根本不可数，压根儿不用冠词！',
+      '别见到 useful 就选 How。再往后看，还有名词 advice。',
     core_understanding:
-      '做感叹句一定坚持“先看中心名词可不可数，再看形容词首音素定 a/an”；做复合句一定坚持“有 although 无 but，有 because 无 so”。',
+      '感叹名词短语常用 What。用 although 表示“虽然”时，后面不用 but 再连一次。',
     extension_tip:
-      '家长追问：如果把第一句里的不可数名词 advice 换成它的可数同义词 suggestion（一条建议），句首应该改成什么？（答：改成 What a useful suggestion! 因为 suggestion 可数单数，且 useful 以辅音音素 /j/ 开头用 a。）',
+      '把 advice 换成一条建议 suggestion，开头怎么说？（答：What a useful suggestion! 这里 suggestion 可以数，useful 的开头是辅音 /j/。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -668,17 +668,17 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入 What 或 How',
     misconception_hint:
-      '把主语 it 及后面的谓语和状语全部括掉，看看横线后面剩下的唯一核心词是什么词性！',
+      '先把 it was snowing 和后面的词遮住。空后剩下的 heavily 是名词，还是说明雪下得怎么样？',
     solving_tip:
-      '别被句尾长长的 museum 干扰！先找到感叹句真正的主语 it 和谓语 was snowing 把后半截一把切掉，看留下的 heavily 是名词还是副词！',
+      '先找到主语 it，看看它前面剩下什么词。',
     explanation:
-      '① 读懂句意：“当我们走出博物馆时，外面的雪下得真大啊！”\n② 执行“断尾括主谓”：句中感叹的主体句是 “___ heavily it was snowing outside”，其中 it 是主语，was snowing 是过去进行时谓语（when... 是后面附带的时间状语从句）；把主谓及后面成分 `(it was snowing outside when...)` 全部括掉。\n③ 看词尾定感叹词：括号前面只剩下一个副词 heavily（猛烈地、大量地，用来修饰动词 snowing），没有任何中心名词；根据“落脚在形容词或副词上用 How”规则，横线处只能填 How。\n④ 对比检验：如果原句写的是 “___ heavy snow it was!”，中心词是不可数名词 snow 才填 What；此处是副词 heavily + 主语 it + 谓语 was snowing，填 How 完全正确。',
+      '①这句话说走出博物馆时，外面的雪下得真大。it was snowing 说的是当时正在下雪。\n②it 前面只有 heavily，说明雪下得有多大。它是副词，前面用 How。\n③如果说 heavy snow，才是感叹名词 snow，用 What。这里是 How heavily it was snowing ...，填 How。',
     pitfall_summary:
-      '部分同学看到句中有 snowing 或 museum 就误以为感叹的是名词而填了 What，没有养成“先找主语 it 切开前后”的标准习惯。',
+      'snowing 是动词的一部分，不是名词 snow。别因为中文有“雪”就填 What。',
     core_understanding:
-      '不管感叹句后面拖着多长的状语从句，只要找到紧跟感叹部分的主语（it / the boy / she）切一刀：刀左边只剩形容词或 `-ly` 副词，永远填 How！',
+      '感叹动作做得怎么样，用 How 加副词，如 How heavily it was snowing!',
     extension_tip:
-      '家长追问：把这句改成感叹名词短语“多么大的一场雪啊：___ heavy snow it was!”，横线上该改填什么？（答：改填 What！因为 snow 作名词“雪”不可数，不加 a，用 What heavy snow it was!）',
+      '改成 ___ heavy snow it was! 要填什么？（答：What。snow 在这里不可数，不加 a。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -698,7 +698,7 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'and; Because; so',
         misconception:
-          '第一空前后是“快穿雨衣，否则会淋湿”的反面警告，不能用顺承好结果的 and；后两空更犯了 because 与 so 叠用的语法错误。',
+          '把“否则会淋湿”当成照做的结果用了 and，还把 Because 和 so 一起用了。',
       },
       {
         key: 'B',
@@ -708,26 +708,26 @@ const QUESTIONS: Question[] = [
         key: 'C',
         label: 'or; Because; so',
         misconception:
-          '英语复合句严守“双句单连词”原则，既然句首已经用了原因连词 Because，后面主句前就绝不能再重复使用结果连词 so。',
+          '第一空知道用 or，却把中文“因为……所以……”的两个连词都写了出来。',
       },
       {
         key: 'D',
         label: 'but; Although; /',
         misconception:
-          '“祈使句 + 否则（坏结果）”固定用并列连词 or 而不用 but；且第二句“冷雨天流感易传播”与“必须保暖”是因果关系而非让步转折关系。',
+          '看见穿雨衣和淋湿就想到转折，没看出是在警告不穿的后果。后面说的也是原因，不是让步。',
       },
     ],
     correct_option: 'B',
     solving_tip:
-      '第一句认准“祈使句，+ ___ + 将来坏结果”固定句型；第二句先扫一眼前后因果逻辑，再死守“Because 和 so 不共戴天”规则！',
+      '先想想淋湿是穿上雨衣的结果，还是不穿的结果。',
     explanation:
-      '① 突破第一空（祈使句并列连词）：前半句“Hurry up and put on your raincoat（快穿上雨衣）”是祈使句，后半句“you will get all wet（你会浑身淋透）”是不按前面做就会引发的负面警告结果，对应固定句型“祈使句，or + 陈述句”（否则……），因此第一空填 or（排除 A、D）。\n② 突破后两空（因果单连词）：“冷雨天流感容易传播”是原因，“我们必须注意保暖”是结果，属于前因后果逻辑；英语连接两个分句只能用一个连词，句首用了从属连词 Because 引出原因，主句前就绝不能再填并列连词 so，第二空填 Because、第三空不填（/），排除 C。\n③ 代入通读，逻辑严密、句法规范，故选 B。',
+      '①不赶紧穿雨衣才会淋湿。这里要说“否则”，用 or。A 的 and 像是穿了才会湿，D 的 but 只表示转折。\n②冷雨天流感容易传播，所以要保暖。前面用 Because 说原因，后面直接说结果，C 多了 so。\n③三处依次是 or、Because、不填，选 B。',
     pitfall_summary:
-      '做第二句时，同学心里默念中文“因为流感容易传播，所以我们必须保暖”太顺口了，一不留神就会落入 C 项 Because...so... 的母语负迁移陷阱！',
+      '中文常说“因为……所以……”，英文不要把 because 和 so 一起搬进同一句话里连接这两部分。',
     core_understanding:
-      '记牢两组并列与复合句规则：① “祈使句 + and（那么，迎好结果）/ or（否则，防坏结果）”；② “有 because 没 so，有 although 没 but”。',
+      '提醒别人做一件事，再说不照做的后果，可以用“祈使句，or ...”。',
     extension_tip:
-      '家长追问：如果第二句第一空不填词（/），想把连词放在第二空表达“因此我们必须保暖”，该填哪个词？（答：第一空不填，第二空填 so：The flu spreads easily..., so we must keep warm.）',
+      '去掉 Because，在结果前加哪个词？（答：so，如 Flu spreads easily in cold, wet weather, so we must keep warm.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -751,7 +751,7 @@ const QUESTIONS: Question[] = [
         key: 'B',
         label: 'Although the pocket dictionary looks thin, but it covers over ten thousand words.',
         misconception:
-          '句中同时出现了从属连词 Although 和并列连词 but，违反英语“两句一连词”规则，必须删去其中一个。',
+          '照着中文把“虽然”和“但是”都写了出来。用了 Although 就不用再加 but。',
       },
       {
         key: 'C',
@@ -761,22 +761,22 @@ const QUESTIONS: Question[] = [
         key: 'D',
         label: 'How a wonderful science show the eighth-graders put on yesterday!',
         misconception:
-          '括掉主谓 the eighth-graders put on yesterday 后，核心是可数单数名词短语 a wonderful science show，感叹名词必须用 What 而不能用 How（How 后不直接跟 a + adj. + 名词）。',
+          '看到 wonderful 就用了 How，却忽略后面的 show。感叹一场表演要用 What a。',
       },
     ],
     correct_options: ['A', 'C'],
     misconception_hint:
-      '重点核查四处细节：① fun 可不可数；② although 有没有偷配 but；③ honest 首音素是不是元音；④ How 后面能不能跟“a + 形容词 + 名词”！',
+      '先看 fun 能不能数，再听 honest 的第一个音。还有，although 和 but 要不要都用？',
     solving_tip:
-      '逐项过筛：查感叹句时先括掉主谓看中心词和冠词（特别留意 fun 和 honest），查复合句时数一数两个分句之间是不是多塞了死对头连词！',
+      '先找感叹的名词，再检查有没有两个词重复连接同一对分句。',
     explanation:
-      '① 诊断 A 项（正确）：括掉主谓及状语 `(the children had making paper lanterns together)`（来自短语 have fun doing sth.），前面核心词组是 `great fun`；fun（乐趣、开心事）是高频不可数名词，前面不加 a，用 What great fun...! 完全正确。\n② 诊断 B 项（错误）：前半句用了让步连词 Although，后半句又重复加了转折连词 but，属于典型的双连词病句。\n③ 诊断 C 项（正确）：括掉句末主谓 `(our teammate Sam is)` 后剩下可数单数名词短语 `honest boy`，且 honest 首字母 h 不发音、以元音音素 /ɒ/ 开头，不定冠词必须用 an（What an honest boy...!），完全合乎语法。\n④ 诊断 D 项（错误）：中心词是单数名词 show，前面有冠词 a，应为 What a wonderful science show...!（若用 How 需写 How wonderful a science show...!，绝无 How a wonderful... 结构）。故正确选项为 A、C。',
+      '①A 感叹做灯笼很有趣。fun 在这里不可数，What great fun 不加 a，写得对。\n②B 想说词典虽然薄，收词却很多。已有 Although，就要去掉 but。\n③C 里 boy 是可数名词单数，honest 的 h 不发音，开头是元音，What an honest boy 写得对。\n④D 感叹的是一场精彩的科学表演。要说 What a wonderful science show，不能说 How a wonderful ...。选 A、C。',
     pitfall_summary:
-      'A 项的 fun 最容易被学生误当成可数名词（误以为少了个 a 而不敢选 A）；C 项的 honest 开头字母是 h，粗心的同学容易误以为该用 a honest。',
+      '别只看 honest 的第一个字母。读出第一个音，就知道为什么用 an。',
     core_understanding:
-      '两个必背语音与词法特例：① fun 永远不可数（What great fun! 绝不加 a）；② 定 a / an 看“读音音素”不看拼写字母——honest / hour 元音音素开头用 an，useful / university 辅音音素 /j/ 开头用 a！',
+      '感叹一个人或一件东西时，常用 What a 或 What an。选 a 还是 an 要听后面那个词的第一个音。',
     extension_tip:
-      '家长追问：既然 hour（小时）的 h 也不发音，“多么宝贵的一个小时啊！”用英语感叹句该怎么说？（答：What a valuable hour! 注意冠词紧挨的是 valuable 辅音开头用 a；如果是“多么漫长的一小时：What an hour!”紧挨 hour 才用 an！）',
+      '“多么宝贵的一个小时”里 hour 的 h 不发音，该用 an 吗？（答：What a precious hour! 冠词后紧接着 precious，开头是辅音，所以用 a。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -795,17 +795,17 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入两个英文单词，如 What a',
     misconception_hint:
-      'dictionary 是可数名词单数；特别小心紧跟冠词的单词 useful 第一个发音音素是辅音 /j/ 还是元音！',
+      '先想 dictionary 是一本还是几本，再听 useful 开头的音和 you 像不像。',
     solving_tip:
-      '第一步括掉句末的 it is 确认尾巴是可数单数名词 dictionary；第二步在嘴边读一读 useful 的第一个音（/ˈjuːsfəl/），拍板用 a 还是 an！',
+      '先看 dictionary 能不能数，再读出 useful 的第一个音。',
     explanation:
-      '① 切掉主谓看尾巴：把句末的主语和系动词 `(it is)` 括起来，前面剩下 `useful dictionary`，中心词 dictionary（词典）是可数名词单数，因此必须选用 “What + a / an + 形容词 + 单数可数名词” 结构（去掉原陈述句里的程度副词 very）。\n② 辨音素定冠词：不定冠词选 a 还是 an，取决于后面紧挨着的单词 useful 的起始**发音音素**，而不是拼写首字母！useful 虽然以元音字母 u 开头，但它的读音是 /ˈjuːsfəl/，起始音素是半元音（归属辅音音素）/j/，和 you 的首音一样，因此必须用冠词 a，绝不能写 an。\n③ 拼装核对：填入 What a，整句 What a useful dictionary it is! 结构与语音规则完全正确。',
+      '①把 it is 放到句末，去掉 very。感叹的是一本有用的词典，dictionary 是可数名词单数，用 What 加 a 或 an。\n②useful 虽然以字母 u 开头，但开头的音是 /j/，和 you 一样，是辅音，所以用 a。\n③整句是 What a useful dictionary it is! 两个空填 What a。',
     pitfall_summary:
-      '这道题是八年级期中期末的高频“假元音”陷阱：十个错题里有九个看到字母 u 就条件反射写成了 What an useful dictionary！',
+      '别一看见字母 u 就写 an。useful 开头读起来像 you，要用 a。',
     core_understanding:
-      '冠词选 a / an 只听“耳朵”不看“眼睛”：读作 /juː/ 开头的 u 家族（a useful book / a university / a European town）一律用 a；读作 /ʌ/ 开头的 u 家族（an umbrella / an unusual day / an ugly duck）才用 an！',
+      '选 a 或 an 看紧接着的那个词的读音，不看首字母。',
     extension_tip:
-      '家长追问：如果把 useful 换成 unusual（不寻常的），“多么不寻常的一天啊（___ ___ unusual day it is!）”前两个词该填什么？（答：填 What an！因为 unusual 读作 /ʌnˈjuːʒuəl/，开头是真正的元音音素 /ʌ/。）',
+      '“多么不寻常的一天”怎么说？（答：What an unusual day! unusual 的第一个音是元音 /ʌ/。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -822,17 +822,17 @@ const QUESTIONS: Question[] = [
       '【病句辨析】判断下面这句话在语法上是否正确：“Although the physics experiment was quite difficult, Claire still finished it patiently, and what fine work she did!”',
     correct_boolean: true,
     misconception_hint:
-      '冷静检查两个容易误判的地方：① still 是连词还是副词，能不能和 Although 共存？② work 表示“工作/作业成果”时可不可数？',
+      'still 是“仍然”，它会像 but 那样连接两句话吗？再看看 work 在这里能不能数。',
     solving_tip:
-      '不要一看见 Although 后面有个表转折语气的词就喊错！先分清主句里的 still 是不是连词 but，再查句末的 work 可不可数！',
+      '先比较 still 和 but 的作用，再看 work 在这里是什么意思。',
     explanation:
-      '① 检验前半句连词搭配（正确）：英语严禁把从属连词 Although 与并列连词 but 叠用，但句中主句使用的是 still（仍然）——still 是**副词**而非连词，并不承担连接分句的语法功能，在英语里 “Although ..., ... still ...” 是非常地道的标准搭配！\n② 检验后半句感叹结构（正确）：由并列连词 and 引出的感叹分句 “what fine work she did” 中，括掉主谓 `(she did)` 后中心词是 work（工作、作业成果）；work 作此义时是不可数名词（可数同义词是 job，作品才可数），前面不加冠词 a，直接用 what fine work 完全合乎语法。\n③ 综合判定：全句没有任何语法错误，故判断为“正确（true）”。',
+      '①Although 已经连接了两部分。still 只是副词，表示“仍然”，不是另一个连词 but，所以可以保留。\n②what fine work she did 感叹的是工作做得好。work 在这里不可数，不用加 a。\n③两处都说得通，判断为正确。',
     pitfall_summary:
-      '很多背规则过猛的同学容易出现两处“矫枉过正”的误判：① 把合法的副词 still 冤枉成了违禁连词 but；② 把不可数名词 work 和可数名词 job 混淆，误以为漏了冠词 a。',
+      '别把 still 当成 but 删掉。still 说的是尽管实验难，仍然做到了。',
     core_understanding:
-      '精细区分两条边界：① “Although 禁配连词 but，但欢迎副词 still（仍然）和副词 yet（然而）”；② “work（工作/活儿）不可数说 What hard work!，job（一份职业/差事）可数才说 What a good job!”。',
+      'although 和 but 不一起连接同一对分句，但 although 后面的主句可以用 still 表示“仍然”。',
     extension_tip:
-      '家长追问：如果把句末感叹句里的 work 换成可数名词 job，“她干得多漂亮啊！”英语口语里怎么感叹？（答：What a good job she did! 或简略说 What a good job! 因为 job 可数单数，必须加 a。）',
+      '换成 job，怎样夸人干得漂亮？（答：What a good job! job 可以数，这里要加 a。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -855,17 +855,17 @@ const QUESTIONS: Question[] = [
     ],
     correct_order: ['c3', 'c1', 'c4', 'c2'],
     misconception_hint:
-      '主句按“How + 副词 + 主语 + 谓语”顺序排列，逗号后面接单连词 although 引导的让步从句！',
+      '先说英语讲得多流利，再用 although 交代学英语的时间有多短。别把感叹句排成问句。',
     solving_tip:
-      '先找大写开头的感叹词块（How + 副词）放句首，紧跟它所修饰的“主语 + 实义动词”分句，再用连词 although 引出后半句并以感叹号收尾！',
+      '先找感叹“多么流利”的词块，再找带感叹号的结尾。',
     explanation:
-      '① 确定感叹句排头兵：四个词块中只有 c3（How fluently）首字母大写，把感叹词 How 与修饰说英语流利程度的副词 fluently 整体提至句首，排第 1 位。\n② 紧接感叹句主谓宾：按 “How + 副词 + 主语 + 谓语 (+ 宾语)” 固定陈述语序，fluently 修饰的是“她说英语”，且 c1（she speaks English,）末尾带逗号用于隔开主从句，故 c1 排第 2 位。\n③ 连接让步状语从句：主句完成后，不需要加 but，直接由单个从属连词 although 引出让步从句主干 she has learned it（虽然她学英语……），故 c4 排第 3 位。\n④ 时间段与感叹号收尾：现在完成时 has learned it 后接持续时间段 for only two years! 并以感叹号结束全句，故 c2 排第 4 位。整句为：How fluently she speaks English, although she has learned it for only two years!',
+      '①fluently 说明说英语有多流利。How fluently 放在开头。\n②接上“she speaks English,”，先说谁，再说做什么。\n③although 引出“虽然只学了两年”，先排 although she has learned it，不再加 but。\n④for only two years! 放最后。顺序是 c3、c1、c4、c2，整句是 How fluently she speaks English, although she has learned it for only two years!',
     pitfall_summary:
-      '容易排错的地方是把 How fluently 和后面带 although 的分句直接拼在一起，忘了感叹副词 fluently 必须紧挨着它所修饰的主句“she speaks English”。',
+      '感叹句不是问句。How fluently 后直接接 she speaks，不用把助动词提到前面。',
     core_understanding:
-      'How 感叹副词的标准语序：“How + 副词（fluently / fast / hard）+ 主语 + 实义动词”——注意后面必须是“主语在前、动词在后”的陈述语序，不能写成疑问语序 does she speak！',
+      'How 加副词可以感叹动作做得怎么样，后面接主语和谓语。',
     extension_tip:
-      '家长追问：在这句“How fluently she speaks English!”里，为什么用副词 fluently 而不用形容词 fluent？（答：因为主句谓语 speaks 是实义动作动词，“说得流利”修饰动作用副词 fluently；如果是“她的英语很流利：How fluent her English is!”系动词 is 才配形容词 fluent。）',
+      'How fluently she speaks English! 为什么不用 fluent？（答：这里说她讲得怎么样，用副词。说她的英语流利才用 Her English is fluent.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -912,17 +912,17 @@ const QUESTIONS: Question[] = [
       { left_id: 'l4', right_id: 'r2' },
     ],
     misconception_hint:
-      '特别对比第 3 句和第 4 句：虽然空格后第一个词都是 creative，但把各自的主谓括掉后，第 3 句还剩 idea，第 4 句只剩 creative！（另注意 experience 表“一次经历”时可数！）',
+      '第 3、4 句都有 creative。哪句把 creative 和 idea 放在一起，哪句只说海报看起来怎么样？',
     solving_tip:
-      '不要只看空格后面第一个形容词就瞎选！每句务必从句末把“主语 + 谓语”用括号框死，看括号左边最后一个词到底是名词还是形容词！',
+      '把每句的主语和后面部分先遮住，看看前面还有没有名词。',
     explanation:
-      '① 配对第 1 句（l1 → r3）：括掉主谓 `(the climbers met near the mountain top)`，剩下名词短语 `terrible weather`；weather（天气）是不可数名词，不能加 a/an，配 What。\n② 配对第 2 句（l2 → r1）：括掉形式主谓及不定式 `(it was to camp in the desert)`，剩下 `unusual experience`；experience 表“经验”不可数，但此处表“一次露营经历”是可数单数名词，且 unusual 以元音音素 /ʌ/ 开头，配 What an。\n③ 配对第 3 句（l3 → r5）：括掉主谓 `(Leo shared at our class meeting)`，剩下 `creative idea`；idea 是可数单数名词，且 creative 以辅音音素 /k/ 开头，配 What a（排除错误混搭干扰项 r4 How a）。\n④ 配对第 4 句（l4 → r2）：句中 `the poster (designed by Group Two)` 整体是主语，`looks` 是系动词谓语；把整串主谓括掉后，前面只剩一个形容词 `creative` 作 looks 的表语，没有中心名词，故配 How！',
+      '①第 1 句的 terrible weather 中，weather 不可数，用 What，配 r3。\n②第 2 句的 experience 指一次经历，能数。unusual 以元音开头，用 What an，配 r1。\n③第 3 句的 idea 是可数名词单数。creative 以辅音 /k/ 开头，用 What a，配 r5，不用 r4 的 How a。\n④第 4 句的主语是整张海报，前面只剩形容词 creative，用 How，配 r2。',
     pitfall_summary:
-      '最精彩也最易错的对比在第 3、4 句和第 2 句：① 第 4 句看到 the poster 是名词就误以为填 What，没发现 the poster 其实是系动词 looks 的主语；② 第 2 句死背 experience 不可数，忘了它表“一次经历”时是可数名词。',
+      'experience 说“经验”时不可数，这里是“一次露营经历”，可以加 an。',
     core_understanding:
-      '掌握两组高阶辨析：① 同一形容词开头（如 creative），后带中心名词归 What a（creative idea），后接“主语 + 系动词”归 How（creative + the poster looks）；② experience 作“经验”不可数，作“一次经历”可数！',
+      '感叹名词短语用 What。只感叹形容词或副词时用 How。',
     extension_tip:
-      '家长追问：“王老师教学经验真丰富（___ rich experience Mr. Wang has in teaching!）”这里的 experience 表示“经验”，前面该用 What 还是 What a？（答：只用 What！表“经验”时不可数，不加 a。）',
+      'experience 表示教学经验，前面要加 a 吗？（答：不用。说经验有多少时，experience 不可数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -966,14 +966,14 @@ const QUESTIONS: Question[] = [
         label:
           '把第 2 步改为：news 以辅音音素开头，冠词不应写 an 而应改成 a，写成 What a exciting news it is!',
         misconception:
-          '既忽略了 news 是不可数名词根本不能加 a/an 的核心规则，又弄错了冠词 a/an 取决于紧邻词读音的原则。',
+          '以为把 an 换成 a 就行。news 不可数，这里两个冠词都不用。',
       },
       {
         key: 'B',
         label:
           '把第 2 步改为：news 以字母 s 结尾属于复数名词，不加 an 但句尾要改成复数 What exciting news they are!',
         misconception:
-          '误把 news 词尾本身自带的字母 s 当成了复数词尾；news 是不可数名词而非复数名词，代词和系动词必须保持单数 it is。',
+          '看见 news 末尾的 s 就当成复数。这里用 it is，不是 they are。',
       },
       {
         key: 'C',
@@ -985,22 +985,22 @@ const QUESTIONS: Question[] = [
         label:
           '把第 2 步改为：不可数名词短语不能用 What 引导感叹句，只能改成 How exciting news it is!',
         misconception:
-          '不可数名词短语必须用“What + 形容词 + 不可数名词”感叹；若改用 How，则后面不能跟无冠词名词短语，必须写成 How exciting the news is!。',
+          '以为不可数名词不能跟 What。其实保留 exciting news 时恰好该用 What。',
       },
     ],
     correct_option: 'C',
     misconception_hint:
-      '小琳对“元音音素配 an”和“because 不配 so”背得很熟，但她在加 an 之前漏问了关于中心名词 news 最严重的一个问题！',
+      '别急着读 exciting 的第一个音。先问问自己，news 是不是一个能直接加 a 或 an 的名词？',
     solving_tip:
-      '逐行检查小琳的 4 步：后两步“because 不配 so”处理得非常规范，重点审视第 2 步——她在决定用 an 之前，有没有先查中心名词 news 可不可数？',
+      '先看 news 能不能数，再考虑 exciting 的读音。',
     explanation:
-      '① 核验第 1 步（s1 正确）：确定以名词 news 为核心用 What 感叹并去掉 very，思路完全正确。\n② 定位首错步骤（s2 出错）：小琳直接跳到了“exciting 元音音素开头加 an”，却漏掉了最前提的一步——检查名词的可数性！news（新闻、消息）虽然末尾带字母 s，却是八年级必背的高频**不可数名词**，前面严禁添加任何不定冠词 a 或 an，正确写法只能是 What exciting news it is!（第 3、4 步关于 because 不与 so 连用的推导和改写均完全正确）。\n③ 辨析修改选项：A 项仍错加冠词 a；B 项误把不可数名词 news 当作复数改成 they are；D 项捏造了错误的 *How exciting news 结构；唯有 C 项精准指出不可数本质并给出正确句式。',
+      '①第 1 步去掉 very，用 What 感叹 exciting news，没错。\n②第 2 步看见 exciting 以元音开头就加了 an。可是 news 是不可数名词，不能加 an，也不能像 A 那样换成 a。\n③B 看到 s 就当成复数，用了 they are。D 又把带名词的 exciting news 直接放在 How 后，都不对。\n④第 3、4 步用了 because 就不再用 so，没错。最早错在第 2 步，改成 What exciting news it is! 选 C。',
     pitfall_summary:
-      '关于 news 有两个连环错误：① 忘了不可数乱加 an（What an exciting news）；② 看见末尾字母 s 误当复数把主谓写成 they are（记住名言 No news is good news，news 永远配单数 is / it is！）。',
+      '先问能不能用冠词，再听第一个音。news 末尾的 s 不是复数词尾。',
     core_understanding:
-      'What 感叹句冠词决策铁顺序：**先查中心名词可不可数**（不可数或复数直接过，0 冠词），**只有确认是可数单数后**，才去看紧邻形容词的首音素选 a 还是 an！',
+      'news 和 advice 一样不可数，感叹时可以直接用 What 加形容词和名词。',
     extension_tip:
-      '家长追问：如果不用 What，改用 How 来感叹这句“The news is very exciting.”，应该怎么写？（答：How exciting the news is! 把形容词 exciting 提至 How 后，后面接主语 the news + 谓语 is。）',
+      'The news is very exciting. 用 How 感叹怎么说？（答：How exciting the news is!）',
     math_check: {
       kind: 'rule_verified',
       rule_note:

@@ -17,6 +17,7 @@
     "build:data": "tsx scripts/build-dataset.ts",
     "verify:data": "tsx scripts/verify-data.ts",
     "audit:readability": "tsx scripts/audit-readability.ts",
+    "check:prose-only": "tsx scripts/check-prose-only-diff.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "check": "pnpm run verify:data && pnpm run audit:readability -- --check && pnpm run typecheck && pnpm run test && pnpm run build"

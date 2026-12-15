@@ -23,63 +23,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.present-perfect.1': {
       solving_tip:
-        '先圈出前后两句的时间标志词：前半句是表示次数经历的 three times，后半句是具体过去时间 last month，两句时态不一样！',
+        '先看 three times 说的是几次，再看 last month 说的是哪一次。',
       explanation:
-        '① 读懂句意：“格林先生去过北京三次，上个月他又去了一次。”\n② 判前半句：three times（三次）强调到目前为止的人生经历，且人已经回来了，要用现在完成时 has been（to）；A 项 has gone 表示“去了还没回来”，无法说“去了三次还没回”，D 项 went 不能体现截至目前的累计经历。\n③ 判后半句：last month（上个月）是明确的过去时间状语，与现在完成时互斥，必须用一般过去时 went，排除 C 项。\n④ 代入验算：Mr. Green has been to Beijing three times, and he went there again last month，语境与时态完全吻合，故选 B。',
+        '①这句话的意思是：“格林先生去过北京三次，上个月他又去了一次。”\n②前半句说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 没说出到现在一共去了几次。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。',
       pitfall_summary:
-        '最容易犯两个错误：① 分不清 has been to（去过已回）与 has gone to（去了未回）；② 看到前半句用现在完成时，后半句忽略了 last month 也跟着误选完成时。',
+        '两处都说去北京，容易填成同一种时态。前面数次数，后面只说上个月那一次。',
       core_understanding:
-        '记牢两句口诀：“去过已回 been，去了未回 gone”；一旦出现 last month / yesterday / ago 等具体过去时间，一律回归一般过去时。',
+        '说去过某地又回来了，用 have 或 has been to。说去了还没回来，用 have 或 has gone to。',
       extension_tip:
-        '家长追问：如果把后半句的 last month 去掉，改成“他去北京出差了，现在人还在北京没回来”，应该怎么说？（答：He has gone to Beijing. 表示去了某地尚未返回。）',
+        '如果格林先生去了北京还没回来，怎么说？（答：He has gone to Beijing.）',
     },
     'q.eng.present-perfect.2': {
       solving_tip:
-        '先圈出时间段 for three years 和后半句的 still helps me（现在仍在使用），立刻确定“现在完成时 + 延续性动词”。',
+        '看看 for three years 和 still helps me。三年来一直没变的是什么？',
       explanation:
-        '① 读懂句意：“这本词典我已经拥有三年了，现在它仍然对我帮助很大。”\n② 定准时态：for three years（长达三年）加上 still helps me，说明状态从三年前一直持续到现在，必须用现在完成时，先排除一般过去时的 B（bought）和 D（had）。\n③ 检查动词延续性：C 项中的 buy（买）是付钱那一秒就结束的瞬间动词，不能持续三年；要把“买”转化为“拥有（have）”，其现在完成时结构是助动词 have + 过去分词 had，即 have had。\n④ 自检核对：前一个 have 是完成时助动词，后一个 had 是“拥有”的过去分词，接 for three years 完全合乎语法，故选 A。',
+        '①这本词典在我手里已经三年了，现在还帮得上忙。\n②从三年前到现在，我一直有这本词典，要用现在完成时。B 的 bought 和 D 的 had 都是一般过去时。\n③C 的 have bought 虽然是现在完成时，但买下这本词典只要一会儿，持续三年的是“拥有”。\n④表示“拥有”的 have 的过去分词是 had。加上助动词 have，得到 have had，选 A。',
       pitfall_summary:
-        '最高频错误是按中文“我买了三年了”直译成 have bought for three years；另一个误区是看到 have had 觉得两个词重复而不敢选。',
+        '中文说“买了三年了”，容易照着写成 have bought。想想这三年里，词典是不是一直在手里。',
       core_understanding:
-        '“买（buy）”是一瞬间的动作，“拥有（have）”才是能持续三年的状态；遇到 for + 时间段，瞬间动词必须“变身”为延续状态。',
+        'have had 里的两个词不重复。前一个 have 帮忙表示现在完成时，had 表示“拥有”。',
       extension_tip:
-        '家长追问：把主语 I 换成 My sister，“我姐姐买这辆自行车两年了”怎么说？（答：My sister has had this bike for two years. 注意三单用 has had！）',
+        '“我姐姐买这辆自行车两年了”怎么说？（答：My sister has had this bike for two years.）',
     },
     'q.eng.present-perfect.3': {
       solving_tip:
-        '看空格后面的 2015：它是日历上的一个“起始年份点”，而不是“多少年”的长度，由此直接区分 since 和 for。',
+        '想一想，2015 回答的是“从哪年开始”还是“一共多久”？',
       explanation:
-        '① 读懂句意：“我叔叔自从 2015 年起就一直当数学老师。”\n② 区分介词分工：在现在完成时中，since 意为“自从……以来”，后面接过去的某个“时间起点”（如 2015、last week、he was twenty）；for 意为“长达……”，后面接“一段时间长度”（如 ten years、three months）。\n③ 对号入座：2015 是一个具体的起始年份（时间点），因此空格处应填 since。\n④ 反向验算：如果题目写的是 ten years（十年），才填 for；此处 2015 前填 since 读作 has worked ... since 2015，语法与句意均正确。',
+        '①叔叔从 2015 年起就一直当数学老师。\n②since 后面说从什么时候开始，如 since last week。for 后面说持续了多久，如 for three months。\n③2015 是开始的年份，所以填 since，读作 has worked as a math teacher since 2015。',
       pitfall_summary:
-        '学生常不看空格后是“点”还是“段”就凭感觉乱填，或者把“2015”误当成一段时间而填成 for 2015。',
+        '看见数字容易想到 for。再看看数字后面有没有 years，分清年份和年数。',
       core_understanding:
-        '数轴记忆法：since 钉住数轴左端的“起点”（自从某时起），for 量出数轴中间的“长度”（持续了多久）。',
+        '用 since 说从什么时候开始，用 for 说持续了多久。',
       extension_tip:
-        '家长追问：如果空格后面改成 ten years ago（十年前），该填 since 还是 for？（答：填 since！“十年前”是过去的时间点，since ten years ago = for ten years。）',
+        '换成 ten years ago 呢？（答：填 since。“十年前”说的是从什么时候开始。）',
     },
     'q.eng.present-perfect.4': {
       solving_tip:
-        '抓住对话里的两条线索：can’t find him anywhere（现在不在眼前）和 back in an hour（一小时后才回），判断他人回来了没有。',
+        '看看 He’ll be back in an hour，汤姆现在回来了吗？',
       explanation:
-        '① 读懂对话：“——汤姆在哪儿？我到处都找不到他。——他去图书馆了，一小时后回来。”\n② 分析状态：找不到他、一小时后才回来，说明他“已经去了图书馆，目前人在图书馆或在路上，还没回来”，对现在造成的结果就是“人不在这儿”，应用现在完成时。\n③ 辨析选项：A 项 has been (to) 表示“去过且已回来”，与“找不到他”矛盾；B 项 has gone (to) 表示“去了还没回”，完全契合语境；C 项一般现在时 goes 和 D 项将来时 will go 都解释不了他此刻为什么不在场。\n④ 代入核验：He has gone to the library 与前后句逻辑严密，故选 B。',
+        '①到处找不到汤姆，一小时后才回来，说明汤姆已经去了图书馆。\n②A 的 has been to 表示去过又回来了。C 的 goes 常说平时去哪儿，D 的 will go 是说以后要去。\n③这里说人已经去了，还没回来，所以填 has gone，选 B。',
       pitfall_summary:
-        '很多同学一看到 to the library 就顺手选平时背得最熟的 has been to，忽略了上下文“人此刻不在场”的关键语境。',
+        '只看到“去图书馆”就容易选 has been。看看还要多久才回来，就知道现在人不在。',
       core_understanding:
-        '看人现在在哪儿：人在现场聊经历用 have/has been to（去过已回）；人不在现场去某地了用 have/has gone to（去了未回）。',
+        '问某人现在在哪儿，回答时可以用 has gone to 加地点，说人去了哪里。',
       extension_tip:
-        '家长追问：为什么一般不说“I have gone to the library”？（答：说话人“我”正在现场开口说话，不可能“去了还没回来”，第一人称通常只用 I have been to…。）',
+        '汤姆已经回来了，想说“汤姆去过图书馆”，怎么说？（答：Tom has been to the library.）',
     },
     'q.eng.present-perfect.5': {
       solving_tip:
-        '先对比原句和改写句的时间词：原句是 a week ago（过去点），改写句变成了 for a week（持续段），赶紧检查瞬间动词 borrow 能不能直接保留！',
+        '比较 a week ago 和 for a week，想想这一周里书在谁手上。',
       explanation:
-        '① 读懂原句：“我一周前从图书馆借了这本书。”同义转换为：“这本书我已经借来保存一周了。”\n② 识别瞬间陷阱：原句动词 borrow（借入）是从管理员手里接过书那一刻就完成的瞬间动作，绝不能与表示持续一周的 for a week 连用（不能填 borrowed）。\n③ 转换延续动词：把“借进来”转化为“借来保存着、留着”，对应延续性动词 keep；空格前已有完成时助动词 have，因此把 keep 变成过去分词 kept（填 had 表“拥有了一周”在语法上也可接受，图书馆借书语境下首选 kept）。\n④ 复查拼写：keep 的过去分词是不规则变化 kept（不是 keeped），整句 I have kept this book for a week 准确无误。',
+        '①原句说我一周前借了书，改写后要说书在我手里已经一周了。\n②borrow 说的是借到书那一下，不能用 borrowed 来表示这一周一直拿着书。\n③keep 表示“留着”，过去分词是 kept，不是 keeped。前面已经有 have，填 kept。\n④连起来是 I have kept this book for a week. 填 had 也能表示书在我这里已经一周了。',
       pitfall_summary:
-        '两大高频失分点：① 直接把原句的 borrowed 照抄进空格，犯了“瞬间动词 + for 时间段”的语法错误；② 想到了 keep，却把过去分词错拼成 keeped。',
+        '看见 borrowed 就想照抄。用 for a week 改写时，要说借来以后书一直在手上。',
       core_understanding:
-        '八年级必背四大“瞬间变延续”：buy → have（买变有），borrow → keep（借变留），leave → be away（离变不在），begin → be on（开始变上映）。',
+        '说什么时候借到书用 borrow，说借来放了多久用 keep。',
       extension_tip:
-        '家长追问：“电影五分钟前开始了（The movie began five minutes ago）”如果改用持续时间段 for five minutes 该怎么表达？（答：The movie has been on for five minutes. 瞬间动词开始要换成上映延续状态！）',
+        '“电影已经开始五分钟了”怎么说？（答：The movie has been on for five minutes.）',
     },
 
     // =========================================================================
@@ -87,63 +87,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.passive-voice.1': {
       solving_tip:
-        '先看两空的主语（library 图书馆、books 书）能不能自己发出动作，再分别圈出时间词 last year 和 every week 定准时态。',
+        '先看谁建图书馆、谁借书，再看 last year 和 every week。',
       explanation:
-        '① 读懂句意：“市里的新图书馆是去年建成的，每周都有成千上万本书被借阅。”\n② 第一空三步判：主语 library 是“被建造”的承受者 → 用被动 be + built；时间是 last year（去年）→ 用一般过去时；主语单数 → was built（排除 A、B、C）。\n③ 第二空三步判：主语 thousands of books 是“被借走”的承受者 → 用被动 be + borrowed；时间是 every week（每周常规）→ 用一般现在时；books 是复数 → are borrowed。\n④ 核对形式：build 的过去分词是 built（C 项 was build 错用原形），borrow 的过去分词是 borrowed，两空合起来选 D。',
+        '①图书馆是人建的，书是人借的。两处都要用被动语态，A 却都写成了主动语态。\n②去年建成用 was built。每周都有人借书，books 又是复数，用 are borrowed。B 把两处时间弄反了。\n③C 虽然有 was 和 are，后面却用了原形 build 和 borrow。两处都要用过去分词，所以选 D。',
       pitfall_summary:
-        '最容易错在：① 只看时间词直接选主动语态；② 记住了用 be 动词，后面却忘了把 build 变成过去分词 built（误选 was build）。',
+        '看到 last year 就把两空都写成过去时。第二空说的是每周都发生的事。',
       core_understanding:
-        '被动语态铁三角口诀：“一判主被动（锁住 be + done），二看时间词（定准时态），三查主语单复数（选准 was/were 或 is/are）”。',
+        '被动语态用 be 加过去分词。先看动作发生的时间，再看主语是单数还是复数，选合适的 be。',
       extension_tip:
-        '家长追问：如果把第一句的 last year 改成 next year（明年），第一空该填什么？（答：will be built，一般将来时的被动语态。）',
+        '把 last year 换成 next year，第一空填什么？（答：will be built。）',
     },
     'q.eng.passive-voice.2': {
       solving_tip:
-        '看到句中的动词 happen（发生），立刻敲响警钟：回想一下“发生、举行、出现”这类不及物动词到底有没有被动语态？',
+        '想想英语里说“发生事故”时，谁放在 happen 前面。',
       explanation:
-        '① 诊断原句：小明想表达“昨天这里发生了一起小事故”，写成了 was happened。\n② 剖析词性：happen 是不及物动词（后面不能接宾语），在英语中“某事发生了”就是主语自己发生，不存在“某事被别人发生”的语法结构，因此 happen 永远没有被动语态！\n③ 给出正解：结合过去时间词 yesterday，直接用主动语态的一般过去时即可，正确句子为：A small accident happened here yesterday.\n④ 结论核对：原句多加了 was 构成错误被动，因此判断为“错误（false）”。',
+        '①这句话想说昨天这里发生了一起小事故。\n②happen 是不及物动词，后面不能直接接宾语。事故本身就可以作主语，不用说“被发生”。\n③yesterday 表示昨天，用 happened 就够了。原句不对，改成 A small accident happened here yesterday.',
       pitfall_summary:
-        '学生受中文“事故发生了”或看到主语是物（accident）的惯性影响，以为凡是“物作主语”都要用 be + done，结果误造出 was happened。',
+        '看到 accident 不是人，就容易想加 was。先看动词，happen 本身就表示“发生”。',
       core_understanding:
-        '不是所有“物作主语”的句子都用被动！记住“四不被动”高频词：happen（发生）、take place（举行）、appear/disappear（出现/消失）、belong to（属于）。',
+        '说某件事发生了，把这件事放在 happened 前面就行。',
       extension_tip:
-        '家长追问：“这个精彩的故事发生在十年前”用英语怎么说？能不能写成被动形式 was happened 呢？（答：绝对不能！happen 没有被动语态，应直接说 This great story happened ten years ago.）',
+        '“这个故事发生在十年前”怎么说？（答：This story happened ten years ago.）',
     },
     'q.eng.passive-voice.3': {
       solving_tip:
-        '先圈主语 A new bridge（新桥）判断主动还是被动，再圈句末的将来时间词 next year（明年）确定一般将来时结构。',
+        '看 next year，再想想桥能自己建东西吗？',
       explanation:
-        '① 读懂句意：“明年这条河上将修建一座新桥。”\n② 判主被动：主语 A new bridge（桥）不会自己建自己，是“被修建”的承受者，必须用被动语态（be + built），先排除主动语态的 A 项（will build）。\n③ 定时态结构：句末有 next year（明年），属于一般将来时，要用“will + 动词原形”；把被动公式 be + done 放进 will 后面，be 保持原形，拼装出 will + be + built（排除一般现在时的 B 项）。\n④ 排查漏词：D 项 will built 漏掉了中间必不可少的原形 be，语法不成立；故正确答案为 C。',
+        '①next year 是明年，要说将来会发生的事。B 的 is built 没表示出将来。\n②桥是人建的，A 的 will build 却把桥当成了建东西的一方。\n③D 的 will built 少了 be。will 后接原形 be，再加 build 的过去分词 built，所以选 C，will be built。',
       pitfall_summary:
-        '做一般将来时被动语态时，十个错题里有八个是漏写了中间的 be，直接把 will 和过去分词拼成 will built！',
+        '记得要用 built，却忘了 will 后不能直接接过去分词。检查中间有没有 be。',
       core_understanding:
-        'will 是助动词/情态动词，后面永远只能跟动词原形；所以在被动语态里必须请原形 be 来搭桥：will + be + 过去分词。',
+        '要说某样东西将被建成，用 will be built。',
       extension_tip:
-        '家长追问：把 will 换成情态动词 can，“这座桥今年能建成”该怎么说？（答：The bridge can be built this year. 情态动词被动也是“情态动词 + be + done”。）',
+        '“这座桥今年能建成”怎么说？（答：The bridge can be built this year.）',
     },
     'q.eng.passive-voice.4': {
       solving_tip:
-        '先找出谁是“被修建”的主语放在句首，再按“be 动词 + 过去分词 + by + 动作执行者”的标准顺序一块块拼装。',
+        '先找出被修建的是哪样东西，把它放在句首作主语。',
       explanation:
-        '① 确定主语：“长城”是句子的核心主语和动作承受者，因此大写开头的 The Great Wall 排第 1 位。\n② 拼装谓语：被动语态必须是“be 动词在前、过去分词在后”，长城是单数且修建于过去，所以 was 排第 2 位，built 排第 3 位，构成 was built。\n③ 引出执行者：在被动句中，“由某人……”用介词 by 引出，所以 by 排第 4 位，后面紧跟执行者 ancient Chinese people 排第 5 位。\n④ 通读验算：The Great Wall was built by ancient Chinese people.（长城是由古代中国人修建的），语序地道、结构完整。',
+        '①要说长城是怎么建成的，先放 The Great Wall。\n②长城是过去建的，主语是单数，所以接 was built。\n③by 后面放修建长城的人。整句是 The Great Wall was built by ancient Chinese people.',
       pitfall_summary:
-        '最容易把过去分词 built 和助动词 was 的先后顺序排反（错排成 built was），或者把介词 by 放错到执行者后面（错排成 ancient Chinese people by）。',
+        '想按“古代中国人修建长城”来排，容易把人放到句首。这里要先说长城。',
       core_understanding:
-        '被动句标准骨架：“承受者（主语）+ be + 过去分词 + by + 执行者”。记住 be 永远站在过去分词前面当“排头兵”，by 永远领着执行者。',
+        '被动句里，想补充是谁做的，可以把人放在 by 后面。',
       extension_tip:
-        '家长追问：如果把这句被动句还原成主动语态“古代中国人修建了长城”，英语应该怎么说？（答：Ancient Chinese people built the Great Wall. 执行者回到句首作主语！）',
+        '改成主动句怎么说？（答：Ancient Chinese people built the Great Wall.）',
     },
     'q.eng.passive-voice.5': {
       solving_tip:
-        '别被主语 sports meeting（运动会）迷惑！先看选项里的核心短语 take place（举行），想一想它能不能变成被动语态。',
+        '看清用的是 take place，还是表示“举办”的 hold。',
       explanation:
-        '① 读懂句意：“学校运动会将于下周五举行。”\n② 识别特殊短语：take place（举行、发生）和 happen 一样，是不及物动词短语，在英语里绝对没有被动语态！因此凡是带 be taken place 的 B、C、D 三项全部可以直接排除。\n③ 核对时态：句末时间状语 next Friday（下周五）表示将来，主动形式的一般将来时就是 will take place。\n④ 对比验证：如果题目给的是及物动词 hold（举办），才需要用被动 will be held；用 take place 时只能主动表“举行”，故选 A。',
+        '①运动会在下周五举行，next Friday 提醒我们说的是将来。\n②take place 本身就表示“举行”，不用被动语态。B 虽然用了 will，却多加了被动形式。\n③C 和 D 也用了被动形式，D 还写成了过去时。用 will take place，选 A。',
       pitfall_summary:
-        '这是九年级最高频的“伪被动”陷阱：学生心想“运动会肯定是被举办的呀”，于是毫不犹豫误选了 B 项 will be taken place。',
+        '中文说“运动会被举办”，容易想加 be。先看动词，take place 不能这样用。',
       core_understanding:
-        '同义词不同命：take place（举行）是不及物短语，只能主动（will take place）；hold（举办）是及物动词，运动会作主语必须被动（will be held）。',
+        '同一件事可以说 The meeting takes place，也可以说 The meeting is held。',
       extension_tip:
-        '家长追问：如果把选项里的不及物短语 take place 换成及物动词 hold（举办），这句话的空格应该填什么形式？（答：填被动语态 will be held，因为运动会是“被举办”的对象！）',
+        '把 take place 换成 hold，该填什么？（答：will be held。）',
     },
 
     // =========================================================================
@@ -151,63 +151,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.non-finite-verbs.1': {
       solving_tip:
-        '第一空紧盯前面的谓语动词 finished 找固定搭配；第二空紧盯 went out 思考“他出去是为了干什么”。',
+        '先想想做完了什么，再想想出去是为了做什么。',
       explanation:
-        '① 读懂句意：“他做完家庭作业后，就出去和朋友们打篮球了。”\n② 遵循一句一谓语：从句已有谓语 finished，主句已有谓语 went，所以后面再出现的动词不能直接用原形作宾语或状语（先排除 C 项）。\n③ 突破第一空：动词 finish（完成）属于只接动名词的高频动词，固定搭配为 finish doing sth.，所以第一空填 doing（排除 B 项）。\n④ 突破第二空：“出去”的目的是“为了打篮球”，表示目的状语要用动词不定式 to play（排除 D 项），合起来选 A。',
+        '①前半句说做完了作业。finish 后接动词的 -ing 形式，用 doing，不能用 B 的 to do 或 C 的 do。\n②后半句说出去是为了打篮球。表示目的用 to play，D 的 playing 没说出这个意思。\n③连起来就是 finished doing his homework 和 went out to play basketball，选 A。',
       pitfall_summary:
-        '学生常把 finish 后面的动词受 want to do 影响误写成 finish to do，或者把第二空的目的状语也顺手选成 playing。',
+        '看到两空都是动词，容易填成一样的形式。第一空看 finish，第二空看出去的目的。',
       core_understanding:
-        '分工明确：finish / enjoy / practice / mind 后接 doing 表“做某事本身”；句中补充说明“为了……”的目的状语一律用 to do。',
+        '说做完某事用 finish doing，说出去做某事用 go out to do。',
       extension_tip:
-        '家长追问：“我每天练习说英语，为了提高口语”前半句 practice 后面接 to speak 还是 speaking？（答：接 speaking，practice doing sth.；后半句“为了提高”用 to improve。）',
+        '“练习说英语来提高口语”中，practice 后用什么？（答：用 speaking，表示目的再接 to improve spoken English。）',
     },
     'q.eng.non-finite-verbs.2': {
       solving_tip:
-        '不要一看见 to 就填原形！先圈出完整短语 looking forward to，检验这里的 to 到底是“不定式符号”还是“介词”。',
+        '先把 look forward to 连起来读，想想 to 后能不能放名词。',
       explanation:
-        '① 读懂句意：“我们都非常期待在夏令营见到你！”\n② 辨明 to 的身份：在短语 look forward to（盼望、期待）中，to 不是不定式符号，而是一个真正的介词——因为我们平时也可以直接接名词说 look forward to the holiday（期待假期）。\n③ 应用介词规则：绝大多数介词（in / on / for / without / 介词 to 等）后面如果接动词，要变成动名词 -ing 形式（but、except 等极少数介词除外，初中阶段了解即可）。\n④ 检查拼写：see 直接加 -ing 变成 seeing（双 e 不去 e），填入句中 looking forward to seeing you 完全正确。',
+        '①大家都盼着在夏令营见到你。\n②可以说 look forward to the summer camp，盼着夏令营到来。这里的 to 是介词。\n③介词后要说“见到你”，用动名词 seeing，所以填 seeing。',
       pitfall_summary:
-        '90% 的错因都是见到 to 条件反射填动词原形 see，把介词 to 误当成了 want to do 里面的不定式符号 to。',
+        '看到 to 就写 see，容易忽略前面的 look forward。这里的 to 和前面几个词是一组。',
       core_understanding:
-        '如何快速检验 to 是不是介词？看它后面能不能直接放一个名词（如 look forward to the trip 能说通），能放名词就是介词，接动词必用 doing！',
+        'look forward to 后面既能接名词，也能接动词的 -ing 形式。',
       extension_tip:
-        '家长追问：同样含有介词 to 的高频短语“注意听老师讲课（pay attention to ___ to the teacher）”，横线上该填原形 listen 还是动名词 listening？（答：填动名词 listening！这里的 to 也是介词。）',
+        'pay attention to ___ to the teacher 里，listen 怎么变？（答：填 listening，这里的 to 也是介词。）',
     },
     'q.eng.non-finite-verbs.3': {
       solving_tip:
-        '圈出主句的谓语动词 made（make 的过去式），回忆使役动词“让某人做某事（make sb. ___）”后面带不带 to。',
+        '看清 made 后面是谁，再找这个人做了什么。',
       explanation:
-        '① 读懂句意：“这部搞笑的电影让大厅里的每个人都开心地笑了起来。”\n② 分析句子结构：句中 made 已经是整个句子的过去时谓语动词，everyone 是宾语，空格处需要填“宾语补足语”来补充说明大家被逗得怎么样，因此不能再填过去式 laughed 或三单 laughs（排除 C、D）。\n③ 套用使役规则：使役动词 make / let / have 在主动语态中表示“让某人做某事”时，后面的不定式必须省去 to，即 make sb. do sth.，排除带 to 的 A 项。\n④ 代入验证：made everyone in the hall laugh happily 符合主动省 to 规则，故选 B。',
+        '①这部有趣的电影把大厅里的人都逗笑了。\n②表示“让某人做某事”，用 make 加人再加动词原形，不用 A 的 to laugh。\n③C 的 laughed 跟着 made 变了过去式，D 的 laughs 跟着 everyone 加了 s。这里都不需要，选 B，laugh。',
       pitfall_summary:
-        '最容易受 ask sb. to do / tell sb. to do 的惯性干扰而误选 A 项 to laugh；或者看前面是过去式 made 就误选过去式 laughed。',
+        '看到 everyone 容易想到 laughs。这里已经有 made 了，laugh 不用跟着 everyone 变。',
       core_understanding:
-        '记住“三让使役（make / let / have）”主动句口诀：“主动省 to 用原形（make sb. do），一旦变被动要把 to 请回（be made to do）”。',
+        '说什么东西让人发笑，可以用 make someone laugh。',
       extension_tip:
-        '家长追问：如果把这句改成被动句“大家都被逗笑了：Everyone was made ___ happily”，横线上填 laugh 还是 to laugh？（答：填 to laugh，变被动要还原 to！）',
+        '换成 Everyone was made ___ happily，填什么？（答：填 to laugh，变成被动句要补上 to。）',
     },
     'q.eng.non-finite-verbs.4': {
       solving_tip:
-        '逐句圈出第一个动词或介词（decided、enjoy、for、practices、want），按各自的固定接法逐一“过筛子”。',
+        '先找出 decide、enjoy 和 practice，想想这些词后面的动词该用什么形式。',
       explanation:
-        '① 查 A 项：动词 decide 意为“决定（尚未发生）”，固定搭配必须是 decide to do sth.，句中写成动名词 learning 错误，应改为不定式 to learn。\n② 查 B 项：动词 enjoy 属于只接动名词作宾语的高频动词，enjoy reading（喜欢看漫画书）用法完全正确。\n③ 查 C 项：Thank you for… 中的 for 是介词，英语介词后面的动词一律要用动名词 -ing 形式，for helping 完全正确。\n④ 查 D 项：动词 practice（练习）后面必须接动名词 doing，句中写不定式 practices to play 错误，应改为 practices playing。\n⑤ 查 E 项：固定句型 want sb. to do sth.（想要某人做某事）用带 to 的不定式作宾语补足语，want me to be 完全正确。综合核对选 B、C、E。',
+        '①A 说决定学法语，decide 后要用 to learn。B 说喜欢看漫画，enjoy reading 正确。\n②C 的 for 是介词，后面用 helping。D 说每天练琴，practice 后要接 playing，不是 to play。\n③E 说父母想让我当医生，want me to be 用得对。选 B、C、E。',
       pitfall_summary:
-        '最容易混淆 decide 和 practice 的站队：把表示未来计划的 decide 误接了 doing，却把必须接 doing 的 practice 误接了 to do。',
+        'decide 和 practice 后面都能说要做的事，但不能都接 to。把 decide to learn 和 practice playing 分开读。',
       core_understanding:
-        '分类记忆不乱套：表示“想、决定、计划、希望”（尚未发生）多接 to do；牢记“喜欢完成多练习（enjoy/finish/practice）+ 介词后”必接 doing。',
+        '动词用哪种形式，要看前面的词。比如 enjoy 后接 doing，want 后可以接人再接 to do。',
       extension_tip:
-        '家长追问：如果把 C 项的 for 换成介词 without，“他没说再见就走了（He left without ___ goodbye）”填 say 还是 saying？（答：填 saying，介词后一律用 doing。）',
+        'He left without ___ goodbye. 填 say 还是 saying？（答：填 saying，因为 without 是介词。）',
     },
     'q.eng.non-finite-verbs.5': {
       solving_tip:
-        '碰到 stop 后接动词，先结合前半句 He was tired（他累了）判断：他是“停下手头的活去休息”，还是“停止休息”？',
+        '想想休息是刚停下来的事，还是接下来要做的事。',
       explanation:
-        '① 读懂语境：前半句说“他累了（He was tired）”，按照常理，累了自然应该“停下正在干的事，去休息一会儿”。\n② 辨析两组搭配：stop to do sth. 中的 to do 是目的状语，意思是“停下来（手头的事），目的是去做另一件事”；而 stop doing sth. 的意思是“停止正在做的那件事”。\n③ 代入检验：stopped to have a rest 正好表达“停下来去休息”；如果改成 stopped having a rest，意思就变成了“他累了，所以不再休息了”，逻辑完全颠倒！\n④ 得出结论：原句用 stopped to have a rest 完全贴合句意与语法，判断为“正确（true）”。',
+        '①前面说累了，所以要停下正在做的事，休息一会儿。\n②stopped to have a rest 表示停下来去休息。要是写成 stopped having a rest，就成了结束休息。\n③原句正好说出了“停下来休息”，所以写对了。',
       pitfall_summary:
-        '不少同学死记“stop 后面接 doing”，一看到 stop to do 就以为是病句，却忘了 stop 接 to do 和 doing 都是正确语法，只是意思截然不同！',
+        '中文里两种说法都有“停”。看看停下来以后才开始做什么，就知道要不要用 to。',
       core_understanding:
-        '一字之差意思相反：stop doing = 把正在做的事掐断不做（如课堂上 stop talking 别说话了）；stop to do = 停下当前的事，转去做新事。',
+        'stop doing 是不再做这件事，stop to do 是停下手头的事去做另一件事。',
       extension_tip:
-        '家长追问：上课铃响了，老师走进教室对大家说“别说话了”，应该说 Stop to talk 还是 Stop talking？（答：Stop talking！停止正在说话的动作。）',
+        '老师说“别说话了”，怎么说？（答：Stop talking.）',
     },
 
     // =========================================================================
@@ -215,63 +215,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.wh-question-order.1': {
       solving_tip:
-        '观察原问句里的助动词 does：转成陈述语序时不仅要把 does 请走，要盯紧主语 Mr. Wang 是第三人称单数！',
+        '把问句放在 tell me 后面，先找主语 Mr. Wang。',
       explanation:
-        '① 明确目标：把特殊疑问句 “Where does Mr. Wang live?” 嵌入 “Please tell me ______.” 后，必须由“疑问语序”改回“引导词 + 主语 + 谓语”的陈述语序。\n② 保留引导词：疑问词 where 必须留在从句最开头，先排除把 where 放到句末的 C 项。\n③ 去助动词并还原三单：原问句借用了助动词 does 来提问，变回陈述语序时必须去掉 does（排除仍保留 does 的 A 项）；同时，does 身上携带的“第三人称单数”标记必须归还给实义动词 live，变成 lives（排除漏加 -s 的 B 项）。\n④ 验算结果：where（引导词）+ Mr. Wang（主语）+ lives（三单谓语），结构完整准确，故选 D。',
+        '①要告诉我的是“王先生住在哪儿”，所以 where 仍放在从句开头。C 把 where 放到了最后。\n②A 照抄了问句，把 does 放在主语前。从句要像陈述句一样先说 Mr. Wang，再说住。\n③去掉 does 后，主语是第三人称单数，要用 lives。B 的 live 少了 s，所以选 D，where Mr. Wang lives。',
       pitfall_summary:
-        '最典型的“半途而废”错误就是选 B 项 where Mr. Wang live——记得把助动词 does 删掉，却忘了给动词 live 补回三单 -s！',
+        '只删 does 容易留下 live。读一遍 Mr. Wang lives here，就知道该用 lives。',
       core_understanding:
-        '助动词 do / does / did 就像“临时借来的提问工具”：变陈述语序归还工具时，删 do 动词不变，删 does 动词补 -s/-es，删 did 动词变过去式。',
+        '把带 does 的问句放进宾语从句时，去掉提问用的 does，动词要跟主语搭配。',
       extension_tip:
-        '家长追问：请把特殊疑问句 “What does your brother like?” 放进主句 “I know ___.” 里面，完整句子应该怎么说？（答：I know what your brother likes. 记得删掉助动词 does 并给动词补回三单尾巴！）',
+        '把 What does your brother like? 放进 I know 后怎么说？（答：I know what your brother likes.）',
     },
     'q.eng.wh-question-order.2': {
       solving_tip:
-        '原句里没有 do/does/did，而是助动词 will：不需要删掉 will，只要把主语和 will 交换一下位置就搞定了！',
+        '问的是到站时间，先把 when 放在从句开头。',
       explanation:
-        '① 读懂目标：把 “When will the train arrive?” 放进 “Do you know ______?” 里，虽然整句末尾有问号（那是主句 Do you know…? 的问号），后面的从句依然必须用陈述语序。\n② 排定引导词：疑问词 when 排在从句第 1 位。\n③ 交换主语与 will：在疑问句里 will 跑到了主语 the train 前面；转回陈述语序“主语 + 谓语”时，把主语 the train 移回第 2 位，will 退到主语后排第 3 位，实义动词原形 arrive 紧跟在 will 后排第 4 位。\n④ 连读检查：Do you know when the train will arrive?（你知道火车什么时候到吗？），符合“疑问词 + 主语 + will + 动词原形”，词块顺序为 when → the train → will → arrive。',
+        '①要问“你知道火车什么时候到吗”，用 when 接在 Do you know 后。\n②火车是主语，放在 will 前面。will 表示将来，要保留，后面接原形 arrive。\n③排成 when the train will arrive。整句是 Do you know when the train will arrive?',
       pitfall_summary:
-        '两个常见误区：① 看到句末有问号就以为还要保持 will the train 的疑问语序；② 把 will 挪到了句末变成 when the train arrive will。',
+        '照着原问句排成 when will the train arrive，等于又问了一次。先说火车，再说会到。',
       core_understanding:
-        '遇到 be 动词（is/was）或情态助动词（will/can/must），不能删！只需让主语跨到它前面，保持“主语 + will/can + 动词原形”。',
+        '宾语从句里，表示将来的 will 放在主语后面。',
       extension_tip:
-        '家长追问：把含情态动词的问句 “Where can I buy stamps?” 放进 “Could you tell me ___?” 里面应该怎么调整语序？（答：Could you tell me where I can buy stamps? 不用删情态动词，直接把主语移到情态动词前面即可。）',
+        '把 Where can I buy stamps? 放进 Could you tell me 后呢？（答：Could you tell me where I can buy stamps?）',
     },
     'q.eng.wh-question-order.3': {
       solving_tip:
-        '先慢下来找一找：在 “What is wrong with the bike?” 这句话里，到底哪个词才是主语？想明白这一点就不会瞎改语序！',
+        '先问自己，What is wrong with the bike? 里哪个词是主语？',
       explanation:
-        '① 拆解原句成分：“What is wrong with the bike?” 意思是“这辆自行车什么地方出毛病了？”。其中 What（什么）本身就是句子的主语，is 是系动词，wrong（有毛病的）是形容词作表语，with the bike 是介词短语。\n② 判断当前语序：既然 What 本身就是主语，那么 What（主语）+ is（系动词）+ wrong（表语）天生就已经是“主语 + 谓语”的陈述语序了！\n③ 排除干扰项：A、B、D 三项机械地把 is 往后挪，反而把原本正确的“主系表”结构拆得支离破碎。\n④ 核对答案：直接原样嵌入得到 Do you know what is wrong with the bike?，完全正确，故选 C。',
+        '①问“自行车怎么了”，what 本身就是主语。the bike 跟在 with 后面，不是主语。\n②B 把 the bike 当成了主语。A 和 D 都想把 is 往后挪，却拆开了 is wrong。\n③原来就已经是主语在前，不用调换。选 C，what is wrong with the bike。',
       pitfall_summary:
-        '学生学完“把 is 移到句末”后容易形成机械套公式的习惯，一看到 what is wrong 就硬改成 what wrong is 或 what wrong with the bike is。',
+        '看到宾语从句就把 is 挪到末尾，容易写错。先看看疑问词自己是不是主语。',
       core_understanding:
-        '并非所有特殊疑问句都要搬动动词！当疑问词 What / Who 本身就在句中充当主语时（如 What’s wrong / What’s the matter / What happened），语序天生就是陈述语序，原地不动！',
+        '疑问词本身作主语时，它后面直接跟谓语，放进宾语从句也一样。',
       extension_tip:
-        '家长追问：如果把问句 “What’s the matter with Tom?” 放进 “Please tell me ___.” 里面作宾语从句，原来的语序需要变动吗？（答：完全不需要变动！因为疑问词本身就是主语，直接说 Please tell me what’s the matter with Tom.）',
+        'What’s the matter with Tom? 放在 Please tell me 后呢？（答：Please tell me what’s the matter with Tom.）',
     },
     'q.eng.wh-question-order.4': {
       solving_tip:
-        '圈出原问句里的过去时助动词 did 和动词原形 buy：删掉 did 之后，一定记得把“过去时”接力棒传给动词 buy！',
+        '先找是谁买东西，再看 did 说的是现在还是过去。',
       explanation:
-        '① 明确转换规则：把特殊疑问句 “What did your sister buy?” 放入 “I don’t know ______.” 中，需要改为“疑问词 + 主语 + 谓语”的陈述语序。\n② 第一步放引导词与主语：疑问词 what 放在最前面，紧接着放主语 your sister。\n③ 第二步去 did 变过去式：原问句借用了助动词 did 来体现过去时，转回陈述句去掉 did 后，“发生在过去”这一时态信息不能丢，必须把实义动词 buy 变成不规则过去式 bought。\n④ 拼写与语序自检：buy 的过去式是 bought（注意拼写 b-o-u-g-h-t，不是 buyed），连起来即 what your sister bought。',
+        '①what 问买了什么，放在从句开头。买东西的是 your sister，排在 what 后面。\n②did 在原问句里表示过去。去掉 did 后，buy 要换成过去式 bought。\n③空里填 what your sister bought。整句是 I don’t know what your sister bought.',
       pitfall_summary:
-        '最常见的错误有两种：① 删了 did 却把动词留在原形，写成 what your sister buy；② 知道变过去式，却把不规则动词 buy 错写成 buyed。',
+        '只记得删 did 就容易剩下 buy。想想原句问的是已经买了什么。',
       core_understanding:
-        '能量守恒记忆法：did 等于“do + 过去时标记”；删掉 did 时，“过去时标记”必须转移到后面的实义动词身上（did + buy → bought）。',
+        '去掉提问用的 did 后，要让后面的动词表示过去。',
       extension_tip:
-        '家长追问：请把过去时特殊疑问句 “Where did they go yesterday?” 放进 “Do you know ___?” 里面，完整句子怎么说？（答：Do you know where they went yesterday? 删去过去助动词 did，同时把实义动词 go 变成过去式 went！）',
+        '把 Where did they go yesterday? 放进 Do you know 后呢？（答：Do you know where they went yesterday?）',
     },
     'q.eng.wh-question-order.5': {
       solving_tip:
-        '注意开头不是单个词 How，而是“How + 形容词 old”组成的疑问词组！搬家时它们俩必须手拉手一起待在最前面。',
+        '问年龄用 how old，这两个词要放在一起。',
       explanation:
-        '① 识别整体疑问词组：在 “How old is your grandma?”（你奶奶多大年纪了？）中，old 受 how 修饰询问年龄，how old 是一个不可拆分的整体疑问词组，必须整体放在从句开头（排除把 old 拆到句末的 B 项）。\n② 调整主谓顺序：原句是含 be 动词 is 的疑问句（绝对不能像 D 项那样凭空加 does！），只需把主语 your grandma 移到系动词 is 前面（排除没调语序的 A 项）。\n③ 拼装核对：how old（整体引导词组）+ your grandma（主语）+ is（系动词），构成 how old your grandma is，故选 C。',
+        '①how old 合起来问“多大年纪”。B 把 old 放在最后，拆开了这两个词。\n②从句里先放主语 your grandma，再放 is。A 还保留了原问句的顺序。\n③D 看见主语是一个人就多加了 does，可这里已经有 is。选 C，how old your grandma is。',
       pitfall_summary:
-        '学生常犯的错是只把 how 留作引导词，把 old 留在后面写成 how your grandma is old，拆散了“How + 形容词/副词”组合。',
+        '想把 is 挪到后面时，容易把 old 也挪走。问年龄的 how old 不拆开。',
       core_understanding:
-        '“连体婴”原则：how old / how far / how long / how many books / what color / whose bike 这类疑问词组，转陈述语序时必须整组打包放在最前头，后面再接“主语 + 谓语”。',
+        'how old 和 how far 这样的疑问词组放在从句开头，后面按陈述句的顺序说。',
       extension_tip:
-        '家长追问：把询问距离的句子 “How far is the station?” 放进 “Can you tell me ___?” 里面作宾语从句该怎么说？（答：Can you tell me how far the station is? 疑问词组 how far 必须整体排在最前面，系动词移到主语后面。）',
+        '把 How far is the station? 放进 Can you tell me 后呢？（答：Can you tell me how far the station is?）',
     },
 
     // =========================================================================
@@ -279,63 +279,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.object-clause.1': {
       solving_tip:
-        '做宾语从句题先扫一眼四个选项的语序，一秒划掉疑问语序选项；再读答句里的指路信息选准疑问引导词！',
+        '先读答话。对方是在指路，还是在说几点开门？',
       explanation:
-        '① 第一关查语序：宾语从句必须用“引导词 + 主语 + 谓语”的陈述语序。A 项 is 在主语 the nearest post office 前，C 项 can 在主语 I 前，都是疑问语序，立刻淘汰 A 和 C！\n② 第二关看答语选引导词：剩下的 B（how 怎样去）和 D（when 何时开门）语序都对；看答语“直走并在第一个十字路口左转（Walk straight and turn left…）”，这是在指路，问的必然是“我怎么去最近的邮局”，排除问时间的 D 项。\n③ 第三关查时态：主句 Could you please… 表示委婉礼貌的请求，不是过去时，从句用一般现在时 can get 完全正确，故选 B。',
+        '①答话说直走，到第一个路口左转。问的应该是怎么去邮局，不是 D 问的几点开门。\n②A 的 where is the nearest post office 和 C 的 how can I get 都能单独用来问路。但放在 tell me 后面，主语要放在 is 或 can 前。\n③B 的 how I can get to the nearest post office 既是问路，语序也对。选 B。',
       pitfall_summary:
-        '两大高频错误：① 不看答语就乱选引导词，或者被 how can I 的口语顺口度带偏误选 C；② 误以为 Could 是过去时而想把从句 can 改成 could。',
+        '只看见邮局就选 A，容易忘了前面已有 Could you please tell me。把问路的话放进去还要改语序。',
       core_understanding:
-        '宾语从句“三步通关法”：第一步先斩疑问语序（通常能直接排除两个选项），第二步核对主从句时态，第三步结合上下文确定引导词。',
+        '宾语从句要用陈述语序。做对话题时，还要看看对方的回答能不能答上问话。',
       extension_tip:
-        '家长追问：如果把这道题的答语改成时间 “At 8:30 every morning.”（每天早上八点半开门），那问句空格应该选哪一项呢？（答：应该改选 D 项 when the post office opens，询问开门营业的时间！）',
+        '如果对方回答 At 8:30 every morning. 应选哪句？（答：D，问邮局几点开门。）',
     },
     'q.eng.object-clause.2': {
       solving_tip:
-        '看到主句 told 是过去时别急着选过去式！先读一读 that 后面的从句说的是不是“永远不变的自然科学规律”。',
+        '想想地球绕太阳转，是只在老师讲课那天才发生的吗？',
       explanation:
-        '① 读懂句意：“我小时候，地理老师告诉我们地球围绕太阳转。”\n② 识别特殊考点：通常情况下，主句谓语是过去时（told），宾语从句要“主过从过”；但本句从句内容“the earth ___ around the sun（地球绕着太阳转）”是永恒不变的客观科学真理！\n③ 套用真理规则：宾语从句表达客观真理、自然规律时，不受主句过去时态限制，一律使用一般现在时（排除过去时 B 项和将来时 D 项）。\n④ 检查主谓一致：主语 the earth（地球）是单数名词，一般现在时动词必须加三单 -s，即 moves（排除原形 C 项），故选 A。',
+        '①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。',
       pitfall_summary:
-        '一类同学死套“主过从过”误选了 B 项 moved；另一类同学好不容易想起了客观真理用一般现在时，却漏了三单 -s 误选 C 项 move！',
+        '看到 told 就把后面的动词也改成过去式。先看看老师说的是过去的一件事，还是一直如此的自然规律。',
       core_understanding:
-        '“客观真理大过天，不管主句啥时间，一律都用一般现（别忘三单加 -s）！”常考真理：地球绕日转、太阳东升西落、光比声快。',
+        '转述自然规律时，即使主句说的是过去，从句也用一般现在时。',
       extension_tip:
-        '家长追问：“昨天奶奶告诉我太阳从西方落下（Grandma told me that the sun ___ in the west）”横线填 sets 还是 set？（答：填 sets！客观自然规律用一般现在时三单。）',
+        'Grandma told me that the sun ___ in the west. 填 set 还是 sets？（答：sets，太阳从西边落下是自然规律。）',
     },
     'q.eng.object-clause.3': {
       solving_tip:
-        '先看主句 I’m not sure（我不确定）确定“是否”，再一眼圈出空格后面紧挨着的 or not——这可是排除 if 的确凿证据！',
+        '看空后紧跟的 or not，试着读成“来还是不来”。',
       explanation:
-        '① 读懂句意：“我不确定我们班主任今晚是否会来参加聚会。”\n② 排除意思不符项：主句是 I’m not sure（不确定），说明后面是有疑问的“是否”，而 that 只用于引导确定的陈述事实，排除 A；从句主谓宾完整，不缺“什么”，排除 C 项 what。\n③ 辨析 whether 与 if：两者都能表示“是否”，但空格后紧跟着 or not！在英语语法中，绝对不能说 if or not，只有 whether 可以直接紧跟 or not（whether or not）。\n④ 代入验证：I’m not sure whether or not our head teacher will come… 搭配地道准确，故选 D。',
+        '①我不确定班主任今晚是否来参加聚会。A 的 that 只引出一件事，不表示“是否”。\n②C 的 what 问“什么”，这里不缺要问的东西。B 的 if 也能表示“是否”，但不能在这里直接接 or not。\n③把 whether 和 or not 放在一起，表示“是否”，选 D。',
       pitfall_summary:
-        '学生平时习惯用 if 表示“是否”，没看清空格后面紧挨着的 or not 就匆忙选了 B 项 if，正好掉进出题人的标志性陷阱。',
+        '知道 if 和 whether 都能表示“是否”，就容易以为随便选哪个都行。再看 or not 紧跟在哪儿。',
       core_understanding:
-        '“只用 whether 不用 if”的三大规则：① 紧挨 or not（whether or not）；② 放在介词后面（depend on whether…）；③ 后面直接接不定式（whether to go）。',
+        'or not 紧跟在表示“是否”的词后面时，用 whether or not。',
       extension_tip:
-        '家长追问：“我不知道该去还是留（I don’t know ___ to go or stay）”横线上能填 if 吗？（答：不能！后面紧接不定式 to go，只能填 whether。）',
+        'I don’t know ___ to go or stay. 可以填 if 吗？（答：不可以，要说 whether to go or stay。）',
     },
     'q.eng.object-clause.4': {
       solving_tip:
-        '把直接引语一般疑问句合并成宾语从句，按“一补 if/whether、二删助动词改陈述语序、三按主过从过变时态、四跟主句定句号”逐条扫描！',
+        '先看赵老师问的是什么，再看 did Leo finish 能不能照搬。',
       explanation:
-        '① 核验第 1 步（s1 正确）：原问句 “Did Leo finish the science report?” 是没有特殊疑问词的一般疑问句，合入 Miss Zhao asked 后表询问“是否”，必须补入引导词 if 或 whether（绝不能用陈述连词 that）。\n② 定位最早错步（s2 出错）：宾语从句规则是使用“引导词 + 主语 + 谓语”的陈述语序！原问句里的 did 只是临时借来提问的过去时助动词，转回陈述语序时必须删掉 did，同时把过去时标记还给实义动词 finish 变成过去式 finished；小泽保留 did Leo finish 仍为疑问语序。\n③ 核验第 3、4 步与修正结果：主句 asked 为过去时，从句保持过去时态呼应，且整句以陈述句主句开头，句末改用句号；按 B 项将第 2 步修正为 if Leo finished the science report（按更严格的转述规则也可写成过去完成时 if Leo had finished…，初中阶段两种都算对）后，整句 “Miss Zhao asked if Leo finished the science report.” 三要素全部达标。',
+        '①赵老师问利奥是否完成了科学报告。第 1 步用 if 表示“是否”是对的，A 换成 that 就没有这个意思了。\n②第 2 步先错了。宾语从句里要先说 Leo，不能像原问句那样把 did 放在前面。\n③去掉 did 后，finish 要变成 finished。C 用原形没表示过去，D 又用 did 又用 finished，把过去表示了两次。\n④整句写成 Miss Zhao asked if Leo finished the science report. 选 B。',
       pitfall_summary:
-        '一般疑问句合并为宾语从句的两大重灾区：一是光记得在开头加 if / whether，后面却把原问句的 did Leo finish 原封不动抄下来；二是删了助动词 did 后忘了把 finish 变成过去式 finished（误选 C）或叠出 did finished（误选 D）。',
+        '只把 did 移到 Leo 后面，又把 finish 改成 finished，容易多写一个 did。这里用 Leo finished 就够了。',
       core_understanding:
-        '记住一般疑问句转宾语从句的“一加一减一还原”公式：① 加引导词 if 或 whether（表“是否”）；② 减掉借来提问的助动词 do / does / did；③ 还原陈述语序与对应时态（主句 asked 是过去时，从句实义动词稳稳落回过去式）！',
+        '转述能用 yes 或 no 回答的问题，可以用 if 或 whether 引出宾语从句，再按陈述句的顺序说。',
       extension_tip:
-        '家长追问：如果原句里的助动词不是 Did，而是情态动词 “Can Leo finish the science report?” Miss Zhao asked.，合并时能把 can 删掉吗？（答：情态动词不能删！要移到主语 Leo 后面并随主句 asked 变为过去式 could：Miss Zhao asked if Leo could finish the science report.）',
+        '原问句换成 Can Leo finish the science report? 怎么转述？（答：Miss Zhao asked if Leo could finish the science report.）',
     },
     'q.eng.object-clause.5': {
       solving_tip:
-        '分别检查句首的 Could you… 是不是过去时，以及 where 后面的 the nearest bookshop is 是不是陈述语序！',
+        '先找 where 后面是谁，再看 is 放在哪儿。',
       explanation:
-        '① 检查从句语序：引导词 where + 主语 the nearest bookshop + 系动词 is，主语在系动词前面，是完全规范的陈述语序。\n② 检查主从句时态：很多同学看到句首 Could，以为是 can 的过去式，怀疑后面的 is 要改成 was；实际上，“Could you tell me…?” 在问路、求助时表示委婉礼貌的现在请求，并不是过去时！\n③ 核对现实含义：“最近的书店在哪儿”本身也是客观存在的当前位置，从句使用一般现在时 is 准确无误。\n④ 综合判断：引导词、语序、时态三要素全部正确，故本题判断为“正确（true）”。',
+        '①整句在问“能告诉我最近的书店在哪儿吗”，Could you tell me 已经是在提问。\n②where 后面先说 the nearest bookshop，再放 is，正是宾语从句要用的陈述语序。\n③所以 Could you tell me where the nearest bookshop is? 写对了。',
       pitfall_summary:
-        '最大的误判原因就是把礼貌请求句型 Could you… / Would you… 当成了一般过去时，误以为从句的 is 没变成 was 是错句。',
+        '看到问号就想把 is 放到书店前面。问号是整句话的，不用在从句里再提问一次。',
       core_understanding:
-        '请求帮忙要有礼，Could / Would 开头表客气！它们在问句开头等价于现在的礼貌语气，宾语从句该用现在时就用现在时，不要套“主过从过”。',
+        '整句话可以是问句，里面的宾语从句仍按陈述句的顺序说。',
       extension_tip:
-        '家长追问：如果把原句里的 where the nearest bookshop is 改成 where is the nearest bookshop，这句话还对吗？（答：就不对了！is 跑到主语前面变成了疑问语序。）',
+        '换成 where is the nearest bookshop 行吗？（答：不行，这个顺序适合单独提问。）',
     },
 
     // =========================================================================
@@ -343,63 +343,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.adverbial-clause.1': {
       solving_tip:
-        '先圈连词 if（如果）和句末的 tomorrow，认准“主将从现”；最后一定要盯紧从句主语 it 是第三人称单数！',
+        '先把 if 读成“如果”，再看 rain 在这里是动词还是形容词。',
       explanation:
-        '① 读懂句意：“如果明天不下雨，我们就去山里远足。”\n② 判定从句类型与时态：if 在这里意为“如果”，引导条件状语从句；主句 We will go hiking 用了一般将来时，条件从句必须遵循“主将从现”，用一般现在时代替将来时（直接排除用了 won’t 的 A 项）。\n③ 核对词性与三单否定：rain 在此作实义动词“下雨”，否定必须借用助动词 do/does，不能用 isn’t + 动词原形（排除 D 项）；从句主语 it 是第三人称单数，否定助动词必须用 doesn’t + 原形 rain（排除用 don’t 的 B 项）。\n④ 代入复核：if it doesn’t rain tomorrow 语法严密，故选 C。',
+        '①明天如果不下雨，我们就去爬山。主句说将来的安排，if 后面说条件，用一般现在时，不选 A 的 won’t rain。\n②rain 在这里是动词，不能像 D 那样直接在前面加 isn’t。\n③主语是 it，不能用 B 的 don’t。要说 it doesn’t rain，选 C。',
       pitfall_summary:
-        '两层连环错误：第一层是看到 tomorrow 就顺手选 won’t rain；第二层是躲过了 won’t，却忘了 it 是三单而误选 don’t rain，或把实义动词 rain 当形容词误选 isn’t rain。',
+        '看到 tomorrow 就想两边都用 will。看看哪一边在说条件，这一边要用一般现在时。',
       core_understanding:
-        '“主将从现”收尾必查三单：条件/时间从句虽然说的是明天的事，但穿的是“一般现在时”的衣服，主语是 he / she / it 时，肯定加 -s、否定用 doesn’t！',
+        '说将来的打算时，主句可以用 will，if 引出的条件通常用一般现在时。',
       extension_tip:
-        '家长追问：如果把实义动词 rain 换成形容词 rainy（多雨的），“如果明天不下雨”if it ___ rainy tomorrow 横线该填什么？（答：填 isn’t！形容词前用系动词 is 的否定 isn’t。）',
+        '换成 if it ___ rainy tomorrow 怎么填？（答：填 isn’t，rainy 是形容词。）',
     },
     'q.eng.adverbial-clause.2': {
       solving_tip:
-        '先找时间连词 When 把句子切分成“从句”和“主句”两半：结合将来时间词 this afternoon 套用“主将从现”，最后一定检查从句主语 Miss Lin 是不是三单！',
+        '分清哪件事说的是时间，哪件事是我要做的。',
       explanation:
-        '① 读懂句意：“今天下午林老师一回到办公室（当林老师回到办公室时），我就立刻把你的口信带给她。”由 this afternoon 与 right away 可知两个动作都尚未发生，指向将来。\n② 切分主从句定“主将”：紧跟在时间连词 When 后面的“Miss Lin ___ back to the office this afternoon”是时间状语从句，逗号后面的“I ___ her your message right away”是主句；主句表达将来的动作必须用一般将来时 will give（排除漏掉 will 的 D 项）。\n③ 落实“从现”与三单：时间状语从句遵循“主将从现”，用一般现在时代替一般将来时（排除多加了 will 的 B 项）；从句主语 Miss Lin 是第三人称单数，动词 come 必须加 -s 变成 comes（排除用原形的 C 项）。\n④ 对照核验：When Miss Lin comes back..., I will give... 时态与主谓一致严丝合缝，故选 A。',
+        '①林老师今天下午一回办公室，我就把你的话转告给她。\n②When 后面说什么时候转告，用一般现在时，不用 B 的 will come。Miss Lin 是一个人，要用 comes，C 的 come 少了 s。\n③主句说我到时会转告，用 will give，D 的 give 没说出这个打算。选 A。',
       pitfall_summary:
-        '八年级双空时态题最容易栽在两处：一是看到 this afternoon 指下午还没到，把从句也顺手选成 will come（B 项）；二是好不容易记住了“从现”，却忽略主语 Miss Lin 是单数人名而错选原形 come（C 项）。',
+        '看到今天下午还没到，容易把两空都填成将来时。这里先用 comes 说什么时候，再用 will give 说会做什么。',
       core_understanding:
-        '“主将从现”做题三步：① 圈连词（when / as soon as / until / if / unless），认准谁是从句、谁是主句；② 主句放 will + 原形，从句把 will 请出去改用一般现在时；③ 收笔前盯一眼从句主语，若是三单（he / she / it / 单数人名）必补 -s/-es！',
+        'when 表示“当……时”，用来说明将来的时间时，从句通常用一般现在时。',
       extension_tip:
-        '家长追问：如果把句首的连词 When 换成短语 As soon as（一……就……），“林老师今天下午一回来我就转告她”，两空的动词形式需要改变吗？（答：完全不需要改变！as soon as 引导时间状语从句同样遵守“主将从现”，依然填 comes 和 will give。）',
+        '把 When 换成 As soon as，两空变吗？（答：不变，还是 comes 和 will give。）',
     },
     'q.eng.adverbial-clause.3': {
       solving_tip:
-        '先把主句“你会错过早班校车”和从句“你现在马上起床”连起来体会逻辑关系：到底满足什么条件才会错过校车？',
+        '想想会赶不上校车，是因为现在起床，还是因为现在不起床？',
       explanation:
-        '① 厘清句间逻辑：主句说“你会错过早班校车（You will miss the early school bus）”，从句说“你现在马上起床（you get up right now）”。按照常理，“如果不马上起床”才会错过校车。\n② 逐个代入排查：A 项 if 代入变成“如果你现在起床，就会错过校车”，逻辑完全相反；B 项 because（因为现在起床所以错过）和 C 项 until（直到现在起床才错过）也都讲不通。\n③ 确定正确连词：D 项 unless 意为“除非；如果不”（等价于 if…not），代入后意为“除非你现在马上起床，否则你会错过早班校车”，逻辑通顺且符合“主将从现”，故选 D。',
+        '①句子要提醒对方，再不起床就赶不上早班校车了。\n②A 的 if 变成“如果起床就赶不上”，B 的 because 变成“因为起床才赶不上”，都把意思说反了。\n③C 的 until 表示“直到”，赶不上这班车不是一直持续到起床的动作。D 的 unless 表示“如果不”，选 D。',
       pitfall_summary:
-        '不少同学一看到“主句 will + 从句一般现在时”的句型结构，不读句意就盲目选最眼熟的 if，结果把整句话的意思弄反了！',
+        '只想到这是条件句就选 if。把 if 读成“如果”，再看看句子里有没有“不”。',
       core_understanding:
-        '做 if 与 unless 辨析题，一定先做“逻辑代入法”：记住公式 unless = if…not（如果不……），把“如果不”代进句子读通顺了就选 unless。',
+        'unless you get up 就是 if you don’t get up，意思是“如果你不起床”。',
       extension_tip:
-        '家长追问：请把本题里的条件从句 unless you get up right now 改写成用连词 if 引导的同义从句，应该怎么写？（答：应改写为否定条件从句 if you don’t get up right now，因为 unless 就等于“如果不”！）',
+        '把 unless you get up right now 换成 if 开头怎么说？（答：if you don’t get up right now。）',
     },
     'q.eng.adverbial-clause.4': {
       solving_tip:
-        '圈出时间连词短语 as soon as（一……就……）和主句的 will call，确认“主将从现”后，别忘了看一眼从句主语 he！',
+        '先看 as soon as 后面是谁到上海。',
       explanation:
-        '① 读懂句意：“爸爸一到达上海就会给我打电话。”\n② 找准主从句与时态规则：as soon as（一……就……）引导时间状语从句，紧跟在它后面的 he ___ in Shanghai 是从句；主句 My dad will call me 用了一般将来时，说明“到达上海”也是尚未发生的将来动作，必须遵循“主将从现”，从句用一般现在时表将来。\n③ 检查主语人称单复数：从句主语是第三人称单数代词 he，一般现在时下动词 arrive 必须加 -s 变为 arrives。\n④ 拼写核验：arrive 以不发音的 e 结尾，直接加 -s 写作 arrives，填入句中完全正确。',
+        '①爸爸一到上海就会给我打电话。will call 说的是将来要做的事。\n②as soon as 表示“一……就……”，后面说打电话的时间。这里用一般现在时，不用 will arrive。\n③主语是 he，arrive 要加 s，填 arrives。',
       pitfall_summary:
-        '两个高频失分点：① 觉得爸爸还没到上海，误填成 will arrive；② 记得用一般现在时，却忽略了主语 he 是三单，直接把括号里的原形 arrive 抄了上去。',
+        '只记得不能用 will，容易直接写 arrive。还要看看主语 he，别漏了 s。',
       core_understanding:
-        '“主将从现”大家族有五位核心成员：条件连词 if、unless，加上时间连词 when、as soon as、until——只要主句指将来，这五兄弟引导的从句统统用一般现在时！',
+        'as soon as 引出将来的时间时，通常用一般现在时。主语是第三人称单数，动词也要跟着变。',
       extension_tip:
-        '家长追问：如果把整句话改成讲过去的事：“昨天爸爸一到上海就给我打了电话（My dad called me as soon as he ___ in Shanghai）”，横线填什么？（答：填 arrived！主句是过去的事情，从句也用一般过去时。）',
+        '换成昨天爸爸一到上海就打了电话，怎么说？（答：My dad called me as soon as he arrived in Shanghai.）',
     },
     'q.eng.adverbial-clause.5': {
       solving_tip:
-        '每句先用括号把连词（if / until / when / unless）后面的从句括起来，一查从句有没有混进 will，二查三单主语对不对！',
+        '先找 if、until、when 和 unless，再看看这些词后面的动词。',
       explanation:
-        '① 查 A 项：If 引导条件从句用一般现在时三单 rains，主句用将来时 will stay，标准“主将从现”，正确。\n② 查 B 项：主句 Please wait here 是祈使句（要求对方接下来等在这儿，指向将来），until 引导的时间从句用一般现在时 come back（主语 I 用原形），属于“主祈从现”，正确。\n③ 查 C 项：when 引导时间状语从句“当他回来时”，主句是 will tell，从句多写了 will，应改为 when he comes back，错误。\n④ 查 D 项：Unless 引导条件从句用一般现在时 hurry up，主句用将来时 won’t catch，正确。\n⑤ 查 E 项：从句主语 Tom 是第三人称单数，一般现在时否定不能用 don’t，应改为 If Tom doesn’t hurry up，错误。故正确选项为 A、B、D。',
+        '①A 说如果明天下雨就待在家，条件用 rains。B 请对方等到我回来，until 后用 come。这两句都对。\n②C 说等那个人回来就把消息告诉他。when 在这里表示“当……时”，要把 will come 改成 comes。\n③D 的 unless you hurry up 是“如果你不快点”，搭配 won’t catch 正好。E 的 Tom 是一个人，don’t 要改成 doesn’t。选 A、B、D。',
       pitfall_summary:
-        '容易漏选 B 项（不知道主句是祈使句时，时间从句同样用一般现在时表将来），或者没看出 E 项里 Tom don’t 的三单错误而多选 E。',
+        '看见 B 没有 will 就以为错了。Please wait 是请对方等一等，until 后面照样用一般现在时。',
       core_understanding:
-        '“主将从现”升级版口诀：“主将、主祈（祈使句）、主情（情态动词 can/must），从句统统一般现；填完最后瞄主语，三单 -s / doesn’t 别漏掉！”',
+        '主句可以说将来的打算，也可以请人做事。说将来的时间或条件时，从句通常用一般现在时。',
       extension_tip:
-        '家长追问：“别下车，直到公交车停稳为止（Don’t get off until the bus ___）”横线上填 stops 还是 will stop？（答：填 stops！主祈从现，且 the bus 是三单。）',
+        'Don’t get off until the bus ___. 填什么？（答：stops，等车停稳再下车。）',
     },
 
     // =========================================================================
@@ -407,63 +407,63 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.relative-clause.1': {
       solving_tip:
-        '第一步先圈出空格前面被修饰的名词 The girl（人），第二步看空格后面紧跟的是动词 won，判断从句缺什么句子成分。',
+        '先找出谁得了一等奖，再看看 won 前面缺什么。',
       explanation:
-        '① 读懂句意：“在科学竞赛中赢得一等奖的那个女孩是我的同桌。”\n② 看先行词筛第一轮：空格前的先行词是 The girl（那个女孩），指“人”；A 项 which 只能指“物”，直接排除 A。\n③ 看从句所缺成分筛第二轮：空格后面紧跟谓语动词 won（赢得了），说明从句 “___ won the first prize” 缺少动作的发出者（即主语）！B 项 whose 表“某人的”，后面必须紧跟名词，排除 B；D 项 whom 是宾格关系代词，只能在从句中作宾语，不能作主语，排除 D。\n④ 确定正解：指人且在定语从句中作主语，应选用主格关系代词 who（或 that），故选 C。',
+        '①得了一等奖的是那个女孩。空里的词要指人，不能用 A 的 which，它指物。\n②B 的 whose 表示“谁的”，后面通常要跟名词。D 的 whom 可以指人，但只能作宾语，不能作 won 的主语。\n③这里缺的是得奖的人，用 who 作主语，选 C。',
       pitfall_summary:
-        '容易混淆 who、whom 和 whose 的分工：没看清空格后紧跟的是动词 won 而不是名词就乱选 whose，或者分不清主语位不能用宾格 whom。',
+        '看到女孩就想选 whom。先问一句“谁得奖”，这个人是做动作的，要用 who。',
       core_understanding:
-        '指人三代词各司其职：空格后紧跟动词（缺主语）用 who；从句已有主谓、缺动作对象（作宾语）可用 who/whom；空格后紧跟名词表“谁的……”用 whose。',
+        '定语从句用来说明说的是哪个人或哪样东西。指人又要在从句里作主语，可以用 who。',
       extension_tip:
-        '家长追问：如果把句中的 won the first prize 改成 eyes are big and bright（眼睛又大又亮），空格处该换哪个关系代词？（答：换 whose！the girl whose eyes… 女孩的眼睛。）',
+        '换成 The girl ___ eyes are big and bright，填什么？（答：whose，表示女孩的眼睛。）',
     },
     'q.eng.relative-clause.2': {
       solving_tip:
-        '先圈出空格前的先行词 The history museum（判断是人还是物），再看空格后紧跟着谓语动词 shows（判断从句缺主语还是缺状语）！',
+        '先看 shows 前面缺什么，再想想是谁在展出古代青铜工具。',
       explanation:
-        '① 读懂句意：“展出古代青铜工具的那座历史博物馆每逢周末对学生免费开放。”\n② 第一步看先行词定范围：空格前被修饰的核心名词是 The history museum（历史博物馆），属于“物”（不是人，因此不能填 who 或 whom）。\n③ 第二步看从句所缺成分：把定语从句 “___ shows ancient bronze tools” 括起来看，空格后面直接是第三人称单数谓语动词 shows（展出），说明从句缺少动作的发出者——主语！同时先行词前没有最高级、序数词或 the only 等特殊限定词。\n④ 确定核心关系代词：先行词指物且在定语从句中充当主语，填关系代词 which 或 that 均完全规范（注意不能看到 museum 表地点就误填关系副词 where，因为 where 不能作主语）。',
+        '①周末对学生免费开放的是那座展出古代青铜工具的历史博物馆。\n②从句里缺少 shows 的主语，指的就是前面的 The history museum。这个被从句说明的名词叫先行词。\n③博物馆是物，which 和 that 都能指它，也都能作主语。填 which 或 that。',
       pitfall_summary:
-        '这道课标基准题专治两大常见误区：一是看到先行词 museum（博物馆）是个地点名词，不分析从句成分就条件反射错填 where；二是误以为指物只能填 which 而不知道 that 同样通用。',
+        '觉得前面已经有 museum，就想把空省掉。试着单看从句，shows 前还缺主语。',
       core_understanding:
-        '九年级定语从句最核心的基本功就是“成分决定词类”：哪怕先行词是 museum / school / city 这类地点名词，只要定语从句内部缺主语或宾语（如 ___ shows... / ___ we visited），就必须老老实实用关系代词 which 或 that！',
+        '关系代词指物又在从句里作主语时，可以用 which 或 that，不能直接省去。',
       extension_tip:
-        '家长追问：如果把这句话改成“我昨天借的那本英汉词典很有帮助（The English-Chinese dictionary ___ I borrowed yesterday is very helpful）”，横线上填什么？（答：同样填 which 或 that！且因为此处在从句中作 borrowed 的宾语，口语中甚至还可以省略。）',
+        'The dictionary ___ I borrowed yesterday is useful. 填什么？（答：which 或 that。这里作 borrowed 的宾语，也可以省略。）',
     },
     'q.eng.relative-clause.3': {
       solving_tip:
-        '遇到 “one of + 复数名词 + that…” 经典结构，先问自己：后面被拍出来的到底是“那一部”，还是“那些最好的电影”？',
+        '把 one of 读成“其中一部”。想想 that 说的是一组好电影，还是只说这一部。',
       explanation:
-        '① 读懂句意：“这是有史以来拍得最好的电影之一。”\n② 找准真正的先行词：在 “one of the best movies that ___ ever been made” 中，定语从句 that ___ ever been made 紧挨着修饰的是前面的复数名词 movies（“有史以来拍出的最好电影”当中的一部），而不是句首的 one！因为最高级 the best 修饰 movies，所以关系代词用了 that。\n③ 核对时态与单复数：句中有 ever 和过去分词短语 been made，需填现在完成时助动词 have/has（排除 C 项 is 和 D 项 was）；既然 that 代替的先行词 movies 是复数，从句谓语助动词必须用复数形式 have（排除三单 has）。\n④ 代入验证：the best movies that have ever been made 主谓一致严密，故选 B。',
+        '①这句话说的是“这是有史以来拍得最好的电影之一”。\n②that 后面说的是那一组拍出来的好电影，指复数 movies，不是其中一部。A 的 has 是把 one 当成了从句说的对象。\n③后面有 ever been made，要用现在完成时，C 的 is 和 D 的 was 都不能这样接。\n④和 movies 搭配用 have，读作 the best movies that have ever been made，选 B。',
       pitfall_summary:
-        '九成做错的同学都是被前面的单数词 This is one… 吸引走了目光，误以为先行词是单数 one 而错选了 A 项 has！',
+        '只看见 one 就选 has。先把 one of 遮住，读一读 the best movies that have ever been made。',
       core_understanding:
-        '记住对比规则：“one of + 复数名词 + that/who…”先行词是复数名词，从句谓语用复数；只有前面出现 the only one of…（唯一的一个）时，谓语才用单数！',
+        '说“一群人或一组东西中的一个”时，如果从句说的是这一群人或这一组东西，动词就用复数形式。',
       extension_tip:
-        '家长追问：“露西是我们班经常帮我的女孩之一（Lucy is one of the girls who often ___ me）”横线填 help 还是 helps？（答：填复数原形 help，先行词是复数 girls！）',
+        'Lucy is one of the girls who often ___ me. 填 help 还是 helps？（答：help，常帮我的是那几个女孩。）',
     },
     'q.eng.relative-clause.4': {
       solving_tip:
-        '用小括号把修饰 books 的定语从句括起来！第一空看先行词 books 是人还是物，第二空把括号拿掉直接看整句的主语单复数。',
+        '把 my uncle gave me last week 暂时遮住，先看看有趣的是什么。',
       explanation:
-        '① 读懂句意：“我叔叔上周送给我的那些书非常有趣。”\n② 突破第一空（选关系代词）：先行词 The books 是“物”（排除指人的 A 项 who）；从句 “my uncle gave me ___ last week” 中 gave 接双宾语，缺直接宾语“书”，而不是所属关系（排除后接名词的 D 项 whose），因此用关系代词 which。\n③ 突破第二空（查主句谓语）：用括号把定语从句括起来——The books (which my uncle gave me last week) ___ very interesting。去掉括号里的修饰语后，整句主干是 The books ___ very interesting！主语 books 是复数，系动词必须用 are（排除被 my uncle 干扰的 C 项 is）。\n④ 综合核对：第一空 which，第二空 are，故选 B。',
+        '①主句说这些书很有趣。The books 是复数，要用 are。C 和 D 的 is 都不对。\n②舅舅上周给我的是书，指物要用 which，不能用 A 的 who。D 的 whose 是“谁的”，不是在说给了什么。\n③把说明哪些书的部分放回去，就是 The books which my uncle gave me last week are very interesting. 选 B。',
       pitfall_summary:
-        '第二空最容易犯“就近错配”：因为空格前面紧挨着单数名词 my uncle 或 last week，没拆句子主干的同学很容易顺手错选 is！',
+        '看到 my uncle 是一个人就想用 is。检查一下，是舅舅有趣，还是那些书有趣？',
       core_understanding:
-        '长难句“括号剥离法”：从关系代词开始，到第二个谓语动词之前打上右括号；括号里面归从句管，括号外面归主句主语管，主谓一致一目了然！',
+        '主语和动词中间有定语从句时，可以先把从句遮住，看主句的主语是单数还是复数。',
       extension_tip:
-        '家长追问：第一空的 which 在这里作从句动词 gave 的宾语，除了换用 that，还可以直接省略不填吗？（答：可以！关系代词在定语从句中作宾语时可以省略。）',
+        '第一空的 which 可以省吗？（答：可以。它在这里作 gave 的宾语，也能换成 that。）',
     },
     'q.eng.relative-clause.5': {
       solving_tip:
-        '先对照中文找准主句主干“那位男士是一名医生”，再把修饰语“住在隔壁的”变成 who 引导的定语从句，紧贴在“那位男士”身后！',
+        '先说“那位男士是医生”，再把“住在隔壁”放到男士后面。',
       explanation:
-        '① 抽出主干与修饰语：中文“住在隔壁的那位男士是一名医生”，核心主干是“那位男士是一名医生（The man is a doctor）”，修饰“那位男士”的定语是“住在隔壁的（who lives next door）”。\n② 确定先行词与定语从句位置：英语定语从句必须紧跟在被修饰的先行词后面！因此先行词 The man 排第 1 位，紧接着放关系代词 who 排第 2 位，从句谓语部分 lives next door 排第 3 位。\n③ 接回主句剩余主干：定语从句结束后，接上主句系动词 is 排第 4 位，表语 a doctor 排第 5 位。\n④ 对比排错验证：连起来是 The man who lives next door is a doctor；若排成 The man who is a doctor lives next door，意思就变成了“那位当医生的男士住在隔壁”，焦点颠倒，故正确顺序为 The man → who → lives next door → is → a doctor。',
+        '①主句是 The man is a doctor. 现在要说明是哪位男士。\n②指人用 who，后面接 lives next door。只有一位男士，所以用 lives。\n③把这部分紧跟在 The man 后面，排成 The man who lives next door is a doctor.',
       pitfall_summary:
-        '最容易犯两类语序错：① 按中文习惯把定语放在名词前；② 把从句放到整句末尾排成 The man is a doctor who lives next door（变成修饰 a doctor），或颠倒主从句内容。',
+        '想先把主句说完，容易把 who 放在 doctor 后。这里“住在隔壁”是帮我们认出哪位男士，要紧跟 The man。',
       core_understanding:
-        '中英定语位置大翻转：中文说“（住在隔壁的）男士”，定语在名词前；英语说“男士（who 住在隔壁）”，定语从句像小尾巴一样紧贴在先行词后面！',
+        '定语从句通常紧跟在它说明的名词后面。把从句暂时拿开，主句仍然读得通。',
       extension_tip:
-        '家长追问：如果把先行词 The man 改成复数 The men（住在隔壁的那几位男士），从句里的 lives 要怎么变？（答：要变成复数原形 live，即 The men who live next door…！）',
+        '如果有几位男士，lives 怎么变？（答：用 live，写成 The men who live next door ...）',
     },
   },
   extraQuestions: [
@@ -511,36 +511,36 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           label:
             '把瞬间动词转换为延续状态，同时把助动词也改成 have，写成 My sister have had this guitar',
           misconception:
-            '虽然把瞬间动词换成了过去分词 had，但主语 My sister 是第三人称单数，现在完成时助动词必须保留三单 has（has had），不能误用 have。',
+            '记得 I have had，却忘了 My sister 后要用 has。',
         },
         {
           key: 'C',
           label:
             '保留第 3 步的瞬间动词 bought 不变，改为删去第 2 步的助动词 has，直接用 bought 配 for three years',
           misconception:
-            'buy（买）是一瞬间完成的非延续性动作，无论是一般过去时 bought 还是现在完成时 has bought，都不能与持续时间段 for three years 连用。',
+            '以为删掉 has 就行，其实 bought 还是只说买下的那一刻。',
         },
         {
           key: 'D',
           label:
             '在第 3 步中间加上 been 变成被动延续结构，写成 has been bought',
           misconception:
-            'has been bought 是被动语态（“被买了”），不仅让主语“我姐姐”变成被买的对象导致语义荒谬，而且被动后的 buy 依然是瞬间动作。',
+            '以为加了 been 就能表示持续多久。has been bought 反而成了“姐姐被买了”。',
         },
       ],
       correct_option: 'A',
       misconception_hint:
-        '付款“买（buy）”吉他的动作一秒钟就结束了，能不能持续长达三年（for three years）？应该把“买”转化成什么能持续三年的状态？',
+        '买完以后，姐姐一直有这把吉他。英文里哪个动词表示“有”？',
       solving_tip:
-        '顺着“ago 变 for 切完成时 → 三单主语配 has → 瞬间动词转延续过去分词”三关逐一核验，重点盯紧第 3 步里 buy 能不能和 for three years 共存！',
+        '想想三年里一直不变的是“买吉他”还是“有这把吉他”。',
       explanation:
-        '① 核验第 1、2 步（s1、s2 均正确）：“三年前买了这把吉他（目前仍拥有）”改写为含 for three years 的持续句需用现在完成时；主语 My sister 是第三人称单数，完成时助动词必须用 has（不能误用 have），前两步完全正确。\n② 定位最早错步（s3 出错）：动词 buy（购买）是付钱那一刻即告结束的瞬间（非延续性）动词，绝不能与表示持续三年之久的 for three years 连用！必须把“买下”转换为表示持续拥有状态的延续性动词 have，其过去分词为 had，与前面的三单助动词 has 拼成 has had（第 4 步只是沿用了第 3 步的错误谓语）。\n③ 复核修正结果：按 A 项修正后，完整同义句为 “My sister has had this guitar for three years.”，语法与句意严丝合缝。',
+        '①第 1 步用 for three years 说到现在已经三年了。第 2 步里 My sister 是一个人，用 has 也对。\n②第 3 步先错了。买吉他的动作早就结束了，持续三年的是“拥有”，该用 have 的过去分词 had。\n③B 照搬了 I have had 里的 have，没看主语。C 删了 has，D 加了 been，都没把“买”改成“拥有”。\n④第 4 步沿用了第 3 步的错误。改成 My sister has had this guitar for three years. 选 A。',
       pitfall_summary:
-        '同义句改写有两道高频连环错误：第一道错误是受中文“我姐姐买这把吉他三年了”影响直译成 has bought for three years；第二道错误是背过 I have had... 的固定印象，遇到三单主语 My sister 时忘了把第一个助动词换成 has，错写成 My sister have had（B 项）！',
+        '中文说“买了三年”，容易照着写 has bought。用英语说这段时间，要换成 has had。',
       core_understanding:
-        '吃透 `has had` 与 `have had` 里两个词的不同分工：第一个词 `has / have` 是“无词义的现在完成时助动词”（随主语单复数变 has 或 have）；第二个词 `had` 是实义动词“拥有（have）”的过去分词（永远固定为 had），专替瞬间动词 `bought` 搭配 `for / since / how long`！',
+        'has had 里，has 跟主语 My sister 搭配，had 才表示“拥有”。',
       extension_tip:
-        '家长追问：如果不改用 for three years，而是用 since 改写 “My sister bought this guitar three years ago.”，用延续状态该怎么接？（答：My sister has had this guitar since three years ago. 注意 since 后接“三年前”这个过去时间起点！）',
+        '改用 since 怎么写？（答：My sister has had this guitar since three years ago.）',
       math_check: {
         kind: 'rule_verified',
         rule_note:
@@ -556,17 +556,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       prompt:
         '【病句辨析】妈妈问作业写完了没有，小明想回答“我已经写完作业了”，于是写：“I have finished my homework yet.” 这句话写对了吗？',
       correct_boolean: false,
-      misconception_hint: 'already 和 yet 都常被译成“已经”，但它们分别用在肯定句、否定句还是疑问句里？',
+      misconception_hint: '这里是肯定句。想想表示“已经”的词通常放在 have 和 finished 之间还是句末。',
       solving_tip:
-        '先看句子是肯定句、否定句还是疑问句，再看句末的 yet：yet 能不能出现在一个普通的肯定陈述句里？',
+        '小明在回答“已经写完了”，不是在问“写完了吗”。',
       explanation:
-        '① 肯定正确部分：“已经写完作业，现在不用再写了”强调过去动作对现在的影响，用现在完成时 have finished，这一点是对的。\n② 找出病灶：yet 只用于否定句（意为“还”：I haven’t finished it yet.）和疑问句（意为“已经”：Have you finished it yet?），不能用在肯定陈述句里。\n③ 给出改法：肯定句表示“已经”要用 already，通常放在 have 与过去分词之间，也可以放在句末：I have already finished my homework. / I have finished my homework already.\n④ 结论核验：原句把只能用于否定句、疑问句的 yet 用进了肯定句，故判断为“错误（false）”。',
+        '①I have finished my homework 是肯定句，说作业写完了。\n②问“写完了吗”常在句末加 yet。肯定地说“已经”通常用 already。\n③所以原句不对，可以说 I have already finished my homework.',
       pitfall_summary:
-        '最常见的错因是按中文“已经”去套：因为 “Have you finished it yet?” 译作“你已经做完了吗？”，就以为 yet 等于“已经”，在肯定句里也照用。',
+        '问句里听到 yet，回答时容易也带上 yet。先分清是问对方还是告诉对方。',
       core_understanding:
-        'already 和 yet 按句型分工：肯定句用 already（已经），常放在 have/has 与过去分词之间；否定句、疑问句用 yet，放在句末（否定句里译作“还”，疑问句里译作“已经”）。',
+        '现在完成时里，already 常用于肯定句，yet 常放在疑问句或否定句末尾。',
       extension_tip:
-        '家长追问：“我还没看过这部电影”怎么说？（答：I haven’t seen this film yet. 否定句用 yet，放在句末。）',
+        '“我还没看过这部电影”怎么说？（答：I haven’t seen this film yet.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'yet is used only in negatives/questions; affirmative present perfect needs already: I have already finished my homework',
@@ -587,7 +587,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'B',
           label: 'Mr. Smith isn’t in his office now. He has been to Shanghai on business.',
-          misconception: '人此刻不在办公室，说明“去了上海还没回来”，应用 has gone to Shanghai，不能用表“去过已回”的 has been to。',
+          misconception: '把“去上海出差还没回来”当成“以前去过上海”，所以选了 been。',
         },
         {
           key: 'C',
@@ -600,21 +600,21 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'E',
           label: 'I have finished reading that detective novel two days ago.',
-          misconception: '句末有明确过去时间状语 two days ago（两天前），不能用现在完成时，应改为一般过去时 finished。',
+          misconception: '只想到读完了，没注意 two days ago 把时间说得很清楚，要用一般过去时。',
         },
       ],
       correct_options: ['A', 'C', 'D'],
-      misconception_hint: '逐句核查三个核心易错点：① been to 与 gone to；② how long 后接延续动词；③ ago/in 2021 与完成时互斥。',
+      misconception_hint: '分清“去过”和“去了还没回来”。再看看哪些句子说的是到现在已经多久了。',
       solving_tip:
-        '拿出现在完成时“三把放大镜”逐句排查：一查人在不在现场（been/gone），二查持续提问词（how long + 延续动词），三查过去时间词（ago/in 2021）。',
+        '先找每句话里的时间，再看看人回来了没有。',
       explanation:
-        '① 查 A 项：twice 表示到目前为止去过两次的经历，且人已回来还想再去，用 has been to 完全正确。\n② 查 B 项：前句明确说 Mr. Smith 现在不在办公室，说明他去上海出差还没回来，必须用 has gone to，写 has been to 错误。\n③ 查 C 项：How long（多久）对时间段提问，句中用的是延续性动词 keep（保存）的过去分词 kept，而不是 borrow / buy 这类瞬间动词，完全正确。\n④ 查 D 项：前半句有具体过去年份 in 2021 用一般过去时 moved，后半句有 for several years 用现在完成时 have lived，时态分工精准，正确。\n⑤ 查 E 项：two days ago 是具体过去时间点，与现在完成时水火不容，应删去 have 改为 finished，错误。综上选 A、C、D。',
+        '①A 说去过西安两次，还想再去，has been to 用得对。B 说人不在办公室，去上海出差还没回来，要用 has gone to。\n②C 问杂志借来放了多久，可以用 kept。D 说 2021 年搬来用 moved，说一直住到现在用 have lived。\n③E 里的 two days ago 指明是两天前读完的，要用 finished，不能用 have finished。选 A、C、D。',
       pitfall_summary:
-        '最容易误选 B（没留意前句 isn’t in his office 的语境提示）或误选 E（受中文“我两天前就已经读完了”影响把“已经”和“两天前”混进现在完成时）。',
+        '看见“去了上海”容易只想到 been。再看前一句，人不在办公室，这里要说去了还没回来。',
       core_understanding:
-        '现在完成时三大规则：① 去过已回 been to，去了未回 gone to；② How long / for / since 必配延续状态；③ 见到 ago / yesterday / in + 过去年份，立刻切换一般过去时。',
+        '说过去某天做的事，用一般过去时。说从那时一直持续到现在的事，用现在完成时。',
       extension_tip:
-        '家长追问：如果把 B 项后半句加上 for a week 表示“他已经在上海待了一周了”，应该用 has gone to 还是 has been in？（答：用 has been in Shanghai for a week！待在某地一段时间用 be in。）',
+        '“已经在上海待了一周”怎么说？（答：He has been in Shanghai for a week.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'A (has been to experience), C (how long + durative kept), D (in 2021 past + for several years perfect) are correct',
@@ -660,17 +660,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { left_id: 'l4', right_id: 'r2' },
       ],
       misconception_hint:
-        'die / leave / join / arrive 都是瞬间动作，一旦句末接了 for + 时间段，必须转换为对应的“be + 形容词 / 副词 / 介词”延续性状态！',
+        '想想“离开家乡”以后是不是一直不在家乡，再照这个办法看另外三句。',
       solving_tip:
-        '先圈出每句末尾的 for + 时间段，把原句里的瞬间动词逐个按“死变亡态、离变不在、入变在其中、到变在此处”转换成延续结构，并核对主语单复数！',
+        '想一想，每个动作结束以后，什么情况一直没变？',
       explanation:
-        '① 配对第 1 句（l1 → r4）：die（死亡）是瞬间动词，不能持续三年（排除干扰项 r3 has died），必须转换为系表状态 be dead，单数主语 The old dog 配 has been dead。\n② 配对第 2 句（l2 → r1）：leave（离开）是瞬间动作，结合空格后的介词短语 from his hometown，应转换为 be away (from)，单数主语 Uncle Li 配 has been away。\n③ 配对第 3 句（l3 → r5）：join（加入）只有一瞬间，持续“在合唱团里”半年要用状态 be in（或 be a member of），单数主语 Mia 配 has been in。\n④ 配对第 4 句（l4 → r2）：arrive（到达）是瞬间动作，“到这儿已有半小时”即“一直待在这儿”，用 be here，且主语 The guests 是复数，配 have been here。',
+        '①第 1 句说老狗死去三年了。die 只说死去那一刻，不能选 has died，要配 has been dead。\n②第 2 句说李叔叔离开后一直不在家乡。后面有 from his hometown，配 has been away。\n③第 3 句说米娅加入合唱团后，在团里待了半年，配 has been in。\n④第 4 句说客人到了以后已经在这里待了半小时。The guests 是复数，配 have been here。',
       pitfall_summary:
-        '最容易把第 1 句误配成干扰项 has died（忘了 die 是瞬间动词，绝不能接 for three years），或忽略第 4 句复数主语 The guests 需要配助动词 have。',
+        '记住了 die 的过去分词是 died，就容易直接选 has died。三年说的是死去以后过了多久。',
       core_understanding:
-        '瞬间转延续“be 字家族”四大金刚：die → be dead（去世多久），leave → be away from（离开多久），join → be in / a member of（加入多久），arrive → be here / there（到达多久）。',
+        '用 for 说一段时间时，可以把“加入”换成“一直在里面”，把“到达”换成“一直在这里”。',
       extension_tip:
-        '家长追问：“张叔叔和阿姨十年前结婚了（got married ten years ago）”如果接 for ten years 该怎么说？（答：They have been married for ten years. 把瞬间动作 get married 变成延续状态 be married！）',
+        '“他们结婚十年了”怎么说？（答：They have been married for ten years.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'durative conversions with for + duration: died->has been dead, left->has been away, joined->has been in, plural arrived->have been here',
@@ -696,30 +696,30 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'B',
           label: 'should clean',
-          misconception: '主语 the blackboard and desks（黑板和课桌）不会自己打扫自己，是动作的承受者，必须用被动语态。',
+          misconception: '只记得 should 后用原形，忘了桌子和黑板是被擦的。',
         },
         {
           key: 'C',
           label: 'should cleaned',
-          misconception: '情态动词 should 后面漏掉了必不可少的动词原形 be，不能直接跟过去分词 cleaned。',
+          misconception: '以为 cleaned 就能表示被动，漏了 be。',
         },
         {
           key: 'D',
           label: 'should are cleaned',
-          misconception: '情态动词 should 后面永远接动词原形 be，不能随复数主语变成 are。',
+          misconception: '看见两个东西就选 are，没注意 should 后要用原形 be。',
         },
       ],
       correct_option: 'A',
       solving_tip:
-        '先看主语“黑板和课桌”是打扫别人还是“被打扫”，再回忆情态动词 should 后面接动词的规则：情态动词 + 原形 be + 过去分词！',
+        '想想下课后是谁擦黑板和桌子，谁被擦。',
       explanation:
-        '① 读懂句意：“为了保持教室干净整洁，每天课后黑板和课桌都应该被打扫干净。”\n② 判断主动与被动：主语 the blackboard and desks 是“被打扫”的对象（承受者），必须使用被动语态，先排除主动形式的 B 项（should clean）。\n③ 拼装情态动词被动结构：情态动词（should / must / can / may）后面必须紧跟动词原形，把被动公式 be + done 接在 should 后面，be 必须保持原形，绝不能漏掉（排除 C 项 should cleaned），也不能变成 are（排除 D 项 should are cleaned）。\n④ 核对结果：should + be + cleaned 结构完整无误，故选 A。',
+        '①黑板和桌子都要由人来擦。B 的 should clean 却像是让黑板和桌子去打扫。\n②要说“应该被擦干净”，用 should 加 be，再加 cleaned。C 直接接 cleaned，少了 be。\n③D 看见主语是复数就用了 are，但 should 后要用原形 be。选 A，should be cleaned。',
       pitfall_summary:
-        '最常见错误有两个：① 漏写中间的 be 选了 C 项 should cleaned；② 看到主语 desks 是复数，多此一举把 be 改成了 are（选了 D 项）。',
+        '只顾着看黑板和桌子是复数，容易写 should are。看看 are 前面还有没有 should。',
       core_understanding:
-        '情态动词被动语态其实最省心——不管主语是单数还是复数，中间永远是雷打不动的原形 be：“can / must / should + be + 过去分词”！',
+        '情态动词后面用动词原形，所以表示“应该被……”用 should be 加过去分词。',
       extension_tip:
-        '家长追问：“交通规则必须被每一个人遵守（Traffic rules must ___ by everyone）”用动词 obey 的适当形式怎么填空？（答：应填原形 be 加过去分词，即 be obeyed，与前面情态动词合成 must be obeyed！）',
+        'Traffic rules must ___ by everyone. 用 obey 怎么填？（答：be obeyed。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'modal passive formula: modal (should) + bare be + past participle (cleaned)',
@@ -737,17 +737,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       case_sensitive: false,
       placeholder: '输入动词的正确形式',
       misconception_hint:
-        '按“一判主被动（by our art teacher）、二看时间词（last Friday）、三查主语单复数（photos）”逐步拼装，并注意 take 的过去分词写法！',
+        '一共有几张照片？上周五拍的照片，该用 was 还是 were？',
       solving_tip:
-        '先圈出主语 graduation photos、执行者标志 by our art teacher 和时间词 last Friday，按“被动 + 过去时 + 复数”三步确定答案！',
+        '先看 by our art teacher，再看 photos 和 last Friday。',
       explanation:
-        '① 读懂句意：“所有这些毕业照都是上周五由我们的美术老师拍摄的。”\n② 第一步判主动/被动：主语 graduation photos（毕业照）是“被拍摄”的承受者，且后面有介词短语 by our art teacher 引出动作执行者，必须用被动语态“be + 过去分词”。\n③ 第二步定时态与单复数：句末有明确的过去时间状语 last Friday（上周五），确定用一般过去时；主语 photos 是复数名词，因此过去时 be 动词必须用复数形式 were（不能用单数 was 或现在时 are）。\n④ 第三步变过去分词：take 是不规则动词（take → took → taken），过去分词为 taken（注意不要误写成过去式 took），合起来填 were taken。',
+        '①美术老师拍了这些毕业照。照片放在句首，要说照片是被拍的。\n②上周五是过去的时间，photos 是复数，be 要用 were。\n③take 的过去分词是 taken，所以填 were taken。',
       pitfall_summary:
-        '四大高频失误：① 漏掉 be 动词只填过去式 took 或过去分词 taken；② 忽略 last Friday 误填现在时 are taken；③ 没看清复数主语 photos 误填单数 was taken；④ 把不规则过去分词错写成 were took。',
+        '一看到上周五就填 took。这样读起来像是照片去拍照了，应该用被动语态。',
       core_understanding:
-        '被动语态填空题四步检查：① 有被动关系或 by sb. 锁住 be + done；② 找时间词定 be 的时态；③ 看主语单复数选 was 还是 were；④ 不规则动词分清过去式（took）与过去分词（taken）。',
+        '拍照片的人作主语，可以说 took photos。照片作主语，就说 photos were taken。',
       extension_tip:
-        '家长追问：如果把主语改成单数“这张毕业照（This graduation photo）”，其他不变，横线上应该改填什么？（答：改填 was taken！单数主语在一般过去时被动语态中配 was。）',
+        '换成 This graduation photo，填什么？（答：was taken，因为只说一张照片。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'plural subject graduation photos + past time last Friday + passive agent by our art teacher -> were taken',
@@ -764,7 +764,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'A',
           label: 'This blue dictionary is belonged to my deskmate.',
-          misconception: 'belong to（属于）表示状态，永远没有被动语态，正确写法应为主动形式 belongs to。',
+          misconception: '按中文“归某人所有”想到被动，没注意 belong to 本身就是“属于”。',
         },
         {
           key: 'B',
@@ -773,7 +773,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'C',
           label: 'The winter chorus competition will be taken place next Wednesday.',
-          misconception: 'take place（举行）是不及物动词短语，没有被动语态，应改为 will take place（或换用 will be held）。',
+          misconception: '把 take place 当成了 hold。说比赛将举行，用 will take place。',
         },
         {
           key: 'D',
@@ -782,21 +782,21 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'E',
           label: 'The workers were made work overtime in that old workshop.',
-          misconception: '使役动词 make 变成被动语态 were made 后，后面必须补回不定式符号 to，应改为 were made to work。',
+          misconception: '照搬了 made someone work，没给被动句里的 work 补上 to。',
         },
       ],
       correct_options: ['B', 'D'],
-      misconception_hint: '重点排查三类经典高频考点：① 无被动短语（belong to / take place）；② 主动表被动的畅销词（sell well）；③ 被动还原 to。',
+      misconception_hint: '检查这三处：什么东西属于谁、比赛什么时候举行、工人被要求做什么。',
       solving_tip:
-        '别看到“物作主语”就一律算被动对！逐句排查 belong to、sell well、take place 三大特殊短语，以及情态被动和 were made 后面的 to。',
+        '先读懂每个动词的意思，特别看看 belong to 和 take place。',
       explanation:
-        '① 查 A 项：belong to（属于）绝无被动语态，不能写 is belonged to，应改为主动一般现在时 belongs to，错误。\n② 查 B 项：sell / write / wash 等词与 well / easily 连用描述物品自身品质特性（“这些手工竹篮卖得很好/很畅销”）时，英语固定用主动形式表被动含义，sell well 完全正确。\n③ 查 C 项：take place（举行）是不及物短语，没有被动语态，写 will be taken place 错误。\n④ 查 D 项：青少年“应该被鼓励”，情态动词被动结构 should + be + encouraged 接 to develop 完全正确。\n⑤ 查 E 项：were made 后漏掉了还原的不定式符号 to（应为 were made to work），错误。故正确选项为 B、D。',
+        '①A 的 belong to 已经表示“属于”，应写 belongs to。B 在说竹篮好卖，用 sell well 就对了。\n②C 的 take place 本来就表示“举行”，改成 will take place。D 说青少年应该受到鼓励，should be encouraged 用得对。\n③E 把主动句里的 work 直接搬了过来。改成被动句要说 were made to work，所以选 B、D。',
       pitfall_summary:
-        '最容易误判的两句是 A 和 B：把绝不能被动的 belong to 误当成正确被动选上，却把主动表品质的 sell well 误认为漏了 are sold 而漏选！',
+        '看到竹篮是被人卖的，容易以为 sell well 也要改。这里只是说竹篮好卖。',
       core_understanding:
-        '牢记九年级被动语态“三不被动”清单：① 不及物发生类（happen / take place / appear）；② 归属拥有类（belong to / have）；③ 物品自身好卖好写类（sell well / write smoothly）。',
+        '说东西好卖、笔写起来顺手，可以用主动形式说出东西的特点。',
       extension_tip:
-        '家长追问：“这支钢笔写起来很顺滑”应该说 This pen writes smoothly 还是 This pen is written smoothly？（答：This pen writes smoothly！描述笔自身的性能用主动表被动。）',
+        '“这支钢笔写起来很顺”怎么说？（答：This pen writes smoothly.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'B (sell well active-for-quality) and D (should be encouraged to do) are correct; A/C/E violate passive rules',
@@ -833,7 +833,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'A',
           label: '把第 3 步中的 were made 改为单数 was made，后面仍保留原形 wear',
-          misconception: '新主语 We 是第一人称复数，过去时 be 动词必须用 were；而且使役动词变被动后 wear 前仍漏了 to。',
+          misconception: '只想到改 be，忘了 We 要配 were，wear 前还要加 to。',
         },
         {
           key: 'B',
@@ -842,26 +842,26 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'C',
           label: '把第 3 步中的原形 wear 改为现在分词 wearing，拼成 We were made wearing safety glasses in the lab',
-          misconception: '使役动词 make 变被动后必须还原不定式符号构成 be made to do sth.，没有 be made doing 的搭配。',
+          misconception: '把戴眼镜想成正在进行的动作。这里说的是被要求做什么，要用 to wear。',
         },
         {
           key: 'D',
           label: '把第 3 步中的 were made 改为过去进行时 were making，后面加 to wear',
-          misconception: '“我们被要求戴护目镜”主语是承受者，必须用被动结构 were made，不能改成主动进行时 were making。',
+          misconception: '看到 were 就想到进行时，忘了要说“被要求”，用 were made。',
         },
       ],
       correct_option: 'B',
-      misconception_hint: '回忆使役动词 make 的口诀：主动句 make sb. do sth. 省去了哪个小词？一旦变成被动语态，这个词要怎么处理？',
+      misconception_hint: '比较“老师让我们戴”和“我们被要求戴”，后一句里 wear 前要加什么？',
       solving_tip:
-        '顺着“找新主语 → 定 be + done 时态单复数 → 查特殊动词补足语 → 补 by 短语”四步逐一核验，重点盯紧使役动词 made 变被动后的补足语形式！',
+        '比较 made us wear 和 We were made，看看 wear 前要不要补 to。',
       explanation:
-        '① 核验第 1 步（s1 正确）：主动句宾语 us 变被动句主语时必须改为主格 We，完全正确。\n② 核验第 2 步（s2 正确）：yesterday 确定一般过去时，复数主语 We 对应过去时被动谓语 were made，时态与主谓一致无误。\n③ 定位首错步骤（s3 出错）：使役动词 make 在主动句中省去了不定式符号 to（make sb. do sth.）；但一旦改为被动语态，省略的 to 必须请回来，变成 be made to do sth.！小哲直接照抄原形 wear 导致语法错误（第 4 步只是沿用了第 3 步的错误结果）。\n④ 确定修正方案：应将第 3 步修正为 We were made to wear safety glasses in the lab，故选 B。',
+        '①第 1 步把 us 换成主语 We。第 2 步根据昨天和复数主语写 were made，这两步都对。\n②第 3 步先错了。老师让我们戴眼镜是 made us wear，换成我们被要求戴眼镜就要说 were made to wear。\n③A 改成 was，跟 We 不搭。C 用 wearing，没用 to wear。D 的 were making 变成了“我们当时正在做”。\n④第 4 步也要跟着改。写成 We were made to wear safety glasses in the lab yesterday. 选 B。',
       pitfall_summary:
-        '主动变被动时最容易在“省 to 动词”上栽跟头：看到原句写的是 made us wear，改写时顺手就把 wear 原封不动搬了过去，忘了补回不定式符号 to。',
+        '主动句里 wear 前没有 to，容易以为被动句也不用加。对照 made us wear 和 were made to wear 读一遍。',
       core_understanding:
-        '“主动省 to、被动还 to”核心考点：make、see、hear、notice 等动词在主动句中接不带 to 的动词原形（如 make sb. do / see sb. do），改为被动语态时必须补回不定式符号 to（be made to do / be seen to do / be heard to do）。注意并非所有“主动省 to”的词都能这样变被动：let 的被动通常改用 be allowed to do，have sb. do 一般不用被动语态。',
+        'make 后接人和动词原形，改成这个人作主语的被动句时，动词前要补上 to。',
       extension_tip:
-        '家长追问：把主动句 “Someone saw the boy enter the shop.”（see sb. do sth.）改成以 The boy 开头的被动句，enter 前面要加什么？（答：要加回 to！写成 The boy was seen to enter the shop.）',
+        'Someone saw the boy enter the shop. 改成被动句怎么说？（答：The boy was seen to enter the shop.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 's1 (us->We) and s2 (past plural were made) are valid; first error is s3 omitting restored to in passive be made to wear',
@@ -883,7 +883,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'A',
           label: 'getting; practice',
-          misconception: '把两个短语彻底记反了：used to 后接原形表“过去常常”，be used to 后接 doing 才表“习惯于”。',
+          misconception: '把两个短语的意思弄反了。前面说过去，后面才是现在习惯做的事。',
         },
         {
           key: 'B',
@@ -892,25 +892,25 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'C',
           label: 'get; practice',
-          misconception: '第二空前有系动词 is 和时间词 now，构成 be used to doing（现在习惯于做某事），to 是介词，必须接 practicing。',
+          misconception: '看到两处都有 to，就都接了原形。第二处的 to 是介词。',
         },
         {
           key: 'D',
           label: 'getting; practicing',
-          misconception: '第一空前面没有 be 动词，used to do sth. 表示“过去常常做某事”，其中的 to 是不定式符号，应接原形 get。',
+          misconception: '只想到“习惯做”，没注意第一处没有 is，说的是过去常做的事。',
         },
       ],
       correct_option: 'B',
       solving_tip:
-        '借助句中的转折词 but now 切分前后两段时光：前半句没 be 动词讲“过去常常”，后半句带 is 讲“现在习惯于”！',
+        '比较 used to 和 is used to。爷爷过去怎样，现在又习惯了什么？',
       explanation:
-        '① 读懂句意：“我爷爷过去常常晚起，但现在他已经习惯了每天早上六点半在公园练太极拳。”\n② 突破第一空：used to（前面没有 am/is/are/get）表示“过去常常做某事（暗含现在不这样了）”，这里的 to 是不定式符号，后面必须接动词原形 get（排除 A、D）。\n③ 突破第二空：but now 后面出现了系动词 is，构成 be used to… 表示“习惯于……”，这里的 to 是介词（比如可以说 is used to city life 习惯城市生活），后面接动词必须变成动名词 practicing（去 e 加 -ing，排除 C）。\n④ 对照核验：used to get 与 is used to practicing 前后呼应，故选 B。',
+        '①爷爷过去起得晚。表示过去常做某事，用 used to 加原形 get，A 和 D 的 getting 都不合适。\n②现在爷爷习惯了早上练太极拳。is used to 里的 to 是介词，后面用 practicing，不能用 C 的 practice。\n③前面是 used to get up late，后面是 is used to practicing Tai Chi。选 B。',
       pitfall_summary:
-        '很多同学看到两处都有 used to，就以为后面接法一样（全选原形或全选 -ing），没注意第二空前面多了一个系动词 is！',
+        '两个短语只差一个 is，容易把后面的动词写成一样。先看看说的是过去的习惯，还是现在已经习惯了。',
       core_understanding:
-        '三胞胎短语一眼分清：① used to do（过去常常做）；② be/get used to doing（人习惯于做）；③ be used to do（物被用来做，如 Knives are used to cut things）。',
+        'used to do 表示过去常做，be used to doing 表示习惯做。',
       extension_tip:
-        '家长追问：主语换成物“竹子被用来造纸（Bamboo is used ___ paper）”，用 make 怎么填？（答：填 to make！物作主语时 be used to do 是被动语态“被用来做某事”。）',
+        '“竹子被用来造纸”怎么说？（答：Bamboo is used to make paper. 这里的 is used 是“被用来”。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'used to + bare infinitive get (past habit) vs be used to + gerund practicing (accustomed to)',
@@ -928,17 +928,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       case_sensitive: false,
       placeholder: '输入三个英文单词（不定式否定式）',
       misconception_hint:
-        '“警告某人不要做某事”是 warn sb. not to do sth.：注意否定词 not 应该站在不定式符号 to 的前面还是后面，绝不能加助动词 don’t！',
+        'warned us 后还要接 to skate。要表示“不要”，not 放在哪儿？',
       solving_tip:
-        '先认准谓语动词 warned 和宾语 us 构成“warn sb. (not) to do sth.”宾补结构；再记住不定式否定的标准写法——not 站在 to 的前头！',
+        '先想想“提醒我们去做”怎么说，再加上“不”。',
       explanation:
-        '① 读懂句意：“班主任警告我们冬天不要在湖面的薄冰上滑冰。”\n② 识别宾语补足语结构：全句已有过去时谓语动词 warned（警告），us 是宾语，空格处需用动词不定式作宾语补足语（warn sb. to do sth.），符合“一句一谓语”原则。\n③ 套用不定式否定公式：非谓语动词（不定式 to do）变否定时，绝对不能借用助动词 don’t / didn’t（不能写 don’t skate 或 don’t to skate），标准写法是把否定词 not 直接放在 to 前面，即 not to skate（把 not 夹在 to 和动词中间的 to not skate 属于不规范的口语写法，考试中不采用）。\n④ 代入核验：warned us not to skate on the thin ice 符合八年级核心句式规范，故填 not to skate。',
+        '①班主任告诫我们冬天不要在湖面的薄冰上滑冰。\n②warn us to skate 是提醒我们去滑冰。题目要表达相反的意思，把 not 放在 to 前面。\n③连起来是 warned us not to skate，填 not to skate。',
       pitfall_summary:
-        '八年级学生写这道题有三类高频病句：① 受祈使句 “Don’t skate!” 影响直接填成 warned us don’t skate；② 写成不规范的 to not skate（考试按错处理）；③ 漏掉不定式符号 to 只写了 not skate。',
+        '直接提醒别人时可以说 Don’t skate. 转述到 warned us 后面，就要换成 not to skate。',
       core_understanding:
-        '把八年级下册常考的“嘱咐/请求/警告某人（不要）做某事”家族一次打包：tell / ask / warn / advise / allow / encourage + sb. + (not) to do sth.！记住祈使句 `"Don’t + 原形!"` 转间接宾补结构时，一律把 `Don’t` 变身为 `not to`！',
+        '告诫某人不要做某事，用 warn someone not to do something。',
       extension_tip:
-        '家长追问：把校医的话 “Don’t eat cold food, Leo.” 改写为间接句 “The school doctor told Leo ______ cold food.”，横线上该填哪三个词？（答：填 not to eat！祈使句的 Don’t eat 转为宾补不定式否定式 not to eat。）',
+        'The school doctor told Leo ___ cold food. 表示“不要吃”，怎么填？（答：not to eat。）',
       math_check: {
         kind: 'rule_verified',
         rule_note:
@@ -960,17 +960,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { id: 'n3', label: 'playing games' },
       ],
       correct_order: ['n1', 'n2', 'n3', 'n4', 'n5'],
-      misconception_hint: '先排主语和谓语动词 stopped，再想“停止正在玩的动作”接哪个词块，“为了准备考试”的目的状语放在哪里。',
+      misconception_hint: '玩游戏和准备测验，哪一件先停下，哪一件接着做？',
       solving_tip:
-        '先找出人名主语和唯一的过去时谓语动词搭起骨架，再把“停止正在做的事（doing）”紧跟谓语后，最后接上“为了……”的目的不定式（to do）！',
+        '把“停止做的事”和“接下来要做的事”分开。',
       explanation:
-        '① 确立主谓骨架：人名主语 Lin Tao 排第 1 位，整句唯一的谓语动词过去式 stopped 排第 2 位。\n② 接宾语（停止何事）：“停止玩游戏”表示掐断正在做的动作，固定结构为 stop doing sth.，因此动名词短语 playing games 紧跟在 stopped 后面排第 3 位。\n③ 接目的状语（为了何事）：“去为数学测验做准备”说明停止玩游戏的目的，在英语中目的状语用动词不定式 to do 放在后面，因此 to prepare for 排第 4 位，介词 for 的宾语 the math test 排第 5 位。\n④ 通读验算：Lin Tao stopped playing games to prepare for the math test，一句一谓语、动名词与目的不定式分工清晰，词块顺序为 Lin Tao → stopped → playing games → to prepare for → the math test。',
+        '①林涛是做事的人，先排 Lin Tao stopped。\n②停下的是玩游戏，所以接 playing games。停下来是为了准备数学测验，接 to prepare for the math test。\n③整句是 Lin Tao stopped playing games to prepare for the math test.',
       pitfall_summary:
-        '最容易误把目的状语 to prepare for 直接塞到谓语动词 stopped 后面，那样剩下的动名词词块 playing games 就悬在句末无处安放、语法不通了。',
+        '如果先排 stopped to prepare，后面就没说清停下的是玩游戏。先接 playing games，再说目的。',
       core_understanding:
-        '一句话看懂 doing 与 to do 同台合作：主语 + stop doing（宾语：掐断旧动作）+ to do（目的状语：为了开启新目标）！',
+        'stop 后接 doing 说明不再做什么，再接 to do 说明停下来是为了什么。',
       extension_tip:
-        '家长追问：如果只说 “Lin Tao stopped to play games”，意思变成什么了？（答：意思完全反了！变成“林涛停下手头的学习，去玩游戏了”。）',
+        'Lin Tao stopped to play games. 是什么意思？（答：林涛停下手头的事去玩游戏了。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'subject Lin Tao + stopped + gerund object playing games + purpose infinitive to prepare for + the math test',
@@ -1016,17 +1016,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { left_id: 'l4', right_id: 'r3' },
       ],
       misconception_hint:
-        '一辨 remember 后接 to do（未做）与 doing（已做过）；二查不定式的否定是 not to do 还是误用了助动词 don’t；三记介词 without 后必接动名词。',
+        '第一句是提醒，第二句是回忆。再看看 warn 和 without 后面各该怎么接。',
       solving_tip:
-        '前两句先看“关窗”这个动作到底做了没有来区分 to close 与 closing；第 3 句抓不定式的否定形式；第 4 句圈出介词 without 直接选出动名词！',
+        '先找时间。关窗是还没做的事，还是记得自己做过的事？',
       explanation:
-        '① 配对第 1 句（l1 → r5）：before you leave home（出门前）说明窗户此刻还没关，叮嘱“记得要去关窗（未做）”用 remember to do，配 to close。\n② 配对第 2 句（l2 → r1）：five minutes ago 结合“为什么现在却开着”说明五分钟前已经关过窗了，“记得做过某事（已做）”用 remember doing，配 closing。\n③ 配对第 3 句（l3 → r2）：“警告某人不要做某事”固定句型为 warn sb. not to do sth.，否定词 not 直接放在不定式符号 to 的前面，配 not to swim（排除干扰项 r4 don’t swim：warn 后面接的是不定式宾补，不能借用助动词 don’t）。\n④ 配对第 4 句（l4 → r3）：without（没有）是介词，介词后面接动词一律用动名词 -ing 形式，配 having。',
+        '①第 1 句提醒出门前记得去关窗，事情还没做，配 to close。\n②第 2 句说记得五分钟前关过窗，事情已经做过，配 closing。\n③第 3 句是告诫别人不要游泳，配 not to swim。直接对人说才用 Don’t swim，不能把 don’t swim 接在 warn 加人之后。\n④第 4 句的 without 是介词，后面用动名词，配 having。',
       pitfall_summary:
-        '两大高频失分点：① 不读时间线索就把两句 remember 的选项配反；② 给动词不定式加否定时，受祈使句“Don’t swim!”影响误选了干扰项 don’t swim。',
+        '见到 remember 就选同一种形式，容易把两句配反。找找 five minutes ago 说的是哪一句。',
       core_understanding:
-        '非谓语三条规则：① remember / forget + to do（还没做）vs + doing（已做过）；② 不定式变否定永远是 not to do（not 站在 to 前面）；③ 介词（without / for / of）后必跟 doing。',
+        'remember to do 是记得要做，remember doing 是记得做过。',
       extension_tip:
-        '家长追问：“妈妈告诉我不要熬夜（Mom told me ___ stay up late）”横线上应该填什么？（答：填 not to！tell / ask / warn sb. not to do sth. 中 not 永远放在 to 前面。）',
+        'Mom told me ___ stay up late. 表示“不要熬夜”，填什么？（答：not to。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'remember to close (undone) vs remember closing (done); warn sb. not to swim (not precedes to); preposition without + having',
@@ -1048,7 +1048,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'A',
           label: 'what is Anna drawing in the art room',
-          misconception: '助动词 is 仍站在主语 Anna 前面，保留了疑问语序，没有转成陈述语序。',
+          misconception: '直接抄了原问句，忘了 Anna 要排在 is 前面。',
         },
         {
           key: 'B',
@@ -1057,25 +1057,25 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'C',
           label: 'what Anna drawing is in the art room',
-          misconception: '机械套用“把 is 往后挪”，错误拆散了现在进行时谓语 is drawing；只需把主语移到 is 前面即可。',
+          misconception: '以为 is 越靠后越好，结果把 is drawing 排反了。',
         },
         {
           key: 'D',
           label: 'what Anna draws in the art room',
-          misconception: '转换语序时擅自把原句的现在进行时（is drawing，正在画）改成了一般现在时（draws）。',
+          misconception: '只想把语序改过来，却把“正在画”改成了平时画。',
         },
       ],
       correct_option: 'B',
       solving_tip:
-        '先认准原问句的完整谓语是现在进行时 is drawing（不能拆反，也不能删 is），只需把主语 Anna 挪到助动词 is 前面即可！',
+        '先把 is drawing 连起来看，想想谁正在画画。',
       explanation:
-        '① 识别原句时态与结构：“What is Anna drawing in the art room?”（安娜正在美术室画什么？）是现在进行时的特殊疑问句，完整谓语由“助动词 is + 现在分词 drawing”共同构成。\n② 调整为陈述语序：放进 “Let’s go and see ______.” 后，引导词 what 留在最前面，把主语 Anna 移回助动词 is 前面，后面的 drawing in the art room 紧跟 is 保持不动，排除未调语序的 A 项。\n③ 避开错位与变时态陷阱：C 项机械地把 is 挪到 drawing 后面变成 drawing is，把进行时谓语拆坏了；D 项把现在进行时擅自改成了一般现在时 draws，均错误。\n④ 连读核验：Let’s go and see what Anna is drawing in the art room，引导词 + 主语（Anna）+ 完整谓语（is drawing）结构严谨，故选 B。',
+        '①原句问安娜正在美术教室画什么。what 放在从句开头，后面跟 Anna。A 的 is 还在 Anna 前面。\n②正在画要用 is drawing。C 把 is 放到了 drawing 后面，D 的 draws 没说出正在画。\n③所以选 B，what Anna is drawing in the art room。',
       pitfall_summary:
-        '做惯了 “How old is she? → how old she is”（is 刚好落在句末）的同学，遇到现在进行时也很容易把 is 硬塞到分词后面，错写成 what Anna drawing is！',
+        '把 is 移到主语后，容易一下移到 drawing 后面。读一遍 Anna is drawing，就能排对。',
       core_understanding:
-        '遇到含 be + doing（现在进行时）或 have/has + done（现在完成时）的疑问句转陈述语序，记住口诀：“主语只跨第一步，插到助动词（is/has）前就停住，助动词和分词手拉手不分离！”',
+        '现在进行时的宾语从句里，先说谁，再接 be 和动词的 -ing 形式。',
       extension_tip:
-        '家长追问：请把现在进行时问句 “Where are the boys playing football?” 放进 “Do you know ___?” 中，应该怎么说？（答：Do you know where the boys are playing football? 主语 the boys 移到 are 前面，are playing 紧挨着不拆开！）',
+        '把 Where are the boys playing football? 放进 Do you know 后呢？（答：Do you know where the boys are playing football?）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'present progressive wh-question to statement order: what + subject Anna + is drawing + place adverbial',
@@ -1090,17 +1090,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       prompt:
         '【病句辨析】把问句 “What happened to Lily yesterday?” 放进句子里，小华写：“Nobody knows what happened to Lily yesterday.” 这句话的语序对吗？',
       correct_boolean: true,
-      misconception_hint: '分析一下 What happened to Lily yesterday 里面，主语是 Lily 还是 What？',
+      misconception_hint: '用 Something happened to Lily. 对照一下，what 替换的是哪个词？',
       solving_tip:
-        '先看 happened 后面的介词 to：Lily 跟在介词 to 后面作介词宾语，那这句话真正的主语是谁呢？想通就秒出答案！',
+        '看看 to Lily 说的是发生在谁身上，还是谁作主语。',
       explanation:
-        '① 拆解句子结构：在 “What happened to Lily yesterday?”（昨天莉莉发生什么事了？）中，to Lily 是介词短语，yesterday 是时间状语，真正的主语正是开头的疑问词 What（“什么事情”发生在了莉莉身上），happened 是不及物谓语动词。\n② 检验陈述语序：宾语从句要求“引导词 + 主语 + 谓语”；在这里 What 一人兼任“引导词 + 主语”两职，紧接谓语 happened，天生就是标准的陈述语序，完全不需要、也不能把 Lily 移到 happened 前面！\n③ 核对时态：主句 knows 是一般现在时，从句有过去时间词 yesterday，用一般过去时 happened 恰到好处。\n④ 结论核验：小华写的 Nobody knows what happened to Lily yesterday 语序与时态完全正确，判断为“正确（true）”。',
+        '①原句问昨天莉莉遇到了什么事。to Lily 是“发生在莉莉身上”，主语是 what。\n②what 后面已经跟着动词 happened，不需要再换位置。\n③Nobody knows what happened to Lily yesterday. 语序正确。',
       pitfall_summary:
-        '很多同学误以为 Lily 是主语，错改成 what Lily happened yesterday——记住英语里“某人发生了某事”只能说 sth. happened to sb.，人不能直接作 happen 的主语（除非 happen to do 碰巧做）。',
+        '看到 Lily 是人就想把 Lily 当主语。别漏看前面的 to，主语其实是 what。',
       core_understanding:
-        '把初中英语三大“疑问词自带主语身份、放入宾语从句后语序永远保持不变”的金句打包记牢：① what happened（发生了什么）；② what is wrong（出了什么毛病）；③ what is the matter（怎么回事）。',
+        '问“发生了什么事”用 what happened，放在 knows 后面也这样说。',
       extension_tip:
-        '家长追问：“你能告诉我刚才发生了什么吗？”用 Can you tell me 开头怎么说？（答：Can you tell me what happened just now? 语序同样保持不变！）',
+        '“你能告诉我刚才发生了什么吗”怎么说？（答：Can you tell me what happened just now?）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'what functions as both wh-connector and subject in what happened to Lily yesterday; order stays unchanged',
@@ -1117,17 +1117,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       accepted_answers: ['how long it takes'],
       case_sensitive: false,
       placeholder: '输入空格处的英文词组',
-      misconception_hint: 'how long 要整体放在最前面；去掉助动词 does 后，动词 take 要发生什么变化？',
+      misconception_hint: '如果回答“要十分钟”，你会说 It take 还是 It takes？',
       solving_tip:
-        '分两步走：① 把双词疑问词组 How long 手拉手整体放最前；② 删掉助动词 does，不要忘了把三单尾巴 -s 归还给动词 take！',
+        '把 how long 当成一组，再看 does 后面的主语是谁。',
       explanation:
-        '① 确定整体引导词：How long（多长时间）是由 How 修饰副词 long 构成的整体疑问词组，转成陈述语序时必须整体放在从句最开头，不能拆开。\n② 调整主谓并还原三单：原问句 “How long does it take?” 借用了三单助动词 does；转回陈述语序时，先放主语 it，再去掉助动词 does，同时把三单标记 -s 还给实义动词 take，使其变为 takes。\n③ 检查主句时态影响：主句 Could you tell me…? 是礼貌的现在请求，不是过去时，因此 takes 不需要变成过去式 took。\n④ 连句复查：Could you tell me how long it takes to walk to the museum? 语序地道、单复数准确，故填 how long it takes。',
+        '①问走到博物馆要多久，先写 how long。\n②原句里的 it 是主语，放在 how long 后面。去掉提问用的 does，take 要变成 takes。\n③空里填 how long it takes。整句是 Could you tell me how long it takes to walk to the museum?',
       pitfall_summary:
-        '三大常见失误：① 删了 does 却忘了给 take 加 -s（写成 how long it take）；② 把 long 拆到后面；③ 误把礼貌用语 Could 当过去时而填成了 how long it took。',
+        '容易写成 how long it take。试着回答 It takes ten minutes. 就知道少了 s。',
       core_understanding:
-        '疑问词组转陈述语序三步到位公式：第一步放完整的疑问词组（how long 不可拆散），第二步紧跟从句主语（it），第三步去掉助动词并补回三单变化（takes）！',
+        '问花多长时间用 How long does it take? 放进宾语从句就用 how long it takes。',
       extension_tip:
-        '家长追问：如果原问句是询问距离的 “How far is it from here?”，放进礼貌问句 “Could you tell me ___?” 里面应该怎么说？（答：Could you tell me how far it is from here? 疑问词组整体在前，把系动词移到主语后面。）',
+        '把 How far is it from here? 放进 Could you tell me 后呢？（答：Could you tell me how far it is from here?）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'wh-phrase how long + subject it + 3sg present verb takes (does removed, polite Could needs no backshift)',
@@ -1168,31 +1168,31 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'B',
           label: '在第 2 步删掉助动词 did 后，看主语 Leo 是三单，把谓语变为一般现在时三单形式 sends',
-          misconception: '原问句用的是过去助动词 did 且有过去时间词 last month，动作发生在过去，不能改成一般现在时三单 sends。',
+          misconception: '看到 Leo 就加 s，没注意事情发生在上个月。',
         },
         {
           key: 'C',
           label: '在第 2 步删掉助动词 did 后，按规则动词变化加 -ed，把谓语写为 sended',
-          misconception: 'send 是高频不规则动词（send → sent → sent），过去式是把 d 变为 t，英语中没有 sended 的错误拼写。',
+          misconception: '以为过去式都能加 ed。send 要变成 sent。',
         },
         {
           key: 'D',
           label: '第 2 步不能删掉助动词 did，应保留 did send 并放在主语 Leo 前面',
-          misconception: '把 did 留在主语 Leo 前面依然是疑问语序，放入主句作宾语从句时必须去掉助动词 did 并改为陈述语序。',
+          misconception: '想保留过去的意思，就照抄 did Leo send。从句里要改成 Leo sent。',
         },
       ],
       correct_option: 'A',
-      misconception_hint: '原问句里的过去时信息是由助动词 did 承担的；把 did 删掉以后，“上个月发生”的过去时态去哪儿了？',
+      misconception_hint: '上个月的事，用 send 的哪种形式才能说清时间？',
       solving_tip:
-        '按“疑问词组打不打包 → 助动词删掉后时态有没有归还 → 主谓位置对不对 → 句末标点跟谁走”逐条扫描，盯紧助动词 did 退场那一刻！',
+        '看 last month，再检查去掉 did 后，send 还是不是过去式。',
       explanation:
-        '① 核验第 1 步（s1 正确）：“How many + 复数名词（how many postcards）”构成整体疑问词组，转陈述语序时必须整组放在从句最前头，绝不能把 postcards 拆到后面。\n② 定位首错步骤（s2 出错）：原问句借用助动词 did 来提问并承载“一般过去时”；转回陈述语序删掉 did 时，“过去时”不能凭空消失，必须把实义动词 send 还原为不规则过去式 sent！小雅在第 2 步保留原形 send 是整道题的源头错误（第 3、4 步的语序与标点规则本身正确，只是沿用了第 2 步的错误动词）。\n③ 排查修正项：主句 Could you… 表礼貌现在请求，原句有 last month 用过去式 sent（不是 sends，更不是错拼 sended），故选 A。',
+        '①第 1 步把 how many postcards 放在一起是对的，问的是多少张明信片。\n②第 2 步先错了。去掉 did 后还得说上个月的事，send 要改成 sent，不能像 B 那样用现在时 sends。\n③C 按一般变化写成 sended，但 send 的过去式不规则。D 还把 did 放在 Leo 前面，是直接提问的顺序。\n④后面两步也要用 sent。改成 Could you tell me how many postcards Leo sent last month? 选 A。',
       pitfall_summary:
-        '最容易犯两个错：①“只删助动词、不还过去式”，写出 Leo send；② 知道要变过去式，却把不规则动词 send 误加 -ed 写成 sended。',
+        '只看到 Leo 是一个人就加 s，容易忘记 last month。先看时间，再决定动词怎么变。',
       core_understanding:
-        '“时态接力棒”原则：助动词 does 退场，实义动词接过三单尾巴（-s/-es）；助动词 did 退场，实义动词接过过去式（did + send → sent）！',
+        '原问句用 did send，改成宾语从句后用 sent 表示过去。',
       extension_tip:
-        '家长追问：把问句 “How much money did she spend?” 放进 “Do you know ___?” 里面应该怎么说？（答：Do you know how much money she spent? 疑问词组 how much money 整体居首，删 did 后把 spend 变为过去式 spent！）',
+        '把 How much money did she spend? 放进 Do you know 后呢？（答：Do you know how much money she spent?）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 's1 keeps wh-noun phrase how many postcards intact; first error is s2 failing to convert send to irregular past sent upon removing did',
@@ -1219,17 +1219,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       ],
       correct_order: ['o1', 'o2', 'o3', 'o4', 'o5'],
       misconception_hint:
-        '主句 Dad asked me 后面先接疑问引导词 where，再按“主语 + 助动词 would + 动词原形”的陈述语序排列从句！',
+        '在 where 后面，先放大巴还是先放 would？',
       solving_tip:
-        '先找出首字母大写的主句“爸爸问我”放在开头，接着放疑问引导词 where，最后在从句里严格遵守“主语在助动词 would 前面”的陈述语序！',
+        '先排“爸爸问我”，再想想大巴和 would 谁在前。',
       explanation:
-        '① 排定主句开头：5 个词块中只有 Dad asked me（爸爸问我）首字母大写，作为主句主谓宾骨架排在第 1 位。\n② 放准从句引导词：表示询问地点“在哪里”，宾语从句必须由疑问副词 where 开头引出，因此 where 紧接在 asked me 后面排第 2 位。\n③ 按陈述语序排从句主谓：这是最关键的一步！宾语从句不能排成疑问语序 where would the tour bus stop，必须先放从句主语 the tour bus 排第 3 位，再放呼应主句过去时（主过从过）的过去将来时助动词 would 排第 4 位，最后紧跟动词原形 stop 排第 5 位。\n④ 通读验算：Dad asked me where the tour bus would stop，引导词、陈述语序、主过从过时态三要素全部达标，词块顺序为 Dad asked me → where → the tour bus → would → stop。',
+        '①先放 Dad asked me。问的是在哪里停靠，接 where。\n②从句里先放主语 the tour bus。爸爸当时问的是以后会在哪儿停，用 would stop。\n③连起来是 Dad asked me where the tour bus would stop.',
       pitfall_summary:
-        '最高频的排序错误是受独立问句 “Where would the tour bus stop?” 的语感干扰，把助动词 would 排到了主语 the tour bus 前面！',
+        '容易把“会在哪儿停”排成 where would the tour bus stop。这里是在转述，先说大巴，再说会停。',
       core_understanding:
-        '含助动词/情态动词（will / would / can / could）的宾语从句排序规则：“主句先行 → 引导词搭桥 → 从句主语站前头 → 助动词 + 动词原形跟后头”。',
+        '从过去某个时候看将来会做的事，可以用 would 加动词原形。',
       extension_tip:
-        '家长追问：如果把主句改成现在时 “Dad wants to know…（爸爸想知道旅游大巴会在哪里停靠）”，从句里的助动词 would 要怎么改？（答：改成一般将来时的 will，即 Dad wants to know where the tour bus will stop，因为主句是现在时不需要往过去推！）',
+        '把开头换成 Dad wants to know 呢？（答：Dad wants to know where the tour bus will stop.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'main clause Dad asked me + wh-connector where + subject the tour bus + backshifted auxiliary would + base verb stop',
@@ -1246,17 +1246,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       accepted_answers: ['whether'],
       case_sensitive: false,
       placeholder: '输入一个引导词',
-      misconception_hint: '观察空格前面的介词 on 和句末的 or not：表示“是否”时，这里能填别的词吗？',
+      misconception_hint: '想想 depends on 的最后一个词是什么词，后面能不能直接用 if 表示“是否”。',
       solving_tip:
-        '同时圈出空格前面的介词 on 和句末的 or not！这两把锁凑在一起，表示“是否”的引导词就只剩下唯一的选择了。',
+        '把 depends on 一起读，注意空前的 on。',
       explanation:
-        '① 读懂句意：“我们的春游计划取决于这周日天气是否晴朗。”\n② 确定引导词含义：动词短语 depend on 意为“取决于……”，后面搭配句末的 or not，说明从句表达的是不确定的两种可能——“天气是否晴朗”，需要填表示“是否”的连词。\n③ 排除易混词：英语中表示“是否”虽有 whether 和 if 两个词，但此句有双重限制——第一，空格紧跟在介词 on 后面，介词后的宾语从句绝对不能用 if；第二，句末有 or not 与之呼应（whether … or not）。\n④ 确定唯一答案：同时满足“介词后”与“搭配 or not”的引导词只有 whether，填入后整句语法严密地道。',
+        '①我们能不能去春游，取决于星期日是不是晴天。句末还有 or not，空里要表示“是否”。\n②if 和 whether 都能表示“是否”，但这里要接在介词 on 后面，不能填 if。\n③读成 depends on whether the weather will be sunny or not this Sunday，所以填 whether。',
       pitfall_summary:
-        '平时写顺手了 I don’t know if… 的同学，一看到“是否”就不假思索填了 if，忽略了空格前清清楚楚写着介词 on！',
+        '只看到 or not 在句尾，就以为 if 也可以。还得看看前面有没有介词 on。',
       core_understanding:
-        '凡是遇到介词（如 depend on / worry about / think about / be interested in）后面紧接表示“是否”的宾语从句，连词 if 一律禁止入内，只能请出唯一合法的引导词 whether！',
+        '在介词后引出表示“是否”的从句，用 whether。',
       extension_tip:
-        '家长追问：“妈妈正在担心弟弟能否适应新学校（Mom is worrying about ___ my brother can fit into the new school）”横线填什么？（答：只能填 whether，因为前面有介词 about！）',
+        'Mom is worried about ___ my brother can fit into the new school. 填什么？（答：whether，前面有介词 about。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'object clause after preposition on + paired with or not requires whether (if is ungrammatical after prepositions)',
@@ -1277,12 +1277,12 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'B',
           label: 'Do you know where did Mom put the spare keys?',
-          misconception: '宾语从句误用了疑问语序 did Mom put，应去掉助动词 did 并还原过去式：where Mom put the spare keys。',
+          misconception: '觉得是在问钥匙在哪儿，就把 did 留在了 Mom 前面。放进从句要改成 Mom put。',
         },
         {
           key: 'C',
           label: 'My grandpa told me that the sun rose in the east every morning.',
-          misconception: '“太阳每天早上从东方升起”是永恒的自然规律，不受主句过去式 told 影响，应保持一般现在时 rises。',
+          misconception: '一看见 told 就把 rise 改成了过去式，没注意这里说的是自然规律。',
         },
         {
           key: 'D',
@@ -1291,21 +1291,21 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'E',
           label: 'Sarah is worried about if she can pass the piano grade exam.',
-          misconception: '介词 about 后面接宾语从句表示“是否”时，不能用 if，必须改用 whether。',
+          misconception: '知道 if 可以表示“是否”，却忘了介词 about 后要用 whether。',
         },
       ],
       correct_options: ['A', 'D'],
-      misconception_hint: '按“一查陈述语序、二查主从时态（留意客观真理）、三查引导词（留意介词后与 or not）”逐项过关。',
+      misconception_hint: '找一找，哪句说的是自然规律？哪句的疑问词自己就作主语？',
       solving_tip:
-        '把五句话依次过一遍“宾语从句三道安检门”：第 1 门查助动词有没有越位，第 2 门查时态与客观真理，第 3 门查 whether 与 if 的禁区！',
+        '先读每个从句的开头，看看主语在哪儿，再检查时间和意思。',
       explanation:
-        '① 查 A 项：asked 表询问，whether … or not 表“是否”，I would join 是陈述语序，且主句过去时 asked 对应从句过去将来时 would join（主过从过），三要素全对！\n② 查 B 项：从句 where did Mom put 保留了助动词提前的疑问语序，应改为 where Mom put（put 的过去式仍为 put），错误。\n③ 查 C 项：“太阳每天从东方升起”是客观自然真理，即使主句是 told，从句也必须用一般现在时三单 rises，写过去式 rose 错误。\n④ 查 D 项：wonder（想知道）是一般现在时，从句中 who 本身作主语，针对明天晨会用将来时 will give，语序、引导词与时态全对！\n⑤ 查 E 项：介词 about 后面不能用 if 引导宾语从句，应改为 whether，错误。综上选 A、D。',
+        '①A 问当时愿不愿意加入机器人社团，whether I would join 的顺序和时态都对。B 照搬了问句，要改成 where Mom put the spare keys。\n②C 的 told 说的是爷爷以前讲过。太阳从东方升起是自然规律，这里用 rises，不跟着改成 rose。\n③D 里 who 就是作报告的人，后面接 will give 没问题。E 在介词 about 后表示“是否”，要用 whether，不用 if。选 A、D。',
       pitfall_summary:
-        '最容易在 B 项和 E 项出错：B 项因为 put 的原形和过去式同形，有些同学没意识到 did 必须删掉；E 项则是忽略了介词 about 后禁用 if。',
+        '见到 who will 就以为是问句的顺序。试着把 who 换成 Tom，就能看出 who 本来就是主语。',
       core_understanding:
-        '九年级宾语从句检查清单：① 语序永远“主语在前谓语在后”（疑问词本身作主语除外）；② 主过从过，唯独客观真理始终用一般现在时；③ 介词后、or not 旁、to do 前，只认 whether 不认 if。',
+        '判断宾语从句，先看开头的词能不能接在这里，再看谁做事、什么时候做。',
       extension_tip:
-        '家长追问：把 B 项改正确后为什么是 “Do you know where Mom put the spare keys?” 而不是 puts？（答：原问句用的是过去助动词 did，说明“放钥匙”发生在过去，put 的过去式还是 put，所以不加 -s！）',
+        'B 为什么改成 Mom put 而不是 Mom puts？（答：原问句用 did，问的是过去的事。put 的过去式还是 put。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'A (asked + whether...or not + would join) and D (wonder + subject who + will give) satisfy all 3 object-clause rules',
@@ -1351,17 +1351,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { left_id: 'l4', right_id: 'r4' },
       ],
       misconception_hint:
-        '重点核查三处易错点：① 礼貌请求 Could you… 不算过去时；② 客观科学规律永用一般现在时；③ 动词不定式 to do 前面能不能用 if？',
+        '想想哪句在问将来的事，哪句讲自然规律，哪句要在两件事中选一件。',
       solving_tip:
-        '先看每句左侧的场景提示与主句谓语（礼貌提问、讲述科学事实、过去时询问、尚未决定），再核对右侧的时态和“whether + to do”专属规则！',
+        '先看每句话想问什么或说明什么，再找后半句。',
       explanation:
-        '① 配对第 1 句（l1 → r3）：在公交站用 Could you tell me…? 礼貌问询（非过去时，句末用问号），“下一班机场大巴何时发车”按实际将来时间用陈述语序 when the next airport bus will leave?。\n② 配对第 2 句（l2 → r1）：科学课上主句虽是过去时 told us，但“水在 0°C 结成冰”属于永恒自然规律，从句不受主句过去时限制，用 that + 一般现在时三单 freezes。\n③ 配对第 3 句（l3 → r5）：音乐课后主句 asked 是过去时且表询问，遵循“主过从过”与陈述语序，配 why he forgot to bring his violin.。\n④ 配对第 4 句（l4 → r4）：“还没决定去滑冰还是看话剧”用“引导词 + 不定式 to do”结构；在英语中不定式前只能用 whether to do，绝不能用 if to do（排除错误干扰项 r2）。',
+        '①第 1 句在车站礼貌地问下一班机场大巴什么时候出发。Could 表示客气，不是说过去，配 when the next airport bus will leave?\n②第 2 句说水在通常气压下到 0°C 结冰。即使老师以前讲过，讲自然规律仍用一般现在时，配 that water freezes into ice at 0°C。\n③第 3 句问为什么忘带小提琴。事情发生在过去，先说 he 再说 forgot，配 why he forgot to bring his violin。\n④第 4 句还没决定去滑冰还是看话剧。表示两个选择，配 whether to go skating or watch a play，不能把 if 直接放在 to 前面。',
       pitfall_summary:
-        '最容易踩两个陷阱：① 第 4 句没留意后面直接跟的是不定式 to go，误配了语法不成立的干扰项 if to go…；② 第 1 句看到 Could 就怀疑不能接 will leave。',
+        '看见 Could 就找过去时，容易配错车站那一句。想想下一班车已经走了，还是还没出发。',
       core_understanding:
-        '一张配对表串起九年级宾语从句四大核心考点：① 委婉 Could 算现在；② 客观真理一般现；③ 过去询问主过从过；④ 不定式前只认 whether to do！',
+        'Could you tell me 可以用来客气地问话，从句用什么时态要看问的事发生在什么时候。',
       extension_tip:
-        '家长追问：“我还不知道接下来该做什么”用“疑问词 + to do”结构怎么说？（答：I don’t know what to do next. 疑问代词 what / which / who / how / whether 都可以接 to do，唯独 if 不行！）',
+        '“我不知道接下来该做什么”怎么说？（答：I don’t know what to do next.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'polite Could + future will leave (l1->r3); scientific truth freezes (l2->r1); past asked + why he forgot (l3->r5); whether + infinitive (l4->r4, *if to do invalid)',
@@ -1384,7 +1384,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           key: 'A',
           label: 'rains; rains',
           misconception:
-            '第一句中的 if 跟在动词 wonder 后意为“是否”，引导宾语从句而非条件状语从句，询问明天是否下雨应正常使用一般将来时 will rain。',
+            '把两个 if 都当成“如果”，没看出第一句是在问明天是否下雨。',
         },
         {
           key: 'B',
@@ -1394,26 +1394,26 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           key: 'C',
           label: 'will rain; will rain',
           misconception:
-            '第二句中的 If 意为“如果”，引导条件状语从句，与主句 will move 搭配必须遵循“主将从现”，从句不能加 will，应改用一般现在时三单 rains。',
+            '看到 tomorrow 就都用 will，忽略了第二句是在说条件。',
         },
         {
           key: 'D',
           label: 'will rain; rain',
           misconception:
-            '第二句虽然按“主将从现”选用了一般现在时，但忽略了从句主语 it 是第三人称单数，实义动词 rain 必须加 -s 变为 rains。',
+            '分清了两种 if，却忘了 it 后面要用 rains。',
         },
       ],
       correct_option: 'B',
       solving_tip:
-        '看到两个 if 先辨身份：跟在动词 wonder/know 后译为“是否”的是宾语从句（明天发生正常用 will）；放在分句开头译为“如果”的是条件状语从句（严格执行主将从现并检查三单）！',
+        '把两个 if 分别读成“是否”和“如果”，看看哪种意思通顺。',
       explanation:
-        '① 判定第一空（宾语从句）：第一句 if 紧跟在及物动词 wonder 之后，意为“是否（whether）”，引导宾语从句；询问明天（tomorrow）是否下雨属于尚未发生的将来事件，不适用“主将从现”，应正常使用一般将来时 will rain（排除 A 项）。\n② 判定第二空（条件状语从句）：第二句 If 意为“如果”，引导条件状语从句，主句 we will move... 为一般将来时，从句必须遵循“主将从现”，用一般现在时代替将来时（排除多加了 will 的 C 项）。\n③ 核对三单主谓一致：条件从句主语 it 是第三人称单数，实义动词 rain 必须加 -s 变为 rains（排除用原形的 D 项）。故正确答案为 B。',
+        '①第一句是“我想知道明天是否下雨”。if 后面是想知道的内容，问将来的天气，用 will rain，A 的 rains 不合适。\n②第二句是“如果下雨，就把书展搬到室内”。这里说条件，用一般现在时，不用 C 的 will rain。\n③主语是 it，D 的 rain 少了 s。两空分别是 will rain 和 rains，选 B。',
       pitfall_summary:
-        '学生学完“主将从现”后容易见 if 就套用一般现在时，误把动词后表“是否”的宾语从句也填成 rains；或者分清了后半句是条件从句，却漏掉三单主语 it 的词尾 -s。',
+        '看见两处都有 if，就想填成一样。先把意思读出来，前一句在问天气，后一句在说怎么办。',
       core_understanding:
-        '“主将从现”只管时间和条件状语从句，不管宾语从句！区分口诀：动词后面译“是否”，明日之事照用 will；分句开头译“如果”，主将从现查三单。',
+        'if 表示“是否”时，宾语从句按实际时间选时态。if 表示“如果”时，常用一般现在时说将来的条件。',
       extension_tip:
-        '家长追问：把“我不知道她下周什么时候回来”和“她下周回来时我会去接她”里两个 when 从句的动词 return 填出来，分别填什么？（答：第一句译“什么时候”是宾语从句，填 will return；第二句译“当……时”是时间状语从句，主将从现且主语 she 是三单，填 returns。）',
+        '“不知道她下周什么时候回来”和“她下周回来时我会去接她”，return 分别怎么变？（答：前一句用 will return，后一句用 returns。）',
       math_check: {
         kind: 'rule_verified',
         rule_note:
@@ -1429,17 +1429,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       prompt:
         '【病句辨析】想表达“如果你不认真复习，这次测验就拿不到好成绩”，小宇写成：“You won’t get a good grade in the test unless you don’t review carefully.” 这句话写对了吗？',
       correct_boolean: false,
-      misconception_hint: '把 unless 拆成它的等价词 if … not 代进去读一读，看看从句里发生了什么？',
+      misconception_hint: '试着把 unless you don’t review 改成 if 开头，看看两个“不”放在一起是什么意思。',
       solving_tip:
-        '看到 unless 和否定词 don’t 同时出现在同一个从句里，马上把 unless 换成“如果不”代回中文翻译一遍，检查是不是负负得正把意思说反了！',
+        '把 unless 换成“如果不”，再把 don’t 的“不”也读出来。',
       explanation:
-        '① 拆解 unless 的底层含义：连词 unless 本身就已经包含了否定词 not，意思是“除非；如果不”（unless = if … not）。\n② 找出双重否定逻辑错误：小宇在 unless 引导的从句里又多加了一个否定词 don’t，整句 “unless you don’t review carefully” 翻译过来就变成了“除非你不认真复习（= 如果你认真复习），否则你拿不到好成绩”，这和原本想表达的意思完全相反！\n③ 给出两种正确改法：改法一（保留 unless，删去多余的 don’t）：You won’t get a good grade in the test unless you review carefully. 改法二（把 unless 换成 if，保留 don’t）：… if you don’t review carefully.\n④ 结论核验：原句误在 unless 从句中叠加否定导致句意颠倒，判断为“错误（false）”。',
+        '①原意是如果不认真复习，就拿不到好成绩。\n②unless 已经有“如果不”的意思。再加 don’t 就成了“如果你认真复习，反而拿不到好成绩”。\n③所以原句不对。去掉 don’t，写成 You won’t get a good grade in the test unless you review carefully.',
       pitfall_summary:
-        '这是中国学生写英语作文和做同义句转换时极其隐蔽的高频错误：脑子里想着中文“如果不……”，写了 unless 还觉得不够，又顺手补了一个 don’t！',
+        '中文里有“不复习”和“拿不到”，容易都写一个否定词。“不复习”的“不”已经由 unless 表达了。',
       core_understanding:
-        '记住等式 unless = if + not！“一个否定顶两个词”——用了 unless 就把从句里的 don’t / doesn’t 收起来，不要搞双重否定把道理说反。',
+        '把 if you don’t review 换成 unless you review，意思不变。',
       extension_tip:
-        '家长追问：请把条件句 “If she doesn’t call me, I won’t go” 改写成用连词 unless 引导的同义句，该怎么写？（答：Unless she calls me, I won’t go. 特别注意去掉否定助动词 doesn’t 后，动词 call 必须补回三单尾巴变成 calls！）',
+        'If she doesn’t call me, I won’t go. 换成 unless 开头呢？（答：Unless she calls me, I won’t go.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'unless already means if...not; adding don’t inside unless-clause inverts the intended conditional logic',
@@ -1460,17 +1460,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { id: 'a2', label: 'the speaking test' },
       ],
       correct_order: ['a1', 'a2', 'a3', 'a4', 'a5'],
-      misconception_hint: '先排大写开头的主句（“主将”），再接连词 unless 引导的条件状语从句（“从现”）。',
+      misconception_hint: '先把 You won’t pass 和考试名称连起来。剩下的词里，谁每天练习？',
       solving_tip:
-        '先找首字母大写的词块作主句开头，把“通不过口语测试”拼完整；再用连词 unless 引出条件从句“主语 + 一般现在时谓语”！',
+        '先找“你通不过什么”，再找“除非你怎么做”。',
       explanation:
-        '① 拼装主句（主将）：5 个词块中只有 You won’t pass 首字母大写，排在第 1 位作主句开头；及物动词 pass（通过）后面必须紧跟宾语“这次口语测试” the speaking test，排在第 2 位，构成完整主句 You won’t pass the speaking test。\n② 引出条件从句（从现）：主句之后用条件连词 unless（“除非/如果不”）连接从句，排第 3 位。\n③ 排定从句主谓：连词后紧跟从句主语小写代词 you 排第 4 位，再接遵循“主将从现”的一般现在时谓语短语 practice every day 排第 5 位。\n④ 通读核验：You won’t pass the speaking test unless you practice every day，主将从现严密、句意自然，词块顺序为 You won’t pass → the speaking test → unless → you → practice every day。',
+        '①先用大写开头的 You won’t pass，后面跟 the speaking test，表示你通不过口语测试。\n②再放 unless，接上做练习的人 you 和每天要做的事 practice every day。\n③整句是 You won’t pass the speaking test unless you practice every day.',
       pitfall_summary:
-        '很多同学容易把宾语词块 the speaking test 误放到从句末尾 practice every day 的后面，那样主句及物动词 pass 缺少宾语，且从句末尾语序也不通顺。',
+        '容易照着中文把“除非”放在最前面。看看题里哪个词大写，先把通不过什么说完整。',
       core_understanding:
-        '主从复合句拼装口诀：“主句主谓宾先站稳（You won’t pass + 宾语），连词居中当桥梁（unless），从句主谓紧相随（you + 一般现在时）”。',
+        'unless 后面说条件。要说“除非你每天练习”，用 unless you practice every day。',
       extension_tip:
-        '家长追问：如果把从句主语 you 换成 he，“除非他每天练习”unless 后面那半句该怎么变？（答：变成 unless he practices every day，三单加 -s！）',
+        '把 you 换成 he，后半句怎么说？（答：unless he practices every day。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'main clause You won’t pass + object the speaking test + conjunction unless + subject you + present predicate practice every day',
@@ -1507,12 +1507,12 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'A',
           label: '第 3 步不能删去否定词，应写成 Unless Leo doesn’t catch the 7:30 subway tomorrow,',
-          misconception: 'unless 本身已表示“如果不”，再加 doesn’t 会造成双重否定，句意反变成“除非他赶不上地铁，否则会错过开幕式”。',
+          misconception: '想保留“赶不上”的“不”，却忘了 unless 已经有这个意思。',
         },
         {
           key: 'B',
           label: '第 3 步有 tomorrow 表示明天，应改为将来时 Unless Leo will catch the 7:30 subway tomorrow,',
-          misconception: 'unless 引导的条件状语从句必须严格遵守“主将从现”，用一般现在时代替一般将来时，从句绝不能加 will。',
+          misconception: '看见 tomorrow 就加 will，没注意 unless 后面说的是条件。',
         },
         {
           key: 'C',
@@ -1521,21 +1521,21 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         {
           key: 'D',
           label: '第 3 步应直接给动词词尾加 -s，写成 Unless Leo catchs the 7:30 subway tomorrow,',
-          misconception: '动词 catch 以字母组合 ch 结尾，变第三人称单数必须加 -es（catches），英语中不存在 catchs 的拼写。',
+          misconception: '记得单数要加 s，漏看了 catch 末尾的 ch，这里要加 es。',
         },
       ],
       correct_option: 'C',
-      misconception_hint: '在一般现在时里，否定助动词 doesn’t 替实义动词背走了什么词尾？把 doesn’t 删掉之后，主语 Leo 后面的动词还能保持原形吗？',
+      misconception_hint: '比较 Leo doesn’t catch 和 Leo catches，去掉 doesn’t 后哪个词变了？',
       solving_tip:
-        '用“一换连词 unless、二删否定词、三查主将从现与三单变形”三道关卡逐步核对，重点检查删掉 doesn’t 后三单主语的动词词尾！',
+        '把 doesn’t 去掉后，检查 Leo 后面的 catch 要不要变。',
       explanation:
-        '① 核验第 1、2 步（s1、s2 均正确）：unless 等价于 if ... not，改写时把 If 换成 Unless，同时必须删掉从句里的否定助动词 doesn’t，前两步逻辑完全正确。\n② 定位首错步骤（s3 出错）：虽然从句里有 tomorrow，但 unless 条件从句遵循“主将从现”，用一般现在时；原句里三单标记被助动词 doesn’t 吸走了，如今删掉 doesn’t 变成肯定形式，主语 Leo 是第三人称单数，动词 catch（以 ch 结尾）必须补回 -es 变成 catches！小航在第 3 步直接保留原形 catch 出错（第 4 步的主句时态本身无误）。\n③ 核对拼写细节：catch 以 ch 结尾加 -es 写作 catches（排除错拼的 D 项），故选 C。',
+        '①第 1 步换成 Unless，第 2 步去掉 doesn’t，合起来还是“如果赶不上”。A 留着 doesn’t，反倒把意思说反了。\n②第 3 步先错了。这里说的是明天的条件，用一般现在时，不用 B 的 will catch。\n③主语 Leo 是一个人，catch 以 ch 结尾，要加 es。D 只加 s，写成 catchs，拼错了。\n④第 4 步也要跟着改。写成 Unless Leo catches the 7:30 subway tomorrow, he will miss the opening ceremony. 选 C。',
       pitfall_summary:
-        '做 if ... doesn’t 转 unless 同义句改写时，十个错题里有七个都是删掉了 doesn’t 却顺手照抄后面的动词原形，忘了把第三人称单数词尾还给动词！',
+        'doesn’t 后用 catch 没错。去掉 doesn’t 后要看主语，Leo 后面应写 catches。',
       core_understanding:
-        '同义改写公式：If + 三单主语 + doesn’t + 动词原形 ⇔ Unless + 三单主语 + 动词第三人称单数形式（-s / -es）！两头转换都要盯着三单尾巴。',
+        '把 if 加否定句改成 unless 加肯定句时，去掉 doesn’t，还要把动词改成第三人称单数形式。',
       extension_tip:
-        '家长追问：反过来，把 “Unless Mary studies hard, she won’t make progress.” 改回用 If 引导的句子，studies 要怎么变？（答：If Mary doesn’t study hard, she won’t make progress. 加上 doesn’t 后，studies 要打回原形 study！）',
+        'Unless Mary studies hard, she won’t make progress. 换成 If 开头呢？（答：If Mary doesn’t study hard, she won’t make progress.）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 's1 (If->Unless) and s2 (drop doesn’t) are valid; first error is s3 failing to restore 3sg -es on catch -> catches for subject Leo',
@@ -1582,7 +1582,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           label:
             '把第 2、3 步的关系代词 that 改换成所有格关系代词 whose，同时继续保留从句里的代词 it',
           misconception:
-            'whose 表示“……的”且后面必须紧跟被修饰的名词（如 whose cover），此处从句缺的是 gave 的宾语，且定语从句中绝不能保留重复代词 it。',
+            '以为只要跟书有关就用 whose。这里要说给了什么书，不是说书的什么东西。',
         },
         {
           key: 'B',
@@ -1594,29 +1594,29 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           label:
             '保留第 3 步从句里的代词 it 不删，改为删掉开头的 that，直接写成 my uncle gave it to me yesterday',
           misconception:
-            '即使省略作宾语的关系代词 that，也必须先删去重复宾语 it（即 my uncle gave to me yesterday）；保留 it 会变成两个无连词句子硬拼的语法病句。',
+            '记得作宾语的 that 可以省，却以为省了 that 就能保留 it。',
         },
         {
           key: 'D',
           label:
             '把第 3 步的关系代词 that 换成 who，同时删掉从句中的代词 it',
           misconception:
-            '删掉重复宾语 it 是对的，但先行词 the science book 是“物”而不是“人”，绝对不能使用只指人的关系代词 who。',
+            '看到 my uncle 就选 who，其实要说明的是书，不是舅舅。',
         },
       ],
       correct_option: 'B',
       misconception_hint:
-        '关系代词 that（或 which）本身就是拿来“顶替”第 2 句里的代词 it 的！既然替身上场了，原来的 it 还能留在句子里占着宾语位置吗？',
+        '问一句“舅舅给了我什么”，看看 that 和 it 是不是说了同一本书。',
       solving_tip:
-        '沿着两句合一定语从句的四步口诀逐一核查：“一找同指先行词 → 二按人/物与主宾所属选代词 → 三用关系代词替换并【删去原代词】 → 四紧贴先行词身后”！',
+        '把 the science book 和 it 圈出来，看看合句后谁代替了 it。',
       explanation:
-        '① 核验第 1、2 步（s1、s2 均正确）：两句的公共交集是 the science book = it，先行词 the science book 指物；it 在第 2 句中作 gave 的宾语（若是“书的封面 its cover”才换用 whose cover），因此选指物关系代词 that 或 which 完全正确。\n② 定位最早错步（s3 出错）：关系代词的本质是“连接词 + 代词替身”二合一！既然已经在从句开头派出了关系代词 that 顶替原句中的宾语 it，原句里的代词 it 就必须彻底删除；小桐在第 3 步未删 it，导致动词 gave 出现了 that 和 it 两个重复直接宾语（第 4 步嵌入位置本身正确，只是继承了第 3 步的冗余代词）。\n③ 落实修正方案：按 B 项删去多余的 it 后，正确合句为 “I really love the science book that my uncle gave to me yesterday.”（或省略作宾语的 that 写作 “…the science book my uncle gave to me yesterday.”）。',
+        '①第 1 步找出两句说的是同一本书。第 2 步用 that 指这本书，作 gave 的宾语，这两步都对。\n②第 3 步先错了。that 已经表示舅舅给我的东西，再留下 it，就把同一本书说了两遍。\n③A 的 whose 表示“谁的”，D 的 who 指人，都不合适。C 虽然去掉了 that，但从句里也不能留 it。\n④第 4 步改成 I really love the science book that my uncle gave to me yesterday. 选 B。',
       pitfall_summary:
-        '九年级学生初学合并定语从句时，课堂作文与句型转换里排名第一的顽固病句就是“舍不得删掉原句末尾的 it / them / him”（如写出 *the movie that we watched it last night），一定要养成“关系代词一进场，原句代词必退场”的肌肉记忆！',
+        '原来的 My uncle gave it to me 读着很顺，容易原封不动搬过来。看看 that 是不是已经代替了 it。',
       core_understanding:
-        '一张表看清两句合并定语从句的“替换删除法则”：① 代替人称代词主格（he/she/they/it）→ 删原主格，换 who/which/that 作从句主语；② 代替人称代词宾格（him/her/them/it）→ 删原宾格，换 who(m)/which/that（可省）移至从句头；③ 代替形容词性物主代词（his/her/its/their + 名词）→ 删原物主代词，换 whose + 名词移至从句头！',
+        '关系代词在从句里作宾语时，不要再用 it 或 them 指同一个东西。',
       extension_tip:
-        '家长追问：如果第 2 句改成 “Its pictures are very vivid.（它的插图非常生动）”，把这两句合并成一个定语从句时该删掉哪个词、换成哪个关系代词？（答：删掉物主代词 Its，换成所有格关系代词 whose，合成 I really love the science book whose pictures are very vivid.）',
+        '如果第二句是 Its pictures are very vivid. 怎么合并？（答：I really love the science book whose pictures are very vivid.）',
       math_check: {
         kind: 'rule_verified',
         rule_note:
@@ -1634,17 +1634,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       accepted_answers: ['are'],
       case_sensitive: false,
       placeholder: '输入一个 be 动词',
-      misconception_hint: '关系代词 who 在定语从句中作主语时，它代表的是前面的哪一个名词？这个名词是单数还是复数？',
+      misconception_hint: '先用 students 替换 who 读一读。students 后面配 is 还是 are？',
       solving_tip:
-        '别把关系代词 who 当成单数疑问词“谁”！往前找一步，圈出 who 替身的那个先行词是单数还是复数，be 动词就跟着它走！',
+        '想想对人工智能编程感兴趣的是一个学生还是很多学生。',
       explanation:
-        '① 读懂句意：“所有对人工智能编程感兴趣的学生今天都可以去机房报名。”\n② 明确主谓一致规则：在定语从句 “who ___ interested in AI programming” 中，关系代词 who 充当从句主语；关系代词本身没有固定的单复数，它代表前面的先行词，因此从句谓语动词的单复数必须与先行词严格保持一致！\n③ 核对先行词与时态：空格前被修饰的先行词是复数名词 the students（学生们），结合题目要求与句末 today / can sign up 均为一般现在时，复数主语对应的现在时 be 动词必然是 are。\n④ 代入检验：All the students (who are interested in AI programming) can sign up… 主谓一致完全正确。',
+        '①这句话说，所有对人工智能编程感兴趣的学生今天都能报名。\n②who 在从句里作主语，指前面的 All the students，是复数。\n③表示“对……感兴趣”用 be interested in。一般现在时里复数主语配 are，所以填 are。',
       pitfall_summary:
-        '不少同学受特殊疑问句 “Who is interested in…?”（谁感兴趣？作疑问词默认单数用 is）的干扰，在定语从句里看到 who 也习惯性错填成 is！',
+        '看到 who 就想到“谁”，容易接 is。这里的 who 不是在提问，要回头看它指哪些人。',
       core_understanding:
-        '定语从句里的 who / that / which 就像一面“镜子”——镜子前面站着单数先行词（the student），后面谓语就用 is；镜子前面站着复数先行词（the students），后面谓语就用 are！',
+        'who 在定语从句中作主语时，它指一个人还是多个人，决定了后面动词的形式。',
       extension_tip:
-        '家长追问：如果把句首的 All the students 换成 A student，“对编程感兴趣的学生今天可以报名（A student who ___ interested in…）”横线改填什么？（答：改填 is！先行词变成了单数 A student。）',
+        '把 All the students 换成 A student 呢？（答：填 is，因为只说一个学生。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'relative pronoun who as clause subject agrees with plural antecedent the students -> present simple are',
@@ -1659,17 +1659,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       prompt:
         '【病句辨析】想表达“这是我读过的最感人的一封信，我很敬佩那位故事感动了所有人的作者”，小琳写：“This is the most touching letter that I have ever read, and I admire the writer whose story moved everyone.” 句中的两个关系代词（that 和 whose）都用对了吗？',
       correct_boolean: true,
-      misconception_hint: '分别检查两处：① 先行词 letter 前面有最高级 the most touching 时用哪个词；② writer 和 story 是什么关系。',
+      misconception_hint: '想一想，读过的是什么？故事又是谁的？',
       solving_tip:
-        '把长句从 and 拆成前后两半逐一诊断：前半句看 letter 前面的最高级修饰词，后半句看 writer 与紧跟其后的名词 story 的关系！',
+        '一句说读过的信，一句说作者的故事。分别看看 that 和 whose 指什么。',
       explanation:
-        '① 诊断第一处关系代词（that）：前半句先行词 letter（信）指物，且前面有形容词最高级 the most touching（最感人的）修饰；根据定语从句特殊规则，先行词被最高级修饰时，指物只用 that 不用 which，此处用 that 完全正确！\n② 诊断第二处关系代词（whose）：后半句先行词是 the writer（那位作者），空格位置后面紧跟名词 story（故事），在从句 “whose story moved everyone” 中表示“那位作者的故事感动了所有人”，属于典型的所属关系（the writer’s story），用所有格关系代词 whose + 名词完全正确！\n③ 综合结论：两处关系代词均精准命中各自的核心规则，整句表达地道无误，故判断为“正确（true）”。',
+        '①第一处说的是我读过的最感人的一封信。letter 前有最高级 the most touching，这里用 that 指这封信，作 read 的宾语。\n②第二处说故事感动了所有人，故事是作者的。whose story 就是“这位作者的故事”。\n③that 和 whose 都用对了，所以原句正确。',
       pitfall_summary:
-        '有些同学看到前半句 letter 是物，误以为一定要用 which 才对（其实有最高级时用 that 最规范）；还有同学把后半句的 whose story 误以为应该用 who story。',
+        '看到 writer 指人就想用 who。后面紧跟 story，要说的是“谁的故事”，得用 whose。',
       core_understanding:
-        '两句口诀同时过关：① “最高级、序数词在先行词前站岗，关系代词认准 that”；② “先行词后紧跟名词表‘……的’，不管人或物认准 whose”。',
+        '说明是谁的或是什么东西的，可以用 whose 加名词，比如 the writer whose story ...。',
       extension_tip:
-        '家长追问：“这是我参观过的第一座博物馆（This is the first museum ___ I have visited）”横线上填 that 还是 which？（答：填 that！先行词被序数词 the first 修饰，只用 that。）',
+        'This is the first museum ___ I have visited. 通常填什么？（答：填 that，museum 前有 the first。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'superlative the most touching letter requires that; possessive the writer + noun story requires whose -> both correct',
@@ -1715,17 +1715,17 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         { left_id: 'l4', right_id: 'r5' },
       ],
       misconception_hint:
-        '一比 one of + 复数名词（修饰复数）与 the only one of + 复数名词（修饰唯一那一个）；二记不定代词 Everything 后禁用 which！',
+        '前两句里，哪一句只说一个女孩获胜？再看看 Everything 和 two stone bridges 各是单数还是复数。',
       solving_tip:
-        '每句先用圆圈确定关系代词真正指代的先行词：先判人还是物（以及是不是不定代词）选准 who / which / that，再看先行词单复数拍板谓语动词！',
+        '比较 one of 和 the only one of，再看从句说的是几个人或几样东西。',
       explanation:
-        '① 配对第 1 句（l1 → r3）：“one of + 复数名词（the girls）”结构中，定语从句修饰的是复数名词 the girls（赢得比赛的女孩们当中的一个），指人且为复数，配 who have（won）。\n② 配对第 2 句（l2 → r1）：一旦前面加上 the only，变成 “the only one of the girls”（女孩们中唯一赢得比赛的那一个），真正的先行词就确定为单数的 the only one，因此从句助动词必须用单数，配 who has（won）。\n③ 配对第 3 句（l3 → r4）：先行词是不定代词 Everything，按规则指物只能用 that 不能用 which（排除干扰项 r2 which is），且复合不定代词作单数看，配 that is。\n④ 配对第 4 句（l4 → r5）：先行词 The two stone bridges 指物且为复数，后接形容词 famous 需用复数系动词 are，配 which are。',
+        '①第 1 句说的是获胜的女孩中的一个。获胜的有好几个，who 指 the girls，配 who have。\n②第 2 句多了 the only，说的是这些女孩中唯一获胜的那一个，配 who has。\n③第 3 句的 Everything 当单数看。Everything 后通常用 that 引出定语从句，不选 which is，配 that is。\n④第 4 句说两座石桥都很有名。桥是物，又是复数，配 which are。',
       pitfall_summary:
-        '两大经典失分易错点：① 分不清第 1 句和第 2 句，把两句的 who have 与 who has 配反；② 第 3 句看到 Everything 指物就误选了干扰项 which is。',
+        '两句都有 girls，容易都选 have。看看有没有 the only，只有一个人获胜就要用 has。',
       core_understanding:
-        '定语从句双对比：① “one of 复数谓语复，the only one of 谓语单”；② “普通之物 which / that 皆可，不定代词（everything / anything / all）只认 that 且算单数”！',
+        '先问“从句说的是谁或什么”，再问“有几个”，就知道关系代词和动词该怎么搭配了。',
       extension_tip:
-        '家长追问：“王磊是我们班唯一一个会拉小提琴的男生（Wang Lei is the only one of the boys who ___ the violin）”横线填 play 还是 plays？（答：填三单 plays！因为前面有 the only one，先行词是单数。）',
+        'Wang Lei is the only one of the boys who ___ the violin. 填 play 还是 plays？（答：plays，只有王磊一个人会拉。）',
       math_check: {
         kind: 'rule_verified',
         rule_note: 'one of the girls -> plural who have; the only one of the girls -> singular who has; Everything -> that is (*which is invalid); two bridges -> which are',

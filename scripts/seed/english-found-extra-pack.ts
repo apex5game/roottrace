@@ -28,27 +28,27 @@ const TOPICS: Topic[] = [
       '熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；掌握肯定句 some 与否定/疑问句 any 的切换，精准区分 many / How many（接可数名词复数）与 much / How much（接不可数名词）及 a lot of 的用法',
     study_guide: {
       concept_plain:
-        "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many，不可数名词用 much，a lot of / lots of 两者都能接（但不能漏掉 of）；肯定句常用 some，否定句和一般疑问句常把 some 换成 any。",
+        "“我有一支笔”和“桌上有一支笔”都用了“有”，英语却不一样。说谁拥有东西用 have 或 has，说某处有什么用 There is 或 There are。要问有多少，还要分清东西能不能一个个数。",
       core_rules: [
-        '存现与拥有楚河汉界：“某处/某时有某物”用 There is / are（绝无 There have / has）；“某人/某物拥有”用 主语 + have / has。',
-        'There be“近视眼”就近原则：后接并列主语时，选 is 还是 are 只看紧挨着空格的第一个名词（单数可数或不可数名词用 is，复数名词用 are）；变否定加 not，变疑问把 Is / Are 提到 there 前（句中 some 常改 any）。',
-        '数量词双赛道口诀：可数名词复数配 many，不可数名词配 much；some（肯定句/礼貌邀请）与 any（否定句/一般疑问句）以及 a lot of / lots of 两条赛道通吃，但副词短语 a lot 缺了 of 绝不能直接修饰名词。',
-        '提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（紧盯紧跟 How many / How much 后面的核心名词单复数与可数性）。',
+        '说谁有东西，可以说 Tom has a pen. 说笔在哪里，可以说 There is a pen on the desk.',
+        '列出几样东西时，看离 be 最近的一项，这叫就近原则。可数名词单数或不可数名词用 is，复数用 are。',
+        '肯定句和礼貌邀请常用 some，普通问句和否定句常用 any。a lot of 和 lots of 可以接可数名词复数或不可数名词。',
+        '能数出几个用 many，如 How many apples are there? 问不可数名词的量用 much，如 How much water is there?',
       ],
       steps: [
-        '第一步先辨“存在”还是“拥有”：句首是 There 表示某处存在某物，先把所有带 have / has 的选项全部划掉。',
-        '第二步用“近视眼”定 is / are：只圈出紧贴在 There be 后面的第一个名词（或量词短语如 a piece of…）——单数或不可数填 is，复数填 are，忽略 and 后面的其他名词。',
-        '第三步看句式定 some / any：普通肯定句（及 Would you like...? 礼貌邀请）用 some；否定句与一般疑问句改为 any。',
-        '第四步过“可数筛子”选 many / much：圈出被修饰的核心名词，可数名词复数选 many（提问用 How many... are there?），不可数名词选 much（提问用 How much... is there?）。',
+        '先分清是在说“谁有”还是“哪里有”。说某处有什么，用 There be。',
+        '找到最先提到的东西或量词。一个或不可数用 is，多个用 are。',
+        '看是不是问句或否定句。问句把 be 放在 there 前面，否定句在 be 后加 not，some 常换成 any。',
+        '最后看名词能不能数。能数的复数用 many，不能数的用 much。',
       ],
       worked_example: {
         problem:
           '用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② There isn’t ______ (some / any / many) milk left in the glass. ③ How ______ (many / much) crayons are there in your art bag?',
         walkthrough: [
-          '第 ① 空：句首是 There 表存现，先排除 have；按“近视眼就近原则”只看紧挨着的第一个名词 orange juice（橙汁，不可数名词）→ 填单数 is（不受后面 three apples 影响）。',
-          '第 ② 空：句中有否定词 isn’t，且被修饰的名词 milk（牛奶）不可数——先排除只接可数复数的 many，普通否定句中把 some 改为 any → 填 any。',
-          '第 ③ 空：紧跟在疑问词后面的名词 crayons（蜡笔）是可数名词复数，提问可数复数的数量固定用 How many → 填 many。',
-          '通读自检：There is some orange juice… / There isn’t any milk… / How many crayons are there…，主谓一致与可数性全部吻合。',
+          '第一步：托盘上有东西，不能用 There have。先提到的是不可数的 orange juice，所以填 is。',
+          '第二步：milk 不可数，不用 many。这里说一点牛奶都没剩，isn’t 后填 any。',
+          '第三步：crayons 是一支支蜡笔，能数。问有多少支，用 How many，所以填 many。',
+          '第四步：再对照一遍。橙汁和牛奶要按杯或按盒数，蜡笔可以一支支数。',
         ],
         answer: '① is　② any　③ many',
       },
@@ -58,10 +58,10 @@ const TOPICS: Topic[] = [
         correct:
           'There are two dictionaries and a ruler on my desk, and I don’t have much homework tonight.',
         analysis:
-          '第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，不能用修饰可数复数的 many，在否定句中表达“没有多少作业”应改用 much。',
+          '桌上有两本词典，用 There are，不能说 There have。homework 不可数，没多少作业要说 don’t have much homework。',
       },
       pitfall:
-        '① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 否定句或一般疑问句忘记把 some 改为 any，混淆 many（接可数复数）与 much（接不可数名词），或把副词短语 a lot 当成 a lot of 直接放在名词前。',
+        '别数桌上一共有几样。先说 a pen 就用 There is，先说 two books 就用 There are。名词前要用 a lot of，别漏掉 of。',
       parent_tip:
         "拿餐桌上的水果问孩子两句：“盘子里有一个苹果和两根香蕉”“盘子里有两根香蕉和一个苹果”分别怎么说？看孩子能否说出 There is an apple and two bananas… 和 There are two bananas and an apple…——be 动词和离它最近的名词保持一致。",
       quick_checks: [
@@ -69,13 +69,13 @@ const TOPICS: Topic[] = [
           question:
             '为什么“There is a teacher and forty students in the hall.”大厅里明明有 41 个人，be 动词却用单数 is？',
           answer:
-            '因为 There be 句型遵循“就近原则”而不是“求和原则”：紧挨着 be 动词的第一个名词是单数 a teacher，所以用 is；如果把 forty students 调到前面，就要改成 There are forty students and a teacher。',
+            '先说的是一位老师，所以用 is。把学生放前面，就要说 There are forty students and a teacher.',
         },
         {
           question:
             '“今天冰箱里没有多少牛奶，也没有多少鸡蛋”用 many 和 much 分别怎么填：There isn’t ___ milk, and there aren’t ___ eggs.？',
           answer:
-            '第一空填 much（milk 是不可数名词，配 isn’t much）；第二空填 many（eggs 是可数名词复数，配 aren’t many）。',
+            '第一空填 much，milk 不可数。第二空填 many，eggs 是可数名词复数。',
         },
       ],
     },
@@ -96,27 +96,27 @@ const TOPICS: Topic[] = [
       '做题先判用形容词还是副词底板，熟练掌握规则变化（重读闭音节双写 bigger/hotter/thinner、辅音+y 变 ier、多音节前加 more/most）与不规则变化（good/well→better→best，bad/badly→worse→worst）；杜绝 more better 双重比较与 very + 比较级（改用 much/even/far/a little），掌握 one of the + 最高级 + 复数名词',
     study_guide: {
       concept_plain:
-        "做比较级、最高级的题，先确定用形容词还是副词：系动词后、名词前用形容词，修饰动词用副词。再看比较的范围：两者比较（常有 than）用比较级（-er / more），三者或以上比较（常有 in / of 引出的范围）用最高级（-est / most，形容词最高级前一般加 the）。very、so、quite、too 只能修饰原级；修饰比较级要用 much、even、far、a little（如 much taller）。不能说 more better 这样的双重比较级。",
+        "说“小林跑得快”，用副词说明怎么跑。说“小林个子高”，用形容词说明人怎么样。跟同桌比谁更高时用比较级，问全班谁最高时用最高级。",
       core_rules: [
-        '词性先行与等级定位：先看谓语是系动词（选形容词底板）还是实义动词（选副词底板）；as + 原级 + as 中间永远放原级，两者比较（than / A or B / 比较级 + and + 比较级 / The + 比较级…, the + 比较级…）用比较级，三者及以上范围（in / of…）用最高级。',
-        '规则变形四口诀：一般加 -er / -est；哑音 e 结尾只加 -r / -st；“辅音字母 + y”改 y 为 i 加 -er / -est（heavy→heavier, early→earlier）；重读闭音节“辅元辅”双写尾字母（big→bigger, hot→hotter, thin→thinner, wet→wetter）；多音节及多数 -ly 副词前加 more / most（严禁 more + -er 双重比较）。',
-        '五大必背不规则表：good / well → better → best；bad / badly / ill → worse → worst；many / much → more → most；little（少）→ less → least；far → farther / further → farthest / furthest。',
-        '专属修饰语与常用结构：much / even / far / a little / a bit + 比较级（绝对禁用 very / too + 比较级）；one of the + 形容词最高级 + 可数名词复数（“最……的……之一”，末尾名词必变复数！）。',
+        '说两者一样用 as 加原级再加 as，如 as fast as Tom。比较谁更快用 faster than Tom，表示快得多用 much faster。',
+        '短词常加 er 或 est，如 taller、tallest。末尾有不发音的 e 时只加 r 或 st，如 nicer、nicest。长词和多数以 ly 结尾的副词常在前面加 more 或 most，如 more carefully。',
+        '说“最……的……之一”用 one of the 加最高级和可数名词复数，如 one of the best players。副词最高级前的 the 常可省。',
+        '说越来越长用 longer and longer。说“越……就越……”用两次 the 加比较级，如 The more you read, the more you learn.',
       ],
       steps: [
-        '第一步抓谓语定词性底板：归系动词（be / look / get / feel）管或修饰名词选形容词；修饰实义动作（run / speak / check）选副词。',
-        '第二步找信号词定等级：看到 as…as 或 very / quite / so / too 填原级；看到 than、much / even / a little 或两者二选一填比较级；看到三者以上范围（in the world / of the three）填最高级。',
-        '第三步过拼写与不规则安检：检查重读闭音节（big / hot / thin）双写了没？不规则词（good / well / bad / little）变对了没？有没有误叠出 more better 或 more cheaper？',
-        '第四步查冠词 the 与名词复数：形容词最高级前一般加 the（已有 my / Tom’s 等限定词时不再加 the）；遇到 one of the + 最高级，务必核对后面的可数名词是否已变复数。',
+        '先看说的是人或东西怎么样，还是动作做得怎么样。前者常用形容词，后者常用副词。',
+        '再圈出比较的范围。看见 as ... as 用原级，看见 than 想比较级，在一群里选最突出的用最高级。',
+        '写出正确的词形。hot 要双写 t 再加 er，busy 要把 y 换成 i 再加 er。不是每个词都这样变。good 和 well 变成 better、best，bad、badly 和 ill 变成 worse、worst。many 和 much 变成 more、most，表示“少”的 little 变成 less、least。far 的变化有两组：farther、farthest 或 further、furthest。',
+        '最后检查比较级前的词。说“好得多”用 much better 或 far better，不用 very better 或 more better。说“好一点”用 a little better 或 a bit better。',
       ],
       worked_example: {
         problem:
           '用括号内单词的适当形式填空：① July in Chongqing is much ______ (hot) than that in Qingdao. ② Of the three boys, Eric jumped ______ (high) in P.E. class, while Sam did ______ (badly). ③ Suzhou is one of the most famous ______ (garden) cities—in fact, one of the prettiest ______ (place) I know.',
         walkthrough: [
-          '第 ① 空：句中有比较标志 than 和比较级修饰语 much → 用形容词比较级；hot 是“辅+元+辅”重读闭音节，先双写 t 再加 -er → hotter。',
-          '第 ② 空：范围“Of the three boys”是三者比较 → 都用副词最高级修饰动作 jumped / did：high 形副同形 → (the) highest；badly 不规则变形 → (the) worst。',
-          '第 ③ 空：第一处 garden 作定语修饰 cities 用单数 garden；第二处套用“one of the + 最高级 + 可数名词复数”（我所知最美的地方之一），place 必须变复数 → places。',
-          '检查：没有误写 very hotter 或 badliest，重读闭音节双写与复数词尾均准确无误。',
+          '第一步：比较两地七月的气温，看到 than 就知道要用比较级。hot 末尾双写 t，再加 er，填 hotter。',
+          '第二步：三个男孩中跳得最高，用 high 的最高级 highest。',
+          '第三步：表现最差用 badly 的最高级 worst。这两个词都说明动作做得怎么样，前面的 the 可以省。',
+          '第四步：garden 修饰 cities，保留单数。one of 表示许多地方中的一个，所以 place 要用复数 places。',
         ],
         answer: '① hotter　② highest（或 the highest）；worst（或 the worst）　③ garden；places',
       },
@@ -126,24 +126,24 @@ const TOPICS: Topic[] = [
         correct:
           'My sister writes much more carefully than me, and she is one of the best students in her grade.',
         analysis:
-          '第一处修饰实义动词 writes 选用多音节副词比较级 more carefully 方向正确，但 very 只能修饰原级，修饰比较级“认真得多”必须换用 much / far / even；第二处“one of the + 最高级”表示众多最优秀学生当中的一员，后面的可数名词 student 必须变为复数 students。',
+          'more carefully 已经是比较级，“仔细得多”要用 much，不能用 very。姐姐是年级里最好的学生之一，one of 后面要用复数 students。',
       },
       pitfall:
-        '① 中文说“非常高”是 very tall，一说“更高”就顺嘴写出 very taller 或叠出 more better；② 在 as…as 中间只记得放原级，却忘了看动词词性，把修饰动作的句子错写成 He listens as careful as Lucy（应为 as carefully as）。',
+        'cheaper 已经表示更便宜，不要再加 more。说“便宜得多”可以用 much cheaper。',
       parent_tip:
         "请孩子用英语说三个短语：“好得多”（much better，不能说 very better 或 more better）、“瘦一点”（a little thinner，要双写 n）、“最繁忙的机场之一”（one of the busiest airports，airport 要加 s）。",
       quick_checks: [
         {
           question:
-            '为什么能说“very fast”和“much faster”，却绝对不能说“very faster”？',
+            '为什么能说“very fast”和“much faster”，却不说“very faster”？',
           answer:
-            '因为原级和比较级各有专属修饰词：very / so / quite / too 只修饰原级；修饰比较级表示程度差距（“快得多 / 快一点”），必须换用 much / even / far / a little / a bit。',
+            'very 修饰原级 fast，表示很快。要说快得多，用 much 修饰比较级 faster。',
         },
         {
           question:
             '“The harder you practice, the ___ (few / less) mistakes you will make.”空格该填 fewer 还是 less？为什么？',
           answer:
-            '填 fewer。“The + 比较级…, the + 比较级…”表示“越……就越……”；后面被修饰的 mistakes（错误）是可数名词复数，所以要用 few 的比较级 fewer，不能用修饰不可数名词的 less。',
+            '填 fewer。mistakes 可以一个个数，比较时用 fewer。less 常用来修饰不可数名词。',
         },
       ],
     },
@@ -222,36 +222,36 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'are; is',
         misconception:
-          '误把“一本词典 + 三本故事书”加总按复数选了 are；There be 遵循“就近原则”，第一空紧挨着单数 a dictionary，必须用 is。',
+          '把词典和故事书的数量加起来选了 are。先提到的是一本词典，要用 is。',
       },
       { key: 'B', label: 'is; is' },
       {
         key: 'C',
         label: 'has; is',
         misconception:
-          '典型的中式英语错误：There be 存现句表示“某处有某物”时，不能把系动词 be 换成实义动词 have / has（*There has a dictionary 是错的；初中现在完成时里的 There has been 中，has 只是助动词，核心仍是 be）。',
+          '想到中文的“有”就用 has。说桌上有什么，用 There is 或 There are。',
       },
       {
         key: 'D',
         label: 'is; are',
         misconception:
-          '第二空后面的 tea（茶水）是不可数名词，不可数名词在 There be 句型中一律搭配单数系动词 is，不能看到 some 就误填 are。',
+          '把 some 理解成好几个，忽略了 hot tea 不可数，要用 is。',
       },
     ],
     correct_option: 'B',
     solving_tip:
-      '先做一步排查——看到句首的 There 先划掉带 has 的选项；再戴上“近视眼镜”，每一空只盯紧空格后面紧挨着的第一个名词定单复数！',
+      '分别找出两处 there 后最先说到的东西。',
     explanation:
-      '① 先理解句意：“看！王老师的书桌上有一本词典和三本故事书，她的杯子里还有一些热茶。”两半句都表示某处存在某物，使用 There be 句型（先排除混入 has 的 C 项）。\n' +
-      '② 分析第一空（并列主语就近原则）：空格后并列了“a dictionary”和“three storybooks”，There be 的谓语动词只与紧挨着它的第一个主语保持一致；a dictionary 是单数可数名词，因此第一空填 is（排除 A 项）。\n' +
-      '③ 分析第二空（不可数名词存现）：虽然前面有 some（一些），但核心主语 hot tea（热茶）是不可数名词，不可数名词作主语时系动词一律用单数 is（排除 D 项）。\n' +
-      '④ 连读核对：“There is a dictionary and three storybooks..., and there is some hot tea...”，故选 B。',
+      '①桌上有书，杯里有茶。两处都说某处有什么，用 There be，不能像 C 那样用 has。\n' +
+      '②第一样是一本词典，a dictionary 是单数，用 is。A 看见后面的三本故事书就用了 are。\n' +
+      '③第二处 hot tea 是不可数名词，some 不等于复数，D 的 are 不对。\n' +
+      '④两处都用 is，选 B。',
     pitfall_summary:
-      '两大高频失分陷阱：一是把数学加法带进英语，觉得“1 本词典 + 3 本故事书 = 4 本书”而错选 are；二是看到第二空有 some（一些）就条件反射以为是复数选了 are，忽略了 some 后面跟的是不可数的 tea。',
+      '别把桌上的书加起来算总数。先说的是一本词典，按就近原则用 is。',
     core_understanding:
-      '吃透 There be 主谓一致的两条规则：① 并列主语看“第一顺位”（近视眼原则），谁离 be 动词最近就听谁的；② some / a lot of 本身不决定单复数，真正拍板的是它们后面的核心名词（some books 配 are，some tea 配 is）。',
+      'There be 后列出几样东西时，通常按离 be 最近的那一项选 is 或 are。',
     extension_tip:
-      '家长追问：“如果把第一句桌上的物品顺序反过来，说成‘有三本故事书和一本词典’，There 后面该填 is 还是 are？”——答案：填 are（There are three storybooks and a dictionary，此时紧挨着的第一个词变成了复数 three storybooks）。',
+      '先说三本故事书，再说一本词典，开头怎么变？（答：There are three storybooks and a dictionary. 先说复数就用 are。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -270,20 +270,20 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入 many / much / a lot 之一',
     misconception_hint:
-      '分两步筛查：① orange juice（橙汁）可不可数？先排除只修饰可数名词复数的词；② 空格后面紧跟着名词 orange juice，不带 of 的副词短语 a lot 能直接修饰名词吗？',
+      '能数的是橙子还是橙汁？再看看 a lot 后面没有 of，能不能直接接名词。',
     solving_tip:
-      '先圈出空格后面被修饰的核心名词 orange juice（橙汁，不可数名词）：一查可不可数排除 many，二查 a lot 后面有没有 of！',
+      '先看空后说的是能数的橙子，还是榨出来的橙汁。',
     explanation:
-      '① 先理解句意：“瓶子里没剩多少橙汁了，所以妈妈正在多榨一些。”\n' +
-      '② 第一步过“可数筛子”：空格修饰的核心名词是 orange juice（橙汁），属于液体类不可数名词（前面的 isn’t 也提示了单数），而 many 只能修饰可数名词复数，先排除 many。\n' +
-      '③ 第二步查 a lot 的语法限制：a lot 是副词短语（常跟在动词后，如 Thanks a lot），缺少介词 of 绝对不能直接放在名词前面（必须说 a lot of orange juice）。\n' +
-      '④ 在否定句 There isn’t... 中修饰不可数名词 orange juice，唯一正确的数量词是 much，故填 much。',
+      '①妈妈要再榨一些，说明瓶里没剩多少橙汁。\n' +
+      '②orange juice 是不可数名词，不能像数橙子那样用 many。\n' +
+      '③a lot 后面要加 of 才能接 orange juice，题里没有 of。\n' +
+      '④“没剩多少橙汁”是 There isn\'t much orange juice left，填 much。',
     pitfall_summary:
-      '最常见的两类失误：一是把“a lot”当成“a lot of”的简写直接填在名词前面（拼出 *a lot orange juice 的病句）；二是没注意 juice 不可数而顺手填了 many。',
+      '看到 orange 别急着选 many。这里说的是 juice，不是一个个橙子。',
     core_understanding:
-      '数量词修饰名词先过两道关：① 可数复数配 many（There aren’t many apples），不可数配 much（There isn’t much juice）；② a lot of / lots of 虽然可数不可数通吃，但末尾的介词 of 一个字母都不能省！',
+      'many 接可数名词复数，much 接不可数名词。a lot of 两种都能接。',
     extension_tip:
-      '家长追问：“如果把句子里的‘橙汁（orange juice）’换成复数‘橙子（oranges）’，变成 There aren’t ______ oranges left in the basket，还是从这三个词里选，该改填哪个？”——答案：改填 many！（oranges 是可数名词复数，配 aren’t many）。',
+      '把橙汁换成橙子，There aren’t ___ oranges left. 怎么填？（答：many。橙子可以一个个数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -303,36 +303,36 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'many; is; any',
         misconception:
-          'milk（牛奶）是不可数名词，对不可数名词的数量提问必须用 How much，不能用修饰可数名词复数的 How many。',
+          '想到一盒盒牛奶就选了 many。问句说的是 milk 本身，不是盒数。',
       },
       {
         key: 'B',
         label: 'much; are; some',
         misconception:
-          'milk 是不可数名词，There be 一般疑问句中的系动词必须用单数 is（is there），且答句 isn’t 为否定句，不能用 some。',
+          '知道牛奶用 much，却把后面买的两盒当成问句的主语，还在否定句里保留了 some。',
       },
       { key: 'C', label: 'much; is; any' },
       {
         key: 'D',
         label: 'much; is; some',
         misconception:
-          '前两空正确，但答句“There isn’t ______ left”是明确的否定句，普通否定句中应把 some 改为 any。',
+          '沿用了肯定句里的 some。这里说一点也没剩，要用 isn’t any。',
       },
     ],
     correct_option: 'C',
     solving_tip:
-      '三空紧扣主角名词 milk（牛奶，不可数）与答句否定标志 isn’t：① 不可数用 How much 问；② 不可数配单数 is there；③ 否定句 isn’t 后面把 some 换成 any！',
+      '先看问的是牛奶的量还是牛奶的盒数，再看答句是不是否定句。',
     explanation:
-      '① 先梳理对话句意：“——纸盒里有多少牛奶？——没剩什么了；咱们去超市再买两盒吧。”\n' +
-      '② 破译前两空：被提问的核心名词是 milk（牛奶，液体不可数名词），提问不可数名词的数量固定用“How much + 不可数名词 + is there…?”，因此第一空填 much（排除 A），第二空填单数系动词 is（排除 B）。\n' +
-      '③ 破译第三空：答句“There isn’t ______ left”（省略了上文的不可数名词 milk）是普通否定句；英语中 some 常用于肯定句，而在否定句与一般疑问句中必须改为 any（排除 D）。\n' +
-      '④ 综合三空得出“much; is; any”，故选 C。',
+      '①问的是纸盒里还有多少牛奶。milk 不可数，要说 How much milk，A 的 many 用来问有几个。\n' +
+      '②milk 和 is 搭配。B 的 are 适合问有几盒，不适合问牛奶的量。\n' +
+      '③答句说没剩了。isn\'t 后这里用 any，B、D 都把肯定句常见的 some 留了下来。\n' +
+      '④三空依次填 much、is、any，选 C。',
     pitfall_summary:
-      '两处易错细节：一是看到句末出现了复数“two more cartons（再买两盒）”就受干扰想用 How many / are；二是忽略了答句里的否定缩写 isn’t，顺手选了只用于肯定句的 some。',
+      '不要被后面的“两盒”带偏。问句直接问 milk，不是问 cartons。',
     core_understanding:
-      '串联小学数量提问与肯否定切换两条核心规则：① 问数量先看名词——可数复数用 How many... are there?，不可数用 How much... is there?；② 答存现先看肯否——肯定句用 There is some...，否定句用 There isn’t any...。',
+      '问不可数名词的量常说 How much ... is there? 回答一点也没有可以说 There isn’t any left.',
     extension_tip:
-      '家长追问：“如果把问句改成问可数复数‘纸盒：How ______ cartons of milk ______ there in the fridge?’，前两空分别怎么变？”——答案：变成 How many cartons of milk are there…?（核心词换成了复数量词 cartons，立刻切换为 How many + are there）。',
+      '要问有几盒牛奶，怎么说？（答：How many cartons of milk are there? 问的是盒数，cartons 是复数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -349,20 +349,20 @@ const QUESTIONS: Question[] = [
       '【病句辨析】判断句子是否正确：“Are there any bread and eggs on the kitchen table for breakfast?”',
     correct_boolean: false,
     misconception_hint:
-      '在 There be 的一般疑问句里，“就近原则”依然生效！看看紧挨着 there（和 any）后面的第一个食物名词是 bread 还是 eggs？',
+      '把问句改回 There ... 的说法，看看先说到的食物是 bread 还是 eggs。',
     solving_tip:
-      '遇到“Is/Are there...”一般疑问句，先把句首的 be 动词放回 there 后面还原成陈述句，再看紧贴着它的第一个名词到底可不可数！',
+      '先找出 there any 后面排第一的食物。',
     explanation:
-      '① 先理解句意：“厨房餐桌上有早餐吃的面包和鸡蛋吗？”一般疑问句把 some 换成 any 的用法本身是对的。\n' +
-      '② 还原核查“就近原则”：There be 句型哪怕变成一般疑问句（Is/Are there...），be 动词的单复数依然严格由紧跟在 there 后面的第一个主语决定。\n' +
-      '③ 定位第一顺位名词：紧挨着 there any 的第一个名词是 bread（面包），bread 在英语中是不可数名词！尽管后面还有 and eggs（复数），按就近原则句首必须用单数 Is there，正确句子应为“Is there any bread and eggs on the kitchen table for breakfast?”。\n' +
-      '④ 原句误用了复数 Are there，故判断为错误（false）。',
+      '①这句话问厨房餐桌上有没有面包和鸡蛋。普通问句里用 any 没错。\n' +
+      '②变成问句后，仍要看最先提到的食物，不能把两种食物加起来算复数。\n' +
+      '③bread 不可数，先说 bread 就要问 Is there any bread and eggs ...? 后面的 eggs 不改变这里的 Is。\n' +
+      '④原句用了 Are there，判断为错误。',
     pitfall_summary:
-      '陈述句里孩子还能记得就近原则，一旦变成一般疑问句“Are there any...?”，be 动词跑到了句首，再加上眼睛同时扫到了末尾带 -s 的 eggs，就极易被蒙骗过去判成正确！',
+      '别因为看见 eggs 就选 Are。若先说的是 bread，还是用 Is。',
     core_understanding:
-      'There be“就近原则”贯穿所有句式与时态：陈述句（There is some bread and eggs）、否定句（There isn’t any bread and eggs）、一般疑问句（Is there any bread and eggs?）以及过去时（Was there any bread and eggs?），永远只认排第一位的名词当“队长”！',
+      'There be 变成一般疑问句时，把 be 提到 there 前面，仍按就近原则选单复数。',
     extension_tip:
-      '家长追问：“如果不改句首的 Are there，只调整食物顺序把这句话改对，该怎么调？”——答案：把复数 eggs 调到前面当“第一队长”：Are there any eggs and bread on the kitchen table for breakfast?',
+      '保留 Are there，怎样调整顺序？（答：先说鸡蛋，写 Are there any eggs and bread on the kitchen table for breakfast?）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -385,13 +385,13 @@ const QUESTIONS: Question[] = [
         key: 'B',
         label: 'There isn’t some water in the kettle, so Dad is boiling more.',
         misconception:
-          'There isn’t 是明确的否定句，否定句中表示“没有任何水”必须把肯定句里的 some 改为 any（There isn’t any water 或 There is no water）。',
+          '看见 water 不可数就觉得 some 合适，没看到 isn’t 表示一点也没有。',
       },
       {
         key: 'C',
         label: 'Don’t worry! I still have too much coins in my pocket for the bus.',
         misconception:
-          'coins（硬币）带了复数词尾 -s，是可数名词复数；表达“太多硬币”应用 too many coins，不能用修饰不可数名词的 too much。',
+          '把硬币当成不可数的 money。coins 可以一枚枚数，要说 too many coins。',
       },
       {
         key: 'D',
@@ -400,20 +400,20 @@ const QUESTIONS: Question[] = [
     ],
     correct_options: ['A', 'D'],
     misconception_hint:
-      '逐项过四道关：① 并列主语第一个词是复数还是单数？② 否定句里能留 some 吗？③ coins 可不可数？④ sheep 单复数同形吗，“人拥有”和“某处存在”分清了吗？',
+      '先看扶手椅有几把。再想想否定句里怎么说“一点水也没有”，硬币又能不能一枚枚数。',
     solving_tip:
-      '每句抓一个核心检查点：A 查“就近原则第一词”，B 查“否定句的 some/any”，C 查“too much 后面的名词词尾”，D 查“has 与 there are 的分工 + sheep 的单复数”！',
+      '逐句看谁拥有什么、哪里有什么，再看名词能不能数。',
     explanation:
-      '① 检查 A 项：紧挨着 There be 的第一个名词是复数 three armchairs（三把扶手椅），按就近原则用复数 There are，后面跟 and a round table 完全正确！\n' +
-      '② 检查 B 项：句中 isn’t 表示否定，普通否定句中应将 some 变为 any（There isn’t any water in the kettle），故 B 错。\n' +
-      '③ 检查 C 项：money（钱）虽不可数，但 coins（硬币）是可以一枚一枚数的可数名词复数，前面不能用修饰不可数名词的 too much，应改为 too many coins（或 some coins），故 C 错。\n' +
-      '④ 检查 D 项：前半句“我叔叔拥有一个小农场”是人拥有某物，用三单 has；后半句“农场上有许多绵羊”是某处存在某物，用 there are，且 sheep 单复数同形，many sheep + are 严丝合缝！综上正确选项为 A、D。',
+      '①A 先说三把扶手椅，three armchairs 是复数，用 There are。后面的圆桌不影响它。\n' +
+      '②B 要说壶里一点水都没有，isn\'t 后的 some 应换成 any。\n' +
+      '③C 中 money 不可数，但硬币可以一枚枚数。要说 too many coins，不是 too much coins。\n' +
+      '④D 中叔叔有农场用 has，农场里有许多羊用 there are。sheep 单复数同形，many sheep 是复数。选 A、D。',
     pitfall_summary:
-      'C 项和 D 项是极其经典的双向迷惑陷阱：C 项里孩子脑子里想着“钱（money）不可数”就放过了 too much coins；D 项里孩子看见 sheep 末尾没有 -s，误以为是单数或不可数名词而漏选了 D！',
+      '中文里“钱”和“硬币”很接近，英语里却是 much money 和 many coins。',
     core_understanding:
-      '跨知识点联防记忆：① 区分“上位不可数概念 vs 下位可数个体”——money 不可数（much money），但 coin 是标准可数复数（many coins / too many coins）；homework 不可数（much homework），但 exercise(练习题) 可数（many exercises）；② sheep / deer 单复数同形，配 many 时谓语照样用复数 are！',
+      '说谁拥有什么用 have 或 has，说某处有什么用 There be。',
     extension_tip:
-      '家长追问：“把 C 项里的 coins 换成 money，‘口袋里有太多钱（too much money）’用 too much 对不对？”——答案：对！（money 不可数，正好配 too much money；可数复数 coins 才配 too many coins）。',
+      '把 coins 换成 money，“钱太多”怎么说？（答：too much money。money 不可数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -432,20 +432,19 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入 is / are / isn’t / aren’t 之一',
     misconception_hint:
-      '分两步确定：① 句中有 any 且后半句说“妈妈要去超市买”，说明冰箱里是“有”还是“没有”？② 紧挨着空格后面排第一位的食物是复数 strawberries 还是不可数的 milk？',
+      '妈妈要去超市，说明家里还有草莓吗？再看先提到的是草莓还是牛奶。',
     solving_tip:
-      '先看信号词 any 和后半句“去超市”确定否定形式（淘汰 is / are）；再用 There be“近视眼就近原则”只盯紧挨空格后的第一个名词定单复数！',
+      '先看妈妈为什么要去超市，再看草莓和牛奶哪样排在前面。',
     explanation:
-      '① 先理解句意：“现在冰箱里没有任何草莓或牛奶了，所以妈妈准备去超市采购。”\n' +
-      '② 第一步判肯定还是否定：空格后出现了用于否定句/疑问句的限定词 any，且后半句“so Mum is going to the supermarket”说明冰箱里已经没有存货，必须选用否定形式（排除肯定的 is 和 are）。\n' +
-      '③ 第二步用“就近原则”定单复数：虽然 or 后面跟着不可数名词 milk（牛奶），但紧挨着 There be 的第一个名词是复数可数名词 strawberries（草莓）！按就近原则，系动词只与排在第一位的 strawberries 保持一致，故填复数否定 aren’t（写完整形式 are not 亦正确）。\n' +
-      '④ 代入通读：“There aren’t any strawberries or milk in the fridge now...”，否定信号与就近主谓一致严丝合缝。',
+      '①妈妈要去采购，句中还有 any，说明冰箱里草莓和牛奶都没了。is 和 are 都没说出“没有”。\n' +
+      '②先说的是 strawberries，是复数。不能因为后面还有 milk 就选 isn\'t。\n' +
+      '③要说 There aren\'t any strawberries or milk，填 aren\'t，完整形式是 are not。',
     pitfall_summary:
-      '两大典型失分陷阱：一是漏看句中的 any 和后半句去超市的因果提示，顺手填了肯定形式 are；二是眼睛扫到后面的不可数名词 milk，误以为“草莓或牛奶”按最后一个词算单数而错填成 isn’t。',
+      '别只看最后的 milk。紧挨着 any 的 strawberries 才决定这里用哪种形式。',
     core_understanding:
-      '把 There be 的“否定结构”与“就近原则”合体攻克：① 普通否定句中“There isn’t / aren’t + any + 名词”等价于“There is / are + no + 名词”；② 无论并列连词是 and 还是否定句里的 or（在否定句中表示“既没有……也没有……”），There be 永远只看离它最近的第一个名词拍板单复数！',
+      'There be 表示没有时，在 be 后加 not。先说的是复数名词，就用 aren’t。',
     extension_tip:
-      '家长追问：“如果把冰箱里两样食物的顺序调换一下，说成‘There ______ any milk or strawberries in the fridge now’，空格该改填什么？”——答案：改填单数否定 isn’t！因为此时紧贴着空格的第一队长变成了不可数名词 milk。',
+      '先说牛奶再说草莓，There ___ any milk or strawberries. 怎么填？（答：isn’t。milk 是不可数名词。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -469,20 +468,20 @@ const QUESTIONS: Question[] = [
     ],
     correct_order: ['t1', 't2', 't3', 't4', 't5'],
     misconception_hint:
-      '按“存现否定开头 → 数量词 + 不可数名词 → 先地点、后时间”的顺序拼装；不要像中文那样把“今天”或“在冰箱里”塞到 There isn’t 和牛奶中间！',
+      '句尾带句号的是 today。先排“没有多少新鲜牛奶”，然后再加上冰箱这个地点。',
     solving_tip:
-      '三步拼火车：车头是首字母大写的否定存现结构 There isn’t；车厢是“多少（much）+ 什么东西（fresh milk）”；车尾按英语习惯“先地点（冰箱里）、后时间（今天）”收尾！',
+      '先排出“没有多少新鲜牛奶”，再放地点和时间。',
     explanation:
-      '① 第一步安放存现车头：表达“某处没有……”，大写开头的否定存现结构 t1“There isn’t”排在最前面。\n' +
-      '② 第二步组合核心主语（数量词 + 名词）：milk（牛奶）是不可数名词，否定句中“没有多少新鲜牛奶”用数量词 t2“much”修饰名词短语 t3“fresh milk”，紧跟在 isn’t 后面构成“There isn’t much fresh milk”（t1 → t2 → t3）。\n' +
-      '③ 第三步排句末地点与时间状语：中文习惯先说“今天冰箱里”，而英语句尾同时出现地点 t4“in the fridge”和时间 t5“today.”时，遵循“先地点、后时间”规则（且 t5 自带句末句号），故 t4 → t5。\n' +
-      '④ 通读验算：“There isn’t much fresh milk in the fridge today.”（t1 → t2 → t3 → t4 → t5），自然地道。',
+      '①There isn\'t 开头大写，表示“没有”。\n' +
+      '②milk 不可数，“没多少新鲜牛奶”要把 much 放在 fresh milk 前。\n' +
+      '③先接地点 in the fridge，再接带句号的 today.\n' +
+      '④整句是 There isn\'t much fresh milk in the fridge today. 顺序是 t1、t2、t3、t4、t5。',
     pitfall_summary:
-      '最常见的语序错误是受中文“今天冰箱里没有……”影响，把地点 in the fridge 塞到 There isn’t 后面（排成 There isn’t in the fridge much fresh milk），或者把数量词 much 放到了 fresh milk 后面。',
+      '中文常先说“今天”，但这里 today 后带句号，要放在最后。',
     core_understanding:
-      '牢记 There be 句型的标准语序骨架：“There + be（/ isn’t / aren’t）+ 数量限定词 + 核心名词 + 地点状语 + 时间状语”。不管是肯定句、否定句还是疑问句，“数量词 + 核心名词”这组搭档永远紧贴在 There be 后面，绝不让地点短语插队！',
+      'There isn’t much 后接不可数名词，表示“没多少……”。',
     extension_tip:
-      '家长追问：“如果把这句改成‘今天篮子里没有多少新鲜西红柿了（fresh tomatoes）’，There isn’t much 要改成哪三个词？”——答案：改成 There aren’t many（tomatoes 是可数名词复数，isn’t 变 aren’t，much 同步变 many）。',
+      '换成“今天篮子里没多少新鲜西红柿”，怎么说？（答：There aren’t many fresh tomatoes in the basket today.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -529,20 +528,20 @@ const QUESTIONS: Question[] = [
       { left_id: 'l4', right_id: 'r4' },
     ],
     misconception_hint:
-      '前两句用 There be“近视眼就近原则”只盯紧挨空格的第一个名词（警惕中式英语干扰项 There has！）；后两句看紧跟在疑问词后面的名词是可数复数 crayons 还是不可数 water！',
+      '前两句先看排在最前面的东西有几个。后两句分别想想蜡笔和水能不能直接数。',
     solving_tip:
-      '先把一眼假的干扰项 has（There be 表示“有”时绝不能写成 There has）踢出局；前两句看“第一顺位名词”分 is / are，后两句看“可数复数 vs 不可数”分 many / much！',
+      '前两句找最先提到的东西，后两句看问的是个数还是水量。',
     explanation:
-      '① l1 配 is（r2）：并列主语中紧挨着 There be 的第一个名词是单数 a dictionary（一本词典），按就近原则用单数系动词 is（绝不能选干扰项 r3 has，表示“某处有”不能说 *There has a dictionary）。\n' +
-      '② l2 配 are（r5）：紧挨着 There be 的第一个名词是复数 two tomatoes（两个西红柿），按就近原则用复数系动词 are（不受后面 an egg 影响）。\n' +
-      '③ l3 配 many（r1）：紧跟疑问词的名词 crayons（蜡笔）是可数名词复数（后面也有 are there 印证），提问可数复数的数量固定用 How many。\n' +
-      '④ l4 配 much（r4）：紧跟疑问词的名词 water（水）是不可数名词（后面也有 is there 印证），提问不可数名词的量固定用 How much。',
+      '①第 1 句先说一本词典，用 is，配 r2。说书包里有什么不能用 r3 的 has。\n' +
+      '②第 2 句先说两个西红柿，用 are，配 r5。后面的一个鸡蛋不影响选择。\n' +
+      '③第 3 句的蜡笔可以一支支数，How many crayons 配 r1。\n' +
+      '④第 4 句问水有多少，water 不可数，How much water 配 r4。',
     pitfall_summary:
-      '两大常见失误：一是在 l1 看到单数“有一本词典”就误选了中式英语干扰项 has（拼出 *There has a dictionary）；二是在 l1 把“1 本词典 + 2 个笔记本 = 3 样文具”加总后跟 l2 配反了 is 和 are。',
+      '别把“书包里有”直接翻成 There has。可以说 I have a dictionary，或 There is a dictionary in my bag.',
     core_understanding:
-      '一张配对题串起本讲四大支柱：① 存现句的核心动词是“be”，表示“有”时不能用 have/has 代替（初中 There has been 里的 has 只是现在完成时的助动词）；② 并列主语永远听“排第一位的名词”指挥（a dictionary → is，two tomatoes → are）；③ 问数量双轨分流——How many + 可数复数 + are there? vs How much + 不可数名词 + is there?。',
+      '问有几个用 How many 加可数名词复数，问有多少水用 How much 加不可数名词。',
     extension_tip:
-      '家长追问：“如果把第 2 句碗里食物的顺序调过来，说成‘碗里有一个鸡蛋和两个西红柿：There ______ an egg and two tomatoes in the bowl.’，这时该配 is 还是 are？”——答案：改配 is！（排第一位的名词变成了单数 an egg）。',
+      '先说碗里有一个鸡蛋，再说两个西红柿，用 is 还是 are？（答：is。先说的是单数 an egg。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -586,7 +585,7 @@ const QUESTIONS: Question[] = [
         label:
           '第 3 步不用改，应把第 2 步的 There isn’t any hot milk 改成 There doesn’t have any hot milk',
         misconception:
-          'There be 句型的核心谓语是系动词 be，变否定直接在 is 后加 not（isn’t），绝不能混入助动词 doesn’t 和实义动词 have。',
+          '以为“没有”总要说 doesn’t have。这里说桌上没有热牛奶，用 There isn’t。',
       },
       {
         key: 'B',
@@ -598,31 +597,32 @@ const QUESTIONS: Question[] = [
         label:
           '把第 3 步的 there are 改为 there has（因为紧挨着的是单数“一片面包”，用三单形式 has 表示“有”）',
         misconception:
-          '表示“某处存在某物”永远用 There be，不能受中文“有”字影响把系动词 is 偷换成实义动词 has 拼出中式英语 there has。',
+          '看到 a piece 是单数就选了 has。There 后说某处有什么，要用 is。',
       },
       {
         key: 'D',
         label:
           '保留第 3 步的 there are，同时给不可数名词 bread 加上 -s 写成 breads 以匹配复数谓语',
         misconception:
-          'bread 是不可数名词，词尾永远不能加 -s；且前面明确是单数量词 a piece of（一片），系动词必须顺应它改为单数 is。',
+          '为了配合 are 就给 bread 加 s，没注意一片面包是 a piece of bread，单复数看 piece。',
       },
     ],
     correct_option: 'B',
     misconception_hint:
-      'There be 后面连接并列主语时，到底是把所有物品“加起来求和”选 are，还是只看紧挨着的第一个短语（a piece of bread vs two pieces of bread）？',
+      '看清 a piece of bread 里的 piece 是单数还是复数。后面还有草莓，选 be 时要把数量加起来吗？',
     solving_tip:
-      '逐检每步语法规则：第 1 步禁 have 正确，第 2 步否定用 isn’t any + 不可数名词正确；重点盯第 3 步里“合起来一共四样食物所以用 are”这条理由违背了哪条规则！',
+      '先看热牛奶能不能数，再看 but 后先说了哪样东西。',
     explanation:
-      '① 核查第 1、2 步（均正确）：某地存现用 There be 不用 have/has；不可数名词 hot milk 的否定存现用单数“There isn’t any hot milk on the table,”完全规范。\n' +
-      '② 定位最早错步——第 3 步（s3）：There be 连接并列主语“a piece of bread and three strawberries”时，严禁把两项数量相加！按“就近原则”只看紧贴着 be 动词的第一项“a piece of bread”；其中量词 piece 是单数（a piece），因此系动词必须用单数 there is，不能用 there are。\n' +
-      '③ 核查第 4 步与整句修正：第 4 步量词与辅音 + y 变 ies 拼写无误；按 B 项修正第 3 步后，完整正确句为“There isn’t any hot milk on the table, but there is a piece of bread and three strawberries.”。',
+      '①第 1、2 步说桌上没有热牛奶，用 There isn\'t any hot milk 没错。A 改成 doesn\'t have，混用了两种说法。\n' +
+      '②第 3 步先说一片面包，a piece 是单数。后面虽有三颗草莓，也要用 there is。\n' +
+      '③C 的 has 不能代替 is。D 给 bread 加 s，既没看 a piece，也把这里的面包当成可数名词了。\n' +
+      '④第 4 步的 strawberries 拼对了。最早错在第 3 步，改成 there is a piece of bread and three strawberries，选 B。',
     pitfall_summary:
-      '当 There be 后面遇到“量词 + of + 不可数名词”（如 a piece of bread / two glasses of juice）时，孩子容易糊涂该看谁定单复数——记住：带量词时就看**量词**本身是单数（a piece → is）还是复数（two pieces → are）！',
+      '别把一片面包和三颗草莓合起来算。先看离 be 最近的 a piece。',
     core_understanding:
-      '打通“量词短语 + There be 就近原则”的进阶组合拳：① 不带量词的不可数名词直接配单数（There is some bread...）；② 带量词的不可数名词听量词指挥——单数量词配 is（There is a cup of tea and two cakes），复数量词配 are（There are two cups of tea and a cake）！',
+      '有量词时先看量词的单复数。一片面包用 a piece of bread，两片用 two pieces of bread。',
     extension_tip:
-      '家长追问：“如果餐桌上放的是‘两片面包和一颗草莓（two pieces of bread and a strawberry）’，but there ______ 后面该填 is 还是 are？”——答案：填 are！因为紧挨着的第一项变成了复数量词短语 two pieces of bread。',
+      '如果先放两片面包，再放一颗草莓，开头用什么？（答：There are two pieces of bread and a strawberry. 先说的 pieces 是复数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -647,35 +647,35 @@ const QUESTIONS: Question[] = [
         key: 'B',
         label: 'very better',
         misconception:
-          'very 只能修饰形容词或副词原级（如 very well），绝对不能用来修饰比较级 better；表达“好得多”必须换用 much / far / even。',
+          '照着 very well 写了 very better。表示好得多，better 前用 much。',
       },
       {
         key: 'C',
         label: 'more better',
         misconception:
-          '双重比较级错误：better 本身就已经是 good / well 的不规则比较级，前面绝不能再重复添加 more。',
+          '知道要比较，又在 better 前加了 more。better 本身就是比较级。',
       },
       {
         key: 'D',
         label: 'much well',
         misconception:
-          '句末有明确的两者比较标志 than before（比以前），且前面有比较级专属修饰语 much，不能保留副词原级 well，必须变为比较级 better。',
+          '知道打得好用 well，没注意 than before 表示要和以前比。',
       },
     ],
     correct_option: 'A',
     solving_tip:
-      '三步确定：① 看动作 plays table tennis 选副词 well 作底板；② 看标志词 than before 变不规则比较级 better；③ 检查比较级前面的修饰语严禁用 very 或 more！',
+      '先看 than before，再想“打得好”里的 well 怎么变。',
     explanation:
-      '① 先理解句意：“跟着教练训练两个月后，凯文乒乓球打得比以前好多了。”\n' +
-      '② 第一步定底板与比较等级：空格修饰实义动作“打乒乓球（plays table tennis）”，底板是副词 well；句末“than before（比以前）”是明确的两者比较信号，well 的不规则比较级是 better（瞬间排除保留原级的 D 项和重复叠加造出双重比较 more better 的 C 项）。\n' +
-      '③ 第二步筛比较级修饰语：要表达“好得多”，英语规定原级修饰词 very 不能修饰比较级（排除 B 项 very better），必须选用比较级程度修饰语 much（或 far / even / a lot）。\n' +
-      '④ 连读核对：“plays table tennis much better than before”，结构地道严谨，故选 A。',
+      '①训练后比以前打得好。说的是打球这个动作，用副词 well，和以前比就用 better。\n' +
+      '②D 的 well 没有表示比较。C 的 better 已经是比较级，前面不用再加 more。\n' +
+      '③“好得多”可以说 much better，不能像 B 那样照着 very well 说 very better。\n' +
+      '④连起来是 plays table tennis much better than before，选 A。',
     pitfall_summary:
-      '初中比较级单选里阵亡率最高的两大“顺嘴错”全在这道题里：一是中文说“非常好 = very good/well”，一遇到“非常好得多/更好”就顺手选 very better；二是忘了 better 自带比较级身份，又在前面套一层 more 写成 more better！',
+      'very well 是“很好”，不是“好得多”。和以前比要用 much better。',
     core_understanding:
-      '记牢比较级“两禁一准”口诀：① 禁用双重比较（不写 more better / more worse / more taller）；② 禁用原级副词修饰比较级（不写 very / so / quite / too + 比较级）；③ 准用五大比较级程度助手——much / even / far / a lot（……得多）和 a little / a bit（……一点儿）。',
+      'well 的比较级是 better。要说差别很大，可以在比较级前加 much 或 far。',
     extension_tip:
-      '家长追问：“如果想表达‘凯文今天身体感觉比昨天糟糕得多’，feel ______ than yesterday 该怎么说？”——答案：feels much worse than yesterday（bad / ill / badly 的比较级都是不规则的 worse，前面同样配 much，绝不说 very worse 或 more worse）。',
+      '“凯文今天感觉比昨天糟糕得多”怎么说？（答：Kevin feels much worse today than yesterday.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -694,20 +694,19 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入一个英文单词',
     misconception_hint:
-      '句中有比较级修饰词 much、并列比较级 healthier 和标志词 than，确定比较级后要检查 thin 的末尾三个字母属不属于“辅+元+辅”重读闭音节！',
+      '看看并列的 healthier 和后面的 than。thin 变比较级时，最后的 n 要写几次？',
     solving_tip:
-      '先看系动词 looks + much ... and healthier than 确定形容词比较级；再默念重读闭音节“大热天瘦湿胖红悲（big/hot/thin/wet/fat/red/sad）”双写名单！',
+      '先找 than 后面的时间，再看看和 healthier 并列的词该怎么变。',
     explanation:
-      '① 先理解句意：“我哥哥每天傍晚锻炼，所以他看起来比去年瘦多了、也健康多了。”\n' +
-      '② 确定词性与等级：looks（看起来）是感官系动词，后接形容词作表语；句中既有比较级修饰语 much、并列形容词比较级 healthier，又有明确比较标志 than he did last year，因此括号内的 thin 必须变为比较级。\n' +
-      '③ 检查重读闭音节双写规则：thin 是单音节词，末尾三个字母 h-i-n 构成“辅音字母 + 单个短元音字母 + 单个辅音字母”的重读闭音节，变比较级必须先双写尾辅音字母 n，再加 -er，拼写为 thinner。\n' +
-      '④ 自检拼写：t-h-i-n-n-e-r（不是 thiner，也不是双音节词不用的 more thin），代入句中与 healthier 并列完全协调。',
+      '①哥哥看起来比去年瘦多了，也健康多了。looks 后用形容词，thin 要和 healthier 一样变成比较级。\n' +
+      '②thin 是重读闭音节，末尾只有一个辅音字母 n。先再写一个 n，再加 er。\n' +
+      '③所以写 much thinner，空里填 thinner。',
     pitfall_summary:
-      '填空题与书面表达里最冤枉的扣分就是“知道要用比较级，却漏双写 n 写成 thiner”！与它同病相怜的高频漏双写词还有 hotter（热）、bigger（大）、wetter（湿）、fatter（胖）、sadder（伤心）。',
+      '只加 er 会写成 thiner。记得 thin 的 n 要写两次。',
     core_understanding:
-      '一口气背熟初中七大必双写形容词比较级/最高级口诀——“大（bigger/biggest）热（hotter/hottest）天，瘦（thinner/thinnest）胖（fatter/fattest）湿（wetter/wettest）红（redder/reddest）悲（sadder/saddest）”。注意 new / slow / cheap 末尾虽然看着像辅音，但 ew / ow 是字母组合、ea 是双元音字母，都不双写（newer / slower / cheaper）！',
+      'thin、hot 这类词变比较级时，要先双写最后一个辅音字母，再加 er。',
     extension_tip:
-      '家长追问：“那 cheap（便宜的）和 wet（潮湿的）变比较级，哪个要双写尾字母，哪个直接加 -er？”——答案：wet 是单个元音字母 e 的重读闭音节，必须双写 t 变 wetter；cheap 中间是 ea 两个元音字母，不双写，直接加 -er 变 cheaper！',
+      'cheap 和 wet 哪个变比较级要双写最后一个字母？（答：wet 变 wetter。cheap 中是 ea，直接加 er，写 cheaper。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -751,14 +750,14 @@ const QUESTIONS: Question[] = [
         label:
           '第 3 步的 very 不用改，应把第 1、2 步的副词 fluently 改回形容词 fluent（very more fluent）',
         misconception:
-          'spoke 是实义动作动词，必须由副词 fluently 修饰而不能用形容词 fluent；而且比较级前无论如何都不能用 very 修饰。',
+          '以为比较两个人就该用形容词。这里说讲得怎么样，要用副词，very 也不能修饰比较级。',
       },
       {
         key: 'B',
         label:
           '删掉第 3 步的 very，并在 fluently 词尾再加 -er 写成 more fluentlier 来加深比较程度',
         misconception:
-          '以 -ly 结尾的派生副词比较级只能前加 more，英语中不存在 fluentlier，更不能既加 more 又加 -er 造成双重比较级错误。',
+          '想用 er 加强比较，却没注意 more fluently 已经是比较级。',
       },
       {
         key: 'C',
@@ -770,24 +769,24 @@ const QUESTIONS: Question[] = [
         label:
           '把第 3 步的 very 换成 too，写作 too more fluently than Tom',
         misconception:
-          'too（太……）与 very、so 一样都只能修饰形容词或副词原级（如 too fluently），不能修饰比较级 more fluently。',
+          '想到 too 也表示程度就用来替换 very。这里说流利得多，要用 much。',
       },
     ],
     correct_option: 'C',
     misconception_hint:
-      '逐一核查：① 修饰 spoke 用副词 fluently 对不对？② 多音节副词变比较级加 more 对不对？③ 比较级 more fluently 前面能站 very 吗？',
+      '先看 fluently 能不能说明讲得怎么样。已经写了 more fluently，前面还能用 very 吗？',
     solving_tip:
-      '沿着“选词性底板 → 变比较级 → 加修饰语 → 排状语”四步流水线排查：前两步“实义动词配副词 + 多音节加 more”都非常扎实，重点盯紧第 3 步加进来的程度词 very！',
+      '先看什么词说明“讲得流利”，再看怎样说“流利得多”。',
     explanation:
-      '① 核查第 1、2 步（均正确）：spoke 是实义动作，选方式副词 fluently 作底板完全正确；以 -ly 结尾的多音节副词（注意区分双音节形容词转来的 early → earlier 特例）变比较级一律在前面加 more，写作 more fluently than Tom 无误。\n' +
-      '② 定位最早错步——第 3 步（s3）：more fluently 已经是比较级结构，英语严禁用原级程度副词 very / so / too 去修饰比较级！表达“流利得多”必须将 very 替换为比较级专属修饰语 much、far 或 even。\n' +
-      '③ 核查第 4 步与整句验算：句末场合时间状语位置恰当；按 C 项修正第 3 步后，整句为“Lily spoke much more fluently than Tom in yesterday’s English speech contest.”。',
+      '①第 1、2 步用副词 fluently 说明讲得怎么样，再加 more 表示比较，都对。A 换成形容词 fluent 不能修饰 spoke。\n' +
+      '②第 3 步的 more fluently 已是比较级，前面不能用 very。B 又加了 er，D 换成 too，也不对。\n' +
+      '③第 4 步把比赛场合放在末尾没错。最早错在第 3 步，改成 Lily spoke much more fluently than Tom in yesterday’s English speech contest. 选 C。',
     pitfall_summary:
-      '在单音节比较级（如 very taller）里孩子还比较警觉能看出错误，可一旦换成“more + 多音节副词（more fluently / more carefully）”，很多孩子把 very more 连读觉得挺顺口，就漏判了第 3 步的错误！',
+      'very fluently 是“很流利”。有了 more，要说“流利得多”就把 very 换成 much。',
     core_understanding:
-      '多音节形容词和“-ly 方式副词”的比较级与修饰公式完全统一：“（much / even / far / a little）+ more + 原词 + than…”。尤其留意一个高频例外：early（早）本身就是原词而非“形容词 + ly”，它的比较级要改 y 为 i 加 -er 写成 earlier（much earlier），不写 more early！',
+      '比较级前可以用 much、far 或 even 表示差别或程度，不能直接用 very。',
     extension_tip:
-      '家长追问：“如果把句子改成‘莉莉到赛场比汤姆早得多’，arrived ______ than Tom 怎么说？能说 more early 吗？”——答案：不能说 more early！early 要变 y 为 i 加 -er，说 arrived much earlier than Tom。',
+      '“莉莉比汤姆早到得多”怎么说？（答：Lily arrived much earlier than Tom. early 的比较级是 earlier。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -807,36 +806,36 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'the longest river',
         misconception:
-          '“one of the + 最高级”表示“最……的群体当中的一个”，必须从多条长河里选其中一条，末尾的可数名词 river 漏加了复数 -s。',
+          '只看到 one 就写了 river。one of 表示许多河中的一条，后面要用 rivers。',
       },
       {
         key: 'B',
         label: 'the longer rivers',
         misconception:
-          '句中有三者以上的全球范围 in the world 且用于 one of the… 结构中，必须使用最高级 longest，不能用比较级 longer。',
+          '把“最长”读成“更长”，用了比较级 longer。这里说的是世界上最长的河流之一。',
       },
       {
         key: 'C',
         label: 'longest rivers',
         misconception:
-          '形容词最高级 longest 前面没有物主代词或名词所有格占位，必须加上定冠词 the，不能省掉 the。',
+          '记住了 longest 和 rivers，却漏掉了形容词最高级前面的 the。',
       },
       { key: 'D', label: 'the longest rivers' },
     ],
     correct_option: 'D',
     solving_tip:
-      '看到“one of...”立刻掏出三把尺子逐项卡位：第一把尺查有没有定冠词 the；第二把尺查是不是最高级 -est；第三把尺查末尾名词有没有加复数 -s！',
+      '想想“最长的河流之一”是从一条河里选，还是从许多条里选。',
     explanation:
-      '① 先理解句意：“长江是世界上最长的河流之一，数以百万计的人们沿江生活。”\n' +
-      '② 确定常用句式公式：表达“最……的……之一”，英语固定结构为“one of + the + 形容词最高级 + 可数名词复数”，三要素缺一不可。\n' +
-      '③ 逐项用三要素筛查：句末范围“in the world（在世界上）”对应最高级 longest（排除用比较级 longer 的 B 项）；形容词最高级前需带定冠词 the（排除漏了 the 的 C 项）；既然是“其中之一”，母集合必须是多条河流，名词 river 必须变为复数 rivers（排除用了单数 river 的 A 项）。\n' +
-      '④ 三关全过的只有 D 项“the longest rivers”，故选 D。',
+      '①这句话说长江是世界上最长的河流之一，后半句说数百万人沿江生活。\n' +
+      '②在世界范围里说“最长”，用最高级 longest。B 的 longer 只表示“更长”，C 在最高级前少了 the。\n' +
+      '③虽然说的是长江一条河，但 one of 后面要说从哪些河中选。A 的 river 应改成复数 rivers。\n' +
+      '④完整说法是 one of the longest rivers，选 D。',
     pitfall_summary:
-      '主语“The Yangtze River（长江）”是单数一条河，很多孩子眼睛受主语单数暗示，选到 A 项“one of the longest river”就停笔了——想一想：“一条最长的河里的其中一条”逻辑根本讲不通，必须是“几条最长的河（rivers）当中的一条（one）”！',
+      '别只看 one 就把 river 写成单数。one of 是从多条河里说其中一条。',
     core_understanding:
-      '把“one of the + 最高级 + 复数名词”再往前推一步连接九年级主谓一致与序数词：① 若此结构整体作句子主语（One of the longest rivers in the world is...），谓语动词看开头的 One 用单数 is；② 若想精准说长江是“世界第三长河”（唯一一条，不再是其中之一），则说“the third longest river”（序数词 + 最高级 + 单数名词）！',
+      '说“最……的……之一”常用 one of the 加形容词最高级和可数名词复数。',
     extension_tip:
-      '家长追问：“黄河是中国的‘第二长河’，该说 one of the second longest rivers 还是 the second longest river in China？”——答案：说 the second longest river in China（加上序数词 second 指明确的“第二名那一条”，前面不用 one of，末尾 river 用单数！）。',
+      '黄河是中国第二长河，怎么说？（答：The Yellow River is the second longest river in China. 排第二的只有一条，river 用单数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -853,20 +852,20 @@ const QUESTIONS: Question[] = [
       '【病句辨析】判断句子是否正确：“The more carefully you check your test paper, the fewer mistakes you will make.”',
     correct_boolean: true,
     misconception_hint:
-      '分三处仔细体检：① “The + 比较级…, the + 比较级…”结构搭对了吗？② 前半句修饰动作 check 该用 more careful 还是 more carefully？③ 后半句 mistakes 可不可数，该配 fewer 还是 less？',
+      '看看两边有没有 the 加比较级。再想一想，检查得仔细用什么词，错误又能不能数。',
     solving_tip:
-      '遇到“The + 比较级…, the + 比较级…”句型，把被提到句首的比较级暂时放回各自动词或名词旁边，检查词性（副词 vs 形容词）和可数性（fewer vs less）是否严丝合缝！',
+      '分别看看“检查得更仔细”和“错误更少”中的两个比较级。',
     explanation:
-      '① 先理解句意：“你检查试卷越仔细，你犯的错误就会越少。”全句采用经典的双比较级句式“The + 比较级 + 主语 + 谓语, the + 比较级 + 主语 + 谓语”（越……，就越……），且前半句用一般现在时 check、后半句用将来时 will make 也符合“主将从现”规律。\n' +
-      '② 核查前半句词性：把比较级还原到谓语后面即“you check your test paper more carefully”——修饰实义动作 check（检查）必须用多音节副词比较级 more carefully（不能用形容词 more careful），前半句完全正确！\n' +
-      '③ 核查后半句可数性：后半句紧跟的名词 mistakes（错误）是可数名词复数，表示“更少的错误”必须使用 few 的比较级 fewer（不能误用修饰不可数名词的 less），后半句“the fewer mistakes you will make”同样完全正确！\n' +
-      '④ 三处细节都没有错误，故判断为正确（true）。',
+      '①这句话说检查越仔细，犯的错就越少。两边都用 the 加比较级，前面用 check，后面用 will make。\n' +
+      '②carefully 说明检查得怎么样，修饰动词 check。比较级 more carefully 没错。\n' +
+      '③mistakes 可以一个个数。说更少的错误用 fewer mistakes，不是 less mistakes。\n' +
+      '④两边都写对了，判断为正确。',
     pitfall_summary:
-      '这是一道专门检验孩子基本功够不够硬的“真对题”：平时做惯了找错题的孩子，一看到长句就总想挑毛病，很容易误以为该用 The more careful（混淆形副）或 the less mistakes（混淆可数不可数比较级）而误判为 false！',
+      '别把“仔细的”直接译成 careful。这里说的是怎么检查，要用副词 carefully。',
     core_understanding:
-      '攻克“The + 比较级…, the + 比较级…”的两大内核：① 还原定位法——前半句若是系动词就配形容词比较级（The busier he is...），若是实义动词就配副词比较级（The harder he works... / The more carefully you check...）；② 区分“更少”双胞胎——fewer + 可数名词复数（fewer mistakes / fewer cars）vs less + 不可数名词（less time / less pollution）！',
+      '英语说“越……就越……”时，前后两部分都用 the 加比较级。',
     extension_tip:
-      '家长追问：“如果后半句改成‘浪费的时间就越少（waste time）’，the ______ time you will waste 该填 fewer 还是 less？”——答案：填 less！因为 time（时间）是不可数名词，little 的比较级是 less。',
+      '换成“浪费的时间就越少”，用 fewer 还是 less？（答：the less time you will waste。time 表示时间，不可数。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -885,7 +884,7 @@ const QUESTIONS: Question[] = [
         key: 'A',
         label: 'Tina listens to the teacher as careful as her deskmate Emma.',
         misconception:
-          'as…as 中间虽然必须放原级，但此处修饰的是实义动词短语 listens to（听讲），必须用副词原级 carefully（as carefully as），不能用形容词 careful。',
+          '只记得 as ... as 中间用原级，没注意修饰 listens 要用副词 carefully。',
       },
       {
         key: 'B',
@@ -899,25 +898,25 @@ const QUESTIONS: Question[] = [
         key: 'D',
         label: 'This blue backpack is more cheaper than that black one.',
         misconception:
-          '双重比较级错误：cheap 是单音节形容词，比较级直接加 -er 变为 cheaper，前面绝对不能再叠加 more。',
+          '觉得 more 才表示更便宜，没注意 cheaper 已经有“更”的意思。',
       },
     ],
     correct_options: ['B', 'C'],
     misconception_hint:
-      '逐项过筛：① as…as 中间修饰动作 listens 用形容词还是副词？② bad 的不规则比较级和修饰词 even 配对了吗？③ “越来越长”单音节怎么叠？④ cheap 变比较级能既加 more 又加 -er 吗？',
+      '想想什么词可以说明听得怎么样，再看看 cheaper 本身有没有表示比较。',
     solving_tip:
-      '按四大高频句式逐一验明正身：A 验“as + 原级 + as 的词性底板”，B 验“even + 不规则比较级”，C 验“比较级 + and + 比较级”，D 验“有没有双重比较”！',
+      '先看哪个词在说明动作，再检查有没有把一个词变了两次比较级。',
     explanation:
-      '① 检查 A 项：as…as 结构要求中间使用原级没错，但句子主干是“Tina listens to the teacher（蒂娜听老师讲课）”，修饰动作 listens 必须用副词原级 carefully，写成形容词 careful 错误，故排除 A。\n' +
-      '② 检查 B 项：got（变得）在此是变化系动词，后接形容词作表语；牙痛“变得甚至更严重了”，bad 的不规则比较级是 worse，且前面用比较级修饰语 even（甚至更……）修饰完全地道，故 B 正确！\n' +
-      '③ 检查 C 项：表达“越来越……”，单音节词使用“比较级 + and + 比较级”，long 变为 longer and longer（白天变得越来越长），故 C 正确！\n' +
-      '④ 检查 D 项：cheap 是单音节词，比较级直接写 cheaper，前面多加了 more 构成双重比较级病句，故排除 D。综上选 B、C。',
+      '①A 中 as ... as 之间要用原级，但这里说听得怎么样，要用副词 carefully，不能用 careful。\n' +
+      '②B 说牙痛变得更厉害，bad 的比较级是 worse。even worse 表示“甚至更糟”，用得对。\n' +
+      '③C 的 longer and longer 表示白天越来越长，写得对。\n' +
+      '④D 的 cheaper 已经表示“更便宜”，不用再加 more。选 B、C。',
     pitfall_summary:
-      'A 项是“as…as”题型里最隐蔽的丢分点：很多孩子背熟了“as 和 as 中间用原级”，看到 careful 没有加 -er 或 more 就开心地勾上了 A，却忘了第一步要先看谓语动词决定用形容词原级还是副词原级！',
+      'as ... as 中间用原级，不代表一定用形容词。要看说的是人怎么样还是动作做得怎么样。',
     core_understanding:
-      '顺带把 C 项“越来越……”的两种拼装方式对比记死：① 单音节和少数双音节词用“比较级 + and + 比较级”（longer and longer / hotter and hotter / better and better）；② 多音节词为了避免太啰嗦，只把前面的 more 重复两遍——“more and more + 原级”（如 more and more beautiful / more and more important，绝不说 more beautiful and more beautiful）！',
+      '比较级可以重复来表示变化，如 longer and longer。一个词不用同时加 more 和 er。',
     extension_tip:
-      '家长追问：“‘人工智能（AI）变得越来越重要了’用英语该说 important and important 还是什么？”——答案：AI is becoming more and more important.（important 是多音节词，用 more and more + 原级）。',
+      '“人工智能变得越来越重要”怎么说？（答：AI is becoming more and more important.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -936,20 +935,19 @@ const QUESTIONS: Question[] = [
     case_sensitive: false,
     placeholder: '输入一个英文单词',
     misconception_hint:
-      '第一局与第二局是两者对比，且空格前有比较级修饰语 even；仔细回想 badly 变比较级是走“more + -ly”常规通道，还是和 bad 共享不规则变形？',
+      '两盘棋在比较，even 后该用什么形式？想想 badly 的变化和 bad 有什么相同。',
     solving_tip:
-      '先抓比较范围（the first... vs the second one 两者对比）和修饰语 even 确定比较级；再调出五大不规则比较级口诀，警惕 badly 不能加 more 或改 y 为 ier！',
+      '看看 even 后面是在比较哪两盘棋。',
     explanation:
-      '① 先理解句意：“萨姆在第一盘国际象棋比赛中表现糟糕，因为太紧张，他在第二盘下得甚至更糟了。”\n' +
-      '② 确定比较等级：句中把“第一盘（in the first chess game）”与“第二盘（in the second one）”进行两者对比，且空格前有典型的比较级程度修饰语 even（甚至更……），因此必须填副词比较级。\n' +
-      '③ 调用不规则变形规则：虽然绝大多数以 -ly 结尾的方式副词（如 carefully → more carefully）在前面加 more 变比较级，但 badly（糟糕地）属于高频不规则副词——它与形容词 bad / ill 共享同一组不规则变形：bad / badly → worse → worst（英语中没有 badlier；more badly 只在 need / want 等少数搭配里偶尔出现，考试中“下得更糟”统一用 worse）。\n' +
-      '④ 代入验算：“he played even worse in the second one”，不规则词形与比较级修饰语搭配精准，故填 worse。',
+      '①Sam 第一盘下得不好，第二盘因为紧张下得更糟。\n' +
+      '②两盘放在一起比，even 在这里表示“甚至更……”，后面要用比较级。\n' +
+      '③说棋下得更糟，badly 的比较级是 worse。写成 played even worse，填 worse。',
     pitfall_summary:
-      '八年级学生最容易在以 -ly 结尾的副词上栽两个跟头：一是仿照 early → earlier 凭空自造出错词 badlier；二是套用多音节副词公式写成两个词的 more badly，忘了 badly 和 well 一样常用不规则比较级 worse（本题也限填一词）！',
+      '别照着 carefully 变 more carefully 就给 badly 加 more。说比赛表现更差用 worse。',
     core_understanding:
-      '把以 -ly 结尾的词分清“四条专属赛道”就永不混淆：① badly / well 走不规则赛道（比较级直接变 worse / better，最高级 worst / best）；② early 是天生原词，走“辅音 + y 改 i”赛道（earlier / earliest）；③ friendly / lovely 是“名词 + ly”形容词；④ 其余常规“形容词 + ly”副词（carefully / fluently / quietly）一律走 more / most 赛道！',
+      'bad 和 badly 都有不规则变化，比较级是 worse，最高级是 worst。',
     extension_tip:
-      '家长追问：“如果一共下了三盘棋，想说‘萨姆在第三盘下得最糟糕’，played (the) ______ in the third one 该填什么？”——答案：填最高级 worst（三盘棋属于三者范围比较，badly 的最高级是 worst）。',
+      '一共三盘，Sam 第三盘下得最糟，怎么说？（答：Sam played worst in the third game. 这里也可以用 the worst。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -973,20 +971,20 @@ const QUESTIONS: Question[] = [
     ],
     correct_order: ['c1', 'c2', 'c3', 'c4', 'c5'],
     misconception_hint:
-      '注意两点语序：① 程度修饰语 much 必须站在比较级 brighter 的**前面**（与中文“明亮得多”顺序相反）；② 比较对象用名词性物主代词 theirs（= their classroom）放在 than 后面收尾！',
+      '中文说“明亮得多”，英文 much 和 brighter 谁在前面？句末的 theirs 又指什么？',
     solving_tip:
-      '按主系表比较句公式拼装：“主语（我们的新教室）+ 系动词（is）+ 程度修饰语（much）+ 形容词比较级（brighter）+ than + 比较对象（theirs）”！',
+      '先排“我们的新教室”，再想“明亮得多”里 much 放在哪儿。',
     explanation:
-      '① 第一步排主系车头：首字母大写的主语短语 c1“Our new classroom”（我们的新教室）排第一，单数主语后紧跟系动词 c2“is”（c1 → c2）。\n' +
-      '② 第二步排“程度修饰词 + 比较级”核心表语：中文说“明亮得多”把“得多”放在后面，英语里修饰比较级的程度副词 c3“much”必须放在形容词比较级 c4“brighter”的**前面**，拼成“much brighter”（c3 → c4）。\n' +
-      '③ 第三步连接比较对象收尾：带句号的比较短语 c5“than theirs.”（比他们的教室，其中 theirs = their classroom，避免同类名词重复）放在句末压轴。\n' +
-      '④ 通读验算：“Our new classroom is much brighter than theirs.”（c1 → c2 → c3 → c4 → c5），语序与指代丝毫不差。',
+      '①Our new classroom 是主语，只有一间教室，接 is。\n' +
+      '②明亮是 bright，更明亮是 brighter。表示“明亮得多”，把 much 放在前面，写成 much brighter。\n' +
+      '③than theirs. 带句号，放最后。theirs 在这里指 their classroom。\n' +
+      '④整句是 Our new classroom is much brighter than theirs. 顺序为 c1、c2、c3、c4、c5。',
     pitfall_summary:
-      '最典型的中式语序错误是照着中文“明亮（brighter）得多（much）”把 much 排到 brighter 后面（拼成 is brighter much than theirs）；另外在写作中孩子常错写成 than them（把“教室”和“他们人”拿来比较了，违反同类比较原则！）。',
+      '中文把“得多”放后面，英文却要把 much 放在 brighter 前面。',
     core_understanding:
-      '一句话串起“修饰语前置”与“比较对象同类对等”两大初中考点：① much / a little / even 修饰比较级永远前置（much brighter / a little taller）；② 比较天平两端必须同类——“我们的教室”只能和“他们的教室（theirs = their classroom）”比，不能和“他们（them）”比（同理：The weather in Beijing is colder than that in Shanghai.）！',
+      '比较两个同类事物时，后一个名词能省就不用重复。这里用 theirs 代替 their classroom。',
     extension_tip:
-      '家长追问：“如果把句尾的 theirs 拆成两个词写出来，than ______ ______ 该填什么？能只写 than their 吗？”——答案：拆开写是 than their classroom；绝不能只写 than their，因为形容词性物主代词 their 后面不能没有名词单独站立！',
+      '把 theirs 换成两个词，怎么写？（答：their classroom。只写 their，后面就少了名词。）',
     math_check: {
       kind: 'rule_verified',
       rule_note:
@@ -1036,20 +1034,20 @@ const QUESTIONS: Question[] = [
       { left_id: 'l4', right_id: 'r2' },
     ],
     misconception_hint:
-      '逐句抓标志词：① “of all twelve members”是几个人比？② energy（能量）可不可数，配 than 用什么比较级？③ “dances as ___ as”中间要放什么词性的原级？④ “physics or chemistry”是几门课二选一？',
+      '先看有几个人或几门学科在比较。再看 energy 能不能数，as ... as 中间要用什么形式。',
     solving_tip:
-      '先踢走右侧一眼假的语法病句干扰项 very better；再按每句的“范围信号 + 词性/可数性”（12 人范围 → 最高级；不可数 energy + than → less；dances as…as → 副词原级；二选一 → 比较级）精准连线！',
+      '先找比较范围，再看 as ... as 中间的词在说什么。',
     explanation:
-      '① l1 配 the best（r3）：句末“of all twelve members（在全部 12 名社员中）”是明确的三者以上范围，且修饰名词 player（棋手），需用 good 的最高级并带定冠词 the，即 the best。\n' +
-      '② l2 配 much less（r5）：energy（能源、能量）是不可数名词，后面有比较标志 than 和结果“省钱（saves money）”，表示“消耗少得多的能源”，用 little 的比较级 less 加程度词 much，即 much less。\n' +
-      '③ l3 配 gracefully（r1）：空格夹在“as ______ as”中间，必须使用原级；且前面修饰的是实义动作 dances（跳舞），需填方式副词原级 gracefully（优美地）。\n' +
-      '④ l4 配 more interesting（r2）：句尾“physics or chemistry（物理还是化学）”是明确的两者二选一（注意 do you think 是插入语），系动词 is 后用多音节形容词比较级 more interesting。（干扰项 r4 very better 犯了 very 修饰比较级的语法错误。）',
+      '①第 1 句从 12 名社员里选最好的棋手，good 用最高级 the best，配 r3。\n' +
+      '②第 2 句说省钱，因为耗能少得多。energy 不可数，“少得多”用 much less，配 r5。\n' +
+      '③第 3 句说跳得一样优美。as ... as 里要用副词原级 gracefully，配 r1。\n' +
+      '④第 4 句比较物理和化学哪个更有趣，用 more interesting，配 r2。r4 的 very 不能直接修饰 better。',
     pitfall_summary:
-      '第 1 句和第 4 句最值得对比防错：第 1 句前半句出现了“No one... plays chess better than Leo”（用比较级表达最高级含义！），后半句换成了“of all twelve members”就必须切回真正的最高级 the best；第 4 句很多孩子一看到 Which 开头就盲目找最高级，没看清句尾“physics or chemistry”只有两门学科！',
+      '看见 as ... as 别选比较级。两个 as 中间用原级，再看是不是要用副词修饰动作。',
     core_understanding:
-      '打通初中比较等级的两大高阶转换与陷阱：① “否定词（No one / Nothing）+ 比较级 + than A”在含义上就等于“A 是最……的（最高级）”，阅读与同义句改写常考；② 选择疑问句“Which / Who..., A or B?”只比两者必用比较级，而“Which / Who..., A, B or C?”比三者才用最高级！',
+      '说一样用 as ... as，比较两者用比较级，说一群里谁最怎么样用最高级。',
     extension_tip:
-      '家长追问：“把第 1 句前半句‘No one in our club plays chess better than Leo’改成同义句‘Leo plays chess ______ in our club’，空格填什么？”——答案：填 (the) best！“没人比利奥下得更好”就等于“利奥在社团里下得最好”。',
+      '社团里没人下棋比 Leo 好，换成最高级怎么说？（答：Leo plays chess best in our club.）',
     math_check: {
       kind: 'rule_verified',
       rule_note:

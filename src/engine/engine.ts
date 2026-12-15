@@ -10,6 +10,7 @@ import {
   getBackwardCone,
   getMaxHardDepthInPool,
   getProperHardAncestors,
+  selectDiagnosticQuestions,
   type IndexedGraph,
 } from './graph.ts';
 import type {
@@ -19,6 +20,7 @@ import type {
   DiagnosticSession,
   NodeEvaluationStatus,
   NodeSessionState,
+  QuestionExposure,
 } from './types.ts';
 
 export const DEFAULT_DIAGNOSTIC_CONFIG: DiagnosticConfig = {
@@ -449,6 +451,7 @@ export function createDiagnosticSession(
   entryTopicId: string,
   partialConfig: Partial<DiagnosticConfig> = {},
   nowIso: string = new Date().toISOString(),
+  questionExposure: QuestionExposure = {},
 ): DiagnosticSession {
   const config: DiagnosticConfig = {
     ...DEFAULT_DIAGNOSTIC_CONFIG,
@@ -477,8 +480,22 @@ export function createDiagnosticSession(
     };
   }
 
-  const firstPair = graph.questionsByTopic.get(entryTopicId)!;
-  nodeStates[entryTopicId].questionIdsAsked.push(firstPair.primary.id);
+  // Keep only exposure of questions this session can actually ask (bounded localStorage size).
+  const sessionExposure: Record<string, number> = {};
+  for (const id of cone) {
+    const pair = graph.questionsByTopic.get(id);
+    if (!pair) continue;
+    for (const q of [pair.primary, pair.confirm, ...pair.extras]) {
+      const n = questionExposure[q.id];
+      if (n && n > 0) sessionExposure[q.id] = n;
+    }
+  }
+
+  const [firstQuestion] = selectDiagnosticQuestions(
+    graph.questionsByTopic.get(entryTopicId)!,
+    sessionExposure,
+  );
+  nodeStates[entryTopicId].questionIdsAsked.push(firstQuestion.id);
 
   return {
     sessionId: `rt-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`,
@@ -490,10 +507,11 @@ export function createDiagnosticSession(
     config,
     status: 'active',
     currentTopicId: entryTopicId,
-    currentQuestionId: firstPair.primary.id,
+    currentQuestionId: firstQuestion.id,
     nodeStates,
     answers: [],
     flaggedQuestionIds: [],
+    questionExposure: sessionExposure,
   };
 }
 
@@ -588,11 +606,12 @@ export function submitDiagnosticAnswer(
       };
     }
 
-    curNode.questionIdsAsked.push(pair.confirm.id);
+    const [, confirmQuestion] = selectDiagnosticQuestions(pair, session.questionExposure);
+    curNode.questionIdsAsked.push(confirmQuestion.id);
     return {
       ...session,
       elapsedSec: nextElapsedSec,
-      currentQuestionId: pair.confirm.id,
+      currentQuestionId: confirmQuestion.id,
       nodeStates: nextNodeStates,
       answers: nextAnswers,
       flaggedQuestionIds: nextFlagged,
@@ -669,16 +688,19 @@ export function submitDiagnosticAnswer(
   }
 
   const nextTopicState = nextNodeStates[nextProbe.topicId];
-  const nextTopicPair = graph.questionsByTopic.get(nextProbe.topicId)!;
+  const [nextFirstQuestion] = selectDiagnosticQuestions(
+    graph.questionsByTopic.get(nextProbe.topicId)!,
+    session.questionExposure,
+  );
   nextTopicState.status = 'testing';
   if (nextProbe.viaSoftFrom) {
     nextTopicState.probedViaSoftFrom = nextProbe.viaSoftFrom;
   }
-  nextTopicState.questionIdsAsked.push(nextTopicPair.primary.id);
+  nextTopicState.questionIdsAsked.push(nextFirstQuestion.id);
 
   return {
     ...interimSession,
     currentTopicId: nextProbe.topicId,
-    currentQuestionId: nextTopicPair.primary.id,
+    currentQuestionId: nextFirstQuestion.id,
   };
 }

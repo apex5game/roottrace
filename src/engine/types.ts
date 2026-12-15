@@ -96,7 +96,16 @@ export interface DiagnosticSession {
   nodeStates: Record<string, NodeSessionState>;
   answers: AnswerRecord[];
   flaggedQuestionIds: string[];
+  /**
+   * How many times the child had already seen each question (diagnoses, report-card retests,
+   * self-study practice) when this session started. Restricted to questions of the session's
+   * backward cone. Missing/empty means "nothing seen" — the classic primary/confirm pair is used.
+   */
+  questionExposure?: Record<string, number>;
 }
+
+/** Map of questionId → number of times the child has already seen that question. */
+export type QuestionExposure = Readonly<Record<string, number>>;
 
 export interface TraceGraphNode {
   topicId: string;
@@ -164,6 +173,8 @@ export interface RemediationStep {
   retestQuestionAnswerLabel: string;
   retestQuestionExplanation: string;
   retestQuestionCoreUnderstanding?: string;
+  /** Further unseen same-topic questions for "换一道同类题再试" after a failed retest (may be absent in older reports). */
+  retestAlternateIds?: string[];
   verify: VerifyMetadata;
 }
 

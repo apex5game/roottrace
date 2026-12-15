@@ -20,9 +20,12 @@ import { DATASET, REPO_GITHUB_URL, SUBJECT_META, VISIBLE_SUBJECT_IDS } from './d
 import {
   clearAllLocalData,
   loadActiveSession,
+  loadQuestionExposure,
   loadSavedReports,
   parseImportedReportJson,
+  recordQuestionExposure,
   saveActiveSession,
+  saveRemediationProgress,
   saveReportToHistory,
 } from './storage.ts';
 import { GraphExplorerView } from './components/GraphExplorerView.tsx';
@@ -76,7 +79,14 @@ export const App: React.FC = () => {
     const topicObj = DATASET.topics.find((t) => t.id === entryTopicId);
     if (topicObj) setSelectedSubject(topicObj.subject);
 
-    const session = createDiagnosticSession(DATASET, entryTopicId);
+    // Questions the child has already seen are rotated out, so a retest is not a memory test.
+    const session = createDiagnosticSession(
+      DATASET,
+      entryTopicId,
+      {},
+      undefined,
+      loadQuestionExposure(),
+    );
     setActiveSession(session);
     saveActiveSession(session);
     setRoute('quiz');
@@ -93,6 +103,7 @@ export const App: React.FC = () => {
 
   const handleAnswerSubmit = (submission: AnswerSubmission) => {
     if (!activeSession) return;
+    if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
     const nextSession = submitDiagnosticAnswer(DATASET, activeSession, submission);
 
     if (nextSession.status === 'completed') {
@@ -111,12 +122,23 @@ export const App: React.FC = () => {
   };
 
   const handleImportReport = (rawJson: string) => {
-    const imported = parseImportedReportJson(rawJson);
+    const { report: imported, remediationProgress } = parseImportedReportJson(rawJson);
     const updatedHistory = saveReportToHistory(imported);
+    if (remediationProgress) saveRemediationProgress(imported.reportId, remediationProgress);
     setSavedReports(updatedHistory);
     setCurrentReport(imported);
     setRoute('report');
   };
+
+  // Latest earlier report from the same entry topic: lets the report card show which old roots are now fixed.
+  const previousReport = currentReport
+    ? (savedReports.find(
+        (r) =>
+          r.reportId !== currentReport.reportId &&
+          r.entryTopicId === currentReport.entryTopicId &&
+          r.generatedAtIso < currentReport.generatedAtIso,
+      ) ?? null)
+    : null;
 
   const handleClearAll = () => {
     clearAllLocalData();
@@ -276,7 +298,9 @@ export const App: React.FC = () => {
 
         {route === 'report' && currentReport && (
           <ReportCardView
+            key={currentReport.reportId}
             report={currentReport}
+            previousReport={previousReport}
             onStartNew={() => setRoute('home')}
             onRetestTopic={handleStartDiagnosis}
             onOpenStudyTopic={handleOpenTopicStudy}

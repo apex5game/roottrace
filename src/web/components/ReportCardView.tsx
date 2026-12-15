@@ -1,4 +1,5 @@
-import React, { useRef, useState } from 'react';
+import React, { useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import { domToPng } from 'modern-screenshot';
 import {
   ArrowDown,
@@ -7,26 +8,62 @@ import {
   ChevronDown,
   ChevronUp,
   Download,
-  Eye,
-  EyeOff,
   FileText,
   Image as ImageIcon,
   Lightbulb,
   Lock,
   Network,
   RotateCcw,
+  Target,
   X,
 } from 'lucide-react';
-import type { DiagnosticReport, NodeEvaluationStatus } from '../../engine/index.ts';
-import { SUBJECT_META } from '../dataset.ts';
-import { downloadReportAsJson } from '../storage.ts';
+import type { Question } from '../../schema/index.ts';
+import {
+  compareWithPreviousReport,
+  type DiagnosticReport,
+  type NodeEvaluationStatus,
+  type RemediationStep,
+} from '../../engine/index.ts';
+import { DATASET, SUBJECT_META } from '../dataset.ts';
+import {
+  countPassedSteps,
+  downloadReportAsJson,
+  loadRemediationProgress,
+  recordQuestionExposure,
+  saveRemediationProgress,
+  type RemediationProgress,
+} from '../storage.ts';
 import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
-import { QuestionSolutionCard } from './QuestionSolutionCard.tsx';
+import { RemediationRetestBox, type RetestAttemptResult } from './RemediationRetestBox.tsx';
 import { StudyGuideBox } from './StudyGuideBox.tsx';
+
+const QUESTION_BY_ID = new Map<string, Question>(DATASET.questions.map((q) => [q.id, q]));
+
+/**
+ * Ordered verification questions for a step: the report's retest question, then alternates.
+ * Reports saved before alternates existed fall back to the topic's other unseen questions.
+ */
+function retestSequence(step: RemediationStep, answeredIds: ReadonlySet<string>): Question[] {
+  const altIds =
+    step.retestAlternateIds ??
+    DATASET.questions
+      .filter(
+        (q) =>
+          q.topic_id === step.topicId && q.id !== step.retestQuestionId && !answeredIds.has(q.id),
+      )
+      .sort((a, b) => Number(a.question_type === 'true_false') - Number(b.question_type === 'true_false'))
+      .map((q) => q.id);
+  const alternates = altIds
+    .map((id) => QUESTION_BY_ID.get(id))
+    .filter((q): q is Question => Boolean(q));
+  return [step.retestQuestion, ...alternates];
+}
 
 interface ReportCardViewProps {
   report: DiagnosticReport;
+  /** Earlier report from the same entry topic, if any (to show which old roots are now fixed). */
+  previousReport?: DiagnosticReport | null;
   onStartNew: () => void;
   onRetestTopic: (topicId: string) => void;
   onOpenStudyTopic: (topicId: string) => void;
@@ -76,6 +113,7 @@ const NODE_STATUS_STYLE: Record<
 
 export const ReportCardView: React.FC<ReportCardViewProps> = ({
   report,
+  previousReport,
   onStartNew,
   onRetestTopic,
   onOpenStudyTopic,
@@ -91,8 +129,69 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     const first = report.remediationSteps[0];
     return first ? { [first.topicId]: true } : {};
   });
-  const [openRetestAns, setOpenRetestAns] = useState<Record<string, boolean>>({});
   const [showAllAnsweredQuestions, setShowAllAnsweredQuestions] = useState(false);
+  /** While true, retest boxes render as a static paper version for the long-image export. */
+  const [paperMode, setPaperMode] = useState(false);
+
+  const [progress, setProgress] = useState<RemediationProgress>(() =>
+    loadRemediationProgress(report.reportId),
+  );
+  const [lastAttempts, setLastAttempts] = useState<Record<string, RetestAttemptResult>>({});
+
+  const updateProgress = (next: RemediationProgress) => {
+    setProgress(next);
+    saveRemediationProgress(report.reportId, next);
+  };
+
+  const handleRetestAttempt = (topicId: string, result: RetestAttemptResult) => {
+    recordQuestionExposure([result.questionId]);
+    const prev = progress[topicId];
+    updateProgress({
+      ...progress,
+      [topicId]: {
+        attempts: (prev?.attempts ?? 0) + 1,
+        currentQuestionId: result.questionId,
+        lastOutcome: result.outcome,
+        passedAtIso:
+          prev?.passedAtIso ?? (result.outcome === 'correct' ? new Date().toISOString() : undefined),
+      },
+    });
+    setLastAttempts((m) => ({ ...m, [topicId]: result }));
+  };
+
+  const handleSwitchRetestQuestion = (topicId: string, questionId: string) => {
+    const prev = progress[topicId];
+    updateProgress({
+      ...progress,
+      [topicId]: {
+        attempts: prev?.attempts ?? 0,
+        passedAtIso: prev?.passedAtIso,
+        currentQuestionId: questionId,
+        lastOutcome: undefined,
+      },
+    });
+    setLastAttempts((m) => {
+      const { [topicId]: _dropped, ...rest } = m;
+      return rest;
+    });
+  };
+
+  const answeredIds = useMemo(
+    () => new Set((report.allQuestionReviews ?? []).map((r) => r.question.id)),
+    [report],
+  );
+  const sequences = useMemo(
+    () =>
+      Object.fromEntries(
+        report.remediationSteps.map((s) => [s.topicId, retestSequence(s, answeredIds)]),
+      ) as Record<string, Question[]>,
+    [report, answeredIds],
+  );
+
+  const totalSteps = report.remediationSteps.length;
+  const passedSteps = countPassedSteps(report, progress);
+  const allStepsPassed = totalSteps > 0 && passedSteps === totalSteps;
+  const comparison = previousReport ? compareWithPreviousReport(previousReport, report) : null;
 
   const topDownTraceNodes = [...report.traceNodes].reverse();
   const subName = SUBJECT_META[report.subject ?? 'math']?.name ?? '数学';
@@ -101,6 +200,8 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     if (!captureRef.current) return;
     setExportingPng(true);
     setExportError(null);
+    // Render retest questions as a printable paper version (no buttons) for the snapshot.
+    flushSync(() => setPaperMode(true));
     try {
       const dataUrl = await domToPng(captureRef.current, {
         scale: 2,
@@ -110,6 +211,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     } catch (err) {
       setExportError(err instanceof Error ? err.message : '生成图片失败，请尝试导出备份文件');
     } finally {
+      setPaperMode(false);
       setExportingPng(false);
     }
   };
@@ -228,6 +330,35 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           </div>
         </section>
 
+        {comparison && (
+          <section className="rounded-2xl border border-sky-200 bg-sky-50/60 p-4 text-xs leading-relaxed text-slate-700 sm:p-5 sm:text-sm">
+            <div className="font-bold text-sky-950">
+              和上次（{comparison.previousGeneratedAtIso.slice(0, 10)}）测「{report.entryTopicName}」相比：
+            </div>
+            <ul className="mt-2 space-y-1">
+              {comparison.resolved.length > 0 && (
+                <li>
+                  ✅ <strong className="text-emerald-800">已经补上：</strong>
+                  {comparison.resolved.map((r) => `「${r.topicName}」`).join('、')}
+                </li>
+              )}
+              {comparison.remaining.length > 0 && (
+                <li>
+                  ⚠️ <strong className="text-rose-800">还需要再补：</strong>
+                  {comparison.remaining.map((r) => `「${r.topicName}」`).join('、')}
+                </li>
+              )}
+              {comparison.unchecked.length > 0 && (
+                <li>
+                  ➖ <strong className="text-slate-800">这次没测到：</strong>
+                  {comparison.unchecked.map((r) => `「${r.topicName}」`).join('、')}
+                  （可以从这一节单独再测一次）
+                </li>
+              )}
+            </ul>
+          </section>
+        )}
+
         {/* Block 2: Ordered Remediation Steps WITH Embedded Study Guide & Retest Solution! */}
         <section className="space-y-3">
           <div>
@@ -239,6 +370,40 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
             </p>
           </div>
 
+          {totalSteps > 0 && (
+            <div className="rounded-xl border border-stone-200 bg-white px-4 py-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-800">
+                <span>补学进度：已过关 {passedSteps} / {totalSteps} 步</span>
+                <span className="font-medium text-slate-500">进度只保存在这台设备上</span>
+              </div>
+              <div className="mt-2 h-2 overflow-hidden rounded-full bg-stone-100">
+                <div
+                  className="h-full rounded-full bg-emerald-600 transition-all"
+                  style={{ width: `${Math.round((passedSteps / totalSteps) * 100)}%` }}
+                />
+              </div>
+            </div>
+          )}
+
+          {allStepsPassed && !paperMode && (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-emerald-300 bg-emerald-50 p-4">
+              <div className="text-sm text-emerald-950">
+                <div className="font-bold">🎉 所有补学步骤都过关了！</div>
+                <div className="mt-0.5 text-xs leading-relaxed">
+                  最后一步：回到「{report.entryTopicName}」再测一次，确认病根真的补上了。这次会自动换一批孩子没见过的题。
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => onRetestTopic(report.entryTopicId)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-800"
+              >
+                <Target className="h-3.5 w-3.5" />
+                复测「{report.entryTopicName}」
+              </button>
+            </div>
+          )}
+
           {report.remediationSteps.length === 0 ? (
             <div className="flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-bold text-emerald-900">
               <CheckCircle2 className="h-5 w-5 text-emerald-700" />
@@ -248,7 +413,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
             <ol className="space-y-4">
               {report.remediationSteps.map((step) => {
                 const isGuideOpen = Boolean(openGuides[step.topicId]);
-                const isAnsOpen = Boolean(openRetestAns[step.topicId]);
+                const isStepPassed = Boolean(progress[step.topicId]?.passedAtIso);
 
                 return (
                   <li
@@ -257,8 +422,12 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-teal-800 text-xs font-bold text-white">
-                          {step.stepNumber}
+                        <span
+                          className={`flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold text-white ${
+                            isStepPassed ? 'bg-emerald-600' : 'bg-teal-800'
+                          }`}
+                        >
+                          {isStepPassed ? '✓' : step.stepNumber}
                         </span>
                         <span className="text-base font-bold text-slate-900">
                           第 {step.stepNumber} 步：{step.stage}
@@ -341,136 +510,30 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                       </div>
                     )}
 
-                    {/* Retest Verification Question WITH Complete Answer, Explanation & Understanding! */}
-                    <div className="mt-3.5 rounded-xl border border-stone-200 bg-stone-50/80 p-3.5 text-xs sm:text-sm">
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="font-bold text-slate-900">
-                          ✍️ 学完拿这道题考考孩子（做对就算过关）：
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setOpenRetestAns((prev) => ({
-                              ...prev,
-                              [step.topicId]: !prev[step.topicId],
-                            }))
-                          }
-                          className="inline-flex items-center gap-1 rounded-md border border-emerald-300 bg-white px-2.5 py-1 text-xs font-bold text-emerald-800 hover:bg-emerald-50"
-                        >
-                          {isAnsOpen ? (
-                            <>
-                              <EyeOff className="h-3.5 w-3.5" /> 先把答案藏起来让孩子做
-                            </>
-                          ) : (
-                            <>
-                              <Eye className="h-3.5 w-3.5" /> 查看本题答案与详细解析
-                            </>
-                          )}
-                        </button>
-                      </div>
-
-                      <div className="mt-2 font-medium text-slate-900">
-                        <MathText text={step.retestQuestionPrompt} />
-                      </div>
-                      {step.retestQuestion?.diagram && (
-                        <MathDiagram diagram={step.retestQuestion.diagram} />
-                      )}
-
-                      {/* List choice options if it's a choice/multi_choice/step_order question so child can read them directly on paper/card! */}
-                      {step.retestQuestion &&
-                        (step.retestQuestion.question_type === 'choice' ||
-                          step.retestQuestion.question_type === 'multi_choice') && (
-                          <div className="mt-2 grid gap-1.5 sm:grid-cols-2">
-                            {step.retestQuestion.options.map((opt) => (
-                              <div
-                                key={opt.key}
-                                className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                              >
-                                <strong>{opt.key}.</strong> <MathText text={opt.label} />
-                              </div>
-                            ))}
-                          </div>
-                        )}
-
-                      {step.retestQuestion &&
-                        step.retestQuestion.question_type === 'step_order' && (
-                          <div className="mt-2 space-y-1">
-                            {step.retestQuestion.items.map((it) => (
-                              <div
-                                key={it.id}
-                                className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                              >
-                                • <MathText text={it.label} />
-                              </div>
-                            ))}
-                          </div>
-                        )}
-
-                      {step.retestQuestion &&
-                        step.retestQuestion.question_type === 'match_pairs' && (
-                          <div className="mt-2 grid gap-2 sm:grid-cols-2">
-                            <div className="space-y-1">
-                              <div className="text-[11px] font-bold text-slate-500">左侧条目：</div>
-                              {step.retestQuestion.left_items.map((it, i) => (
-                                <div
-                                  key={it.id}
-                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                                >
-                                  <strong>{i + 1}.</strong> <MathText text={it.label} />
-                                </div>
-                              ))}
-                            </div>
-                            <div className="space-y-1">
-                              <div className="text-[11px] font-bold text-slate-500">右侧备选项：</div>
-                              {step.retestQuestion.right_options.map((opt, i) => (
-                                <div
-                                  key={opt.id}
-                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                                >
-                                  <strong>{String.fromCharCode(65 + i)}.</strong>{' '}
-                                  <MathText text={opt.label} />
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        )}
-
-                      {step.retestQuestion &&
-                        step.retestQuestion.question_type === 'error_spot' && (
-                          <div className="mt-2 space-y-2">
-                            <div className="space-y-1">
-                              <div className="text-[11px] font-bold text-rose-800">
-                                推导步骤（找出最先出错的一步）：
-                              </div>
-                              {step.retestQuestion.steps.map((st, i) => (
-                                <div
-                                  key={st.id}
-                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                                >
-                                  <strong>第 {i + 1} 步：</strong>
-                                  <MathText text={st.label} />
-                                </div>
-                              ))}
-                            </div>
-                            <div className="grid gap-1.5 sm:grid-cols-2">
-                              {step.retestQuestion.correction_options.map((opt) => (
-                                <div
-                                  key={opt.key}
-                                  className="rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800"
-                                >
-                                  <strong>订正 {opt.key}.</strong> <MathText text={opt.label} />
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        )}
-
-                      {isAnsOpen && step.retestQuestion && (
-                        <div className="mt-3">
-                          <QuestionSolutionCard question={step.retestQuestion} />
-                        </div>
-                      )}
-                    </div>
+                    {(() => {
+                      const seq = sequences[step.topicId] ?? [step.retestQuestion];
+                      const stepProgress = progress[step.topicId];
+                      const currentQ =
+                        seq.find((q) => q.id === stepProgress?.currentQuestionId) ?? seq[0];
+                      const curIdx = seq.findIndex((q) => q.id === currentQ.id);
+                      return paperMode ? (
+                        <RetestQuestionPaperView
+                          question={currentQ}
+                          passedAtIso={stepProgress?.passedAtIso}
+                        />
+                      ) : (
+                        <RemediationRetestBox
+                          step={step}
+                          question={currentQ}
+                          progress={stepProgress}
+                          lastAttempt={lastAttempts[step.topicId]}
+                          nextAlternate={seq[curIdx + 1]}
+                          onAttempt={(r) => handleRetestAttempt(step.topicId, r)}
+                          onSwitchQuestion={(qid) => handleSwitchRetestQuestion(step.topicId, qid)}
+                          onOpenStudyTopic={onOpenStudyTopic}
+                        />
+                      );
+                    })()}
                   </li>
                 );
               })}
@@ -756,3 +819,88 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     </div>
   );
 };
+
+/** Static, button-free rendering of a retest question for the printable long image. */
+const PAPER_CHIP = 'rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs text-slate-800';
+
+const RetestQuestionPaperView: React.FC<{ question: Question; passedAtIso?: string }> = ({
+  question,
+  passedAtIso,
+}) => (
+  <div className="mt-3.5 rounded-xl border border-stone-200 bg-stone-50/80 p-3.5 text-xs sm:text-sm">
+    <div className="flex flex-wrap items-center justify-between gap-2">
+      <span className="font-bold text-slate-900">✍️ 学完拿这道题考考孩子（做对就算过关）：</span>
+      {passedAtIso && (
+        <span className="rounded-md bg-emerald-600 px-2 py-0.5 text-[11px] font-bold text-white">
+          已过关 · {passedAtIso.slice(0, 10)}
+        </span>
+      )}
+    </div>
+    <div className="mt-2 font-medium text-slate-900">
+      <MathText text={question.prompt} />
+    </div>
+    {question.diagram && <MathDiagram diagram={question.diagram} />}
+
+    {(question.question_type === 'choice' || question.question_type === 'multi_choice') && (
+      <div className="mt-2 grid gap-1.5 sm:grid-cols-2">
+        {question.options.map((opt) => (
+          <div key={opt.key} className={PAPER_CHIP}>
+            <strong>{opt.key}.</strong> <MathText text={opt.label} />
+          </div>
+        ))}
+      </div>
+    )}
+
+    {question.question_type === 'step_order' && (
+      <div className="mt-2 space-y-1">
+        {question.items.map((it) => (
+          <div key={it.id} className={PAPER_CHIP}>
+            • <MathText text={it.label} />
+          </div>
+        ))}
+      </div>
+    )}
+
+    {question.question_type === 'match_pairs' && (
+      <div className="mt-2 grid gap-2 sm:grid-cols-2">
+        <div className="space-y-1">
+          <div className="text-[11px] font-bold text-slate-500">左侧条目：</div>
+          {question.left_items.map((it, i) => (
+            <div key={it.id} className={PAPER_CHIP}>
+              <strong>{i + 1}.</strong> <MathText text={it.label} />
+            </div>
+          ))}
+        </div>
+        <div className="space-y-1">
+          <div className="text-[11px] font-bold text-slate-500">右侧备选项：</div>
+          {question.right_options.map((opt, i) => (
+            <div key={opt.id} className={PAPER_CHIP}>
+              <strong>{String.fromCharCode(65 + i)}.</strong> <MathText text={opt.label} />
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {question.question_type === 'error_spot' && (
+      <div className="mt-2 space-y-2">
+        <div className="space-y-1">
+          <div className="text-[11px] font-bold text-rose-800">推导步骤（找出最先出错的一步）：</div>
+          {question.steps.map((st, i) => (
+            <div key={st.id} className={PAPER_CHIP}>
+              <strong>第 {i + 1} 步：</strong>
+              <MathText text={st.label} />
+            </div>
+          ))}
+        </div>
+        <div className="grid gap-1.5 sm:grid-cols-2">
+          {question.correction_options.map((opt) => (
+            <div key={opt.key} className={PAPER_CHIP}>
+              <strong>订正 {opt.key}.</strong> <MathText text={opt.label} />
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+  </div>
+);

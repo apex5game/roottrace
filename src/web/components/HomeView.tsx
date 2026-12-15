@@ -17,6 +17,7 @@ import type { SubjectId, Topic } from '../../schema/index.ts';
 import type { DiagnosticReport, DiagnosticSession } from '../../engine/index.ts';
 import { isVerifyEligible } from '../../engine/index.ts';
 import { DATASET, MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../dataset.ts';
+import { countPassedSteps, loadRemediationProgress } from '../storage.ts';
 
 interface HomeViewProps {
   activeSession: DiagnosticSession | null;
@@ -408,6 +409,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     {rep.entryTopicName} · 作答 {rep.stats.questionsAnswered} 题 ·{' '}
                     {rep.generatedAtIso.slice(0, 16).replace('T', ' ')}
                   </div>
+                  {rep.remediationSteps.length > 0 && (
+                    <div className="mt-1 text-xs font-semibold text-emerald-800">
+                      补学进度：已过关{' '}
+                      {countPassedSteps(rep, loadRemediationProgress(rep.reportId))} /{' '}
+                      {rep.remediationSteps.length} 步
+                    </div>
+                  )}
                 </div>
                 <button
                   type="button"

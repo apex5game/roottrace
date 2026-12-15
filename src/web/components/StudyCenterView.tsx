@@ -27,6 +27,7 @@ import { MathText } from './MathText.tsx';
 import { QuestionInteractiveControls } from './QuestionInteractiveControls.tsx';
 import { QuestionSolutionCard } from './QuestionSolutionCard.tsx';
 import { StudyGuideBox } from './StudyGuideBox.tsx';
+import { recordQuestionExposure } from '../storage.ts';
 
 interface StudyCenterViewProps {
   initialSubject?: SubjectId;
@@ -107,6 +108,8 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
   };
 
   const handlePracticeSubmit = (q: Question, sub: AnswerSubmission) => {
+    // Seen with its answer → rotated out of later diagnoses/retests for this child.
+    recordQuestionExposure([q.id]);
     if (sub.kind === 'skip') {
       setAttempts((prev) => ({
         ...prev,

@@ -3,6 +3,9 @@ import type { DiagnosticReport, DiagnosticSession } from '../engine/index.ts';
 const ACTIVE_SESSION_KEY = 'roottrace.active_session.v1';
 const SAVED_REPORTS_KEY = 'roottrace.saved_reports.v1';
 const WORKBENCH_STATE_KEY = 'roottrace.workbench_draft.v1';
+const QUESTION_EXPOSURE_KEY = 'roottrace.question_exposure.v1';
+const REMEDIATION_PROGRESS_KEY = 'roottrace.remediation_progress.v1';
+const MAX_SAVED_REPORTS = 20;
 
 export function loadActiveSession(): DiagnosticSession | null {
   try {
@@ -43,13 +46,108 @@ export function loadSavedReports(): DiagnosticReport[] {
 
 export function saveReportToHistory(report: DiagnosticReport): DiagnosticReport[] {
   const existing = loadSavedReports().filter((r) => r.reportId !== report.reportId);
-  const updated = [report, ...existing].slice(0, 20);
+  const updated = [report, ...existing].slice(0, MAX_SAVED_REPORTS);
   try {
     window.localStorage.setItem(SAVED_REPORTS_KEY, JSON.stringify(updated));
   } catch {
     // Ignore quota errors
   }
+  pruneRemediationProgress(new Set(updated.map((r) => r.reportId)));
   return updated;
+}
+
+// ---------------------------------------------------------------------------
+// Question exposure: how often the child has already seen each question.
+// Feeds the engine so re-diagnosis and report-card retests rotate to unseen questions.
+// ---------------------------------------------------------------------------
+
+export function loadQuestionExposure(): Record<string, number> {
+  try {
+    const raw = window.localStorage.getItem(QUESTION_EXPOSURE_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    return parsed && typeof parsed === 'object' ? (parsed as Record<string, number>) : {};
+  } catch {
+    return {};
+  }
+}
+
+export function recordQuestionExposure(questionIds: Iterable<string>): void {
+  const exposure = loadQuestionExposure();
+  for (const id of new Set(questionIds)) {
+    exposure[id] = (exposure[id] ?? 0) + 1;
+  }
+  try {
+    window.localStorage.setItem(QUESTION_EXPOSURE_KEY, JSON.stringify(exposure));
+  } catch {
+    // Ignore quota errors
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Remediation progress: per report, which report-card steps the child has verified.
+// ---------------------------------------------------------------------------
+
+export interface RemediationStepProgress {
+  /** Number of graded retest attempts on this step (any question). */
+  attempts: number;
+  /** Question currently shown for this step (after "换一道同类题"). */
+  currentQuestionId?: string;
+  /** Outcome of the latest attempt on `currentQuestionId`. */
+  lastOutcome?: 'correct' | 'wrong' | 'skipped';
+  /** Set once the child answers a retest question correctly. */
+  passedAtIso?: string;
+}
+
+/** topicId → progress of that remediation step. */
+export type RemediationProgress = Record<string, RemediationStepProgress>;
+
+function loadAllRemediationProgress(): Record<string, RemediationProgress> {
+  try {
+    const raw = window.localStorage.getItem(REMEDIATION_PROGRESS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    return parsed && typeof parsed === 'object'
+      ? (parsed as Record<string, RemediationProgress>)
+      : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveAllRemediationProgress(all: Record<string, RemediationProgress>): void {
+  try {
+    window.localStorage.setItem(REMEDIATION_PROGRESS_KEY, JSON.stringify(all));
+  } catch {
+    // Ignore quota errors
+  }
+}
+
+export function loadRemediationProgress(reportId: string): RemediationProgress {
+  return loadAllRemediationProgress()[reportId] ?? {};
+}
+
+export function saveRemediationProgress(reportId: string, progress: RemediationProgress): void {
+  const all = loadAllRemediationProgress();
+  all[reportId] = progress;
+  saveAllRemediationProgress(all);
+}
+
+/** Drops progress of reports that fell out of the saved-report history. */
+function pruneRemediationProgress(keepReportIds: ReadonlySet<string>): void {
+  const all = loadAllRemediationProgress();
+  let changed = false;
+  for (const id of Object.keys(all)) {
+    if (!keepReportIds.has(id)) {
+      delete all[id];
+      changed = true;
+    }
+  }
+  if (changed) saveAllRemediationProgress(all);
+}
+
+export function countPassedSteps(report: DiagnosticReport, progress: RemediationProgress): number {
+  return report.remediationSteps.filter((s) => Boolean(progress[s.topicId]?.passedAtIso)).length;
 }
 
 export function clearAllLocalData(): void {
@@ -57,6 +155,8 @@ export function clearAllLocalData(): void {
     window.localStorage.removeItem(ACTIVE_SESSION_KEY);
     window.localStorage.removeItem(SAVED_REPORTS_KEY);
     window.localStorage.removeItem(WORKBENCH_STATE_KEY);
+    window.localStorage.removeItem(QUESTION_EXPOSURE_KEY);
+    window.localStorage.removeItem(REMEDIATION_PROGRESS_KEY);
   } catch {
     // Ignore
   }
@@ -67,6 +167,7 @@ export function downloadReportAsJson(report: DiagnosticReport): void {
     schema: 'roottrace-diagnostic-report-v1',
     exportedAt: new Date().toISOString(),
     report,
+    remediationProgress: loadRemediationProgress(report.reportId),
   };
   const blob = new Blob([JSON.stringify(payload, null, 2)], {
     type: 'application/json;charset=utf-8',
@@ -81,11 +182,18 @@ export function downloadReportAsJson(report: DiagnosticReport): void {
   URL.revokeObjectURL(url);
 }
 
-export function parseImportedReportJson(rawText: string): DiagnosticReport {
+export interface ImportedReport {
+  report: DiagnosticReport;
+  /** Present in backups exported after remediation tracking was added. */
+  remediationProgress?: RemediationProgress;
+}
+
+export function parseImportedReportJson(rawText: string): ImportedReport {
   const parsed = JSON.parse(rawText) as {
     schema?: string;
     report?: DiagnosticReport;
     reportId?: string;
+    remediationProgress?: unknown;
   };
   const candidate = parsed.report ?? (parsed as unknown as DiagnosticReport);
   if (
@@ -98,7 +206,12 @@ export function parseImportedReportJson(rawText: string): DiagnosticReport {
   ) {
     throw new Error('JSON 文件格式不符合 RootTrace 报告卡规范');
   }
-  return candidate;
+  const progress = parsed.report ? parsed.remediationProgress : undefined;
+  return {
+    report: candidate,
+    remediationProgress:
+      progress && typeof progress === 'object' ? (progress as RemediationProgress) : undefined,
+  };
 }
 
 export interface WorkbenchStorageState {

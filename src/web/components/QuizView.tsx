@@ -171,7 +171,11 @@ export const QuizView: React.FC<QuizViewProps> = ({
           </div>
 
           <span className="text-xs font-medium text-slate-500">
-            正在考查：{topic.name}（{question.role === 'primary' ? '本节第 1 题' : '本节第 2 题 · 确认'}）
+            正在考查：{topic.name}（
+            {(session.nodeStates[topic.id]?.questionIdsAsked.indexOf(question.id) ?? 0) === 0
+              ? '本节第 1 题'
+              : '本节第 2 题 · 确认'}
+            ）
           </span>
         </div>
 

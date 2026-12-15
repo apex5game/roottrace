@@ -5,6 +5,7 @@ import type {
   Topic,
   VerifyStatus,
 } from '../schema/index.ts';
+import type { QuestionExposure } from './types.ts';
 
 export interface TopicQuestionPair {
   primary: Question;
@@ -99,6 +100,62 @@ export function buildIndexedGraph(
     outgoingSoft,
     questionsByTopic,
   };
+}
+
+/**
+ * Ranks a topic's questions for re-use: least-seen first, then (optionally) non-true/false first,
+ * then original authoring order. The sort is stable, so with an empty exposure map the original
+ * order is kept exactly.
+ */
+function rankByExposure(
+  candidates: readonly Question[],
+  exposure: QuestionExposure,
+  demoteTrueFalse: boolean,
+): Question[] {
+  const seen = (q: Question) => exposure[q.id] ?? 0;
+  const tfPenalty = (q: Question) => (demoteTrueFalse && q.question_type === 'true_false' ? 1 : 0);
+  return candidates
+    .map((q, index) => ({ q, index }))
+    .sort((a, b) => seen(a.q) - seen(b.q) || tfPenalty(a.q) - tfPenalty(b.q) || a.index - b.index)
+    .map((x) => x.q);
+}
+
+/**
+ * Picks the two questions used to probe a topic during diagnosis.
+ *
+ * - Nothing seen yet → the curated `primary` + `confirm` pair (classic behaviour).
+ * - On re-diagnosis → the least-seen questions win, so a child who memorised last time's answers
+ *   gets fresh parallel questions from the topic's practice pool. True/false practice items are
+ *   never rotated in (50% guess rate is too weak as diagnostic evidence).
+ */
+export function selectDiagnosticQuestions(
+  pair: TopicQuestionPair,
+  exposure: QuestionExposure = {},
+): [Question, Question] {
+  const pool = [
+    pair.primary,
+    pair.confirm,
+    ...pair.extras.filter((q) => q.question_type !== 'true_false'),
+  ];
+  const [first, second] = rankByExposure(pool, exposure, false);
+  return [first, second];
+}
+
+/**
+ * Picks the report-card verification question for a remediation step plus a few alternates for
+ * "换一道同类题再试". Questions asked in this diagnosis are excluded whenever possible; among the
+ * rest, least-seen first and true/false last.
+ */
+export function selectRetestQuestions(
+  pair: TopicQuestionPair,
+  askedInSession: ReadonlySet<string>,
+  exposure: QuestionExposure = {},
+  alternateCount = 3,
+): { retest: Question; alternates: Question[] } {
+  const all = [...pair.extras, pair.confirm, pair.primary];
+  const fresh = all.filter((q) => !askedInSession.has(q.id));
+  const ranked = rankByExposure(fresh.length > 0 ? fresh : all, exposure, true);
+  return { retest: ranked[0], alternates: ranked.slice(1, 1 + alternateCount) };
 }
 
 /**

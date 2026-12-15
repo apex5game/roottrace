@@ -16,12 +16,15 @@ import { MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../src/web/datas
 import {
   buildDiagnosticReport,
   buildIndexedGraph,
+  compareWithPreviousReport,
   createDiagnosticSession,
   gradeQuestionSubmission,
   getCurrentQuestion,
   getProperHardAncestors,
+  selectDiagnosticQuestions,
   submitDiagnosticAnswer,
   type AnswerSubmission,
+  type QuestionExposure,
 } from '../src/engine/index.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -109,6 +112,7 @@ function runSimulatedStudent(
   dataset: RootTraceDataset,
   entryTopicId: string,
   latentRootIds: string[],
+  exposure: QuestionExposure = {},
 ) {
   const graph = buildIndexedGraph(dataset, false);
   const brokenTopics = new Set<string>(latentRootIds);
@@ -119,7 +123,7 @@ function runSimulatedStudent(
     }
   }
 
-  let session = createDiagnosticSession(dataset, entryTopicId);
+  let session = createDiagnosticSession(dataset, entryTopicId, {}, undefined, exposure);
   let guard = 0;
   while (session.status === 'active' && guard < 60) {
     guard += 1;
@@ -348,6 +352,89 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
     );
     expect(softSession.nodeStates['rat.add-sub'].status).toBe('inferred_mastered');
     expect(softSession.nodeStates['rat.mixed-ops'].status).toBe('untested');
+  });
+});
+
+describe('Re-diagnosis question rotation & remediation loop', () => {
+  const dataset = loadRealDataset();
+  const graph = buildIndexedGraph(dataset, false);
+  const exposureOf = (ids: string[]): Record<string, number> =>
+    Object.fromEntries(ids.map((id) => [id, 1]));
+
+  it('uses the curated primary/confirm pair when nothing has been seen, and unseen non-true/false questions after', () => {
+    for (const [topicId, pair] of graph.questionsByTopic) {
+      const [a, b] = selectDiagnosticQuestions(pair, {});
+      expect([a.id, b.id], topicId).toEqual([pair.primary.id, pair.confirm.id]);
+
+      const [c, d] = selectDiagnosticQuestions(pair, exposureOf([pair.primary.id, pair.confirm.id]));
+      expect(c.id).not.toBe(d.id);
+      for (const q of [c, d]) {
+        expect([pair.primary.id, pair.confirm.id], topicId).not.toContain(q.id);
+        expect(q.question_type, `${topicId} rotated in a true/false probe`).not.toBe('true_false');
+        expect(q.topic_id).toBe(topicId);
+      }
+    }
+  });
+
+  it('a second diagnosis on the same entry asks fresh questions yet localizes the same root', () => {
+    const first = runSimulatedStudent(dataset, 'func.intersection-application', [
+      'frac.common-denominator',
+    ]);
+    const seen = first.session.answers.map((a) => a.questionId);
+    const second = runSimulatedStudent(
+      dataset,
+      'func.intersection-application',
+      ['frac.common-denominator'],
+      exposureOf(seen),
+    );
+
+    const seenSet = new Set(seen);
+    expect(second.session.answers.some((a) => seenSet.has(a.questionId))).toBe(false);
+    expect(second.report.rootWeakTopicIds).toEqual(first.report.rootWeakTopicIds);
+    expect(second.report.isCompleteLocalization).toBe(true);
+  });
+
+  it('report-card retests avoid questions asked in the session and offer distinct same-topic alternates', () => {
+    const { session, report } = runSimulatedStudent(dataset, 'eng.object-clause', [
+      'eng.be-vs-aux-do',
+    ]);
+    const asked = new Set(session.answers.map((a) => a.questionId));
+    expect(report.remediationSteps.length).toBeGreaterThan(0);
+    for (const step of report.remediationSteps) {
+      const ids = [step.retestQuestionId, ...(step.retestAlternateIds ?? [])];
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(step.retestAlternateIds?.length ?? 0).toBeGreaterThan(0);
+      for (const id of ids) {
+        expect(asked.has(id), `${step.topicId}: retest ${id} was already asked`).toBe(false);
+        expect(dataset.questions.find((q) => q.id === id)?.topic_id).toBe(step.topicId);
+      }
+      expect(step.retestQuestion.question_type).not.toBe('true_false');
+    }
+  });
+
+  it('compares a follow-up report with the previous one on the same entry', () => {
+    const before = runSimulatedStudent(dataset, 'func.intersection-application', [
+      'frac.common-denominator',
+    ]).report;
+    const seen = before.allQuestionReviews.map((r) => r.question.id);
+
+    const fixed = runSimulatedStudent(dataset, 'func.intersection-application', [], exposureOf(seen));
+    const fixedCmp = compareWithPreviousReport(before, fixed.report)!;
+    expect(fixedCmp.resolved.map((r) => r.topicId)).toEqual(['frac.common-denominator']);
+    expect(fixedCmp.remaining).toHaveLength(0);
+
+    const stillBroken = runSimulatedStudent(
+      dataset,
+      'func.intersection-application',
+      ['frac.common-denominator'],
+      exposureOf(seen),
+    );
+    const brokenCmp = compareWithPreviousReport(before, stillBroken.report)!;
+    expect(brokenCmp.remaining.map((r) => r.topicId)).toEqual(['frac.common-denominator']);
+    expect(brokenCmp.resolved).toHaveLength(0);
+
+    const otherEntry = runSimulatedStudent(dataset, 'eng.object-clause', []).report;
+    expect(compareWithPreviousReport(before, otherEntry)).toBeNull();
   });
 });
 

@@ -7,6 +7,7 @@ import { getMinimalWeakFrontier } from './engine.ts';
 import {
   buildIndexedGraph,
   getProperHardAncestors,
+  selectRetestQuestions,
   topologicalSortSubset,
 } from './graph.ts';
 import type {
@@ -149,6 +150,62 @@ export function formatCorrectAnswer(question: Question): string {
       return `${stepTag}；正确订正为 ${opt ? `${opt.key}. ${opt.label}` : question.correct_option}`;
     }
   }
+}
+
+export interface RootProgressItem {
+  topicId: string;
+  topicName: string;
+}
+
+/** How the root weaknesses found by an earlier report on the same entry look in a newer report. */
+export interface RootProgressComparison {
+  previousReportId: string;
+  previousGeneratedAtIso: string;
+  /** Old roots now confirmed mastered (directly, or pruned because a later topic was mastered). */
+  resolved: RootProgressItem[];
+  /** Old roots still weak or unstable this time. */
+  remaining: RootProgressItem[];
+  /** Old roots the new diagnosis did not reach (e.g. stopped early). */
+  unchecked: RootProgressItem[];
+}
+
+export function compareWithPreviousReport(
+  previous: DiagnosticReport,
+  current: DiagnosticReport,
+): RootProgressComparison | null {
+  if (previous.entryTopicId !== current.entryTopicId || previous.rootWeakTopicIds.length === 0) {
+    return null;
+  }
+  const masteredNow = new Set([...current.masteredTopicIds, ...current.inferredMasteredTopicIds]);
+  const stillWeakNow = new Set([
+    ...current.rootWeakTopicIds,
+    ...current.weakTopicIds,
+    ...current.unstableTopicIds,
+  ]);
+  const nameOf = (id: string) =>
+    previous.traceNodes.find((n) => n.topicId === id)?.name ??
+    previous.remediationSteps.find((s) => s.topicId === id)?.topicName ??
+    id;
+
+  const comparison: RootProgressComparison = {
+    previousReportId: previous.reportId,
+    previousGeneratedAtIso: previous.generatedAtIso,
+    resolved: [],
+    remaining: [],
+    unchecked: [],
+  };
+  for (const id of previous.rootWeakTopicIds) {
+    const item = { topicId: id, topicName: nameOf(id) };
+    // Mastering a later topic prunes its hard ancestors to inferred_mastered, so those count as fixed too.
+    if (masteredNow.has(id)) {
+      comparison.resolved.push(item);
+    } else if (stillWeakNow.has(id)) {
+      comparison.remaining.push(item);
+    } else {
+      comparison.unchecked.push(item);
+    }
+  }
+  return comparison;
 }
 
 export function buildDiagnosticReport(
@@ -401,13 +458,18 @@ export function buildDiagnosticReport(
   }
 
   const orderedRemediationIds = topologicalSortSubset(graph, remediationCandidateSet);
+  const askedInSession = new Set(session.answers.map((a) => a.questionId));
   const remediationSteps: RemediationStep[] = orderedRemediationIds.map((id, idx) => {
     const topic = graph.topics.get(id)!;
     const pair = graph.questionsByTopic.get(id)!;
     const st = effectiveStatus.get(id)!;
 
-    // Prefer the 3rd 'practice' question so post-study verification uses a fresh unseen question!
-    const retestQ = pair.extras[0] ?? pair.confirm;
+    // Verify with a question the child has not seen in this diagnosis (nor, if possible, before).
+    const { retest: retestQ, alternates } = selectRetestQuestions(
+      pair,
+      askedInSession,
+      session.questionExposure,
+    );
 
     const outHard = graph.outgoingHard.get(id) ?? [];
     const relevantEdge = outHard.find((d) => remediationCandidateSet.has(d.to));
@@ -442,6 +504,7 @@ export function buildDiagnosticReport(
       retestQuestionAnswerLabel: formatCorrectAnswer(retestQ),
       retestQuestionExplanation: retestQ.explanation,
       retestQuestionCoreUnderstanding: retestQ.core_understanding,
+      retestAlternateIds: alternates.map((q) => q.id),
       verify: topic.verify,
     };
   });

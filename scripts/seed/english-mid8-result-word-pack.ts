@@ -23,50 +23,50 @@ const TOPICS: Topic[] = [
       '能剥离 that 从句按中心词直接选出 so / such（严防不可数名词前多加 a，遇数量四词强制改用 so），准确完成 too...to（不重复尾宾 it）与 adj. + enough to do（enough 必后置）及 in order to 转换',
     study_guide: {
       concept_plain:
-        "so…that 和 such…that 都表示“如此……以至于……”：so 后面接形容词或副词；such 后面接名词（可数名词单数前加 a/an，不可数名词和复数名词前不加）。但名词前有 many、much、few、little（表示数量）时，要用 so（如 so little time）；little 表示“小的”时仍用 such（such little sheep）。“太……而不能……”可以改写成 too…to do 或 not + 形容词 + enough to do。so that 表示目的（“为了”），相当于 in order to do。",
+        "“太晚了，结果没赶上车”和“早点出门，为了赶上车”有什么不同？前一句说发生了什么结果，后一句说为什么这样做。英语常用 so...that 或 such...that 说结果，用 so that 或 in order to 说目的。改写句子时，要看清谁做动作，别把意思改反了。",
       core_rules: [
-        '中心词判据公式：so + adj./adv. + that（或 so + adj. + a/an + 单数名词）；such + a/an + adj. + 单数名词 + that，such + adj. + 不可数/复数名词 + that（严禁加 a！）。',
-        '“两多两少”特例规则：名词前有 many / much / few / little 表“数量多少”时一律用 so 绝不用 such；仅当 little 表“小的/年幼的”（如 such little sheep）时仍用 such。',
-        '否定结果三向转换：so + adj. + that + 主语 + can’t/couldn’t + do ⇄ too + adj. + (for sb) + to do（不加 not，逻辑宾语同主语时删去尾宾 it）⇄ not + 反义形容词 + enough + (for sb) + to do（enough 必放形容词后！）。',
-        '分家表结果、连写表目的：so ... that ... 中间夹词表“如此……以至于……”（结果）；so that 连写表“为了、以便”（目的，从句常含 can/could/will，等价于 in order to do）。',
+        'so 后常接形容词或副词，如 so cold。such 后常接名词短语，如 such a cold day。也可以说 so cold a day。',
+        'many、much、few、little 表示数量多少时用 so，如 so little time。little 表示“小的”时，可以说 such little sheep。',
+        'too...to 表示“太……而不能……”，not...enough to 表示“不够……去做”。比如 too young 可以换成 not old enough。',
+        '说目的时，so that 后面接句子，如 so that I can see。in order to 后接动词原形，如 in order to see，否定用 in order not to。',
       ],
       steps: [
-        '第一步遮住 that 从句找中心词：看 that 前面被修饰部分的终点——落在形容词或副词上填 so（注意“so + adj. + a/an + 单数名词”语序）；落在名词上准备填 such，并核查不可数名词（weather, advice, music）前绝不能有 a/an。',
-        '第二步扫描“两多两少”拦截器：一旦名词前出现 many / much / few / little，立即判断词义——表“多少”强制填 so（so much homework, so little time）；表“体型小或年纪小”才填 such（such little children）。',
-        '第三步三向转换核查三件事：① 原形容词变 not...enough 时必须换成反义词，且 enough 放在形容词后面（old enough）；② 主从句主语不一致时必须补 for sb；③ 不定式的逻辑宾语若就是句子主语，句末绝不能再写 it。',
-        '第四步辨认目的状语从句：见到连写的 so that 且从句含 can / could / will / may / wouldn’t 时，按“为了”理解；主从句主语一致时可同义替换为 in order (not) to + 动词原形。',
+        '第一步：读前后两部分，想想后面说的是结果，还是做事的目的。',
+        '第二步：看空后面是形容词、名词短语还是表示多少的词。名词还要分清能不能数，是单数还是复数。',
+        '第三步：改成 too...to 或 not...enough to 时，想想谁做动作。需要说清是谁时，用 for 加人。',
+        '第四步：检查 enough 是不是在形容词后面。再看看句首说的东西是不是动作的对象，如果是，就不再重复 it。',
       ],
       pitfall:
-        '四大高频丢分错误：① 在不可数名词前画蛇添足写成 such a fine weather；② 忘记数量词特例写成 such much homework 或 such little time；③ 把 enough 放到形容词前面写成 enough old；④ 简单句转换句末多留代词写成 The box is too heavy for me to carry it。',
+        '把“太小”改成“不够大”要换形容词，还要说 old enough，不说 enough old。改写时别把介词和 it 一起删掉，如椅子太小不能坐，仍要用 sit on。',
       parent_tip:
-        "问孩子：“这么少的时间”和“这么小的羊”分别用 so 还是 such？（so little time，这里 little 表示数量少；such little sheep，这里 little 表示个头小）能说出理由，说明最容易错的特殊情况掌握了。",
+        "请孩子把“这箱子太重，我提不动”换成“这箱子不够轻，我提不动”。能说出 too heavy for me to lift 和 not light enough for me to lift，并解释 lift 后不用再加 it 就好。",
       worked_example: {
         problem:
-          '按要求完成填空与同义句转换：① There was ______ (so / such) much noise outside that Leo couldn’t fall asleep. ② Ms. Wang gave us ______ (such / such a) helpful advice that we solved the conflict quickly. ③ 同义句改写：The puzzle was so difficult that little Tim couldn’t work it out. → The puzzle was ______ difficult ______ little Tim ______ work out.',
+          '按要求完成填空与同义句转换：① There was ______ (so / such) much noise outside that Leo couldn’t fall asleep. ② Ms. Wang gave us ______ (such / such a) helpful advice that we solved the conflict quickly. ③ The puzzle was so difficult that little Tim couldn’t work it out. → The puzzle was ______ difficult ______ little Tim ______ work out.',
         walkthrough: [
-          '审第 ① 题：that 前中心词虽是不可数名词 noise，但前面有表示“数量多”的 much，触发“两多两少归 so”规则 → 填 so。',
-          '审第 ② 题：that 前中心词是 advice（建议），属于高频不可数名词，前面没有数量词，不能加不定冠词 a → 填 such。',
-          '审第 ③ 题：so + adj. + that...couldn’t 转换为简单句 too...to 结构；原句主语是 The puzzle，从句主语是 little Tim，主语不同需用 for 引出逻辑主语（for little Tim），后接 to work out。',
-          '尾宾复查：第 ③ 题不定式 to work out 的逻辑宾语就是主语 The puzzle，简单句末尾绝不能再抄原从句的 it，验证无误。',
+          '第一步：much noise 说噪声多，much 表示数量，前面用 so。',
+          '第二步：advice 是不可数名词，前面不能加 a。说 such helpful advice，填 such。',
+          '第三步：题太难，蒂姆做不出来。用 too difficult 表示太难，用 for little Tim 说明谁做题。',
+          '第四步：最后接 to work out。要解的题就是句首的 The puzzle，不用再加 it。',
         ],
-        answer: '① so　② such　③ too; for; to（句末严禁保留 it）',
+        answer: '① so　② such　③ too; for; to（句末不再加 it）',
       },
       mistake_contrast: {
         wrong: 'The suitcase is too heavy for my grandma to lift it, because she isn’t enough strong.',
         correct: 'The suitcase is too heavy for my grandma to lift, because she isn’t strong enough.',
         analysis:
-          '一句踩中两大核心易错点：① too...to 简单句中，不定式 to lift 的逻辑宾语已经是主语 The suitcase，句末再写 it 造成宾语重复，必须删去；② enough 修饰形容词或副词时必须后置，应说 strong enough 而绝不能说 enough strong。',
+          '提的是句首的 suitcase，lift 后再加 it 就重复了。enough 修饰 strong，要放在后面，写成 strong enough。',
       },
       quick_checks: [
         {
-          question: '为什么说“such fine weather”不能加 a，而改成“so fine a day”又必须有 a 且放在 fine 后面？',
+          question: '为什么 such fine weather 没有 a，而 so fine a day 里有 a？',
           answer:
-            '因为 weather 是不可数名词，用 such 修饰时绝不能加 a；而 day 是可数名词单数，必须带冠词 a，且用 so 时只能套用“so + 形容词 + a/an + 单数名词”结构（等价于 such a fine day）。',
+            'weather 不可数，day 是可数名词单数。用 so 时，形容词 fine 要放在 a 前面。',
         },
         {
-          question: '“He got up early so that he could catch the train.”里的 so that 是结果还是目的？能换成什么简单句结构？',
+          question: 'He got up early so that he could catch the train. 是说结果还是目的？还能怎么说？',
           answer:
-            '连在一起的 so that 搭配 could 表示“为了赶上火车”，引导目的状语从句；因主从句主语都是 He，可同义替换为 He got up early in order to catch the train。',
+            '早点起床是为了赶火车，说的是目的。也可以说 He got up early in order to catch the train.',
         },
       ],
     },
@@ -87,31 +87,31 @@ const TOPICS: Topic[] = [
       '破除“物用 -ing、人用 -ed”死板规则（能准确区分 a boring speaker 与 an excited voice），语法填空先析句子成分定词性、再判正反逻辑选前缀，零拼写失误写出 truly / terribly / happily / safety / decision 并识破 friendly 等 -ly 形容词',
     study_guide: {
       concept_plain:
-        "由表示情感的动词变来的形容词有两种：-ing 形式表示“令人……的”，可以修饰事物或人（a boring speech、a boring speaker）；-ed 形式表示“（人）感到……的”，修饰人或人的表情、声音等（an excited look、an excited voice）。构词法方面：后缀常常改变词性，如 -ment、-tion、-ness、-ty 构成名词，-ful、-less、-y、-al、-ous 构成形容词，-ly 构成副词；前缀 un-、im-、in-、dis- 等通常只改变词义（变成相反意思），不改变词性。",
+        "一场演出让你兴奋，可以说 The show is exciting. 你自己觉得兴奋，则说 I’m excited. 两个词都从 excite 变来，意思却不同。做词形填空时，先看这句话想说什么，再看空里需要名词、形容词还是副词。",
       core_rules: [
-        '-ing / -ed 判据：表示“令人……的”用 -ing（amazing news，a tiring trip，a boring speaker）；表示“（人）感到……的”用 -ed（feel relaxed，且修饰人的 look / voice / smile / expression 一律用 -ed！）。',
-        '名形派生高频后缀：动/形变名词认准 -ment（achievement）、-tion/-sion（invention, decision）、-ness（kindness）、-ty（safety）；名变形认准 -ful/-less（careful/careless）、-y（lucky, healthy）、-al（traditional）、-ous（dangerous）。',
-        '形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；辅音字母 + le 结尾（如 -ble/-ple/-tle）去 e 改 y（terribly, possibly, comfortably, simply, gently）；初中最常考的去 e 特例是 true → truly（另有 whole → wholly、due → duly）！',
-        '“假副词”与反义前缀警报：friendly / lovely / lonely / lively / daily 虽以 -ly 结尾却是纯正形容词（绝不能直接修饰实义动词）；高频否定前缀牢记 unhappy、impolite / impossible、dishonest、incorrect。',
+        '表示感受时，-ing 常表示“令人……”，-ed 常表示“感到……”。声音和表情也能流露人的感受，如 an excited voice。',
+        '形容词可以修饰名词，如 friendly volunteers。副词可以修饰动作或形容词，如 smile happily 和 truly proud。',
+        '变副词时，polite 直接加 -ly，true 去掉 e 再加 -ly。happy 要把 y 换成 i 再加 -ly，possible 则把 e 换成 y，写成 possibly。',
+        '词尾能让词性改变，如 achieve 加 -ment 变成名词 achievement。词头能让意思改变，如 honest 加 dis- 变成 dishonest（不诚实的）。',
       ],
       steps: [
-        '第一步剥句子骨架定词性：看空格担当的成分——冠词/物主代词/介词后缺主语或宾语填名词；系动词（be/feel/look/seem）后或名词前作定表填形容词；修饰实义动词、形容词或放句首修饰全句填副词。',
-        '第二步遇情感词追问“散发还是感受”：切忌一见人就填 -ed、一见物就填 -ing！问自己它是“令别人产生这种感觉”（填 -ing）还是“人内心的感受或流露在 voice / look 上的情绪”（填 -ed）。',
-        '第三步通读上下文查正负逻辑与单复数：词性确定后，必须找 without / fail / never / but 等线索核对是否要加 un-/im-/in-/dis- 或换 -less 反义词；若填可数名词还要核对单复数。',
-        '第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是辅音 + le（-ble/-ple/-tle）结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”',
+        '第一步：读完整句，先想空里要说的是哪种意思，有没有表示否定的词。',
+        '第二步：看看空前和空后的词，判断是说的是事物的名称、形容人或物，还是说动作怎样做。',
+        '第三步：遇到感受，分清是谁感到怎样，又是什么让人有这种感受。',
+        '第四步：写出新词，检查词头和词尾。再读一遍，看看意思和用法都合不合适。',
       ],
       pitfall:
-        '四大高频失分陷阱：① 把“激动的声音”错写成 an exciting voice（声音流露人的感受应用 excited）；② 拼写错写成 truely、terriblely、heavyly 或 politey；③ 把 friendly / lonely 当副词直接修饰动词（如 treated us friendly）；④ 语法填空中只变了词性却漏加否定前缀（如该填 impossible 却填了 possible）。',
+        '不要按“人还是物”来选 -ed 和 -ing，一个人也能让人觉得无聊，如 a boring speaker。也别把所有以 -ly 结尾的词都当成副词，friendly 和 lively 都能作形容词。',
       parent_tip:
-        "问孩子：“激动的表情”是 exciting look 还是 excited look？（excited look，表情反映的是人的感受）true、terrible、polite 变成副词怎么拼？（truly、terribly、politely）都答对，说明这一节掌握了。",
+        "请孩子用“电影有趣”和“我对电影感兴趣”各说一句。能说出 “The film is interesting.”和“I’m interested in the film.”，并解释谁产生了兴趣，就掌握了。",
       worked_example: {
         problem:
           '用括号内所给单词的适当形式填空：① When Emma heard the ______ (surprise) news, she shouted in an ______ (excite) voice. ② It is ______ (honest) to copy others’ homework, and only hard work can ______ (true) bring progress.',
         walkthrough: [
-          '审第 ① 题两空情感词：第一空修饰 news，指消息本身“令人惊讶的”，填 surprising；第二空修饰人的 voice（嗓音），流露的是 Emma 内心“感到激动的”情绪，不能按“物用 -ing”死套，填 excited。',
-          '审第 ② 题第一空：It is + adj. + to do 句型需要形容词，结合“抄别人作业”的负面语境，需给 honest 加反义前缀 dis- → 填 dishonest。',
-          '审第 ② 题第二空：空格位于情态动词 can 与实义动词 bring 之间，修饰动词 bring 需用副词。',
-          '拼写复查：true 变副词属于必去 e 的特例，写作 truly（绝不可写 truely）。',
+          '第一步：消息让人吃惊，用 surprising 修饰 news。',
+          '第二步：埃玛自己激动，声音里能听出来，所以说 in an excited voice。',
+          '第三步：抄别人的作业是不诚实的。honest 前加 dis-，填 dishonest。',
+          '第四步：最后一空说明努力确实能带来进步，用副词修饰 bring。true 去掉 e 再加 -ly，填 truly。',
         ],
         answer: '① surprising; excited　② dishonest; truly',
       },
@@ -119,18 +119,18 @@ const TOPICS: Topic[] = [
         wrong: 'Our new neighbor greeted us friendly, and we were truely moving by her kindness.',
         correct: 'Our new neighbor greeted us in a friendly way, and we were truly moved by her kindness.',
         analysis:
-          '一句浓缩三处常考错点：① friendly 虽以 -ly 结尾却是形容词而非副词，不能直接修饰动词 greeted，应改为 in a friendly way（或 warmly）；② true 变副词必须去 e 拼作 truly；③ 主语 we 是“感到感动”，应用 -ed 形容词 moved 而非“令人感动的” moving。',
+          'friendly 是形容词，要说 in a friendly way。true 变副词要去掉 e，写 truly。邻居的善意让我们感动，我们是有感受的人，用 moved。',
       },
       quick_checks: [
         {
-          question: '同样修饰人，“Mr. Brown is a boring speaker.”和“Mr. Brown feels bored.”意思有什么本质区别？',
+          question: 'Mr. Brown is a boring speaker. 和 Mr. Brown feels bored. 有什么不同？',
           answer:
-            'a boring speaker 用 -ing 表示“布朗先生讲课枯燥、令听众感到无聊”（描述他带给别人的感受）；feels bored 用 -ed 表示“布朗先生自己内心感到无聊”。',
+            '第一句说布朗先生讲话让听众无聊，第二句说布朗先生自己觉得无聊。',
         },
         {
-          question: '为什么 terrible 和 possible 变副词要去 e 改 y（terribly, possibly），而 polite 和 wide 变副词却保留 e（politely, widely）？',
+          question: 'terrible、possible、polite、wide 变副词时，哪些要去掉 e？',
           answer:
-            '以辅音字母加 -le（如 -ble / -ple / -tle）结尾的形容词变副词时统一去 e 改 y；而一般以“元音 + 辅音 + 不发音 e”结尾的形容词（除 true → truly 等极个别特例外）直接保留 e 加 -ly。',
+            '前两个以辅音字母加 le 结尾，把 e 换成 y，写 terribly、possibly。后两个保留 e，写 politely、widely。',
         },
       ],
     },
@@ -159,7 +159,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: 'such a; so',
-        misconception: 'weather（天气）是不可数名词，前面严禁加不定冠词 a，应直接用零冠词的 such fine weather。',
+        misconception: '想到了 such a fine day，没注意 weather 不像 day 那样能数。',
       },
       {
         key: 'B',
@@ -168,25 +168,25 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label: 'so; such',
-        misconception: '两空恰好颠倒：第一空中心词是名词 weather 应用 such；第二空含表示数量少的 little 必须用 so。',
+        misconception: '只看到 fine 就选 so，又只看到 time 就选 such，漏看了 weather 和 little。',
       },
       {
         key: 'D',
         label: 'such; such',
-        misconception: '忽略了数量词特例：当名词前有 many / much / few / little 表示“多少”时，一律用 so 绝不用 such。',
+        misconception: '以为只要后面有名词就用 such，没注意 little 表示时间少。',
       },
     ],
     correct_option: 'B',
     solving_tip:
-      '先分别找两空后面的中心词 weather 与 time，再重点检查不可数名词冠词禁忌和 little 表示“数量少”的特例。',
+      '先看 weather 能不能按个数，再看 little 说的是大小还是多少。',
     explanation:
-      '① 看第一空：被修饰部分的中心词是名词 weather（天气），属于不可数名词，前面既无数量词也绝不能加不定冠词 a，套用“such + adj. + 不可数名词”结构，填 such（排除 A、C）。② 看第二空：虽然中心词也是不可数名词 time，但前面出现了表示“数量少”的 little（空闲时间太少），触发中考规则“many / much / few / little 表数量多少时一律用 so 不用 such”，填 so（排除 D）。③ 代入复查：such fine weather 与 so little free time that... 语法严丝合缝，故选 B。',
+      '①fine weather 是“好天气”。weather 不可数，不能像 A 那样加 a。这里形容天气好，用 such fine weather，不用 C 的 so。\n②little free time 是“很少的空闲时间”。little 说的是数量少，用 so，不用 D 的 such。\n③天气这么好，空闲时间却少得没法去露营。两空填 such 和 so，选 B。',
     pitfall_summary:
-      '最易顺口误选 such a fine weather（不可数名词加了 a）或看到名词 time 就惯性填 such（漏看前面的数量词 little）。',
+      '看到两个空后都有名词，容易都填 such。第二空要注意 little 表示少。',
     core_understanding:
-      'such 管名词短语（不可数/复数零冠词），但一旦名词前有 many / much / few / little 表数量多少，控制权立刻移交给 so。',
+      'such 常放在名词短语前。many、much、few、little 表示数量多少时，前面用 so。',
     extension_tip:
-      '变式追问：若把第一空改为“______ fine a day”，该填 such 还是 so？答案：填 so（套用“so + 形容词 + a/an + 可数单数”结构，等价于 such a fine day）。',
+      '改成 fine a day，前面用什么？（答：用 so，说 so fine a day，意思和 such a fine day 一样。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'such + adj. + uncountable noun (weather, no article a); so + little (quantity) + uncountable noun (time)',
@@ -203,17 +203,17 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['such'],
     case_sensitive: false,
     placeholder: '请填入 so 或 such',
-    misconception_hint: '仔细看主谓 They are 和复数 sheep：这里的 little 表示“数量少”还是“小小的/年幼的”？',
+    misconception_hint: '如果真要说“这么少的羊”，应该说 so few sheep 还是 so little sheep？',
     solving_tip:
-      '看到 little + 名词不要盲目填 so！先看名词 sheep 的单复数和句意，辨别 little 到底表“数量少”还是“体型小”。',
+      '先看 They are，再试着把 little 译成“少”和“小”。',
     explanation:
-      '① 审主谓与单复数：句首是 They are，说明后面单复同形的 sheep 在此处是可数名词复数（“它们是……”）。② 辨析 little 词义：修饰可数名词复数若想表达“数量少”只能用 few，绝不可能用 little；因此这里的 little 是普通描绘性形容词，意为“小小的、年幼可爱的”（如此小的小绵羊）。③ 套用核心规则：只有当 little 表“数量少”（修饰不可数名词，如 so little water）时才用 so；当 little 表“小的/年幼的”修饰复数名词时，完全遵循“such + adj. + 复数名词 + that”常规结构，故必须填 such。',
+      '①sheep 的单复数写法一样。They are 说明这里说的是好几只羊。\n②要说羊的数量少，用 few sheep。这里用的是 little，所以说的是羊个头小。\n③little 在这里和 small 一样形容大小。说“这么小的羊”用 such little sheep，填 such。',
     pitfall_summary:
-      '机械死记“看见 little 就填 so”，没有区分 little 表“数量少”（加不可数名词用 so）与表“小的”（加名词用 such）。',
+      '看到 little 就写 so，容易把“小羊”读成“很少的羊”。先看后面的名词能不能数。',
     core_understanding:
-      '语法特例看本质语义：只有“数量多少词”（many/much/few/表少量的 little）才归 so，表性状大小的普通形容词修饰名词一律归 such。',
+      'little 表示数量少时用 so little。little 表示小，后接复数名词时可以用 such little。',
     extension_tip:
-      '对比追问：“There is ___ little milk left in the bottle that...”填什么？答案：填 so（milk 不可数，此处 little 表“数量极少”）。',
+      '瓶子里只剩很少的牛奶，写 ___ little milk，填什么？（答：填 so。milk 不可数，little 表示少。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'little meaning small/young before plural countable noun sheep takes such (such little sheep)',
@@ -231,17 +231,17 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: 'so a lively talk; so that',
-        misconception: 'so 搭配单数可数名词时语序必须为“so + 形容词 + a/an + 单数名词”（so lively a talk），a 不能紧跟 so。',
+        misconception: '按 such a lively talk 的顺序写 so，把 a 放在了 lively 前。',
       },
       {
         key: 'B',
         label: 'such lively talk; in order to',
-        misconception: 'give a talk 中的 talk（讲座）为可数单数不能漏掉冠词 a，且 in order to 后不能接完整主谓从句。',
+        misconception: '忘了“一场报告”要有 a，也没注意 to 后已经有 they。',
       },
       {
         key: 'C',
         label: 'so lively a talk; in order to',
-        misconception: 'in order to 后面只能接动词原形，不能引导含主语 they 和情态动词 could 的目的状语从句。',
+        misconception: '第一空对，但把 in order to 和 so that 当成了能直接互换的词。',
       },
       {
         key: 'D',
@@ -250,15 +250,15 @@ const QUESTIONS: Question[] = [
     ],
     correct_option: 'D',
     solving_tip:
-      '第一空核对单数可数名词 talk 在 so 与 such 下的冠词位置，第二空看横线后是“动词原形”还是“主谓完整的从句”。',
+      '第一空看 a 的位置，第二空看后面有没有自己的主语。',
     explanation:
-      '① 审第一空：give a talk（做一场报告）中 talk 是可数名词单数，用 such 应写为 such a lively talk，用 so 则必须把形容词提到冠词前写为 so lively a talk（排除语序错误的 A 和漏掉冠词 a 的 B）。② 审第二空：横线后 they could share the ideas at home 是含主语 they 和情态动词 could 的完整从句，表达“以便他们回家分享观点”的目的；in order to 后只能接动词原形，引导目的状语从句必须用连写的 so that（排除 C）。③ 综合两空，唯一完全正确的是 D。',
+      '①“一场生动的报告”里的 talk 是单数。可以说 such a lively talk 或 so lively a talk。A 把 a 放错了，B 漏了 a。\n②学生做笔记是为了回家分享想法。they could share... 是个完整的句子，前面用 so that。\n③B、C 的 in order to 后要直接接 share，不能接 they could share。两空都对的是 D。',
     pitfall_summary:
-      '一怕把“so + adj. + a/an + n.”记串成“so a + adj. + n.”；二怕只看中文“为了”就不看后面是从句还是动词原形乱选 in order to。',
+      '中文都能说“为了”，但 in order to 后接动词原形，so that 后接一句话。',
     core_understanding:
-      'so lively a talk ≡ such a lively talk；连词 so that + 目的从句（主语 + can/could + do）与短语 in order to + 动词原形分工明确。',
+      'so 后先接形容词再接 a 和单数名词。such 后则先接 a，如 so lively a talk 和 such a lively talk。',
     extension_tip:
-      '变式追问：如何把后半句“so that they could share the ideas”改写为含 in order to 的简单句？答案：in order to share the ideas（主从句主语都是学生时可省主语直接接原形）。',
+      '把 so that they could share the ideas 改成 in order to 开头呢？（答：in order to share the ideas。做笔记和分享想法的都是学生。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'so + adj. + a + singular noun (so lively a talk) + that result clause; so that + clause with could for purpose',
@@ -275,17 +275,17 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['old enough'],
     case_sensitive: false,
     placeholder: '请填入两个英文单词（如 tall enough）',
-    misconception_hint: 'so + adj. + that...can’t 变 isn’t...to do 时：形容词要不要变反义词？enough 放在形容词前还是后？',
+    misconception_hint: '想想“不够大”和“不够小”哪一个才是年纪太小。',
     solving_tip:
-      '看到原句 so young that...can’t 变否定简单句 isn’t...to do，牢记两步动作：“原形容词翻反义 + enough 站后面”。',
+      '先把“太小了”换个说法，注意题里已经有 isn’t。',
     explanation:
-      '① 分析原句语义：“表弟太小了，以至于不能骑电动车上学”（so young that he can’t...）。② 转换为 not...enough to do 结构：既然前面已经有了否定词 isn’t（“不够……”），原句的形容词 young（年幼的）就必须转换为反义词 old（年长的），表示“还不够大”。③ 确定 enough 语序：enough 修饰形容词或副词时必须放在被修饰词的后面，绝不能写成 enough old，只能写成 old enough。④ 核对主语：主从句主语均为 My cousin / he，无需额外添加 for sb，故填 old enough。',
+      '①原句说表弟年纪太小，不能骑电动车上学。\n②换成“不够……”来表达，就是年纪还不够大。young 要换成 old。\n③enough 修饰 old，放在它后面，写 old enough。\n④说的都是表弟，不必再加 for him。两空填 old enough。',
     pitfall_summary:
-      '常见两种错填：一是忘记把 young 换成反义词写成 young enough（句意变成“不够小”，完全反了）；二是按中文语序错写成 enough old。',
+      '保留 young 就成了“不够年轻”，意思反了。先把整句译一遍再填。',
     core_understanding:
-      '三种等价转换：so young that he can’t do ≡ too young to do ≡ not old enough to do，三句表达同一事实。',
+      '把“太小而不能做”换成“不够大去做”，可以用 not old enough to do。',
     extension_tip:
-      '变式追问：若把这句改成 too...to 结构该怎么说？答案：My cousin is too young to ride an electric bike to school.（注意 too 后保留原词 young，且 to 前不加 not）。',
+      '改用 too...to 怎么说？（答：My cousin is too young to ride an electric bike to school.）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'so young that he can’t do = not old enough to do (antonym adjective old + post-positioned enough)',
@@ -300,17 +300,17 @@ const QUESTIONS: Question[] = [
     prompt:
       '【病句辨析】判断下列同义句改写是否正确：原句“The wooden bookcase was so heavy that Leo couldn’t move it alone.” 改写为简单句：“The wooden bookcase was too heavy for Leo to move it alone.”',
     correct_boolean: false,
-    misconception_hint: '在简单句里，不定式 to move 的逻辑宾语是谁？句末的代词 it 该留还是该删？',
+    misconception_hint: '读 The box is too heavy to carry. 想想 carry 的是什么。',
     solving_tip:
-      '检查 so...that 改写成的 too...to 简单句时，必须盯紧句末有没有和句子主语指代同一个事物的多余宾语代词 it / them。',
+      '先问自己，Leo 搬的是什么？再看改写后还需不需要 it。',
     explanation:
-      '① 对比复合句与简单句骨架：原句是主从复合句，that 引导的是一个独立完整的从句（Leo couldn’t move it alone），从句里的及物动词 move 必须带宾语 it 指代书柜。② 检查改写后的简单句：改写句“The wooden bookcase was too heavy for Leo to move...”只有一套主谓，不定式 to move 的逻辑宾语直接回指整句主语 The wooden bookcase。③ 找出冗余病灶：句末若再保留 it，就相当于对同一个主语重复充当了两次宾语，在英语语法中属于典型的尾宾冗余错误；正确改写必须删去 it，写作“The wooden bookcase was too heavy for Leo to move alone.”，故原改写错误（false）。',
+      '①原句的 that 后是完整的一句话。Leo couldn’t move it alone 中的 it 指木书柜。\n②改成 The wooden bookcase was too heavy for Leo to move...，句首已经说出了 Leo 搬的东西。\n③move 后再加 it 就重复了，所以改写不对。应写 The wooden bookcase was too heavy for Leo to move alone.',
     pitfall_summary:
-      '从复合句改简单句时最容易原封不动照抄从句后半截，把指代主语的 it / them 一并抄下来而浑然不觉。',
+      '别把原句里的 it 原样搬过来。改完要看句首的东西是不是动作的对象。',
     core_understanding:
-      '复合句中 that 从句结构独立必须补齐宾语 it；简单句 too...to / enough to 中主语已兼任不定式的逻辑宾语，绝不重复写代词。',
+      '在 too...for someone to do 里，如果动作的对象就是句子的主语，不再用 it 重复指它。',
     extension_tip:
-      '进阶追问：若原句是“The chair was so small that Grandpa couldn’t sit on it.”，改成 too...to 时介词 on 要删吗？答案：删 it 但必须保留介词 on（too small for Grandpa to sit on），因为 sit 是不及物动词！',
+      '椅子太小，爷爷坐不下，改成 too...to 时 sit on it 怎么变？（答：写 too small for Grandpa to sit on。去掉 it，但要保留 on。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'in S + be + too + adj. + for sb + to do, trailing object pronoun it coreferential with S must be omitted',
@@ -331,7 +331,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'B',
         label: 'Clara set out early this morning in order to she could catch the first ferry.',
-        misconception: 'in order to 中的 to 是不定式符号（构成 in order to do 表目的的不定式短语），后面只能接动词原形 catch；要接完整从句，必须改用连词 so that 或 in order that。',
+        misconception: '只想到 in order to 也表示“为了”，没注意后面有 she could。',
       },
       {
         key: 'C',
@@ -343,17 +343,17 @@ const QUESTIONS: Question[] = [
       },
     ],
     correct_options: ['A', 'C', 'D'],
-    misconception_hint: '逐句核查：数量词 many 用了 so 吗？in order to 后能接句子吗？不及物动词 swim 保留介词并删去 it 了吗？',
+    misconception_hint: '看看 B 里的 to 后面能不能直接读成 to catch。',
     solving_tip:
-      '按“数量词配 so、连词 vs 不定式短语、too...to 尾宾与介词取舍、so that 否定目的”四把标尺逐项过筛。',
+      '看每句说的是结果还是目的，再检查连接词后面跟的是句子还是动词。',
     explanation:
-      '① 核查 A 项：visitors 前有表示“数量多”的 many，遵循“两多两少一律用 so”规则，so many visitors...that... 完全正确。② 核查 B 项：横线后 she could catch the first ferry 是主谓齐全的从句，而 in order to 后只能接动词原形（in order to catch），引导从句应改为 so that，故 B 错误。③ 核查 C 项：too cold for the children to swim in 中，swim 是不及物动词，“在湖水里游泳”必须保留介词 in，且介词 in 的逻辑宾语就是主语 The lake water，句末删去了多余的 it，非常地道正确。④ 核查 D 项：so that 引导目的状语从句，搭配 wouldn’t slip 表示“为了不在湿地上滑倒”，语法与逻辑均正确。综上选 A、C、D。',
+      '①A 说参观的人太多，结果得排队。many 表示数量多，用 so many visitors that...，正确。\n②B 的 she could catch... 是完整的句子，前面要用 so that。用 in order to 就要接 catch。\n③C 说湖水太冷，孩子们不能在里面游泳。swim in 要保留 in，湖水已在句首说过，不用再加 it。\n④D 用 so that he wouldn’t slip 说明爷爷走得慢是为了不滑倒。选 A、C、D。',
     pitfall_summary:
-      '很多同学看到 C 句末以介词 in 结尾觉得“缺了词”不敢选，殊不知 swim in the water 提主语后“留介词、删 it”才是正确写法！',
+      '看到 swim in 结尾可能觉得缺了 it。把句首的 lake water 放回 in 后面，就知道指的是什么了。',
     core_understanding:
-      'too...to 尾宾处理口诀：“及物动词直接删 it（to move），不及物动词留介词删 it（to swim in / to live in）”。',
+      '表示目的时，so that 后接句子，in order to 后接动词原形。',
     extension_tip:
-      '变式追问：如何把 D 项的后半句“so that he wouldn’t slip...”改写为 in order to 的否定形式？答案：in order not to slip on the wet floor（not 必须放在 to 前面！）。',
+      '把 D 的目的改用 in order to 表达呢？（答：in order not to slip on the wet floor。not 放在 to 前。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'A (so many), C (too...to swim in, keeping prep and dropping it), D (so that + wouldn’t purpose) are valid; B misuses in order to + clause',
@@ -375,17 +375,17 @@ const QUESTIONS: Question[] = [
       { id: 's5', label: 'to wear in winter.' },
     ],
     correct_order: ['s2', 's4', 's1', 's3', 's5'],
-    misconception_hint: '重点确定 enough 和形容词 warm 的先后顺序，以及 for sb 与 to do 的标准站位！',
+    misconception_hint: '先把 warm 和 enough 摆好，再问“谁穿这件外套”。',
     solving_tip:
-      '套用否定足够句标准骨架：“主语 + isn’t + 形容词 + enough + for sb + to do”，严防把 enough 放到 warm 前面。',
+      '把中文分成“这件外套”“不够暖和”“给谁穿”“什么时候穿”。',
     explanation:
-      '① 确定句首主系骨架：首字母大写的 s2（This thin coat isn’t）作为主语和否定系动词放第一位。② 排列“形容词 + enough”核心结构：enough 修饰形容词 warm 时必须后置，因此先接 s4（warm），紧接着放 s1（enough），组成 isn’t warm enough。③ 衔接不定式逻辑主语与动作：衣服“对小男孩来说”不够暖，用 s3（for the little boy）引出不定式的逻辑主语，最后接带句号的 s5（to wear in winter.），且 wear 的逻辑宾语就是主语 This thin coat，句末不加 it。④ 连贯通读：This thin coat isn’t warm enough for the little boy to wear in winter. 正确顺序为 s2 → s4 → s1 → s3 → s5。',
+      '①s2 的 This thin coat isn’t 说这件薄外套不够怎样，放在开头。\n②“不够暖和”是 isn’t warm enough。先接 s4 的 warm，再接 s1 的 enough。\n③穿衣服的是小男孩，接 s3 的 for the little boy。最后放 s5 的 “to wear in winter.”，不再加 it。\n④顺序是 s2 → s4 → s1 → s3 → s5。整句是 This thin coat isn’t warm enough for the little boy to wear in winter.',
     pitfall_summary:
-      '受汉语“不够暖和”语序干扰，极易把 s1（enough）排在 s4（warm）前面拼成 isn’t enough warm 的典型中式英语。',
+      '按中文的“够暖和”排成 enough warm 就反了。英语先说 warm。',
     core_understanding:
-      '记住口诀“形副前、名词后”：形容词和副词必须在 enough 前面（warm enough, fast enough），名词通常在 enough 后面（enough time）。',
+      'enough 修饰形容词时放在形容词后面。for 可以引出做动作的人。',
     extension_tip:
-      '同义转换追问：把排好的这句还原成 so...that 复合句怎么说？答案：This coat is so thin that the little boy can’t wear it in winter.（把“薄外套不够暖和”转化为“外套太薄 so thin”，且还原成复合句后从句末尾须补回宾语代词 it。）',
+      '用 so...that 和 thin 怎么说？（答：This coat is so thin that the little boy can’t wear it in winter. 这次从句里要写 it。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'unique valid word order: S + isn’t + adj. (warm) + enough + for sb + to do (s2-s4-s1-s3-s5)',
@@ -430,17 +430,17 @@ const QUESTIONS: Question[] = [
       { left_id: 'L3', right_id: 'R5' },
       { left_id: 'L4', right_id: 'R2' },
     ],
-    misconception_hint: '警惕不可数名词 music 前能不能加 a（排除 R3），以及数量词 few 前必须用哪个词！',
+    misconception_hint: '先比较 music 和 song。哪个能直接在前面加 a？',
     solving_tip:
-      '先按“不可数零冠词”和“数量词归 so”确定 L1、L2，再按“目的接原形”和“结果去尾宾”配齐 L3、L4，顺手排除带冠词陷阱项。',
+      '先看前两句的名词，再找后两句里谁在做动作。',
     explanation:
-      '① L1 配 R4（such）：中心词 music（音乐）是不可数名词，修饰不可数名词不能加不定冠词 a，故淘汰干扰项 R3（such a），选 R4（such）。② L2 配 R1（so）：mistakes 前有表示“数量少”的 few，触发“many / much / few / little 表多少一律用 so”特例，选 R1（so）。③ L3 配 R5（in order to）：原句 so that she can see clearly 是目的状语从句，主从句主语都是 She，浓缩为接动词原形 see 的简单句短语用 R5（in order to）。④ L4 配 R2（too hot for me to drink）：主语 The soup 与从句主语 I 不同需补出 for me，且不定式 to drink 逻辑宾语与主语一致必须删去尾宾 it，选 R2。',
+      '①L1 的 music 不可数，不能用 R3 的 such a。说 such wonderful music，配 R4。\n②L2 的 few 说明错误少，用 so few mistakes，配 R1。\n③L3 说为了看清楚，前后说的是同一个人。see 前可用 in order to，配 R5。\n④L4 说汤太烫，我喝不了。用 for me 说明谁喝，drink 后不重复 it，配 R2 的 too hot for me to drink。',
     pitfall_summary:
-      'R3（such a）是专为忘记 music 不可数的同学设下的诱饵；L2 若不看数量词 few 也会误配 R4（such）。',
+      'a wonderful song 指一首好听的歌，但 music 前不加 a，别把两种说法混了。',
     core_understanding:
-      '一张配对表串起本节四大支柱：不可数名词用 such 零冠词、数量四词强制改用 so、目的从句转 in order to、否定结果转 too...for sb to do（删 it）。',
+      '改写句子时，既要看名词能不能数，也要看动作是谁做的、对象是什么。',
     extension_tip:
-      '变式追问：如果把 L1 的 wonderful music 换成 a wonderful song（或去掉冠词换成 wonderful a song），分别填什么？答案：a wonderful song 前填 such；wonderful a song 前填 so！',
+      'a wonderful song 和 wonderful a song 前各用哪个词？（答：前者用 such，后者用 so。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '1-to-1 scrambled match: L1->R4 (such + uncountable), L2->R1 (so + few), L3->R5 (in order to), L4->R2 (too...for me to drink); R3 distractor',
@@ -481,12 +481,12 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: '第三步应改为：The math riddle wasn’t hard enough for half of the class to solve.',
-        misconception: '转换为 not...enough 时必须使用原词 hard 的反义词 easy，保留 hard 会变成“不够难”，与原意完全相反。',
+        misconception: '记住了 enough 的位置，却没发现“不够难”和“太难”意思相反。',
       },
       {
         key: 'B',
         label: '第三步应改为：The math riddle wasn’t easy enough for half of the class to solve it.',
-        misconception: '虽然纠正了 easy enough 的语序，但句末多加了与主语重复的代词 it，违背了简单句去尾宾原则。',
+        misconception: '觉得 solve 后缺东西，就多加了 it。要解的题已经在句首。',
       },
       {
         key: 'C',
@@ -495,21 +495,21 @@ const QUESTIONS: Question[] = [
       {
         key: 'D',
         label: '第三步应改为：The math riddle wasn’t enough easy that half of the class could solve.',
-        misconception: '既未纠正 enough 修饰形容词必须后置（easy enough）的语序错误，又把简单句不定式混成了 that 从句。',
+        misconception: '照中文顺序写 enough easy，又沿用了原句的 that。',
       },
     ],
     correct_option: 'C',
-    misconception_hint: '仔细检查第二步和第三步：too...to 删 it 对不对？第三步里 enough 和形容词 easy 的位置摆对了吗？',
+    misconception_hint: '比较 old enough 和 enough old，想想 easy 放在哪一边。',
     solving_tip:
-      '按步骤逐一核验三向转换三大规则：“主语不同补 for sb”、“尾宾同主语删 it”、“反义形容词站 enough 前面”。',
+      '先把“太难”换成“不够容易”，再检查 enough 和 it 的位置。',
     explanation:
-      '① 核验第一步与第二步：原句主语 The math riddle 与从句主语 half of the class 不同，转 too...to 时用 for half of the class 引出逻辑主语，且删去了指代主语的尾宾 it，前两步完全正确。② 定位最早错步（step3）：第三步把 hard 换成反义词 easy 的思路是对的，但在排列语序时写成了 enough easy——违反了“enough 修饰形容词或副词时必须后置”的规则！③ 核对订正选项：A 误保留了 hard 导致句意反转；B 在句末画蛇添足恢复了冗余宾语 it；D 语序和句式双错；唯有 C（The math riddle wasn’t easy enough for half of the class to solve.）既用对了反义词 easy、把 enough 放在其后，又保持了去尾宾的规范。',
+      '①题目难，解题的是半个班的同学。前两步用 for half of the class 说明谁解题，去掉 solve 后的 it，都对。\n②第三步把 hard 换成 easy 是对的，但 enough 应放在 easy 后面。\n③A 说“不够难”，意思反了。B 又加了 it，D 仍把 enough 放在前面，还把 to solve 换成了 that 从句。\n④第四步说不用重复 it 没错。最早错在第三步，选 C：The math riddle wasn’t easy enough for half of the class to solve.',
     pitfall_summary:
-      '做三向转换时往往顾头不顾尾：记住了“换反义词 easy”和“删句末 it”，却在最后关头把 easy enough 写反成 enough easy。',
+      '中文说“够容易”，英语的顺序正好相反，要说 easy enough。',
     core_understanding:
-      '否定结果转 not...enough 的三要素缺一不可：① not + 反义形容词；② enough 紧跟反义形容词之后；③ (for sb) + to do（同主语尾宾必删）。',
+      '用 not...enough to 改写“太……而不能……”时，常要换成意思相反的形容词，并把 enough 放在它后面。',
     extension_tip:
-      '变式追问：如果原句是肯定结果“The riddle was so easy that everyone could solve it.”，转成 enough 句型要加 not 或换反义词吗？答案：都不用！直接写 The riddle was easy enough for everyone to solve.',
+      '原句说题目很容易，大家都能解，怎么改？（答：The riddle was easy enough for everyone to solve. 不用加 not，也不用换反义词。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'step1 & step2 valid; step3 puts enough before adjective easy (enough easy -> easy enough, option C)',
@@ -529,12 +529,12 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: 'bored; exciting',
-        misconception: '机械死套“人用 -ed、物用 -ing”导致两空全错：令别人无聊的演讲者用 boring，流露人激动情绪的嗓音用 excited。',
+        misconception: '只按 speaker 是人、voices 是声音来选，没看感受是谁的。',
       },
       {
         key: 'B',
         label: 'boring; exciting',
-        misconception: '第二空修饰人的嗓音（voices），反映的是学生内心“感到激动的”情绪而非“令人激动的”，应填 excited。',
+        misconception: '以为声音就得用 exciting，没看出欢呼声表达的是学生自己的激动。',
       },
       {
         key: 'C',
@@ -543,20 +543,20 @@ const QUESTIONS: Question[] = [
       {
         key: 'D',
         label: 'bored; excited',
-        misconception: 'a bored speaker 意为“自己感到无聊的演讲者”，与后文“做实验受学生欢呼”语境不符，描述人令他人无聊的特质用 boring。',
+        misconception: '以为形容人就用 bored，但这里说的是演讲让听众觉得怎样。',
       },
     ],
     correct_option: 'C',
     solving_tip:
-      '跳出“人 -ed、物 -ing”的粗糙口诀！回归本质追问：第一空是“令听众无聊”还是“自己无聊”？第二空 voices 流露的是谁的情绪？',
+      '每一空都问一句：是让别人有这种感受，还是自己有这种感受？',
     explanation:
-      '① 剖析第一空：虽然被修饰词 speaker（演讲者）是人，但句意是“没人觉得克拉克先生是个讲课枯燥乏味（令听众感到无聊）的演讲者”，描述一个人具有“令他人产生某种感觉”的特质时必须用 -ing 分词形容词 boring（排除 A、D）。② 剖析第二空：虽然被修饰词 voice（嗓音）表面上看是名词“物”，但人的 voice / look / expression / smile / tears 流露的是人内心的主观情绪——学生们自己“感到激动”从而发出激动的欢呼声，因此必须用 -ed 分词形容词 excited（排除 B）。③ 两空合验：a boring speaker 与 in excited voices 均为经典高频搭配，故选 C。',
+      '①没有人觉得克拉克先生讲课让人无聊。这里说听众的感受是演讲者带来的，用 boring。A、D 的 bored 会变成演讲者自己觉得无聊。\n②学生看完实验很激动，欢呼声流露出这种感受，要用 excited。B 的 exciting 说的是声音让别人激动。\n③两处是 a boring speaker 和 in excited voices，选 C。',
     pitfall_summary:
-      '只会背“修饰人用 -ed，修饰物用 -ing”的半截口诀，一遇到“修饰人的特质（a boring person）”和“修饰人的表情声音（an excited look/voice）”就全军覆没。',
+      '看到人就用 -ed、看到物就用 -ing，正好会把这两空填反。要看是谁产生了感受。',
     core_understanding:
-      '唯一不败判据看“情绪流向”：向外散发感觉（令人……的）一律用 -ing；内心接收或外露情绪（感到……的）一律用 -ed。',
+      '-ing 形容词常说“令人……”，-ed 形容词常说“感到……”，也能形容流露这种感受的声音或表情。',
     extension_tip:
-      '变式追问：“There was a ___ (surprise) look on Mom’s face when she opened the gift.”填什么？答案：填 surprised（修饰妈妈脸上流露惊讶感受的表情 look，用 -ed）。',
+      '妈妈打开礼物时露出惊讶的表情，a ___ look 填什么？（答：surprised。表情流露出妈妈的惊讶。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'a boring speaker (-ing trait affecting others) vs in excited voices (-ed human emotion reflected in voice)',
@@ -573,17 +573,17 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['truly'],
     case_sensitive: false,
     placeholder: '请填入 true 的正确派生词形',
-    misconception_hint: '空格修饰形容词 proud 需要什么词性？true 变副词时词尾的不发音字母 e 要保留还是去掉？',
+    misconception_hint: 'proud 已经是形容词。试着把 very 放进空里，看这个词起什么作用。',
     solving_tip:
-      '先看句子骨架 are ___ proud（修饰形容词必用副词），再启动“-ly 拼写特例警报”检查词尾字母 e！',
+      '先把空遮住，读一遍 We are proud，看看还缺什么。',
     explanation:
-      '① 判句子成分定词性：主系表骨架 We are proud... 已完整，空格位于系动词 are 与表语形容词 proud 之间，用来修饰形容词 proud（“真正地自豪”），必须将形容词 true 转换为副词。② 查拼写特例规则：绝大多数以不发音 e 结尾的形容词变副词时保留 e 直接加 -ly（如 polite → politely, wide → widely），但 true 是初中最常考的去 e 特例，必须去掉末尾的 e 再加 -ly，写作 truly。③ 核对拼写：严禁写成 truely，唯一正确答案为 truly。',
+      '①We are proud 已经是“我们很自豪”。空里要表达“由衷地”，用副词修饰 proud。\n②true 变副词时，要先去掉末尾的 e，再加 -ly。\n③不是 truely，填 truly。',
     pitfall_summary:
-      '十个写错九个写成 truely！务必把“true → truly（去 e 变副词）”和“true → truth（去 e 加 th 变名词）”打包背死。',
+      '想到 polite 变 politely，就直接在 true 后加 -ly。true 是例外，要去掉 e。',
     core_understanding:
-      '副词不仅修饰动词，也修饰形容词（truly proud）和其他副词；去 e 变副词重点确定 true → truly（以及 whole → wholly）。',
+      '要说明形容词表达的程度，可以用副词，如 truly proud（由衷地自豪）。',
     extension_tip:
-      '拓展追问：若句型改为“Tell me the ______ (true) about what happened.”，该填什么？答案：填名词 truth（定冠词 the 后作宾语用名词）。',
+      'Tell me the ___ about what happened. 用 true 的什么形式？（答：名词 truth，意思是“真相”。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'adverb modifying adjective proud: true drops silent e before -ly -> truly',
@@ -605,30 +605,30 @@ const QUESTIONS: Question[] = [
       {
         key: 'B',
         label: 'friendly; polite; safe',
-        misconception: '第二空修饰实义动词 greeted 必须用副词 politely；第三空作介词 about 的宾语需用名词 safety 而非形容词 safe。',
+        misconception: '觉得 polite 和 safe 意思合适就填了，没看前者要修饰动作，后者要表示“安全”这件事。',
       },
       {
         key: 'C',
         label: 'friend; politey; safety',
-        misconception: '第一空修饰名词词组需用形容词 friendly；第二空 polite 变副词保留 e 直接加 -ly（politely），不能去 e。',
+        misconception: '把“友好的”写成“朋友”，又把 politely 漏写了一个 l。',
       },
       {
         key: 'D',
         label: 'friendly; friendly; safely',
-        misconception: '第二空把形容词 friendly 误作副词直接修饰动词 greeted；第三空介词 about 后缺名词 safety 而非副词 safely。',
+        misconception: '看到 friendly、safely 都以 -ly 结尾，就以为它们可以放在后两空。',
       },
     ],
     correct_option: 'A',
     solving_tip:
-      '按句子骨架逐空定词性：第一空修饰名词 volunteers（需形容词），第二空修饰动词 greeted（需副词），第三空在介词后作宾语（需名词）。',
+      '先看每个空和哪个词连在一起：volunteers、greeted 还是 road。',
     explanation:
-      '① 第一空定语位：位于冠词 The 与名词词组 traffic volunteers 之间作定语，需用形容词；friendly（友好的）虽以 -ly 结尾却是地道形容词（排除填名词 friend 的 C）。② 第二空状语位：修饰实义动词 greeted（问候），需用副词；friendly 是形容词绝不能直接修饰动词（排除 D），且 polite 变副词必须保留词尾 e 直接加 -ly 写作 politely（排除 B、C）。③ 第三空介词宾语位：介词 about 后需要名词核心词，road safety 意为“道路安全”，形容词 safe 变名词直接加 -ty 为 safety（印证排除 B、D）。综上选 A。',
+      '①第一空说志愿者很友好，用形容词 friendly。C 的 friend 是名词，表示朋友。\n②第二空说怎样打招呼，用副词 politely。B 的 polite 和 D 的 friendly 是形容词，C 的 politey 拼错了。\n③第三空是“道路安全”，用名词 safety。B 的 safe 是形容词，D 的 safely 是副词。\n④三个词是 friendly、politely、safety，选 A。',
     pitfall_summary:
-      '最易犯下两个连环错误：一是看到 friendly 以 -ly 结尾就误当成副词修饰 greeted；二是把 safe 的名词 safety 与副词 safely 混用。',
+      'friendly 虽然以 -ly 结尾，却形容人友好，不能直接当副词修饰 greeted。',
     core_understanding:
-      '“名词 + ly → 形容词”（friend→friendly, love→lovely, day→daily）；“形容词 + ly → 副词”（polite→politely, safe→safely）。',
+      '先看句子需要什么：形容人用形容词，说动作怎样做常用副词，给事物起名用名词。',
     extension_tip:
-      '变式追问：如果第三空所在句改为“The volunteers helped the pupils cross the road ______ (safe).”，该填什么？答案：填副词 safely（此时句中宾语 the road 已完整，空格修饰动词 cross）。',
+      'cross the road ___ 要表达“安全地过马路”，填什么？（答：safely，说明怎样过马路。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'friendly (adj before noun), politely (adv keeping e modifying verb greeted), safety (noun after preposition about)',
@@ -645,17 +645,17 @@ const QUESTIONS: Question[] = [
     accepted_answers: ['impossible'],
     case_sensitive: false,
     placeholder: '请同时核对词性与正反词义前缀',
-    misconception_hint: '看句首 Without clean drinking water（没有干净饮用水）：徒步穿越沙漠是“可能的”还是“不可能的”？p 开头加什么否定前缀？',
+    misconception_hint: '把 Without 换成 With，想一想整句话的意思会怎么变。',
     solving_tip:
-      '语法填空给形容词原形却还要变形时，如果空格本身就是形容词表语位，90% 考的是比较等级或“结合语境加否定反义前缀”！',
+      '先读 Without 后面少了哪些条件，再判断穿越沙漠可不可行。',
     explanation:
-      '① 判句子成分定词性：主句为“it was + 形容词 + for sb + to do”经典结构，空格位于系动词 was 后作表语，词性依然是形容词（不能盲目变成副词 possibly）。② 抓上下文逻辑信号：句首介词短语 Without clean drinking water and teamwork（没有干净的饮用水和团队合作）给出了强烈的否定前提——在这种条件下徒步穿越沙漠是“不可能的”。③ 匹配正确否定前缀：以字母 m 或 p 开头的常见形容词（如 polite, possible, patient）加否定前缀时，通常用 im- 而非 un- 或 in-，故 possible 变为反义形容词 impossible。',
+      '①在 it was...for the explorers to cross... 中，空里用形容词说明这件事是否可能。\n②没有干净的饮用水，也没有团队合作，徒步穿过沙漠是不可能的。\n③possible 前加表示否定的 im-，填 impossible。',
     pitfall_summary:
-      '很多同学一见括号给 possible 就条件反射填副词 possibly，既没看 was 后需要形容词作表语，又漏读了句首 Without 的反向语境！',
+      '只看 was 就照抄 possible，句意会反过来。别漏掉开头的 Without。',
     core_understanding:
-      '语法填空“括号给形容词，空格仍需形容词”时，立即启动反义前缀雷达（unhappy / impolite / impossible / dishonest / incorrect）。',
+      '变词形时既要看词性，也要看意思。possible 和 impossible 都是形容词，意思相反。',
     extension_tip:
-      '变式追问：如果把题干改为“Could you ______ (possible) lend me your compass for an hour?”，该填什么？答案：填副词 possibly（情态动词后修饰动词 lend 表委婉请求“能不能烦请……”）。',
+      'Could you ___ lend me your compass? 用 possible 的什么形式来委婉请求？（答：possibly。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'predicate adjective in "it was + adj. + for sb to do" under negative condition "Without..." requires antonym prefix im- -> impossible',
@@ -670,17 +670,17 @@ const QUESTIONS: Question[] = [
     prompt:
       '【判断正误】判断下列构词规律总结是否完全正确：“comfortable 和 gentle 变副词时都要去掉词尾 e 改 y（写作 comfortably、gently），而 wide 变副词保留 e（写作 widely）；lively 和 lonely 虽然以 -ly 结尾，但它们都是形容词而不是副词。”',
     correct_boolean: true,
-    misconception_hint: '逐条核对：-ble/-tle 结尾变副词怎么变？wide 变 widely 去不去 e？lively 和 lonely 是什么词性？',
+    misconception_hint: '想想 friendly 和 lovely 能不能直接形容人，再看看 lively 和 lonely。',
     solving_tip:
-      '把题干拆成三小段逐一用构词法规则过筛：① -ble/-tle 变副词；② wide 变副词；③ lively / lonely 的真实词性。',
+      '分开检查三个地方：以 -le 结尾的词、wide 和两个已有 -ly 的词。',
     explanation:
-      '① 核验第一段（辅音 + le 结尾变副词）：comfortable、terrible、possible、gentle、simple 等以“辅音字母 + le”结尾的形容词变副词时，统一去掉词尾不发音的 e 并改为 y（comfortably, gently），完全正确。② 核验第二段（一般不发音 e 结尾变副词）：wide 与 polite 一样，不属于去 e 特例，直接保留 e 加 -ly 写作 widely（意为“广泛地”），完全正确。③ 核验第三段（-ly 结尾的形容词）：lively（充满活力的、生机勃勃的）和 lonely（孤独的、寂寞的）与 friendly、lovely 一样，词尾虽是 -ly，词性却是纯正的形容词（如 a lively class, feel lonely），绝不是副词，完全正确。三段全对，故判断为 true。',
+      '①comfortable 和 gentle 变副词时，把末尾的 e 换成 y，得到 comfortably 和 gently，正确。\n②wide 变成表示“广泛地”的副词时保留 e，写 widely，也对。\n③lively 形容活泼，lonely 形容孤独，如 a lively class 和 feel lonely。两个都是形容词，所以题目的说法正确。',
     pitfall_summary:
-      '容易误以为 gentle 变副词是 gentlely，或者把 lively（生机勃勃的）误当成副词而错判为 false。',
+      '别看到 -ly 就认作副词。试着读 a lively class，lively 说的是这个班怎么样。',
     core_understanding:
-      '-ly 拼写与词性双保险：辅音+le 去 e 改 y（comfortably / gently），true 去 e（truly），其余常保 e（widely / politely）；五大“-ly 形容词”（friendly/lovely/lonely/lively/daily）牢记在心。',
+      '词尾能帮我们猜词性，但还要看这个词在句子里做什么。',
     extension_tip:
-      '辨析追问：alone 和 lonely 怎么分工？答案：lonely 是表主观心理“感到孤独的”形容词（也可作定语 a lonely village）；alone 强调客观“独自一人”（可作表语形容词 live alone 用作副词）。',
+      'lonely 和 alone 有什么不同？（答：lonely 常说心里孤独，alone 说独自一人。一个人待着不一定觉得孤独。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'comfortably & gently (-le -> -ly), widely (keeps e), and lively & lonely (-ly adjectives, not adverbs) are all 100% accurate',
@@ -697,7 +697,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: 'It snowed heavyly (heavy) all night, so the mountain path was closed.',
-        misconception: 'heavy 以“辅音字母 v + y”结尾，变副词时必须先把 y 改为 i 再加 -ly，正确拼写应为 heavily。',
+        misconception: '知道要用副词，直接给 heavy 加了 -ly，没把 y 改成 i。',
       },
       {
         key: 'B',
@@ -706,7 +706,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label: 'Customers will never return to a unhonest (honest) shop that sells fake goods.',
-        misconception: 'honest 的否定反义前缀是 dis- 而非 un-（应写为 dishonest，且前面冠词为 a dishonest shop）。',
+        misconception: '见过 unhappy，就以为 honest 也加 un-。',
       },
       {
         key: 'D',
@@ -714,17 +714,17 @@ const QUESTIONS: Question[] = [
       },
     ],
     correct_options: ['B', 'D'],
-    misconception_hint: '重点复查辅音字母+y变副词拼写（heavy）、动变名特殊拼写（decide）以及反义前缀搭配（honest vs correct）！',
+    misconception_hint: '先把 heavy 和 happy 的词尾比一比，再回想“不诚实的”怎么说。',
     solving_tip:
-      '一查词性是否匹配句中成分，二查特殊拼写变形（辅音+y、-de 变 -sion）和专属反义前缀（dis- / in- / un- / im-）有没有张冠李戴。',
+      '先看空里的词用来做什么，再逐个检查拼写。',
     explanation:
-      '① 排查 A 项：修饰实义动词 snowed 用副词思路正确，但 heavy 以“辅音字母 v + y”结尾，必须改 y 为 i 再加 -ly（heavily），写成 heavyly 拼写错误。② 核验 B 项：a calm ___ 作动名词 Making 的宾语需填单数可数名词，动词 decide 变名词需去掉 -de 改为 -sion，拼作 decision，完全正确。③ 排查 C 项：修饰名词 shop 需反义形容词“不诚实的”，但 honest 的否定前缀固定为 dis-（dishonest），英语中没有 unhonest 这个词，故 C 错误。④ 核验 D 项：第一处修饰名词词组 Chinese art 用名词 tradition 加 -al 变形容词 traditional；第二处“认为它过时是不正确的”给 correct 加前缀 in- 变反义形容词 incorrect，两处皆完全正确。故选 B、D。',
+      '①A 用副词说明雪下得大，heavy 要先把 y 变成 i 再加 -ly，写 heavily，不是 heavyly。\n②B 的 a calm decision 表示“一个冷静的决定”。decide 变名词 decision，正确。\n③C 说卖假货的店不诚实，honest 的反义词是 dishonest，不是 unhonest。\n④D 的 traditional 表示“传统的”，incorrect 表示“不正确的”，都对。选 B、D。',
     pitfall_summary:
-      '最易错把 decide 的名词拼成 decition（应为 decision），或把所有否定前缀一股脑全加 un- 而写出 unhonest、uncorrect、unpolite。',
+      '知道要表达否定也不能一律加 un-。把 honest 和 dishonest 成对记。',
     core_understanding:
-      '高频专属词缀成组记：decide → decision，invent → invention；unhappy，impolite / impossible，dishonest / dislike，incorrect / inexpensive。',
+      '给词加前缀可以改变意思，换词尾常能改变词性，如 correct 变 incorrect，tradition 变 traditional。',
     extension_tip:
-      '变式追问：如果 B 项括号给的是形容词 kind（“感谢她的善良” thank her for her ___），该填什么？答案：填不可数抽象名词 kindness（形 + -ness → 名词）。',
+      '“感谢她的善良”中 thank her for her ___ 填 kind 的什么形式？（答：填名词 kindness。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'B (decide -> decision) and D (tradition -> traditional, correct -> incorrect) are valid; A misspells heavily, C misuses unhonest for dishonest',
@@ -746,17 +746,17 @@ const QUESTIONS: Question[] = [
       { id: 's5', label: 'the lively eighth-graders.' },
     ],
     correct_order: ['s2', 's1', 's3', 's4', 's5'],
-    misconception_hint: '先找大写开头的主语，再接“系动词 + 副词 truly + -ed 形容词 surprised”，然后搭配固定介词 at + 名词 invention！',
+    misconception_hint: '先问“老师对什么感到惊讶”，再问“发明是谁做的”。',
     solving_tip:
-      '利用词性与搭配锁链推进：主语名词短语 → be + 副词 + -ed 表语形容词 → 固定搭配 at + 名词 → 过去分词后置定语 made by + 动作执行者。',
+      '先找谁感到惊讶，再找让老师惊讶的是什么。',
     explanation:
-      '① 确定句首主语：唯一首字母大写的 s2（Our science teacher）放在第 1 位作主语。② 衔接系表谓语：老师内心“真正感到惊讶”，用副词 truly 修饰 -ed 分词形容词 surprised，因此第 2 位接 s1（was truly surprised）。③ 搭配固定介词宾语：“对某项创意发明感到惊讶”用固定搭配 be surprised at + 名词（invent → invention），故第 3 位接 s3（at the creative invention）。④ 接后置分词定语与句尾：发明“由……制作”，第 4 位接 s4（made by），介词 by 后紧接带句号的动作发出者 s5（the lively eighth-graders.，注意 lively 是形容词修饰名词 eighth-graders）。⑤ 完整句子：Our science teacher was truly surprised at the creative invention made by the lively eighth-graders.（s2 → s1 → s3 → s4 → s5）。',
+      '①s2 的 Our science teacher 是感到惊讶的人，放在开头。\n②接 s1 的 was truly surprised，truly 说明老师确实感到惊讶。\n③对什么感到惊讶用 be surprised at，接 s3 的 at the creative invention。\n④发明是学生做的，先放 s4 的 made by，再放 s5 的 “the lively eighth-graders.”。lively 形容学生活泼。\n⑤顺序是 s2 → s1 → s3 → s4 → s5。整句是 Our science teacher was truly surprised at the creative invention made by the lively eighth-graders.',
     pitfall_summary:
-      '一怕不认识 be surprised at 固定搭配而乱排介词短语位置；二怕看到 lively 以 -ly 结尾误以为是副词不敢跟在冠词 the 后面修饰名词。',
+      '别把 made by 直接接在老师后面。学生做出来的是发明，所以 made by 放在 invention 后。',
     core_understanding:
-      '一句融汇四大构词精髓：truly（去 e 副词修形容词）、surprised（-ed 表人的感受）、invention（动变名作介宾）、lively（-ly 形容词作定语）。',
+      'be surprised at 后接让人惊讶的事情。made by 后面说明是谁做的。',
     extension_tip:
-      '句式转换追问：如果改用 the creative invention 作主语开头，surprised 要改成什么？答案：The creative invention... was truly surprising to our science teacher.（物令人惊讶改用 -ing！）。',
+      '改成这项发明作主语，surprised 怎么变？（答：用 surprising，如 The creative invention was truly surprising to our science teacher.）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'unique valid word order: S (s2) + was truly surprised (s1) + at the creative invention (s3) + made by (s4) + agent. (s5)',
@@ -801,17 +801,17 @@ const QUESTIONS: Question[] = [
       { left_id: 'L3', right_id: 'R5' },
       { left_id: 'L4', right_id: 'R3' },
     ],
-    misconception_hint: '注意 -ble 结尾的 terrible 变副词时绝对不能保留 e（排除 R2），且 keep sb + 形容词作宾补！',
+    misconception_hint: '把 L1 的空暂时换成 very，再想想 terrible 的副词怎样拼。',
     solving_tip:
-      '先判每句空格所需词性（① 副词、② 名词、③ 反义形容词、④ 形容词），再严格过一遍“-ble 去 e 改 y”拼写筛子去掉错误拼写项。',
+      '先看空前空后的词，再判断要换词性还是换成相反的意思。',
     explanation:
-      '① L1 配 R4（terribly）：felt 为系动词，表语已经是形容词 sorry，空格修饰形容词 sorry（“非常抱歉”）需填副词；terrible 以 -ble 结尾，必须去 e 改 y 拼为 terribly，排除保留了 e 的错误拼写干扰项 R2（terriblely）。② L2 配 R1（achievement）：名词所有格 the team’s 和形容词 great 后缺名词作介词 for 的宾语，动词 achieve 直接加后缀 -ment 变名词 achievement（注意 achieve 本身的不发音 e 在 -ment 前保留！）。③ L3 配 R5（impolite）：“用筷子指人”是不礼貌行为，p 开头的 polite 加否定前缀 im- 变反义形容词 impolite。④ L4 配 R3（healthy）：“keep + 宾语 + 形容词”结构中用形容词作宾语补足语，名词 health 加 -y 变形容词 healthy。',
+      '①L1 的 sorry 前要用副词表示“非常”。terrible 末尾的 e 换成 y，写 terribly，配 R4，不是 R2 的 terriblely。\n②L2 的 the team’s great 后缺名词。achieve 保留 e，加 -ment 变成 achievement（成就），配 R1。\n③L3 说用筷子指人不礼貌，polite 加 im- 变成 impolite，配 R5。\n④L4 说让人保持健康，要用形容词 healthy，配 R3。',
     pitfall_summary:
-      '对比记忆防混：terrible 变副词去 e（terribly），但动词 achieve 加辅音开头的 -ment 变名词却保留 e（achievement）！',
+      '别把所有词尾的 e 都去掉。terrible 变 terribly 要换掉 e，achieve 变 achievement 却保留 e。',
     core_understanding:
-      '把四大高频派生模型装进工具箱：-ble → -bly（副词）、v. + -ment（名词）、im- + p/m（反义前缀）、n. + -y（形容词）。',
+      '有时要换词性，如 health 变 healthy。有时词性不变，只把意思变成相反的，如 polite 变 impolite。',
     extension_tip:
-      '变式追问：如果 L4 改为“Fresh vegetables are good for our ______ (health).”，该填 healthy 还是 health？答案：填原形名词 health（形容词性物主代词 our 后必须接名词！）。',
+      'Fresh vegetables are good for our ___ 里用 health 还是 healthy？（答：用名词 health，表示“我们的健康”。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '1-to-1 scrambled match: L1->R4 (terribly), L2->R1 (achievement), L3->R5 (impolite), L4->R3 (healthy); R2 (terriblely) distractor',
@@ -852,7 +852,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: '第三步应改为：冠词 an 后应填名词 excitement（in an excitement voice）。',
-        misconception: 'excitement 是抽象名词，此处后面已有中心名词 voice，需要分词形容词作定语，且 excitement 不可数不能配 an。',
+        misconception: '看见 an 就填名词，没注意后面已经有名词 voice。',
       },
       {
         key: 'B',
@@ -861,26 +861,26 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label: '第三步应改为：因为前面有动词 spoke，此处应填副词 excitedly（in an excitedly voice）。',
-        misconception: '空格位于冠词 an 与名词 voice 之间作定语修饰名词 voice，必须用形容词 excited；副词 excitedly 只能直接修饰动词（spoke excitedly）。',
+        misconception: '以为修饰 spoke 要用副词，没看出空就在 voice 前面。',
       },
       {
         key: 'D',
         label: '第三步填 exciting 没错，只需把原题前面的冠词 an 改成 a 即可。',
-        misconception: '既未识别出修饰人的声音表情必须用 -ed（excited），又无视了 exciting / excited 均以元音音素开头必须用 an。',
+        misconception: '以为只要改冠词就行。exciting 也以元音开头，前面不能用 a。',
       },
     ],
     correct_option: 'B',
-    misconception_hint: '导游的嗓音（voice）流露的是导游自己内心的什么感受？修饰人的表情和声音该用 -ing 还是 -ed？',
+    misconception_hint: '把“导游很激动”和“导游的声音让别人激动”分别读一遍，哪句更符合这里的意思？',
     solving_tip:
-      '逐空核验：① 旅程累人用 -ing；② 辅音+y 变 ily 副词修饰动词；③ 重点警惕 voice / look / smile 的 -ed 特例；④ 结合 safe 选正向 careful。',
+      '依次看四个空，特别想想第三空是谁感到激动。',
     explanation:
-      '① 核验第一步与第二步：climb（登山）作为事物具有“令人疲惫的”特征，填 tiring 正确；smiled 是实义动词，happy 变副词改 y 为 i 加 -ly 得 happily 也完全正确。② 定位最早错步（step3）：第三空被修饰词虽是 voice（嗓音），但人的嗓音、眼神（look）、面部表情（expression）、微笑（smile）本质上都是人内心情绪的外在投射——导游内心“感到激动”才发出激动的声音，绝不能机械套用“物用 -ing”，必须填 excited！③ 核验第四步与订正项：第四步结合 kept everyone safe 选正向形容词 careful 而非反义词 careless 完全正确；订正项中 A 误用名词、C 误用副词修饰名词、D 双重错误，唯有 B 准确指出了规律并订正为 excited。',
+      '①爬山让人累，用 tiring。说登山者笑得开心，用副词 happily。前两步都对。\n②第三空说导游的声音流露出激动，用 excited。exciting 说的是让听的人激动，意思不同。\n③A 只看见 an 就填名词 excitement，C 看到 spoke 就填副词 excitedly。这里要用形容词修饰 voice，D 换成 a 也不对，因为 exciting 和 excited 都以元音开头。\n④大家都安全，说明合作时很细心，第四步用 careful 合适。最先错在第三步，选 B。',
     pitfall_summary:
-      '考场上十有八九栽在 in an ___ voice / with a ___ look 上！请把 an excited voice、a surprised look、a worried expression 当作固定铁三角背熟。',
+      'voice 不是人，但声音能流露出人的心情。不要只看它是人还是物。',
     core_understanding:
-      '语法填空四步检查法：一看成分定词性（名/形/副），二看情感判流向（-ing/-ed），三看语境辨正反（careful vs careless），四看词尾查拼写（happily）。',
+      '形容声音、表情或眼神时，如果说的是这个人的感受，常用 -ed 形容词。',
     extension_tip:
-      '变式追问：如果第 ④ 空后半句改为“...how ___ (care) mistakes nearly caused an accident”，该填什么？答案：填反义形容词 careless（“粗心的失误险些酿成事故”，名词 + -less 变负面形容词）。',
+      '“粗心的错误差点造成事故”里，___ mistakes 填 care 的什么形式？（答：填 careless，表示“粗心的”。）',
     math_check: {
       kind: 'rule_verified',
       rule_note: 'step1 (tiring), step2 (happily), step4 (careful) valid; step3 misapplies thing->-ing to human voice (must be excited, option B)',

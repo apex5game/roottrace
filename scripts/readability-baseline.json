@@ -1,0 +1,37 @@
+{
+  "math": {
+    "stepLabels": 363,
+    "jargon": 114,
+    "long": 2
+  },
+  "english": {
+    "stepLabels": 407,
+    "jargon": 76,
+    "long": 9
+  },
+  "physics": {
+    "stepLabels": 130,
+    "jargon": 63,
+    "long": 17
+  },
+  "chemistry": {
+    "stepLabels": 1,
+    "jargon": 0,
+    "long": 0
+  },
+  "biology": {
+    "stepLabels": 0,
+    "jargon": 0,
+    "long": 0
+  },
+  "geography": {
+    "stepLabels": 0,
+    "jargon": 0,
+    "long": 0
+  },
+  "history": {
+    "stepLabels": 8,
+    "jargon": 0,
+    "long": 0
+  }
+}

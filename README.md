@@ -132,9 +132,9 @@ pnpm preview
 | `pnpm run verify:data` | 运行图谱 Schema、唯一 ID、DAG 无环、必填先修理由、精确有理数答案自动验算，并统计答案分布（防止“总选 B”之类的规律猜题） |
 | `pnpm run typecheck` | 执行 `tsconfig.engine.json`（强制引擎零 DOM 依赖）与全仓严格 TypeScript 类型检查 |
 | `pnpm test` | 运行 Vitest 校验器单测与七学科模拟学生答题轨迹回归测试（2 个测试文件 · 24 个用例） |
-| `pnpm exec tsx scripts/audit-readability.ts [--details] [前缀...]` | 讲义与解析的“大白话”可读性审计：统计行话步骤标签、[`writing-style.md`](./docs/curriculum/writing-style.md) 禁用词与超长句（如 `chem- bio- geog- hist-`） |
+| `pnpm run audit:readability [-- --details 学科或ID前缀]` | 讲义与解析的“大白话”可读性审计：扫描 `data/*.json` 中全部讲义、五维解析与错因文字，按学科统计行话步骤标签、[`writing-style.md`](./docs/curriculum/writing-style.md) 禁用词与超长句（英文按词计长度）；`-- --check` 对照 `scripts/readability-baseline.json` 只许下降不许上升，`-- --update-baseline` 在改写后下调基线 |
 | `pnpm run build` | 类型检查通过后打包生成纯静态 `dist/` 目录（代码与 KaTeX 字体自动分块；题库按学科拆成 7 个按需加载的分块） |
-| `pnpm run check` | **一键全检流水线**：依次执行 `verify:data` → `typecheck` → `test` → `build` |
+| `pnpm run check` | **一键全检流水线**：依次执行 `verify:data` → `audit:readability -- --check` → `typecheck` → `test` → `build` |
 
 ---
 
@@ -266,7 +266,7 @@ roottrace/
 │  ├─ seed/                    # 按学科模块拆分的题库与深度解析源码（共 90 个模块文件；含 validate-slice.ts 分片核验器）
 │  ├─ build-dataset.ts         # 合并校验并生成 data/*.json 的构建脚本（--check 只比对不写入，CI 使用）
 │  ├─ verify-data.ts           # CI 数据完整性、图无环与数学答案精确核验 CLI
-│  ├─ audit-readability.ts     # 讲义与解析“大白话”可读性审计
+│  ├─ audit-readability.ts     # 讲义与解析“大白话”可读性审计（readability-baseline.json 为只降不升的基线）
 │  └─ vite-question-bank-plugin.ts # 构建时把 questions.json 拆成按学科的虚拟模块 + 题量索引（data/ 仍是单文件）
 ├─ tests/                      # Vitest 数据校验器单测与跨学科模拟学生轨迹回归测试
 ├─ docs/                       # 数据规范 · 原创出题版权三道关 · 教师审核指南
@@ -302,11 +302,11 @@ roottrace/
 
 | 维度 | 现状 | 说明 |
 | :--- | :--- | :--- |
-| 工程质量门禁 | ✅ 全部通过 | `pnpm run check`（数据核验 → 引擎零 DOM 类型检查 → 31 个单测 → 生产构建）本地与 CI 一致通过；CI 另以 `build-dataset.ts --check` 保证 `data/*.json` 与种子源码一致 |
+| 工程质量门禁 | ✅ 全部通过 | `pnpm run check`（数据核验 → 可读性只降不升检查 → 引擎零 DOM 类型检查 → 35 个单测 → 生产构建）本地与 CI 一致通过；CI 另以 `build-dataset.ts --check` 保证 `data/*.json` 与种子源码一致 |
 | 学科覆盖 | ✅ 七科义务教育主干 | 数学小一至初三、英语小四至初三、物理初二至初三、化学初三、生物初一至初二、地理初一至初二、历史初一至初三 |
 | 内容审核层级 | ⚠️ 全部为 `blind_solved` | 2,133 题与 214 讲均为“课程扩充教研组双人盲解”层级，**尚无 `teacher_signed`（一线教师实名签字）条目**；知识关系地图与审题工作台会标注每讲审核层级，欢迎教师通过「老师审题入口」参与把关 |
 | 补学闭环 | ✅ 已打通 | 报告卡验收题可作答判分并记录进度；全部过关后一键复测，复测自动换用未见过的同类题（判断题不参与轮换），新报告对比上次病根是否已补上 |
-| 测试覆盖 | ⚠️ 偏重引擎与数据 | 31 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比与题库按学科拆分；前端交互暂无纳入 CI 的自动化 UI 测试 |
+| 测试覆盖 | ⚠️ 偏重引擎与数据 | 35 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比、题库按学科拆分与可读性审计规则；前端交互暂无纳入 CI 的自动化 UI 测试 |
 | 首屏体积 | ✅ 题库按需加载 | 首屏只下载代码与图谱数据（gzip 约 0.87 MB，原约 2.5 MB）；题库拆为 7 个学科分块（gzip 105–586 KB），进入答题/讲义/报告时才加载对应学科，空闲时预取当前学科。剩余大头是含七步教案的 `topics.json`（gzip ≈ 449 KB） |
 
 ### 2. 后续改进方向

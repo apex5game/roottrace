@@ -41,6 +41,9 @@ jobs:
       - name: Audit knowledge graph & exact math answers
         run: pnpm run verify:data
 
+      - name: Readability must not regress (docs/curriculum/writing-style.md)
+        run: pnpm run audit:readability -- --check
+
       - name: Enforce zero-DOM pure engine & full TypeScript check
         run: pnpm run typecheck
 

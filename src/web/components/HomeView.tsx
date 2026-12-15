@@ -18,6 +18,7 @@ import type { DiagnosticReport, DiagnosticSession } from '../../engine/index.ts'
 import { isVerifyEligible } from '../../engine/index.ts';
 import { DATASET, MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../dataset.ts';
 import { countPassedSteps, loadRemediationProgress } from '../storage.ts';
+import { QUESTION_INDEX } from '../questionBank.ts';
 
 interface HomeViewProps {
   activeSession: DiagnosticSession | null;
@@ -80,7 +81,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             {VISIBLE_SUBJECT_IDS.length} 科查漏补缺
           </span>
           <span className="rounded-full bg-stone-100 px-3 py-1 text-slate-600">
-            共 {DATASET.topics.length} 个核心知识点 · {DATASET.questions.length} 道题（每题附详解）
+            共 {DATASET.topics.length} 个核心知识点 · {QUESTION_INDEX.total} 道题（每题附详解）
           </span>
         </div>
 
@@ -296,7 +297,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                             type="button"
                             onClick={() => onOpenTopicStudy(topic.id)}
                             className="inline-flex items-center gap-1 rounded-lg border border-stone-300 bg-stone-50 px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-stone-100"
-                            title={`查看本节一分钟讲义、${DATASET.questions.filter((q) => q.topic_id === topic.id).length} 道配套题及答案解析`}
+                            title={`查看本节一分钟讲义、${QUESTION_INDEX.byTopic[topic.id] ?? 0} 道配套题及答案解析`}
                           >
                             <BookOpen className="h-3.5 w-3.5 text-teal-700" />
                             学讲义

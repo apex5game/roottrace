@@ -32,6 +32,8 @@ import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
 import { QuestionInteractiveControls } from './QuestionInteractiveControls.tsx';
 import { QuestionSolutionCard } from './QuestionSolutionCard.tsx';
+import { useQuestionBank } from '../questionBank.ts';
+import { QuestionBankStatus } from './QuestionBankGate.tsx';
 
 export const WorkbenchView: React.FC = () => {
   const [wbState, setWbState] = useState<WorkbenchStorageState>(() => loadWorkbenchState());
@@ -52,6 +54,8 @@ export const WorkbenchView: React.FC = () => {
     () => DATASET.topics.filter((t) => t.module === batch),
     [batch],
   );
+
+  const bank = useQuestionBank([subject]);
 
   const batchTitle = `${SUBJECT_META[subject].name} · ${MODULE_META[batch].title}（${batchTopics.length} 节）`;
 
@@ -152,7 +156,7 @@ export const WorkbenchView: React.FC = () => {
       blindSolvedCount,
       totalQuestions: batchQuestions.length,
     };
-  }, [batch, batchTitle, batchTopics, wbState]);
+  }, [batch, batchTitle, batchTopics, wbState, bank.ready]);
 
   const handleCopyMarkdown = async () => {
     await navigator.clipboard.writeText(receiptData.markdown);
@@ -261,8 +265,10 @@ export const WorkbenchView: React.FC = () => {
         </div>
       </section>
 
+      {!bank.ready && <QuestionBankStatus subjects={[subject]} state={bank} />}
+
       <div className="space-y-5">
-        {batchTopics.map((topic, idx) => {
+        {bank.ready && batchTopics.map((topic, idx) => {
           const incoming = DATASET.dependencies.filter((d) => d.to === topic.id);
           const qs = DATASET.questions.filter((q) => q.topic_id === topic.id);
           const topicRev = wbState.topicReviews[topic.id];

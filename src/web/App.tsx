@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   BookOpenCheck,
   ClipboardCheck,
@@ -16,7 +16,15 @@ import {
   type DiagnosticReport,
   type DiagnosticSession,
 } from '../engine/index.ts';
-import { DATASET, REPO_GITHUB_URL, SUBJECT_META, VISIBLE_SUBJECT_IDS } from './dataset.ts';
+import {
+  DATASET,
+  REPO_GITHUB_URL,
+  SUBJECT_META,
+  VISIBLE_SUBJECT_IDS,
+  subjectsForDiagnosis,
+} from './dataset.ts';
+import { QUESTION_INDEX, ensureSubjectsLoaded } from './questionBank.ts';
+import { QuestionBankGate } from './components/QuestionBankGate.tsx';
 import {
   clearAllLocalData,
   loadActiveSession,
@@ -56,13 +64,12 @@ export const App: React.FC = () => {
   const [activeSession, setActiveSession] = useState<DiagnosticSession | null>(() => {
     const saved = loadActiveSession();
     if (!saved) return null;
-    // Drop sessions saved under an older dataset whose topics/questions were renamed or split.
+    // Drop sessions saved under an older dataset whose topics were renamed or split
+    // (question ids are checked once the question bank has loaded, see effect below).
     const topicIds = new Set(DATASET.topics.map((t) => t.id));
-    const questionIds = new Set(DATASET.questions.map((q) => q.id));
     const stillValid =
       topicIds.has(saved.entryTopicId) &&
-      Object.keys(saved.nodeStates).every((id) => topicIds.has(id)) &&
-      (saved.currentQuestionId === null || questionIds.has(saved.currentQuestionId));
+      Object.keys(saved.nodeStates).every((id) => topicIds.has(id));
     if (!stillValid) {
       saveActiveSession(null);
       return null;
@@ -74,10 +81,51 @@ export const App: React.FC = () => {
     () => loadSavedReports()[0] ?? null,
   );
   const [explorerColorMode, setExplorerColorMode] = useState<'verify' | 'mastery'>('verify');
+  const [loadNotice, setLoadNotice] = useState<string | null>(null);
 
-  const handleStartDiagnosis = (entryTopicId: string) => {
+  // A resumed session may point at a question that no longer exists in this dataset version.
+  const resumedSessionId = activeSession?.sessionId;
+  useEffect(() => {
+    if (!activeSession) return;
+    const session = activeSession;
+    ensureSubjectsLoaded(subjectsForDiagnosis(session.entryTopicId))
+      .then(() => {
+        const ids = new Set(DATASET.questions.map((q) => q.id));
+        if (session.currentQuestionId && !ids.has(session.currentQuestionId)) {
+          saveActiveSession(null);
+          setActiveSession((cur) => (cur?.sessionId === session.sessionId ? null : cur));
+        }
+      })
+      .catch(() => {
+        // Offline: keep the session; the quiz view shows a retry notice.
+      });
+    // Only re-check when a different session is resumed, not on every answer.
+  }, [resumedSessionId]);
+
+  // Warm the current subject's question chunk in the background after first paint.
+  useEffect(() => {
+    const prefetch = () => void ensureSubjectsLoaded([selectedSubject]).catch(() => undefined);
+    // Safari has no requestIdleCallback; fall back to a short delay.
+    if (typeof window.requestIdleCallback === 'function') {
+      const handle = window.requestIdleCallback(prefetch, { timeout: 4000 });
+      return () => window.cancelIdleCallback(handle);
+    }
+    const timer = setTimeout(prefetch, 1500);
+    return () => clearTimeout(timer);
+  }, [selectedSubject]);
+
+  const handleStartDiagnosis = async (entryTopicId: string) => {
     const topicObj = DATASET.topics.find((t) => t.id === entryTopicId);
     if (topicObj) setSelectedSubject(topicObj.subject);
+
+    setLoadNotice('正在加载题库…');
+    try {
+      await ensureSubjectsLoaded(subjectsForDiagnosis(entryTopicId));
+    } catch {
+      setLoadNotice('题库加载失败，请检查网络后再点一次「测这一节」。');
+      return;
+    }
+    setLoadNotice(null);
 
     // Questions the child has already seen are rotated out, so a retest is not a memory test.
     const session = createDiagnosticSession(
@@ -256,6 +304,21 @@ export const App: React.FC = () => {
         </div>
       </header>
 
+      {loadNotice && (
+        <div className="fixed inset-x-0 top-20 z-40 mx-auto w-fit max-w-[90vw] rounded-xl border border-stone-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 shadow-lg">
+          {loadNotice}
+          {!loadNotice.startsWith('正在') && (
+            <button
+              type="button"
+              onClick={() => setLoadNotice(null)}
+              className="ml-3 text-xs text-slate-500 underline"
+            >
+              知道了
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Main Content */}
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 sm:py-8">
         {route === 'home' && (
@@ -281,11 +344,13 @@ export const App: React.FC = () => {
         )}
 
         {route === 'quiz' && activeSession && (
-          <QuizView
-            session={activeSession}
-            onSubmitAnswer={handleAnswerSubmit}
-            onPauseAndExit={() => setRoute('home')}
-          />
+          <QuestionBankGate subjects={subjectsForDiagnosis(activeSession.entryTopicId)}>
+            <QuizView
+              session={activeSession}
+              onSubmitAnswer={handleAnswerSubmit}
+              onPauseAndExit={() => setRoute('home')}
+            />
+          </QuestionBankGate>
         )}
 
         {route === 'study' && (
@@ -297,19 +362,21 @@ export const App: React.FC = () => {
         )}
 
         {route === 'report' && currentReport && (
-          <ReportCardView
-            key={currentReport.reportId}
-            report={currentReport}
-            previousReport={previousReport}
-            onStartNew={() => setRoute('home')}
-            onRetestTopic={handleStartDiagnosis}
-            onOpenStudyTopic={handleOpenTopicStudy}
-            onOpenExplorerWithReport={() => {
-              if (currentReport.subject) setSelectedSubject(currentReport.subject);
-              setExplorerColorMode('mastery');
-              setRoute('explorer');
-            }}
-          />
+          <QuestionBankGate subjects={subjectsForDiagnosis(currentReport.entryTopicId)}>
+            <ReportCardView
+              key={currentReport.reportId}
+              report={currentReport}
+              previousReport={previousReport}
+              onStartNew={() => setRoute('home')}
+              onRetestTopic={handleStartDiagnosis}
+              onOpenStudyTopic={handleOpenTopicStudy}
+              onOpenExplorerWithReport={() => {
+                if (currentReport.subject) setSelectedSubject(currentReport.subject);
+                setExplorerColorMode('mastery');
+                setRoute('explorer');
+              }}
+            />
+          </QuestionBankGate>
         )}
 
         {route === 'explorer' && (
@@ -337,7 +404,7 @@ export const App: React.FC = () => {
               {VISIBLE_SUBJECT_IDS.map(
                 (s) => `${SUBJECT_META[s].name} ${topicCountBySubject[s]} 讲`,
               ).join(' · ')}
-              （共 {DATASET.questions.length} 题，每题附详解）
+              （共 {QUESTION_INDEX.total} 题，每题附详解）
             </span>
             <a
               href={REPO_GITHUB_URL}

@@ -1,7 +1,6 @@
 import rawManifest from '../../data/manifest.json';
 import rawTopics from '../../data/topics.json';
 import rawDependencies from '../../data/dependencies.json';
-import rawQuestions from '../../data/questions.json';
 import {
   ALL_SUBJECT_IDS,
   type ChainModule,
@@ -13,13 +12,43 @@ import {
   type Topic,
   type VerifyStatus,
 } from '../schema/index.ts';
+import { getLoadedQuestions } from './questionBank.ts';
 
+/**
+ * Graph data is bundled statically; `questions` only holds the subjects loaded so far
+ * (see questionBank.ts). Load the needed subjects before handing DATASET to the engine.
+ */
 export const DATASET: RootTraceDataset = {
   manifest: rawManifest as Manifest,
   topics: rawTopics as Topic[],
   dependencies: rawDependencies as Dependency[],
-  questions: rawQuestions as Question[],
+  get questions() {
+    return getLoadedQuestions();
+  },
 };
+
+/** Subjects of every topic in the entry's backward prerequisite cone (hard + soft edges). */
+export function subjectsForDiagnosis(entryTopicId: string): SubjectId[] {
+  const subjectOf = new Map(DATASET.topics.map((t) => [t.id, t.subject]));
+  const incoming = new Map<string, string[]>();
+  for (const d of DATASET.dependencies) {
+    incoming.set(d.to, [...(incoming.get(d.to) ?? []), d.from]);
+  }
+  const seen = new Set<string>();
+  const queue = [entryTopicId];
+  while (queue.length > 0) {
+    const id = queue.pop()!;
+    if (seen.has(id)) continue;
+    seen.add(id);
+    queue.push(...(incoming.get(id) ?? []));
+  }
+  const subjects = new Set<SubjectId>();
+  for (const id of seen) {
+    const s = subjectOf.get(id);
+    if (s) subjects.add(s);
+  }
+  return [...subjects];
+}
 
 export const VISIBLE_SUBJECT_IDS: SubjectId[] = ALL_SUBJECT_IDS.filter((subId) =>
   DATASET.topics.some((t) => t.subject === subId),

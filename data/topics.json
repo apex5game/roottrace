@@ -4349,43 +4349,43 @@
     "curriculum_ref": "义务教育英语课程标准（2022）一级至二级语音知识 & 人教PEP版（2024）三上至六下全套 Phonics 语音板块",
     "mastery": "见词能按重读开闭音节判读五大元音长短音（如 cake vs cat、cute vs bus），准确区分 th 清浊音、wh 双音及 ea/oo/ow 长短双音高频词",
     "study_guide": {
-      "concept_plain": "元音字母 a、e、i、o、u 在单词里常有两种读音：在重读开音节中（如 cake、bike、home、cute，词尾的 e 不发音；或单词以元音结尾，如 he、she），通常读字母本身的音 /eɪ/、/iː/、/aɪ/、/əʊ/、/juː/；在重读闭音节中（元音后面跟着辅音，如 cat、bed、big、box、bus），通常读短音 /æ/、/e/、/ɪ/、/ɒ/、/ʌ/。th、wh、ea、oo、ow 这些字母组合各有两种常见读音，可以借助代表词来记。这些是常见规律，也有例外。",
+      "concept_plain": "cat 和 cake 都有 a，为什么读起来不一样？读单词时，除了看元音字母，还要看它前后有哪些字母。cat 里的 a 读短音 /æ/，cake 末尾的 e 不发音，a 读 /eɪ/。有些字母还会合起来发一个音，比如 book 里的 oo。",
       "core_rules": [
-        "开闭音节口诀：词尾的 e 不发音，前面元音读本名（cake /eɪ/, he /iː/, bike /aɪ/, home /əʊ/, cute /juː/）；辅音关门闭音节，元音改读短促音（cat /æ/, bed /e/, big /ɪ/, box /ɒ/, bus /ʌ/）。",
-        "th 与 wh 辨音口诀：th 在数词、形容词、学科名中多发清音 /θ/（three, thin, maths），在代词和亲属词中多发浊音 /ð/（this, that, mother）；wh 遇 o 读 /h/（who, whose），其余常读 /w/（what, where, when）。",
-        "oo 长短音速记口诀：“好（good）脚（foot）看（look）书（book）做饭（cook）”全读短音 /ʊ/，其余高频词（food, room, zoo, school）多读长音 /uː/。",
-        "ea 与 ow 双音对比：ea 常读长音 /iː/（tea, read, clean），遇“头顶面包看天气保健康”（head, bread, weather, healthy）读短音 /e/；ow 在雪窗黄（snow, window, yellow）读 /əʊ/，在牛花下（cow, flower, down）读 /aʊ/。"
+        "重读开音节里的元音字母常读字母本身的音，如 cake、he、bike、home、cute。重读闭音节以辅音收尾，元音常读短音，如 cat、bed、big、box、bus。",
+        "th 在 three、thin、maths 里读 /θ/，在 this、that、mother 里读 /ð/。wh 在 who、whose 里读 /h/，在 what、where、when 里读 /w/。",
+        "oo 有长短两种常见读音。good、foot、look、book、cook 里读短音 /ʊ/，food、room、zoo、school 里常读长音 /uː/。",
+        "同样是 ea，tea、clean 里读 /iː/，head、bread、weather、healthy 里读 /e/。ow 在 snow、window、yellow 里读 /əʊ/，在 cow、flower、down 里读 /aʊ/。"
       ],
       "steps": [
-        "第一步圈准画线目标：先看清题目画线的是单个元音字母（a / e / i / o / u），还是双字母组合（th / wh / ea / oo / ow）。",
-        "第二步判开闭音节（单字元音）：观察词尾结构——“元音 + 辅音 + 不发音 e”或单音节词尾重读元音（he, she）判为开音节读字母本名；“元音 + 辅音封尾”判为闭音节读短音。",
-        "第三步套高频组合口诀（双字母组合）：wh 先查后面是不是 o（who / whose 读 /h/）；oo 先默念“好脚看书做饭”筛出短音 /ʊ/；ea 重点排查 bread / head / weather / healthy 短音 /e/ 家族。",
-        "第四步出声拎音核验：把四个选项画线部分的音素单独拎出来轻读对比（例如摸喉咙区分不震声带的清音 /θ/ 与震声带的浊音 /ð/），确定唯一不同或完全相同的一项。"
+        "第一步：看清要比的是一个字母，还是像 th、oo 这样的一组字母。",
+        "第二步：找一找词尾有没有不发音的 e。把 cake 和 cat 对着读，听听 a 的区别。",
+        "第三步：遇到字母组合，想一个读音熟悉的词来比，比如用 book 和 food 来比 oo。",
+        "第四步：读出各词中要比的音，再看题目要找相同的还是不同的。"
       ],
-      "pitfall": "最易踩的两大语音陷阱：① 把相同拼写当成相同读音，误以为 food 与 foot、bread 与 clean、cow 与 window 韵母相同；② 看到词尾有 e 就盲目当成开音节长音，忽略了 have /æ/、come /ʌ/ 等极少数短音特例，或分不清 cute /juː/（开音节）与 duck /ʌ/（闭音节）。",
-      "parent_tip": "让孩子把手轻放在喉咙上，读 thin 和 mother，感受哪个词的 th 会让声带振动（mother）；再读 book 和 food，听哪个 oo 短、哪个长。孩子能说出区别，说明开始用耳朵分辨发音了。",
+      "pitfall": "不要看见同样的字母就以为读音相同，比如 bread 和 tea。也别看见词尾有 e 就把元音读成字母本身的音，have 的 a 读 /æ/，come 的 o 读 /ʌ/。",
+      "parent_tip": "让孩子把手轻放在喉咙上，单独读 thin 和 mother 里的 th，再读 book 和 food。能听出 book 的 oo 短、food 的 oo 长，并感觉到 mother 的 th 会让喉咙振动，就分清了。",
       "worked_example": {
         "problem": "找出每组单词中画线部分读音与其他三个不同的一项：① A. name  B. cake  C. bag  D. face 　② A. look  B. good  C. book  D. zoo 　③ A. what  B. who  C. where  D. when",
         "walkthrough": [
-          "第①组看元音字母 a 的音节结构：name、cake、face 都是“a + 辅音 + 不发音 e”的重读开音节，a 读字母本名 /eɪ/；bag 被辅音 g 封尾，是重读闭音节，a 读短音 /æ/，故选 C。",
-          "第②组套 oo 长短音口诀：look、good、book 都属于“好脚看书做饭”短音家族，画线 oo 读短音 /ʊ/；zoo 不在短音口诀内，画线 oo 读长音 /uː/，故选 D。",
-          "第③组套 wh 见 o 辨音规则：what、where、when 中 wh 后面都不是字母 o，wh 均读 /w/；只有 who 中 wh 紧跟字母 o，wh 读 /h/，故选 B。"
+          "第一步：读第一组的 a。name、cake、face 末尾的 e 都不发音，a 读 /eɪ/。bag 里的 a 读 /æ/，选 C。",
+          "第二步：读第二组的 oo。look、good、book 里都读短音 /ʊ/，zoo 里读长音 /uː/，选 D。",
+          "第三步：读第三组的 wh。what、where、when 里读 /w/，who 里读 /h/，选 B。"
         ],
         "answer": "① C　② D　③ B"
       },
       "mistake_contrast": {
-        "wrong": "学生错判：bread、clean、tea 三个单词都含有字母组合 ea，因此画线部分读音完全一致（误判为“相同”）。",
-        "correct": "正确辨析：clean 和 tea 中的 ea 读长音 /iː/，而 bread（面包）中的 ea 读短音 /e/，三者画线部分读音不相同。",
-        "analysis": "英语拼读最忌“只看字母长相不听实际音素”：字母组合 ea 虽然多数情况读 /iː/（如 tea, clean, read 原形），但在 bread, head, weather, healthy 等高频生活词中固定发短音 /e/，必须结合短音家族口诀逐词核对。"
+        "wrong": "bread、clean、tea 都有 ea，所以 ea 读音一样。",
+        "correct": "clean 和 tea 里的 ea 读长音 /iː/，bread 里的 ea 读短音 /e/。",
+        "analysis": "字母相同不一定读音相同。把 bread 和 head 放在一起读，再把 clean 和 tea 放在一起读，就能听出两组 ea 的不同。"
       },
       "quick_checks": [
         {
-          "question": "同样含有元音字母 u，为什么在 cute 和 use 里读 /juː/，而在 bus 和 duck 里却读 /ʌ/？",
-          "answer": "因为 cute 和 use 是“u + 辅音 + 不发音 e”的重读开音节，u 读字母本名长音 /juː/；bus 和 duck 被辅音封尾，属于重读闭音节，u 改读短促的 /ʌ/。"
+          "question": "cute、use 里的 u 和 bus、duck 里的 u 为什么读得不一样？",
+          "answer": "cute、use 末尾的 e 不发音，u 读 /juː/。bus、duck 是重读闭音节，u 读短音 /ʌ/。"
         },
         {
-          "question": "遇到 wh 开头的五个常见疑问词（what, where, when, who, whose），怎样一秒钟分清谁发 /w/、谁发 /h/？",
-          "answer": "只看 wh 后面紧挨的是不是字母 o：紧跟 o 的 who 和 whose 发 /h/ 音（w 不发音）；其余 what、where、when 一律发 /w/ 音（h 不发音）。"
+          "question": "what、where、when、who、whose 里，哪两个词开头读 /h/？",
+          "answer": "who 和 whose。这五个词里，只有它们的 wh 后面紧跟着 o，其余三个读 /w/。"
         }
       ]
     },
@@ -4406,39 +4406,39 @@
     "curriculum_ref": "英语课标（2022）一级词法：人教PEP版（2024）三上 Unit 4、三下 Units 3–6、四上 Units 1 & 5–6、四下 Units 2 & 5–6（可数与不可数名词及单复数形式）",
     "mastery": "熟记 water / milk / bread / paper / weather / homework 等高频不可数名词（不加 a/an，不加 -s），掌握 children / leaves / sheep / mice 等不规则复数",
     "study_guide": {
-      "concept_plain": "英语名词分两类：能一个一个数的叫“可数名词”，单数前面要有 a / an / the / my 等限定词，两个及以上要变复数；像水（water）、空气（air）、牛奶（milk）、面包（bread）、纸（paper）、家庭作业（homework）这样没法按个数的叫“不可数名词”，不能加 a / an，也不能加 -s，作主语时谓语用单数。",
+      "concept_plain": "苹果能一个一个数，apple 就是可数名词。一个说 an apple，两个说 two apples。水、牛奶、面包、纸和作业在英语里通常不直接按个数，叫不可数名词。要说几杯水，可以数杯子，如 two glasses of water。",
       "core_rules": [
-        "不可数名词“三不”规则：前面不加 a / an，词尾不加复数 -s，作主语时谓语一律用单数（is / has / 动词第三人称单数形式）。",
-        "不可数名词计量公式：数词 + 量词（大于 1 时量词变复数）+ of + 不可数名词原形（如 three cups of tea，two pieces of paper）。",
-        "高频不规则复数口诀：男女脚牙元音换（man→men, woman→women, foot→feet, tooth→teeth），孩子加 ren 老鼠变 mice（child→children, mouse→mice），羊鹿单复同形（sheep, deer）。"
+        "不可数名词前面不用 a 或 an，词尾不加复数 -s。它作主语时，谓语用单数，如 Milk is good for us.",
+        "表示数量时，先说几杯、几张，再接 of 和不可数名词。如 three cups of tea、two pieces of paper。",
+        "有些复数会换元音，如 man 变 men、woman 变 women、foot 变 feet、tooth 变 teeth。child 和 mouse 的复数是 children 和 mice。sheep 和 deer 单复数相同。"
       ],
       "steps": [
         "看到名词先问：“它可数吗？”如果不可数（water, milk, bread, paper, weather, homework），就不能加 a / an，也不能加 -s。",
         "如果是可数名词，单数时前面必须有 a / an / the / my 等限定词，否则就要用复数。",
         "不可数名词要表示数量时，借助量词：a piece of paper，two glasses of milk。",
-        "可数名词变复数：一般加 -s；以 s, x, ch, sh 结尾加 -es（box → boxes）；辅音字母 + y 结尾变 y 为 i 加 -es（city → cities）；不规则复数要背熟（child → children, man → men, woman → women, tooth → teeth, foot → feet），sheep、deer 单复数同形。"
+        "把可数名词变成复数时，一般加 -s。以 s、x、ch、sh 结尾的词常加 -es，如 boxes。辅音字母加 y 结尾的词，把 y 改成 i 再加 -es，如 cities。还要留意 children、teeth 这样的特殊写法。"
       ],
       "pitfall": "最容易看走眼的三个不可数名词：paper（纸；“一张纸”要说 a piece of paper，不能说 a paper）、homework（家庭作业；词尾不能加 -s）、bread（面包；不能加 a 或 -s）。",
       "parent_tip": "让孩子用英语说“一张白纸”。如果说成 a white paper，提醒孩子 paper 是不可数名词，要说 a piece of white paper。",
       "worked_example": {
         "problem": "用括号内的正确形式填空：① There are three ______ (watch) on Grandpa’s desk. ② My little brother lost two front ______ (tooth) last month. ③ What ______ (a fine / fine) weather it is today!",
         "walkthrough": [
-          "先问“可数吗”：watch（手表）、tooth（牙齿）可数；weather（天气）不可数 → ③ 不能加 a，填 fine。",
-          "可数名词前面是 three / two，表示不止一个 → ①② 都要变复数。",
-          "套复数规则：watch 以 ch 结尾，加 -es → watches；tooth 是不规则变化 → teeth（不是 tooths）。",
-          "检查：③ 改成“What a fine day it is today!”才能加 a，因为 day 可数，可以对比记忆。"
+          "手表 watch 和牙齿 tooth 可以一个个数，天气 weather 不可数。第 3 空不要加 a，填 fine。",
+          "第 1、2 空前面分别有 three 和 two，手表和牙齿都不止一个，要用复数。",
+          "watch 以 ch 结尾，加 -es 变成 watches。tooth 的复数是 teeth，不是 tooths。",
+          "如果把 weather 换成 day，就能加 a，因为 day 可以按天数。试读 What a fine day it is today!"
         ],
         "answer": "① watches　② teeth　③ fine"
       },
       "mistake_contrast": {
         "wrong": "Can you give me two pieces of papers? I have many homeworks today.",
         "correct": "Can you give me two pieces of paper? I have a lot of homework today.",
-        "analysis": "paper（纸）和 homework（家庭作业）都是不可数名词，词尾绝不能加 -s：表示“两张纸”时只把量词 piece 变复数（two pieces of paper）；修饰不可数名词 homework 也不能用只接可数复数的 many，应改用 a lot of（或 some / much）。"
+        "analysis": "paper 和 homework 在这里都不可数，不能加 -s。两张纸只把 piece 变成 pieces，写成 two pieces of paper。many 要接可数名词复数，说作业多可以用 a lot of homework。"
       },
       "quick_checks": [
         {
           "question": "“Fresh milk ___ (is / are) good for us.”该填哪个？为什么？",
-          "answer": "填 is。milk（牛奶）是不可数名词，没有复数形式，作主语时谓语动词一律用单数。"
+          "answer": "填 is。milk 在这里指牛奶，不可数，作主语时用单数。"
         },
         {
           "question": "想表达“三杯牛奶”和“四只绵羊”，英语分别怎么说？哪个词要变复数，哪个不变？",
@@ -4463,44 +4463,44 @@
     "curriculum_ref": "英语课标（2022）一级至二级句法：人教PEP版（2024）四下 Units 1–2《Class rules / Family rules》及初中（2024）七下 Unit 2",
     "mastery": "熟练使用动词原形与 Be + 形容词表达指令规则，否定句严守 Don't be + 形容词不漏 be，能看人名后有没有逗号，分清祈使句（Tom, be quiet!）和人名作主语的句子（Tom is quiet.），会写 No + V-ing/名词 的公共标志",
     "study_guide": {
-      "concept_plain": "祈使句用来提出请求、命令或建议，对象是“你”或“你们”，所以通常省略主语 you，以动词原形开头（如 Open the window, please.）；后面是形容词时要用 Be 开头（如 Be quiet!）。否定形式在前面加 Don't 或 Never（形容词前要保留 be：Don't be late!）。表示“我们一起做”用 Let's + 动词原形，否定是 Let's not + 动词原形。公共场所的禁止标语常用 No + V-ing 或名词（如 No swimming! No photos!）。",
+      "concept_plain": "上课时，老师说“请打开书”，这就是祈使句。祈使句可以用来请求、提醒或提建议。听话的人知道是在对自己说，所以通常省去 you，直接用动词原形开头。比如 Open your books, please.",
       "core_rules": [
-        "肯定祈使两大句型：实义动词原形打头（Open the window, please. 严禁用 to do 或 V-ing 作谓语）；形容词前必加原形 Be（Be quiet! / Be careful!，不用 is / are）。",
-        "否定祈使规则口诀：句首一律用 Don't（或 Never）+ 动词原形；遇到 late / noisy / afraid 等形容词时必带原形 be（Don't be late! 绝不能漏掉 be）。",
-        "提议句与公共警示牌：Let's / Let me 后接动词原形，否定式为 Let's not + 动词原形；公共场所禁止标牌用 No + V-ing 动名词或名词（No swimming! / No photos!）。",
-        "称呼语看逗号：人名后有逗号，是在当面叫这个人，后面是祈使句，动词用原形（Tom, clean your desk. / Tom, be quiet!）；人名后没有逗号，人名就是句子的主语，这就不是祈使句了（如 Tom is quiet. 汤姆很安静）。"
+        "请别人做事，直接用动词原形，如 Open the window, please. 要说“安静点”，quiet 是形容词，前面加 Be。",
+        "请别人别做某事，在动词前加 Don't。语气更强可以用 Never，如 Never be late!",
+        "提议一起做用 Let's 加动词原形，如 Let's go. 提议别去就说 Let's not go. 标牌上常用 No 加名词或动词的 -ing 形式，如 No photos!",
+        "看看是在叫人还是在介绍人。Tom, be quiet! 是请汤姆安静，Tom is quiet. 是说汤姆很安静。"
       ],
       "steps": [
-        "第一步看句首与逗号判句型：若句首没有主语，或句首人名后紧跟逗号（如 Tom, ___）及礼貌词 please，立即确定为祈使句。",
-        "第二步辨核心词词性定原形：表具体动作直接填实义动词原形（不用 to do、不用 -ing）；表状态性质的形容词（quiet, careful, late）前必须补原形 Be（不用 is / are）。",
-        "第三步套否定与提议公式：表达“不要/绝对别”用 Don't 或 Never + 动词原形（形容词前必写 Don't be）；Let's 变否定直接在 Let's 后加 not + 动词原形。",
-        "第四步查公共标牌拼写：看到句首警示词 No，后面接名词复数/不可数名词（No photos / No food）或 V-ing 形式，同时检查双写尾辅音（swim → swimming，run → running）。"
+        "先看说话人是在请人做事，还是在描述一件事。人名后有逗号时，留意是不是在叫人。",
+        "再找要做的动作，用动词原形。若说的是 quiet、careful 这样的状态，前面加 be。",
+        "看有没有“别”的意思。提醒别人用 Don't，提议大家别做用 Let's not。",
+        "最后看是不是标牌。No 后若接动作，要写成 -ing 形式，如 No swimming!"
       ],
-      "pitfall": "最容易丢分的三大陷阱：① 否定祈使句遇到形容词漏掉 be，错写成 *Don't late! 或 *Don't noisy!（正确必须是 Don't be late! / Don't be noisy!）；② 把带逗号的称呼语当成主语，错写成 *Tom, is quiet!（应为 Tom, be quiet!）；③ 误把 *Let's don't go 当正确否定（应为 Let's not go）。",
+      "pitfall": "别把 Don't be late! 写成 Don't late!late 是形容词，少了 be 就没有动词了。说“咱们别去”用 Let's not go，不用 Let's don't go。",
       "parent_tip": "问孩子：“上课别迟到”是 Don't late 还是 Don't be late？能说出“late 是形容词，Don't 后面要接动词原形，所以要加 be”，就掌握了祈使句最容易错的地方。",
       "worked_example": {
         "problem": "用括号内所给词的适当形式填空：① Tina, ______ (not be) noisy in the school reading room! ② ______ (put) away your crayons after art class, please. ③ Look at the sign beside the lake: \"No ______ (fish)!\"",
         "walkthrough": [
-          "审句首信号：① Tina 后有逗号，是对 Tina 发出的否定祈使句；noisy 是形容词，Don't 后必须跟动词原形 be → don't be。",
-          "判肯定祈使：② 句尾有 please 且全句无主语，属于肯定祈使句句首，用动词原形且首字母大写 → Put。",
-          "套公共警示牌：③ 湖边标牌以 No 开头，表“禁止垂钓”用 No + V-ing 动名词 → fishing。",
-          "复核防错：检查 ① 没有漏写 be 或误用 is/are，② 没有误写成 To put 或 Putting，完全符合祈使句规则。"
+          "第一步：Tina 后有逗号，是在叫 Tina。noisy 是形容词，“别吵”要说 don't be noisy，所以填 don't be。",
+          "第二步：第二句请人收好蜡笔，动词用原形。句首大写，填 Put。",
+          "第三步：湖边的牌子说“禁止垂钓”。No 后用 fish 的 -ing 形式，填 fishing。",
+          "第四步：再读前两句。第一句要保留 be，第二句直接用 Put，不加 to 或 ing。"
         ],
         "answer": "① don't be　② Put　③ fishing"
       },
       "mistake_contrast": {
         "wrong": "Kevin, is careful with the glass, and don't noisy in the classroom!",
         "correct": "Kevin, be careful with the glass, and don't be noisy in the classroom!",
-        "analysis": "第一处 Kevin 后面有逗号，说明 Kevin 只是被呼唤的对象（称呼语），整句是省略主语 you 的祈使句，形容词 careful 前要用原形 be，不能用 is；第二处 noisy（吵闹的）也是形容词，don't 后面必须接动词原形 be 构成 don't be noisy，漏掉 be 导致句子缺少谓语动词。"
+        "analysis": "Kevin 后有逗号，是在提醒 Kevin 小心，不是在说 Kevin 很小心，所以要用 be。noisy 也是形容词，don't 后不能直接接 noisy，要加 be。"
       },
       "quick_checks": [
         {
           "question": "“Tom, be quiet!”和“Tom is quiet.”为什么一个用 be，一个用 is？",
-          "answer": "关键看人名后面的逗号：第一句有逗号，Tom 是被叫的人（称呼语），后面是对 Tom 说的祈使句（省略主语 you），所以用原形 be；第二句没有逗号，Tom 是句子的主语，这句话是在说 Tom 很安静，be 动词用 is。"
+          "answer": "第一句在叫汤姆，要求汤姆安静，用原形 be。第二句的主语是 Tom，描述汤姆很安静，用 is。"
         },
         {
           "question": "想表达“咱们别在这儿大声喧哗”和牌子上的“禁止游泳”，英语分别怎么说？",
-          "answer": "“咱们别在这儿大声喧哗”用 Let's 的否定式 Let's not talk loudly here.（不能说 Let's don't）；“禁止游泳”标牌用 No + V-ing，而且 swim 要双写 m，写作 No swimming!。"
+          "answer": "可以说 Let's not talk loudly here. 标牌写 No swimming!，swim 的 m 要写两次。"
         }
       ]
     },
@@ -4521,25 +4521,25 @@
     "curriculum_ref": "英语课标（2022）一级至二级语法：人教PEP版（2024）三上至四上（主宾格与形容词性物主代词、四上 Unit 6 初识 mine）、人教PEP版五下 Unit 5《Whose dog is it?》（物主代词全表）及人教版初中（2024）七上 Unit 1、七下 Unit 3",
     "mastery": "动词、介词后面自觉用宾格；分清“my + 名词”（形容词性物主代词）与单独使用的 mine（名词性物主代词）",
     "study_guide": {
-      "concept_plain": "英语里的“我、你、他”换个位置就要换个形式：当主语（通常在谓语动词前面）用主格（I / he / they）；在动词或介词（to, for, with）后面当宾语用宾格（me / him / them）。表示“谁的”时，后面紧跟名词用 my / her 等形容词性物主代词；后面没有名词、单独使用时用 mine / hers 等名词性物主代词。",
+      "concept_plain": "中文说“我喜欢音乐”和“老师教我”，两处都用“我”。英语里，做动作的“我”用 I，作宾语的“我”用 me。说“我的书包”用 my bag，前面提过书包，单说“我的”就用 mine。",
       "core_rules": [
-        "主宾格定位口诀：动词前面当主语用主格（I / he / we / they），动词或介词后面当宾语用宾格（me / him / us / them）。",
-        "物主代词公式：形容词性物主代词 + 名词 = 名词性物主代词（如 my bag = mine，her bike = hers，their classroom = theirs）。",
-        "并列人称试读法：遇到“某人 and 我”，先把别人遮住单独读一遍（在主语位用 … and I，在宾语位用 … and me）。"
+        "人称代词作主语用主格，如 I、he、we、they。作动词或介词的宾语用宾格，如 me、him、us、them。",
+        "形容词性物主代词后面有名词，名词性物主代词可以单独用。比如 my bag 可以换成 mine，her bike 可以换成 hers。",
+        "遇到 Tom and I 或 Tom and me，可以先遮住 Tom and。说 I like music，所以是 Tom and I like music。说 for me，所以是 for Tom and me。"
       ],
       "steps": [
         "先看空格位置：在谓语动词前当主语，填主格；在动词或介词（at, with, for, between）后面，填宾格。",
-        "物主代词口诀：“有名（后接名词）用形（my / our / their），无名（不接名词）用名（mine / ours / theirs）”。",
-        "遇到并列（Tom and ___）时，先把别人去掉、只留代词读一遍：“let ___ answer”要说 let me answer，所以是 let Tom and me answer；放在句首作主语则说 Tom and I（礼貌起见，I / me 放在后面）。"
+        "看表示“谁的”的词后面有没有名词。有名词用 my、our、their 等，没有名词用 mine、ours、theirs 等。",
+        "遇到 Tom and ___，先遮住 Tom and 读一遍。说 let me answer，所以是 let Tom and me answer。两个人作主语时用 Tom and I。"
       ],
       "pitfall": "单独写“我”不容易错，一和别人并列就容易错：“老师让我和汤姆回答问题”常被写成 let Tom and I answer（let 后面是宾语位置，应为 Tom and me）。",
       "parent_tip": "问孩子：“This book is my 还是 mine？为什么？”孩子能说出“后面没有 book 了，mine 就等于 my book”，就说明真正理解了。",
       "worked_example": {
         "problem": "用括号中正确的词填空：① My sister and ______ (I / me) often visit Grandma on Sundays. ② Grandma always makes dumplings for ______ (we / us). ③ Their kite is red, and ______ (our / ours) is green.",
         "walkthrough": [
-          "看位置：① 空格在谓语 visit 前面，和 My sister 一起作主语 → 用主格；② 空格在介词 for 后面，是宾语 → 用宾格 us。",
-          "看后面有没有名词：③ 空格后面直接是 is，没有名词 → “无名用名”，用名词性物主代词 ours（= our kite）。",
-          "并列检查：① 去掉 My sister 读一遍——“I often visit Grandma”通顺，“me often visit…”不通，所以填 I。"
+          "第 1 空和 My sister 一起作 visit 的主语，要用主格。第 2 空作介词 for 的宾语，用宾格 us。",
+          "第 3 空后直接是 is，没有再写 kite。用 ours 代表 our kite。",
+          "再试着遮住 My sister and。说 I often visit Grandma，不说 Me often visit Grandma，所以第 1 空填 I。"
         ],
         "answer": "① I　② us　③ ours"
       },
@@ -4554,8 +4554,8 @@
           "answer": "看后面有没有紧跟名词：her 是形容词性物主代词，后面必须带名词 dictionary；hers 是名词性物主代词，自己就等于 her dictionary，后面不能再跟名词。"
         },
         {
-          "question": "判断“Please wait for Leo and I at the school gate.”对不对？怎么用遮盖法一眼验出来？",
-          "answer": "不对，应改为 wait for Leo and me。把“Leo and”遮住只读“Please wait for ___”，for 是介词，后面显然要接宾格 me，不能用主格 I。"
+          "question": "Please wait for Leo and I at the school gate. 这样说对吗？遮住 Leo and 试试。",
+          "answer": "不对，应该说 wait for Leo and me。只看 wait for ___，就能看出介词 for 后要用宾格 me，不用主格 I。"
         }
       ]
     },
@@ -4577,26 +4577,26 @@
     "mastery": "不写出“I am like English”“Are you like apples?”这类 be 动词与实义动词混用的病句",
     "anchor": true,
     "study_guide": {
-      "concept_plain": "这是英语句子的第一道关：一个简单句通常只有一个谓语。句子里没有 like、go、play 这类实义动词时，用 am / is / are 当谓语（如 I am happy），变疑问句时把 be 提到主语前；句子里已经有实义动词时，就不能再加 be 动词，变否定句和疑问句要请助动词 do / does / did 帮忙。",
+      "concept_plain": "问“你忙吗”，英语说 Are you busy? 问“你喜欢音乐吗”，却说 Do you like music? busy 是形容词，需要 be 来说明状态。like 是实义动词，表示“喜欢”，在一般现在时里用 do 或 does 来提问。",
       "core_rules": [
-        "“一山不容二虎”规则：一般现在时简单句中，am / is / are 与实义动词原形（like, have, go 等）绝不能同时作谓语。",
-        "无实义动词归 be 管：主语 + am / is / are + 形容词 / 名词 / 介词短语（变否定直接加 not，变疑问把 be 提到主语前）。",
-        "有实义动词请 do 帮：否定句用 don’t / doesn’t + 动词原形；一般疑问句用 Do / Does + 主语 + 动词原形？"
+        "说“我喜欢英语”是 I like English. 这里已经有动词 like，不要在前面再加 am。",
+        "用 be 说明身份、状态或位置时，否定就在 be 后加 not，提问就把 be 放到主语前面。比如 You are busy. 变成 Are you busy?",
+        "一般现在时里，否定实义动词用 don’t 或 doesn’t 加动词原形。提问时把 Do 或 Does 放在主语前面，后面的动词也用原形。"
       ],
       "steps": [
         "先找句子里有没有实义动词（like, have, study 等）。",
         "有实义动词 → 不加 am / is / are（进行时 be doing、被动语态 be done 除外）；否定用 don’t / doesn’t + 动词原形，疑问用 Do / Does + 主语 + 动词原形。",
         "没有实义动词（只有形容词 happy、名词 a student、介词短语 at home）→ 必须用 am / is / are。"
       ],
-      "pitfall": "受中文“我是喜欢英语的”影响，写出“I am like English”；或把疑问句写成“Are you have a pen?”。",
-      "parent_tip": "问孩子：“Are you like music? 错在哪？”如果孩子能指出 like 是实义动词、不能和 Are 搭配，应改成 Do you like music?，说明这一关已经过了。",
+      "pitfall": "中文能说“我是喜欢英语的”，英语里却不能把“是”照搬过去。要说 I like English. 问“你有笔吗”也要说 Do you have a pen? 不用 Are 开头。",
+      "parent_tip": "问孩子：“Are you like music? 错在哪？”如果孩子能指出 like 是实义动词、不能和 Are 搭配，应改成 Do you like music? 说明这一关已经过了。",
       "worked_example": {
         "problem": "把下面两句分别改成否定句和一般疑问句：① Lucy’s mum works in a hospital. ② Lucy’s mum is very busy.",
         "walkthrough": [
-          "找实义动词：① 有实义动词 works；② 没有实义动词，busy 是形容词，谓语是 is。",
-          "① 有实义动词 → 请助动词 does 帮忙，works 还原成 work：否定句 Lucy’s mum doesn’t work in a hospital.；疑问句 Does Lucy’s mum work in a hospital?",
-          "② 只有 be 动词 → 直接在 is 后加 not，或把 is 提到主语前：否定句 Lucy’s mum isn’t very busy.；疑问句 Is Lucy’s mum very busy?",
-          "检查：四个句子里都没有出现“is work”或“does busy”这种 be 动词和 do 混用的情况。"
+          "第 1 句用 works 说妈妈在哪里工作。第 2 句用 is busy 说妈妈忙，busy 是形容词。",
+          "第 1 句改成否定句或问句，都要用 does，后面用原形 work。分别是 Lucy’s mum doesn’t work in a hospital. 和 Does Lucy’s mum work in a hospital?",
+          "第 2 句直接在 is 后加 not，或把 is 提到主语前面。分别是 Lucy’s mum isn’t very busy. 和 Is Lucy’s mum very busy?",
+          "再读一遍。说工作用 doesn’t work，不用 is work。问忙不忙用 Is，不用 Does。"
         ],
         "answer": "① Lucy’s mum doesn’t work in a hospital. / Does Lucy’s mum work in a hospital?　② Lucy’s mum isn’t very busy. / Is Lucy’s mum very busy?"
       },
@@ -4633,43 +4633,43 @@
     "curriculum_ref": "义务教育英语课程标准（2022）一级至二级词法 & 人教PEP版（2024）三上至六下（重点含五上 Unit 4 乐器加 the 与球类零冠词，衔接初中七上冠词与指示代词）",
     "mastery": "坚持“看音素不看字母”判准 an hour / a useful book 等高频词，分清 play the piano 与 play basketball，并在指示代词疑问句中自觉用 it / they 作答",
     "study_guide": {
-      "concept_plain": "表示“一个”时，可数名词单数前用 a 或 an：选哪个要看后面单词开头的发音，而不是字母——开头是元音音素用 an，是辅音音素用 a（如 an hour、a useful book）。特指某个人或物、世界上独一无二的事物、乐器前，用 the。球类、棋类、三餐、学科前，或名词前已有 my、this、Lucy's 等词时，不用冠词。指示代词：近处单数用 this，远处单数用 that，近处复数用 these，远处复数用 those；回答时分别用 it 和 they 代替。",
+      "concept_plain": "想说“一把伞”，英语说 an umbrella；想说“一套校服”，却说 a uniform。两个词都以 u 开头，但第一个音不同。再提到刚才那把伞，就可以说 the umbrella。指给别人看时，还要分清是近处还是远处，是一个还是好几个。",
       "core_rules": [
-        "a / an 听音不看字规则：元音音素开头用 an（an hour, an umbrella, an English book, an old man, an orange）；辅音音素开头用 a（a useful book, a uniform, a cute dog, a university）。",
-        "定冠词 the 必加五场景：特指双方已知或前文提过重提的事物、世上独一无二事物（the sun / earth / moon）、序数词与最高级前、西洋或民族乐器前（play the piano / violin / pipa / erhu）。",
-        "零冠词“摘帽”四规则：球类与棋类前不加（play basketball / chess）、一日三餐前不加（have breakfast / lunch）、学科前不加、名词前已有 my / this / that / 名词所有格时绝不叠用冠词。",
-        "指示代词配对与答语规则：this（近）/ that（远）配单数名词，Is this/that...? 必用 it 作答；these（近）/ those（远）配复数名词，What are these/those? 必答 They are...（严禁答 These/Those are...）。"
+        "说“一个”时，听后面那个词的第一个音。元音开头用 an，如 an hour；辅音开头用 a，如 a useful book。",
+        "说双方都知道的事物，或说太阳、月亮等，常用 the。序数词、最高级和表示演奏的乐器名前也常用 the，如 play the piano。",
+        "日常说吃三餐、打球、下棋或学某门学科，一般不加冠词。名词前已有 my、this 或 Lucy’s，也不用再加冠词。",
+        "近处一个用 this，多个用 these。远处一个用 that，多个用 those。按课本的答法，指一件东西用 it 回答，指多件用 they。"
       ],
       "steps": [
-        "第一步查名词属性与已有门神：先确认中心名词是否可数、是单数还是复数（不可数与复数绝不可加 a / an），再看名词前是否已有 my、this、these、Lucy’s 等限定词（已有则零冠词）。",
-        "第二步辨固定搭配与特指语境：排查是否属于“演奏乐器加 the（play the piano / erhu），球棋运动与三餐零冠词（play basketball / have lunch）”，以及是否为前文重提或独一无二事物（the earth）。",
-        "第三步读首音素定 a 或 an：凡泛指单数可数名词，轻读紧跟空格那个词的第一个音素——h 不发音（hour）或发元音音素（umbrella /ʌ/, English /ɪ/, old /əʊ/, orange /ɒ/）用 an；发辅音音素 /j/（useful, uniform, university）或普通辅音（cute）用 a。",
-        "第四步核对指示代词单复与答语代词：主语是 this / that 配 is 且答句换 it；主语是 these / those 配 are 且答句一律换 they。"
+        "第一步：看名词能不能数，是一个还是多个。已有 my、this 等词时，不再加冠词。",
+        "第二步：想想是不是刚提到的东西，再看看有没有 play the violin 或 play chess 这样的搭配。",
+        "第三步：要说“一个”时，读紧跟在空后的那个词，听第一个音选 a 或 an。",
+        "第四步：检查问句和答句。this、that 配 is，回答用 it；these、those 配 are，回答用 they。"
       ],
-      "pitfall": "最高频三大丢分陷阱：① 死背“元音字母 a/e/i/o/u 前用 an”，把 a useful book、a uniform、a university 错写成 an，把 an hour 错写成 a；② 混淆文体搭配写成 play piano 或 play the basketball，甚至写出 a my friend；③ 回答 What are these / those? 时顺嘴照抄问句答成 These / Those are...（必须答 They are...）。",
-      "parent_tip": "问孩子：“一套校服”是 a uniform 还是 an uniform？“一个小时”是 a hour 还是 an hour？能答出 a uniform、an hour，并说出“看第一个音，不看第一个字母”，这一关就过了。",
+      "pitfall": "别只看第一个字母。hour 的 h 不发音，要说 an hour；uniform 以辅音 /j/ 开头，要说 a uniform。打篮球说 play basketball，弹钢琴才说 play the piano。",
+      "parent_tip": "请孩子说“一套校服”和“一个小时”，再问为什么选的词不同。能说出 a uniform、an hour，并解释“听第一个音，不是看第一个字母”，就掌握了。",
       "worked_example": {
         "problem": "用 a、an、the、“/”（表示零冠词）或恰当代词填空：① There is ______ university near our home, and my elder sister reads ______ useful storybook for ______ hour every night. ② After ______ breakfast, Leo plays ______ violin, while his dad plays ______ chess. ③ —What are these in the box? —______ are strawberries.",
         "walkthrough": [
-          "第①题看首音素选 a / an：university 首音素是辅音 /j/ 填 a；useful 首音素也是辅音 /j/ 填 a；hour 首字母 h 不发音，首音素是元音 /aʊ/ 填 an。",
-          "第②题辨 the 与零冠词：一日三餐 breakfast 前零冠词填 /；西洋乐器 violin 前必加定冠词填 the；棋类运动 chess 前零冠词填 /。",
-          "第③题套指示代词答语规则：问句用复数指示代词 What are these? 提问，答语严禁重复 These are...，必须换成人称代词主格 They。"
+          "第一步：university 和 useful 都以辅音 /j/ 开头，前面都填 a。hour 的 h 不发音，以元音 /aʊ/ 开头，填 an。",
+          "第二步：吃早饭和下棋不用冠词，第一空和第三空写 /。拉小提琴说 play the violin，中间填 the。",
+          "第三步：问的是盒子里这些东西是什么。these 指多个，答句用 They 开头。"
         ],
         "answer": "① a；a；an　② /；the；/　③ They"
       },
       "mistake_contrast": {
         "wrong": "This is a my new uniform. My brother plays the basketball for a hour every afternoon.",
         "correct": "This is my new uniform. My brother plays basketball for an hour every afternoon.",
-        "analysis": "短短两句话连踩三个核心冠词易错点：① 名词 uniform 前已经有物主代词 my，限定词绝不能与冠词 a 叠用（删去 a）；② 球类运动 basketball 前遵循零冠词规则（删去 the）；③ hour 的 h 不发音，以元音音素 /aʊ/ 开头，必须用 an hour 而非 a hour。"
+        "analysis": "my 已经说明校服是谁的，前面不要再加 a。打篮球不用 the。hour 的 h 不发音，所以要把 a hour 改成 an hour。"
       },
       "quick_checks": [
         {
-          "question": "umbrella（雨伞）和 uniform（校服）都是元音字母 u 开头的单数名词，为什么一个是 an umbrella，另一个却是 a uniform？",
-          "answer": "因为选 a 还是 an 只看发音首音素：umbrella 首音素是元音 /ʌ/，所以用 an；uniform 开头读 /juː/，首音素 /j/ 属于辅音音素，所以必须用 a。"
+          "question": "umbrella 和 uniform 都以 u 开头，为什么前面用的冠词不同？",
+          "answer": "umbrella 开头是元音 /ʌ/，用 an。uniform 开头是辅音 /j/，用 a。"
         },
         {
-          "question": "别人指着远处问“Is that your violin?”和“What are those?”时，答语里的主语分别必须换成哪两个词？",
-          "answer": "单数指示代词 this / that 在答语中必须换成 it（Yes, it is. / No, it isn’t.）；复数指示代词 these / those 在答语中必须换成 they（They are...），绝不能重复 that 或 those。"
+          "question": "别人问“Is that your violin?”和“What are those?”，回答时分别用哪个代词？",
+          "answer": "that 指一个，用 it。those 指多个，用 they。"
         }
       ]
     },
@@ -4690,44 +4690,44 @@
     "curriculum_ref": "英语课标（2022）二级语法与词法及人教PEP版（2024）四上 Unit 3 / 五上 Units 5–6（衔接初中七上 Unit 3）：There be 存现句结构及数量限定词（some/any/many/much/a lot of）用法",
     "mastery": "熟练运用 There be“就近一致”（There is a pen and two books vs There are two books and a pen），避免 There have/has；掌握肯定句 some 与否定/疑问句 any 的切换，精准区分 many / How many（接可数名词复数）与 much / How much（接不可数名词）及 a lot of 的用法",
     "study_guide": {
-      "concept_plain": "英语里表示“某人有”用 have/has（Tom has a pen.），表示“某地有”用 There is/are（There is a pen on the desk.），两者不能混用，不能说 There have/has。There be 后面有几个并列的名词时，be 动词和离它最近的那个名词保持一致（就近原则）。数量词：可数名词复数用 many，不可数名词用 much，a lot of / lots of 两者都能接（但不能漏掉 of）；肯定句常用 some，否定句和一般疑问句常把 some 换成 any。",
+      "concept_plain": "“我有一支笔”和“桌上有一支笔”都用了“有”，英语却不一样。说谁拥有东西用 have 或 has，说某处有什么用 There is 或 There are。要问有多少，还要分清东西能不能一个个数。",
       "core_rules": [
-        "存现与拥有楚河汉界：“某处/某时有某物”用 There is / are（绝无 There have / has）；“某人/某物拥有”用 主语 + have / has。",
-        "There be“近视眼”就近原则：后接并列主语时，选 is 还是 are 只看紧挨着空格的第一个名词（单数可数或不可数名词用 is，复数名词用 are）；变否定加 not，变疑问把 Is / Are 提到 there 前（句中 some 常改 any）。",
-        "数量词双赛道口诀：可数名词复数配 many，不可数名词配 much；some（肯定句/礼貌邀请）与 any（否定句/一般疑问句）以及 a lot of / lots of 两条赛道通吃，但副词短语 a lot 缺了 of 绝不能直接修饰名词。",
-        "提问数量对号入座：How many + 可数名词复数 + are there…?；How much + 不可数名词 + is there…?（紧盯紧跟 How many / How much 后面的核心名词单复数与可数性）。"
+        "说谁有东西，可以说 Tom has a pen. 说笔在哪里，可以说 There is a pen on the desk.",
+        "列出几样东西时，看离 be 最近的一项，这叫就近原则。可数名词单数或不可数名词用 is，复数用 are。",
+        "肯定句和礼貌邀请常用 some，普通问句和否定句常用 any。a lot of 和 lots of 可以接可数名词复数或不可数名词。",
+        "能数出几个用 many，如 How many apples are there? 问不可数名词的量用 much，如 How much water is there?"
       ],
       "steps": [
-        "第一步先辨“存在”还是“拥有”：句首是 There 表示某处存在某物，先把所有带 have / has 的选项全部划掉。",
-        "第二步用“近视眼”定 is / are：只圈出紧贴在 There be 后面的第一个名词（或量词短语如 a piece of…）——单数或不可数填 is，复数填 are，忽略 and 后面的其他名词。",
-        "第三步看句式定 some / any：普通肯定句（及 Would you like...? 礼貌邀请）用 some；否定句与一般疑问句改为 any。",
-        "第四步过“可数筛子”选 many / much：圈出被修饰的核心名词，可数名词复数选 many（提问用 How many... are there?），不可数名词选 much（提问用 How much... is there?）。"
+        "先分清是在说“谁有”还是“哪里有”。说某处有什么，用 There be。",
+        "找到最先提到的东西或量词。一个或不可数用 is，多个用 are。",
+        "看是不是问句或否定句。问句把 be 放在 there 前面，否定句在 be 后加 not，some 常换成 any。",
+        "最后看名词能不能数。能数的复数用 many，不能数的用 much。"
       ],
       "worked_example": {
         "problem": "用括号内恰当的词填空：① There ______ (is / are / have) some orange juice and three apples on the tray. ② There isn’t ______ (some / any / many) milk left in the glass. ③ How ______ (many / much) crayons are there in your art bag?",
         "walkthrough": [
-          "第 ① 空：句首是 There 表存现，先排除 have；按“近视眼就近原则”只看紧挨着的第一个名词 orange juice（橙汁，不可数名词）→ 填单数 is（不受后面 three apples 影响）。",
-          "第 ② 空：句中有否定词 isn’t，且被修饰的名词 milk（牛奶）不可数——先排除只接可数复数的 many，普通否定句中把 some 改为 any → 填 any。",
-          "第 ③ 空：紧跟在疑问词后面的名词 crayons（蜡笔）是可数名词复数，提问可数复数的数量固定用 How many → 填 many。",
-          "通读自检：There is some orange juice… / There isn’t any milk… / How many crayons are there…，主谓一致与可数性全部吻合。"
+          "第一步：托盘上有东西，不能用 There have。先提到的是不可数的 orange juice，所以填 is。",
+          "第二步：milk 不可数，不用 many。这里说一点牛奶都没剩，isn’t 后填 any。",
+          "第三步：crayons 是一支支蜡笔，能数。问有多少支，用 How many，所以填 many。",
+          "第四步：再对照一遍。橙汁和牛奶要按杯或按盒数，蜡笔可以一支支数。"
         ],
         "answer": "① is　② any　③ many"
       },
       "mistake_contrast": {
         "wrong": "There have two dictionaries and a ruler on my desk, and I don’t have many homework tonight.",
         "correct": "There are two dictionaries and a ruler on my desk, and I don’t have much homework tonight.",
-        "analysis": "第一处把中文“书桌上有”直译成了中式英语 There have，应改用 There be，且紧挨着的第一个主语 two dictionaries 是复数，按就近原则用 There are；第二处 homework（家庭作业）是不可数名词，不能用修饰可数复数的 many，在否定句中表达“没有多少作业”应改用 much。"
+        "analysis": "桌上有两本词典，用 There are，不能说 There have。homework 不可数，没多少作业要说 don’t have much homework。"
       },
-      "pitfall": "① 看见“a pen and two books”觉得一共三样东西就误填 There are（忘了就近原则只认第一个词 a pen，应用 There is）；② 否定句或一般疑问句忘记把 some 改为 any，混淆 many（接可数复数）与 much（接不可数名词），或把副词短语 a lot 当成 a lot of 直接放在名词前。",
+      "pitfall": "别数桌上一共有几样。先说 a pen 就用 There is，先说 two books 就用 There are。名词前要用 a lot of，别漏掉 of。",
       "parent_tip": "拿餐桌上的水果问孩子两句：“盘子里有一个苹果和两根香蕉”“盘子里有两根香蕉和一个苹果”分别怎么说？看孩子能否说出 There is an apple and two bananas… 和 There are two bananas and an apple…——be 动词和离它最近的名词保持一致。",
       "quick_checks": [
         {
           "question": "为什么“There is a teacher and forty students in the hall.”大厅里明明有 41 个人，be 动词却用单数 is？",
-          "answer": "因为 There be 句型遵循“就近原则”而不是“求和原则”：紧挨着 be 动词的第一个名词是单数 a teacher，所以用 is；如果把 forty students 调到前面，就要改成 There are forty students and a teacher。"
+          "answer": "先说的是一位老师，所以用 is。把学生放前面，就要说 There are forty students and a teacher."
         },
         {
           "question": "“今天冰箱里没有多少牛奶，也没有多少鸡蛋”用 many 和 much 分别怎么填：There isn’t ___ milk, and there aren’t ___ eggs.？",
-          "answer": "第一空填 much（milk 是不可数名词，配 isn’t much）；第二空填 many（eggs 是可数名词复数，配 aren’t many）。"
+          "answer": "第一空填 much，milk 不可数。第二空填 many，eggs 是可数名词复数。"
         }
       ]
     },
@@ -4748,43 +4748,43 @@
     "curriculum_ref": "英语课标（2022）二级词法：人教PEP版四下至五下 Unit 4 与初中（2024）七上 Units 2 & 7、八下 Unit 4",
     "mastery": "准确拼写 fifth/eighth/ninth/twelfth/twentieth/forty 等易错数词，遇物主代词自觉去掉序数词前的 the，严守“具体数字无 s 无 of、概数有 s 有 of”及“共有只加后、各有分别加”",
     "study_guide": {
-      "concept_plain": "这一节学三件事：① 基数词表示数量（four、forty），序数词表示顺序（fourth、fortieth）；序数词前一般加 the，但前面有 my、his、Tom's 等词时不加 the。② hundred、thousand 前有具体数字时用单数（three hundred trees）；表示“成百上千”时用复数加 of（hundreds of trees）。③ 名词所有格：不以 s 结尾的名词加 's，以 s 结尾的复数名词只加 '；两人共有的东西只在后一个名字后加 's（Lucy and Lily's room），各自拥有的则两个名字都加 's，后面的名词用复数（Lucy's and Lily's rooms）。",
+      "concept_plain": "说有几个人和排在第几，用的数词不一样。比如 three 表示三个，third 表示第三。说是谁的东西，还要学会用撇号，如 Tom's bag。看见撇号放在哪里，有时还可以知道两个人是不是共用一样东西。",
       "core_rules": [
-        "基变序拼写规则口诀：“基变序有规律，一二三特殊记（first/second/third）；八去 t（eighth）、九去 e（ninth）；ve 要用 f 替（fifth/twelfth）；整十 y 变 ie 再加 th（twentieth/thirtieth）；几十几只变个位（twenty-first）”；牢记基数词 forty 无 u，而 four/fourteen/fourth 有 u！",
-        "序数词限定词互斥律：序数词表“第几”前一般必加定冠词 the（on the third floor）；但前面已有物主代词（my/his/our）或名词所有格（Lily's）时，必须去掉 the（my twelfth birthday）。",
-        "确数与概数“两无两有”规则：hundred / thousand / million 前有具体数字时，“不加 -s、不加 of”（three hundred trees）；泛指“数以百计/成千上万”时，“必加 -s、必加 of”（hundreds of trees）。",
-        "名词所有格与共有各有规则：单数及不以 s 结尾的复数加 's（Children's Day / Women's Day），以 s 结尾的复数只加 '（Teachers' Day / twenty minutes' walk）；两人共有“只给后一人加 's + 单数名词”（Lucy and Lily's bedroom），各自拥有“分别加 's + 复数名词”（Lucy's and Lily's bedrooms）。"
+        "表示数量用基数词，表示顺序用序数词。记住 first、second、third、fifth、eighth、ninth 和 twelfth，整十的 twenty 变成 twentieth，二十一只变个位，写 twenty-first。",
+        "序数词前常用 the，如 on the third floor。前面已经有 my、his 或 Lily's 时不再加 the，如 my twelfth birthday。",
+        "说具体几百、几千、几百万时，hundred、thousand、million 不加 s 或 of，如 three hundred trees。只说数百棵就用 hundreds of trees。",
+        "单数名词和不以 s 结尾的复数通常加 's，如 Children's Day。复数末尾已有 s，只加撇号，如 Teachers' Day。"
       ],
       "steps": [
-        "第一步判基数还是序数并查限定词：表数量/年龄用基数词，表第几层/第几个生日/日期用序数词；用序数词时立刻看前面有无 my/her/名词's——无则加 the，有则必去 the。",
-        "第二步过拼写易错筛子：凡遇到 5、8、9、12、20、40，下笔核对 fifth、eighth（单 t）、ninth（无 e）、twelfth（ve 变 f）、twentieth（y 变 ie）、forty（无 u）。",
-        "第三步判 hundred / thousand 确概数：看前面有无具体数词（如 two, five）；有具体数词直接选单数原形（无 -s 无 of），无具体数词且表泛指选复数加 of（hundreds of）。",
-        "第四步定所有格撇号位置与名词单复数：先看拥有者词尾是否自带复数 -s（自带 -s 只加 '，否则加 's）；遇到 A and B 结构，看后面被修饰名词是单数（共有 → A and B's）还是复数（各有 → A's and B's）。"
+        "先看问的是数量还是顺序。表示第几时，看看前面有没有 my 或表示“谁的”的词。",
+        "再查拼写。four 和 fourth 有 u，forty 和 fortieth 没有。",
+        "看 hundred 或 thousand 前面有没有写明几百、几千。比较 two thousand 和 thousands of。",
+        "最后看两个人是不是共用。合住一间写 Lucy and Lily's room，各有一间写 Lucy's and Lily's rooms。"
       ],
-      "pitfall": "四大高频失分重灾区：① 拼写错写成 *nineth（未去 e）、*twelveth（未把 ve 变 f）、*fourty（多写 u）；② 物主代词与 the 重复叠加写成 *his the ninth birthday；③ 确数概数混搭成 *three hundreds trees 或 *three hundred of trees；④ 节日所有格错写成 *Teacher's Day 或 *Childrens' Day。",
+      "pitfall": "别把 forty 写成 fourty。也别一看见“第几”就加 the，my first day 里已经有 my 了。",
       "parent_tip": "问孩子：“三百棵树”和“成百上千棵树”怎么说？（three hundred trees；hundreds of trees）“露西和莉莉共用的卧室”和“露西和莉莉各自的卧室”怎么写？（Lucy and Lily's bedroom；Lucy's and Lily's bedrooms）都说对，说明数词和所有格的规则清楚了。",
       "worked_example": {
         "problem": "用括号内所给词的适当形式填空：① Next Friday is my brother's ______ (nine) birthday. ② Every spring, local volunteers plant ______ (hundred) of pine trees along the river. ③ Look! ______ (Sam and Peter) model plane won first prize — the two boys built it together.",
         "walkthrough": [
-          "判序数词与去 the：① 表示“第九个生日”用序数词，nine 遵循“九去 e”变 ninth；前面已有所有格 my brother's，绝不再加 the → ninth。",
-          "判确数与概数：② 空前没有具体数字且空后紧跟 of，表示泛指“数以百计的松树”，必加 -s → hundreds。",
-          "判共有还是各有：③ 后接单数名词 model plane 且说明 built it together（两人合做同一架），属于两人共有，只在后一人 Peter 后加 's → Sam and Peter's。"
+          "第一步：这里说的是第九个生日。nine 去掉 e 再加 th，写 ninth，前面有 my brother's 就不加 the。",
+          "第二步：没说具体几百棵，后面已有 of，所以空里填 hundreds。",
+          "第三步：两人一起做了同一架模型飞机。只在后一个名字后加 's，填 Sam and Peter's。"
         ],
         "answer": "① ninth　② hundreds　③ Sam and Peter's"
       },
       "mistake_contrast": {
         "wrong": "About five hundreds pupils celebrated Teacher's Day at their the twelfth school art show.",
         "correct": "About five hundred pupils celebrated Teachers' Day at their twelfth school art show.",
-        "analysis": "这句话连续踩中三个经典错误：① five 是具体数字，hundred 表确数时不能加 -s（应为 five hundred pupils）；② 教师节是全体教师的节日，必须用复数名词 teachers 的所有格，以 s 结尾只加撇号（Teachers' Day）；③ 序数词 twelfth 前已有形容词性物主代词 their，必须去掉定冠词 the。"
+        "analysis": "five 后面用 hundred，不加 s。教师节是全体老师的节日，先写 teachers，再加撇号。their 已经说明是谁的，所以去掉 twelfth 前的 the。"
       },
       "quick_checks": [
         {
           "question": "为什么“儿童节”是撇号在前（Children's Day），而“教师节”却是撇号在后（Teachers' Day）？",
-          "answer": "因为 child 的复数是 children，词尾不以 s 结尾，变所有格要按普通规则加 's（Children's Day）；而 teacher 的复数是 teachers，本身以复数 -s 结尾，变所有格只需在 s 右上角加一个撇号 '（Teachers' Day）。"
+          "answer": "children 是复数，但末尾没有 s，要加 's。teachers 的复数词尾已经有 s，只加撇号。"
         },
         {
           "question": "从 4 到 40 这组数词（4、14、40、第 4、第 40）中，哪几个有字母 u，哪几个没有字母 u？",
-          "answer": "four（4）、fourteen（14）、fourth（第 4）都带有字母 u；唯独“四十”forty 和“第四十”fortieth 绝对没有字母 u（整十 y 变 ie 加 th）。"
+          "answer": "four、fourteen、fourth 有 u。forty、fortieth 没有 u。"
         }
       ]
     },
@@ -4805,42 +4805,42 @@
     "curriculum_ref": "英语课标（2022）二级语法及人教PEP版五下 Unit 3、初中（2024）七上 Units 3 & 6、附录七《介词》",
     "mastery": "遇到带星期、日期或特征修饰的具体某天早中晚自觉用 on；分清内外部前排（有无 the）、平面与立体穿过（across / through）及零冠词与有冠词交通表达",
     "study_guide": {
-      "concept_plain": "时间介词：in 用于年、月、季节以及泛指的上午、下午、晚上（in the morning）；on 用于具体的某一天，包括星期、日期、节日，以及某一天的上午、下午（on Sunday afternoon、on a cold winter morning）；at 用于具体的时刻（at 7:30、at noon、at night）。方位和方式介词：in front of 指在某物外部的前面，in the front of 指在某物内部的前部；across 指从表面横穿，through 指从内部穿过；between 用于两者之间，among 用于三者或以上之中；by bus 表示乘车方式，前面不加冠词，如果有冠词或物主代词，要说 on a bus、in Dad's car。",
+      "concept_plain": "“在七点”“在星期一”“在五月”都有一个“在”，英语却分别用 at、on、in。选这些介词，先看说的是钟点、哪一天还是月份。说地点和方向时，可以在脑子里画一幅图。比如，走过马路和走进树林再穿出来，走法就不一样。",
       "core_rules": [
-        "时间介词口诀：年月季节泛早晚用 in，钟点正午夜晚瞬间用 at，星期几号及带修饰的具体某天早中晚一律用 on！",
-        "内外前排与穿过口诀：无 the 在外（in front of 门外大树），有 the 在内（in the front of 室内讲台）；平面表面横穿用 across（过马路/河面/广场），立体空间内穿用 through（穿森林/窗户/隧道）。",
-        "两者多者与交通规则：两者之间 between A and B，三者及以上之中用 among；by + 零冠词交通工具（by subway），一旦有 a / the / one’s 隔开就换 on（大型公交地铁火车或骑车：on a bus）或 in（小型轿车出租车：in my dad’s car），步行固定 on foot。"
+        "钟点前用 at，具体某天前用 on，月份、季节、年份前用 in。平常说 in the morning，但星期天早晨要说 on Sunday morning。",
+        "在外面前方说 in front of，在里面靠前说 in the front of。在两者之间常用 between，在一群人或物当中常用 among。",
+        "横过马路用 across，从树林里穿过用 through。说出行方式可以用 by bus、by car 或 on foot。带上 a 或 my 时，可以说 on a bus、in my car。"
       ],
       "steps": [
-        "第一步（判时间跨度与左邻修饰语）：先看核心时间词是“大于一天（in）”“某一天（on）”还是“钟点瞬间（at）”；若看到 morning / afternoon / evening，立刻向左看有没有星期、日期或形容词修饰——只要有修饰语（如 Monday / a snowy），果断判给 on！",
-        "第二步（画参照物包含关系图）：遇到“在……前面”，先问大物体有没有把小物体包在内部——包在内部前排就加 the（in the front of），独立在外部前方就不加 the（in front of）。",
-        "第三步（辨二维表面与三维内部及数量）：表达“穿过”时，踩在平面上过街、过桥、游过河面选 across，钻进森林、隧道、窗框内部选 through；再数对象是明确 2 个（between）还是 ≥3 个群体（among）。",
-        "第四步（查交通工具前的限定词）：交通工具名词前干干净净无冠词、无物主代词时填 by；若有 a / the / my / dad’s 等限定词，能站立走动的大型车船飞机及单车填 on，弯腰坐进去的小轿车或出租车填 in。"
+        "第一步：读完空后面的词，看看说的是时间、位置、方向还是怎么出行。",
+        "第二步：遇到时间，先找有没有说哪一天。再分清是几点还是几月。",
+        "第三步：遇到位置或方向，把人和物画出来，看看是在里面、外面，还是从一边走向另一边。",
+        "第四步：遇到交通工具，看看前面有没有 a、the、my 等词。最后把整个短语读一遍。"
       ],
-      "pitfall": "头号高频易错错误是一看到 morning / afternoon / evening 就条件反射盲填 in！记住：只有泛指的 in the morning / afternoon / evening 才用 in；只要带上了具体某天或天气特征修饰（如 on Sunday afternoon、on the morning of June 1st、on a cold winter morning），落点已经确定到具体某一天，必须改用 on！",
-      "parent_tip": "问孩子：“在一个寒冷的冬天早晨”用 in 还是 on？（on a cold winter morning，具体某一天的早晨用 on）“老师站在教室前部讲课”用 in front of 还是 in the front of？（in the front of，指在教室内部的前部）能答对并说出理由，说明介词辨析掌握了。",
+      "pitfall": "别只看到 morning 就用 in，前面有 Sunday 要用 on。别把 by bus 和 on a bus 合成 by a bus。说“在车前面”时，想清楚人在车内还是车外。",
+      "parent_tip": "请孩子画一辆公交车，把司机画在车内前排，把自行车画在车外前方。能给司机配上 in the front of，给自行车配上 in front of，并说清区别，就掌握了。",
       "worked_example": {
         "problem": "用恰当的介词（at / on / in / across / through）填空：① Our school science fair opens ______ 8:30 ______ Friday morning. ② Be careful when you walk ______ the busy street, and never run ______ the dark tunnel. ③ My cousin was born ______ October, ______ a warm autumn afternoon.",
         "walkthrough": [
-          "第①题判时间：8:30 是精确钟点填 at；Friday morning 虽然末尾是 morning，但前面有 Friday 确定具体星期五上午，填 on。",
-          "第②题画空间：street（街道）是从二维路面横穿，填 across；tunnel（隧道）是三维管状立体空间，从内部穿过填 through。",
-          "第③题比跨度与修饰语：单独的 October（十月）大于一天填 in；a warm autumn afternoon 带有特征修饰语“一个温暖的秋日下午”，特指具体某天下午，必须填 on。"
+          "第一步：8:30 是钟点，前面填 at。Friday morning 是星期五那天的早晨，前面填 on。",
+          "第二步：过马路是从一边走到另一边，填 across。穿隧道是从里面穿过，填 through。",
+          "第三步：October 是十月，填 in。a warm autumn afternoon 说的是秋天某个温暖的下午，填 on。"
         ],
         "answer": "① at; on　② across; through　③ in; on"
       },
       "mistake_contrast": {
         "wrong": "We went to the museum by a bus in Sunday morning, and waited in the front of the building gate.",
         "correct": "We went to the museum on a bus (或 by bus) on Sunday morning, and waited in front of the building gate.",
-        "analysis": "一句踩中三大高频介词陷阱：① by 表交通方式必须零冠词（by bus），一旦带了冠词 a 就必须改为 on a bus；② Sunday morning 是具体周日的早上，不能看 morning 填 in，必须用 on；③ 在建筑物大门外等候属于外部前方，不能加 the，应写 in front of。"
+        "analysis": "坐公交车可以说 by bus 或 on a bus，不能混在一起。星期天早上用 on Sunday morning。在大门外面等，用 in front of，不加 the。"
       },
       "quick_checks": [
         {
-          "question": "为什么“in the evening”用 in，而“on a rainy evening”却必须换成 on？",
-          "answer": "因为 in the evening 是泛指日常“在晚上”；而 a rainy evening 给晚上加上了具体天气特征修饰，特指“某一个下雨的晚上”，属于具体某天的时段，必须用 on。"
+          "question": "为什么说 in the evening，却说 on a rainy evening？",
+          "answer": "前者只说在晚上，后者说的是某个下雨的晚上。"
         },
         {
-          "question": "“阳光穿过玻璃窗照进房间”和“小船横渡湖面”，分别用 across 还是 through？为什么？",
-          "answer": "阳光穿过窗户框的立体内部空间用 through（through the window）；小船在湖水表面滑行属于二维平面横穿，用 across（across the lake）。"
+          "question": "阳光穿窗而过和小船横渡湖面，分别用哪个词？",
+          "answer": "阳光透过窗户用 through。小船从湖的一边到另一边用 across。"
         }
       ]
     },
@@ -4861,33 +4861,33 @@
     "curriculum_ref": "英语课标（2022）二级语法：一般现在时的意义与形式",
     "mastery": "主语是 he / she / it、单数人名或不可数名词时，肯定句动词要用三单形式；一旦出现 doesn’t / Does，后面的动词立即还原为原形",
     "study_guide": {
-      "concept_plain": "一般现在时用来说“平时的习惯”和“太阳东升西落这类客观事实”。主语是第三人称单数（不是 I，也不是 you，而是 he / she / it、一个人名或一样东西，不可数名词也算）时，肯定句的动词要加 -s / -es；一旦请出助动词 does / doesn’t，这个 -s 就被它“拿走”了，后面的动词要还原成原形。",
+      "concept_plain": "说平时的习惯或自然规律，常用一般现在时。比如“我每天走路上学”是 I walk to school every day. 主语换成 Tom，就要说 Tom walks to school every day. 为什么多了一个 -s？因为 Tom 是第三人称单数，简称“三单”。",
       "core_rules": [
-        "三单主语判定法：非你（you）、非我（I）、非复数——单个的人名/称呼、he / she / it、单数可数名词及不可数名词，都算第三人称单数。",
-        "动词第三人称单数形式变形口诀：一般直接加 -s；s / x / ch / sh / o 结尾加 -es；“辅音字母 + y”改 y 为 i 加 -es（have 特殊变 has）。",
-        "“助动词照妖镜”规则：句中只要出现 does 或 doesn’t，三单尾巴已被吸走，后面的实义动词一律打回原形。"
+        "he、she、it、一个人名、单数可数名词和不可数名词作主语时，都按第三人称单数处理。I 和 you 不算。",
+        "第三人称单数的动词通常加 -s。以 s、x、ch、sh 结尾的常加 -es，go 和 do 也加 -es。辅音字母加 y 结尾的，把 y 改成 i 再加 -es。have 要变成 has。",
+        "有了 does 或 doesn’t，后面的实义动词用原形。比如 He likes music. 变成 Does he like music?"
       ],
       "steps": [
-        "一看时间标志：often, usually, always, every day 或客观真理 → 一般现在时。",
-        "二看主语：三单主语的肯定句，动词加 -s / -es（以 s, x, ch, sh, o 结尾的加 -es，如 watch → watches，go → goes；辅音字母 + y 结尾的，变 y 为 i 再加 es，如 study → studies；have → has）。",
-        "三查助动词：句中有 does / doesn’t，后面的动词一定用原形。"
+        "先看说的是不是习惯或自然规律。often、usually、always、every day 常用来说习惯。",
+        "再看主语是不是第三人称单数。是的话，肯定句里的动词要变，如 watch 变 watches，study 变 studies，have 变 has。",
+        "最后检查有没有 does 或 doesn’t。有的话，后面的动词用原形。"
       ],
       "pitfall": "写出 He doesn’t likes apples（doesn’t 已经带走了 -s，后面应还原为 like）。",
-      "parent_tip": "和孩子约定一个提醒：看到 does、did、will、can 这些词，后面的动词一律用原形。比如要说 Does he like…，不能说 Does he likes…。",
+      "parent_tip": "说一句 He likes music，请孩子改成问句。孩子能说出 Does he like music? 并解释用了 Does 就不用 likes，说明学会了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：Amy usually ______ (watch) TV after dinner, but she ______ (not play) computer games on school days.",
         "walkthrough": [
-          "看时间标志：usually（通常）、on school days（在上学的日子）说的是平时的习惯 → 一般现在时。",
-          "看主语：Amy 是一个人名，属于三单；watch 以 ch 结尾，加 -es → watches。",
-          "查助动词：第二空是否定，要请 doesn’t 帮忙，-s 被 doesn’t 拿走，play 用原形 → doesn’t play。",
-          "检查：每半句的 -s 只出现一次——watches 自己带 -es；doesn’t 带了 -s，后面的 play 就不再加。"
+          "usually 表示“通常”，on school days 指上学的日子。这里说的是平时的习惯，用一般现在时。",
+          "Amy 是一个人，动词用第三人称单数。watch 以 ch 结尾，加 -es 变成 watches。",
+          "第二空说不做某事，用 doesn’t。后面用原形 play，合起来就是 doesn’t play。",
+          "比较两处。第一处没有助动词，动词写 watches。第二处有 doesn’t，play 就不再加 -s。"
         ],
         "answer": "watches；doesn’t play"
       },
       "mistake_contrast": {
         "wrong": "David often flys a kite on Saturdays, and he doesn’t stays indoors all day.",
         "correct": "David often flies a kite on Saturdays, and he doesn’t stay indoors all day.",
-        "analysis": "第一处 fly 以“辅音字母 l + y”结尾，变三单必须先改 y 为 i 再加 -es（flies），不能直接加 -s（对比元音字母 + y 的 plays）；第二处前面已经有了助动词 doesn’t，后面的 stays 必须还原为原形 stay。"
+        "analysis": "fly 的 y 前面是辅音字母 l，所以要先把 y 改成 i 再加 -es，写成 flies。对比一下，play 的 y 前面是元音字母 a，直接加 -s 就行。第二处有 doesn’t，后面要用原形 stay。"
       },
       "quick_checks": [
         {
@@ -4896,7 +4896,7 @@
         },
         {
           "question": "“Fresh water ___ (come / comes) from that mountain.”主语 Fresh water 没加 a，动词该不该用三单？",
-          "answer": "该用三单 comes。water 是不可数名词，不可数名词作主语时一律视为第三人称单数。"
+          "answer": "要用 comes。water 是不可数名词，作主语时按第三人称单数处理。"
         },
         {
           "question": "“Tom, clean your desk.”和“Tom cleans his desk every day.”为什么一个用 clean，一个用 cleans？",
@@ -4922,26 +4922,26 @@
     "mastery": "能快速找出句子的主干，区分“系动词 + 形容词”（feel happy）与“实义动词 + 副词”（run happily）",
     "anchor": true,
     "study_guide": {
-      "concept_plain": "再长的英语句子，去掉时间、地点等修饰成分后，最常见的主干只有两种：①“谁 + 做 + 什么”（主谓宾），修饰动作用副词，如 speak quietly；②“谁 + 是 / 看起来 / 感觉 + 怎么样”（主系表），be、look、feel、sound 等系动词后面接形容词作表语，不用 -ly 副词。",
+      "concept_plain": "The soup smells good. 说的是汤闻起来怎么样。She sings well. 说的是唱歌这个动作做得怎么样。分清这两种意思，就知道该用形容词 good 还是副词 well 了。",
       "core_rules": [
-        "主系表公式：主语 + 系动词（be / look / sound / smell / taste / feel / become）+ 形容词（说明主语“是什么样”）。",
-        "主谓（宾）公式：主语 + 实义动词（+ 宾语）+ 副词（常以 -ly 结尾，修饰动作“做得怎么样”）。",
-        "中英语序转换口诀：英语先搭核心骨架（主 + 谓 + 宾），再把“方式 + 地点 + 时间”依次排在句末。"
+        "be、look、sound、smell、taste、feel、become 都可以作系动词。后面用形容词说明主语怎么样，这个形容词叫表语，如 She looks happy. 中的 happy。",
+        "说动作做得怎么样，常用副词，如 speak quietly（轻声说话）。很多副词以 -ly 结尾，但也有例外，如 work hard。",
+        "先说谁做了什么。方式、地点和时间都放句末时，通常先说怎么做，再说在哪儿、什么时候做。"
       ],
       "steps": [
-        "先抓谓语动词：是具体动作（run, listen, write），还是系动词（be, look, sound, feel, taste, become）？",
+        "先找动词。它表示具体动作，如 run、listen、write，还是用来说明主语怎么样，如 look、sound、feel？",
         "系动词后面填形容词（good, happy, careful）；修饰实义动词用副词（well, happily, carefully）。",
-        "同一个词可能身兼两职：look 表示“看起来”时是系动词，look at 表示“看”时是实义动词。"
+        "比较 look 和 look at。look 表示“看起来”时是系动词，look at 表示“看”这个动作。"
       ],
       "pitfall": "“听起来不错”常被写成 sounds well。sound 在这里是系动词，后面要接形容词：That sounds good!",
-      "parent_tip": "用两句话考孩子：“She looks happy.”（她看起来很开心）和“She looks happily at her baby.”（她开心地看着宝宝），能说清两句的区别，就理解了词性和句型主干。",
+      "parent_tip": "让孩子比较 She looks happy. 和 She looks happily at her baby. 能说出前一句是“看起来开心”，后一句是“开心地看着宝宝”，就分清了。",
       "worked_example": {
         "problem": "选词填空：① The birthday cake tastes ______ (delicious / deliciously). ② Grandma cut the cake ______ (slow / slowly) into eight pieces. ③ The little boy looked ______ (sad / sadly) at his broken toy.",
         "walkthrough": [
-          "抓谓语：① tastes 表示“尝起来”，是系动词；② cut（切）是具体动作；③ looked 后面有 at，look at 是“看”这个动作。",
-          "① 系动词后接形容词作表语 → delicious；② 修饰动作 cut 用副词 → slowly。",
-          "③ look 在这里不是“看起来”，而是“看”（look at），修饰动作用副词 → sadly；对比 The little boy looked sad.（他看起来很伤心），那时 look 才是系动词。",
-          "检查主干：The cake tastes delicious（主系表）；Grandma cut the cake（主谓宾），into eight pieces 是修饰成分。"
+          "第 1 句的 tastes 是“尝起来”，是系动词。第 2 句的 cut 是“切”这个动作。第 3 句的 looked 后有 at，表示“看”这个动作。",
+          "第 1 空说明蛋糕的味道，用形容词 delicious。第 2 空说明怎样切，用副词 slowly。",
+          "第 3 空说明男孩怎么看，用副词 sadly。如果说男孩看起来伤心，才用形容词 sad，如 The little boy looked sad.",
+          "去掉修饰语再读。The cake tastes delicious. 是主系表结构。Grandma cut the cake. 是主谓宾结构。into eight pieces 只是补充说切成了几块。"
         ],
         "answer": "① delicious　② slowly　③ sadly"
       },
@@ -4978,44 +4978,44 @@
     "curriculum_ref": "人教PEP版五年级下册相关单元；人教版初中英语（2024）七年级下册 Unit 5、Unit 6 语法：Present continuous tense；英语课标（2022）二级语法",
     "mastery": "写现在进行时绝不漏写 be 动词（*Tom playing）也绝不混写原形（*is play）；精准拼写 running/swimming/shopping/beginning/making/lying 并避开 listening/opening/seeing 陷阱；能对照 Look!/right now 与 usually/every evening 自如切换时态",
     "study_guide": {
-      "concept_plain": "现在进行时表示说话时正在进行的动作，结构是 am / is / are + V-ing，两部分都不能少（不能说 Tom playing football，也不能说 Tom is play football）。经常、习惯性的动作（usually、every evening、on Sundays）用一般现在时；此刻正在进行的动作（Look! Listen! right now）用现在进行时。know、like、want、belong 等表示心理状态或归属的动词，一般不用进行时。",
+      "concept_plain": "“我每天游泳”和“我正在游泳”说的是两件事。每天的习惯用一般现在时，说 I swim every day. 此刻正在做的事用现在进行时，说 I am swimming now. 注意 am 和 swimming 两部分都要有。",
       "core_rules": [
-        "双核谓语规则：主语 + am / is / are + V-ing（两者缺一不可；变否定直接在 be 后加 not，变疑问直接把 be 提到主语前，绝不混入助动词 do / does）。",
-        "V-ing 四类变形口诀：一般直加 -ing；词尾哑巴 e 去 e 再加（make→making, write→writing, have→having，注意 see→seeing 双 e 发音不去）；重读闭音节“辅元辅”双写尾字母（run→running, swim→swimming, shop→shopping, sit→sitting, put→putting, cut→cutting, begin→beginning，注意 listen / open 重音在首音节不双写！）；ie 结尾变 y 加（lie→lying, tie→tying, die→dying）。",
-        "双时态切换信号灯：看到 Look! / Listen! / right now / 具体时刻（It’s 8:00 a.m.）切换现在进行时；看到 every evening / usually / on Sundays 切回一般现在时（三单主语记得加 -s / -es）。",
-        "静态动词禁区：know（知道）、like（喜欢）、want（想要）、belong（属于）等感官心理与归属状态动词，即使句中有 now 也一般不用进行时。"
+        "现在进行时用 be 动词加动词的 -ing 形式。I 用 am，he、she、it 用 is，you、we、they 用 are。",
+        "许多动词直接加 -ing，如 play 变 playing。make 去掉不发音的 e 变 making，lie 把 ie 换成 y 再加 -ing，变 lying。",
+        "词尾是重读闭音节，最后是一个元音字母加一个辅音字母时，通常双写最后一个字母再加 -ing。比如 run 变 running，begin 变 beginning。",
+        "提问时把 be 动词移到主语前，否定时在 be 动词后加 not。know、want、belong 等表示状态时一般不用进行时。"
       ],
       "steps": [
-        "第一步（抓信号词与动词性质）：先圈出句中的时间信号词（Look! / Listen! / right now 还是 usually / every day），同时确认动词是不是 know / like / want / belong 等不用进行时的状态动词。",
-        "第二步（看主语锁死 be 动词）：确定用现在进行时后，先按主语人称和单复数选准 am（配 I）、is（配第三人称单数或不可数主语）、are（配 you 或复数主语），先把双核谓语的前半截立稳。",
-        "第三步（四步排查拼准 V-ing）：按“一查 ie 变 y（lie/tie/die）→ 二查词尾不发音 e（make/write/have，排除 see）→ 三查末音节重读辅元辅双写（run/swim/shop/sit/put/cut/begin，排除重音在前的 listen/open）→ 其余直加 -ing”拼出分词。",
-        "第四步（复查句式防混搭）：检查否定句是否为 am not / isn’t / aren’t + V-ing，一般疑问句是否直接将 Am / Is / Are 提前，确保句中既没漏写 be 也没混入 do / does 或动词原形。"
+        "第一步：圈出 usually、every day 或 right now 等时间词，分清平时的习惯和眼前的动作。",
+        "第二步：看看动词说的是动作还是状态。是正在做的动作，再用现在进行时。",
+        "第三步：找到主语，选 am、is 或 are。读一读动词，想好怎样加 -ing。",
+        "第四步：检查两部分有没有漏写。问句再检查 be 动词是不是在主语前面。"
       ],
-      "pitfall": "三大最高频丢分错误：① 受中文“汤姆正在踢足球”直译影响漏写 be 动词，写成“Look! Tom playing football.”；② 把重音在首音节的 listen、open 误双写成 listenning、openning，或把 have 忘了去 e 写成 haveing；③ 看见 now 就机械套用进行时，把“我现在想要一杯水”误写成“I am wanting a glass of water now.”。",
-      "parent_tip": "问孩子：为什么 swim 变成 swimming 要双写 m，而 listen 变成 listening 不双写 n？再问：are swimming 前面的 are 能不能省？能说出“词尾是重读闭音节才双写；be 动词不能漏掉”，说明现在进行时的构成和拼写都掌握了。",
+      "pitfall": "只写 Tom playing 或 Tom is play 都不完整，要写 Tom is playing。也别看到 now 就用进行时，比如“我现在知道了”说“I know now.”",
+      "parent_tip": "请孩子说“他们正在游泳”，再问 swimming 里为什么有两个 m，而 listening 里只有一个 n。能说出“They are swimming.”，并指出 listen 的重音不在最后，就掌握了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：① Look! Little Leo ______ (tie) his shoelaces by himself right now. ② Listen! Who ______ (begin) to play the violin in the music room? ③ Emma usually ______ (walk) to school, but it’s 7:40 a.m. now and she ______ (run) to catch the bus.",
         "walkthrough": [
-          "先抓信号词定时态：① 有 Look! 和 right now → 现在进行时；② 有 Listen! → 现在进行时（疑问词 Who 作主语默认视为单数）；③ 前半句 usually 表日常习惯 → 一般现在时，后半句 it’s 7:40 a.m. now 表此刻正在进行 → 现在进行时。",
-          "配准主谓一致：① 主语 Little Leo 是第三人称单数 → is + V-ing；② Who 视为单数 → is + V-ing；③ Emma 是三单，前半句用三单 walks，后半句 she 配 is + V-ing。",
-          "核验 V-ing 四类拼写：tie 以 ie 结尾，变 ie 为 y 加 -ing → tying；begin 重音在第二音节 -gin（末音节重读“辅元辅”），双写 n 加 -ing → beginning；run 为单音节“辅元辅”，双写 n 加 -ing → running。",
-          "整句复查双核完整性：is tying、is beginning、is running 均完整包含“be + V-ing”两个核心部件，且与常态动作 walks 形成鲜明对比。"
+          "第一步：Look! 和 right now 说明利奥正在系鞋带。一个人用 is，tie 把 ie 换成 y 再加 -ing，填 is tying。",
+          "第二步：Listen! 让我们听此刻的声音。begin 重音在后，双写 n 再加 -ing，填 is beginning。",
+          "第三步：usually 说埃玛平时走路上学。Emma 是一个人，用 walks。",
+          "第四步：but 后面说现在正跑去赶车。she 用 is，run 双写 n，填 is running。"
         ],
         "answer": "① is tying　② is beginning　③ walks; is running"
       },
       "mistake_contrast": {
         "wrong": "Look! My mother shoping in the supermarket and my father is openning a carton of milk.",
         "correct": "Look! My mother is shopping in the supermarket and my father is opening a carton of milk.",
-        "analysis": "前半句连犯两处错误：既漏掉了谓语必配的 be 动词 is，又漏掉了重读闭音节动词 shop 的尾字母双写（应为 is shopping）；后半句 open 的重音在第一个音节，末尾音节非重读，绝不能双写 n（应为 is opening）。"
+        "analysis": "第一处少了 is，shop 还要双写 p，写成 is shopping。open 的重音在第一个音节，末尾的 n 不双写，写成 is opening。"
       },
       "quick_checks": [
         {
-          "question": "为什么“Look! Tom playing football.”和“Look! Tom is play football.”都是典型的错句？",
-          "answer": "现在进行时的谓语必须由“am / is / are + V-ing”双核共同构成：第一句漏掉了 be 动词 is（分词不能单独作谓语），第二句在 is 后误用了动词原形 play，唯一正确写法是“Look! Tom is playing football.”。"
+          "question": "Tom playing football. 和 Tom is play football. 各少了什么？",
+          "answer": "第一句少了 is，第二句的 play 少了 -ing。要说 Tom is playing football."
         },
         {
-          "question": "“Right now I am knowing the answer to this riddle.”错在哪里？应该怎么改正？",
-          "answer": "know（知道）属于表示心理认知状态的静态动词，一般不用于进行时态；即使句首有 Right now，也必须改用一般现在时：“Right now I know the answer to this riddle.”。"
+          "question": "为什么不说 “I am knowing the answer right now.”？",
+          "answer": "know 表示知道，是一种状态。通常说 I know the answer right now."
         }
       ]
     },
@@ -5037,11 +5037,11 @@
     "mastery": "看到 yesterday / last week / in 2020 / ago 立即用过去式，熟记 go-went, buy-bought, take-took 等高频不规则动词",
     "anchor": true,
     "study_guide": {
-      "concept_plain": "动作发生在过去某个时间（昨天、上周、三年前），不论主语是谁，动词都用过去式，不必再考虑三单。同样遵守“照妖镜”原则：didn’t 和 Did 一出现，后面的动词就要还原成原形。",
+      "concept_plain": "说昨天、上周或三年前发生的事，常用一般过去时。比如今天说 I play football，讲昨天的事就说 I played football yesterday. 如果用了 did 或 didn’t，后面的动词就用原形 play。",
       "core_rules": [
-        "过去时触发信号：看到 yesterday、last + 时间、时间段 + ago、in + 过去年份、just now，谓语动词立即切到过去式（不区分三单）。",
-        "三类过去式必记：① be 动词变 was（单数）/ were（复数及 you）；② 规则动词加 -ed（重读闭音节双写尾字母如 stop→stopped）；③ 不规则动词按组背（cut/put/read 同形，buy→bought，catch→caught）。",
-        "did 后还原规则：实义动词变否定或疑问时请出 didn’t / Did，后面的实义动词立刻打回原形。"
+        "yesterday、last night、two days ago、just now 和过去的年份都能提示你事情发生在过去。一般过去时里，实义动词不再按第三人称单数加 -s。",
+        "am 和 is 的过去式是 was，are 的过去式是 were。规则动词通常加 -ed，有时要双写末尾字母，如 stopped。不规则动词要单独记，如 buy 变 bought、catch 变 caught，cut 和 put 写法不变。",
+        "问过去做过什么用 Did，否定用 didn’t，后面的实义动词都用原形。比如 Did you go? 和 I didn’t go."
       ],
       "steps": [
         "圈出过去时间标志：yesterday, last night, two days ago, just now。",
@@ -5049,13 +5049,13 @@
         "变否定句、疑问句用 didn’t / Did，后面的动词还原为原形。"
       ],
       "pitfall": "① didn’t 后面还用过去式（如 He didn’t went to school，应为 didn’t go）；② cut, put, read, hurt 等过去式与原形相同的动词乱加 -ed（putted 是错误写法）。",
-      "parent_tip": "每天睡前抽背 5 个高频不规则动词（如 buy-bought, bring-brought, catch-caught, fall-fell, feel-felt），连续三天不卡壳再换下一组。",
+      "parent_tip": "每天睡前说几个动词，让孩子说过去式。先试试 buy、bring、catch、fall、feel。孩子能答出 bought、brought、caught、fell、felt，再换一组。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：Last Saturday Lily ______ (be) ill, so she ______ (not go) to the park. Her mum ______ (make) some hot soup for her.",
         "walkthrough": [
-          "圈时间标志：Last Saturday（上周六）是过去的具体时间 → 三个空都用一般过去时。",
-          "分 be 动词和实义动词：第一空是 be，主语 Lily 是单数 → was；第三空 make 是不规则动词 → made（不是 maked）。",
-          "否定句请 didn’t 帮忙，后面的动词还原为原形 → didn’t go（不写 didn’t went）。"
+          "Last Saturday 是上周六。三个空都在说那天的事，用一般过去时。",
+          "第一空的主语 Lily 是一个人，be 要变成 was。第三空的 make 要变成 made，不是 maked。",
+          "第二空要说“没去”。有了 didn’t，后面用原形 go，写 didn’t go，不写 didn’t went。"
         ],
         "answer": "was；didn’t go；made"
       },
@@ -5066,7 +5066,7 @@
       },
       "quick_checks": [
         {
-          "question": "即使遮住时间状语，你怎么一眼就能判断“She read a storybook.”是一般过去时而不是一般现在时？",
+          "question": "遮住时间词，只看 She read a storybook，怎么知道说的是过去的事？",
           "answer": "看主语 She（第三人称单数）：如果是一般现在时，动词必须加 -s 写成 reads；这里写的是 read（读作 /red/）而没加 -s，说明一定是过去式（read 的原形与过去式拼写相同）。"
         },
         {
@@ -5092,11 +5092,11 @@
     "curriculum_ref": "人教PEP版（2024）四下 Unit 2（have to）、五上 Unit 4（should）与 Unit 6（There will be）、六上 Units 3–4（be going to, should）及五下（2013）Unit 3（will）（旧版2013六上对应 Unit 3 be going to）；人教版初中英语（2024）七年级上册 Unit 5（can）、七年级下册 Unit 2（can, have to, must）、八年级上册 Unit 6（be going to）与 Unit 7（will）、八年级下册 Unit 2（should）；英语课标（2022）二级至三级语法",
     "mastery": "不漏掉 be going to 里的 be 动词，牢记 There be 句型的将来时是 There will be / There is going to be（不写 There will have）",
     "study_guide": {
-      "concept_plain": "will、can、must、should 这些词不随主语变化，后面永远跟动词原形。be going to 表示“打算、计划做某事”或“有迹象表明即将发生”，其中的 be 要随主语变成 am / is / are。",
+      "concept_plain": "说“明天会下雨”，可以说 It will rain tomorrow. 看到乌云，觉得快下雨了，可以说 It is going to rain. be going to 也能表示事先的打算。will、can、must、should 后面都直接接动词原形。",
       "core_rules": [
-        "情态动词与 will 规则：will / can / must / should / may 不随人称单复数变化，后面永远直接跟动词原形（不加 to，不加 -s）。",
-        "be going to 结构公式：am / is / are（随主语变化，绝不能漏）+ going to + 动词原形（表计划打算或有明显迹象即将发生）。",
-        "两处高频防错口诀：“某地将会有”只说 There will be / There is(are) going to be（绝无 There will have）；Must I…? 的否定回答用 needn’t / don’t have to（不必），不用 mustn’t（禁止）。"
+        "换了主语，will、can、must、should、may 也不用变。后面直接接动词原形，如 I can run. 和 She can run.",
+        "用 be going to 时，先看主语，选 am、is 或 are。后面接动词原形，如 We are going to swim.",
+        "“某处将有”用 There will be 或 There is going to be 等，不用 There will have。回答 Must I...? 时，“不必”用 needn’t 或 don’t have to，mustn’t 是“不许”。"
       ],
       "steps": [
         "看到 tomorrow, next week, in the future, in + 一段时间（如 in three days 三天后）→ 用将来时。",
@@ -5109,17 +5109,17 @@
       "worked_example": {
         "problem": "用括号内词的适当形式填空：① There ______ (be) two new students in our class next term. ② You should ______ (drink) more water every day. ③ My parents ______ (visit) Hangzhou next month.（用 be going to）",
         "walkthrough": [
-          "圈时间词：① next term（下学期）、③ next month（下个月）都指将来 → 用将来时；② 里有情态动词 should。",
+          "第 1 句说下学期，第 3 句说下个月，都是将来的事。第 2 句里有情态动词 should。",
           "① “将会有”用 There will be（也可以说 There are going to be，因为 two new students 是复数），不能写 There will have。",
           "② should 后面直接接动词原形 → drink（不加 to，不加 -s）。",
-          "③ 主语 My parents 是复数，be 变成 are → are going to visit；检查：be 没有漏掉，to 后面是原形 visit。"
+          "第 3 句的 My parents 是复数，用 are。to 后接原形 visit，合起来填 are going to visit。"
         ],
         "answer": "① will be（或 are going to be）　② drink　③ are going to visit"
       },
       "mistake_contrast": {
         "wrong": "My cousin going to joins the chess club next week, and there will have a welcome party.",
         "correct": "My cousin is going to join the chess club next week, and there will be a welcome party.",
-        "analysis": "前半句既漏掉了 be going to 中的 be 动词 is，又在 to 后面误加了三单 -s（应为 is going to join）；后半句把 There be 与 have 混搭成了中式英语 There will have，应改为 there will be。"
+        "analysis": "前半句漏了 is，还多加了 -s。说打算参加，要写 is going to join。后半句说将有活动，要写 there will be，不要把 be 换成 have。"
       },
       "quick_checks": [
         {
@@ -5149,43 +5149,43 @@
     "curriculum_ref": "英语课标（2022）二级至三级语法；人教版初中英语（2024）七年级上册 Units 6–7、七年级下册 Unit 3（衔接人教PEP版五下 Unit 2）",
     "mastery": "能依据答语信号词（所有格、频度词、for 时间段、in 时间段、距离）直接选出对应疑问词，分清 Whose + 名词打包提问及三大 like 问句的外貌、性格与喜好分工",
     "study_guide": {
-      "concept_plain": "特殊疑问词要根据回答的内容来选：问“谁”用 Who，问“谁的”用 Whose（后面常接名词，如 Whose dictionary is this?）；问“什么”用 What，在给定的范围中问“哪一个”用 Which。How 开头的词组要根据答语来判断：数量（可数）用 How many，数量（不可数）或价格用 How much，频率用 How often，时间长度用 How long，“多久以后”用 How soon，距离用 How far。What is he like? 问性格，What does he look like? 问外貌，What does he like? 问喜好。",
+      "concept_plain": "别人回答“是小明的”，你就知道问的是“谁的”，不是“谁”。英语里的疑问词也可以这样选。先想想答句告诉了你什么，再看问句还缺什么。比如“二十分钟后到”问的是还要等多久，不是路有多远。",
       "core_rules": [
-        "人物归属与范围口诀：问人身份关系用 Who（答姓名/称呼），问物归属主人用 Whose（答 mine / Lily’s）；无范围泛问用 What，有范围选择（or / of the three）用 Which。",
-        "How 数量价格与距离口诀：How many + 可数名词复数问个数；How much + 不可数名词问分量（或单独问价格多少钱）；How far 问两地距离（答 5 kilometers / ten minutes’ walk）。",
-        "How 时间三兄弟信号对位规则：答语表频率（twice a week / every day / hardly ever）选 How often；答语表持续时长（for three hours / since Monday）选 How long；答语是“in + 时间段”配将来时表“多久以后”（in ten minutes）必选 How soon！",
-        "三大 like 问句秒分公式：What does he look like?（look like 看上去像→问高矮胖瘦外貌）；What is he like?（be like 像怎样的人→主问性格品质，也可兼顾印象）；What does he like?（does + 动词喜欢→问兴趣爱好）。"
+        "问人用 Who，问谁的用 Whose，问地点用 Where，问时间用 When，问原因用 Why。问什么常用 What，在给出的选项中挑一个常用 Which。",
+        "能直接数的东西问多少个，用 How many 加复数名词。问牛奶、蜂蜜等的量或问价钱，用 How much。",
+        "问多远用 How far，问持续多久用 How long，问还要过多久用 How soon。问多久一次用 How often，问总共几次用 How many times。",
+        "问长相常说 What does he look like? 问性格常说 What is he like? 问喜欢什么说 What does he like?"
       ],
       "steps": [
-        "第一步（先读答语圈信号词）：做特殊疑问词题要“以答定问”！先圈出答语里的 ’s / mine（归属）、频度词、for + 时间段、in + 时间段、距离或性格/外貌形容词。",
-        "第二步（观察空格后是否紧跟名词）：若横线后直接跟着名词（如 ______ bag / ______ apples / ______ milk），优先确定 Whose（谁的）、Which（哪一个）、How many（接可数复数）或 How much（接不可数名词）。",
-        "第三步（核对时态与介词严防时间混用）：看到问句是一般将来时 will 且答语为“in + 时间段”（十分钟后），严禁误选 How long，必须确定 How soon；看到 for / since 表持续才选 How long；看到次数或频度副词选 How often。",
-        "第四步（拆解谓语识别三大 like 问句）：句中有 look 必问外貌长相；没有 look 时，前面配 be 动词（is / are）说明 like 是介词“像”（问性格品质），前面配助动词（do / does）说明 like 是动词“喜欢”（问喜好）。"
+        "第一步：读答句，圈出能说明问什么的词，像 Emma’s、two kilometers、twice a week。",
+        "第二步：分清答的是人、物、时间、地点，还是数量、价格或距离。",
+        "第三步：看空后面紧跟的名词或动词。比如问蜂蜜的量用 How much honey，问几勺用 How many spoons。",
+        "第四步：连起来读问答，试试用中文再问一遍，看看答句能不能答上。"
       ],
-      "pitfall": "最高频两大失分陷阱：① 看到答语“In ten minutes.（十分钟以后）”里有时间段，就按中文“多长时间”误选 How long！记住“将来时 + in + 时间段”问的是还要过多久才发生，必须用 How soon；② 把同音词 Who’s（= Who is 谁是）和 Whose（谁的）混淆，答语是 Tom’s / hers 时绝不能填 Who’s！",
-      "parent_tip": "问孩子：回答是 twice a week、for two weeks、in two weeks 时，分别用哪个词组提问？（How often、How long、How soon）再让孩子说说 What is he like?（他是什么样的人）和 What does he like?（他喜欢什么）有什么不同。",
+      "pitfall": "Who’s 和 Whose 听起来一样，但 Who’s 可以展开成 Who is 或 Who has。问“谁的书”用 Whose book。遇到时间别只看数字，还要看前面的 for 或 in。",
+      "parent_tip": "家长说“住了三天”“三天后到”“每周三次”，请孩子分别用英语说出问句开头。能依次说出 How long、How soon、How often，并解释三个问题的区别就好。",
       "worked_example": {
         "problem": "根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ② — ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.",
         "walkthrough": [
-          "第①题看答语与空格后名词：答语 It’s Leo’s（是利奥的）表示归属，空格后紧跟名词词组 badminton racket，询问“谁的球拍”填 Whose。",
-          "第②题抓将来时与 in + 时间段：问句含 will arrive，答语 In fifteen minutes 意为“十五分钟后”，询问“多久以后到达”填 How soon。",
-          "第③题看 be ... like 结构与性格答语：答语 patient and humorous 描述内在性格，对应固定句型 What + be + 主语 + like?，句首填 What（不能填副词 How）。"
+          "第一步：It’s Leo’s. 说明球拍是利奥的。问谁的球拍，填 Whose。",
+          "第二步：In fifteen minutes 表示十五分钟后到。问还要过多久，填 How soon。",
+          "第三步：有耐心又幽默，说的是性格。用“What is your new math teacher like?”，填 What。"
         ],
         "answer": "① Whose　② How soon　③ What"
       },
       "mistake_contrast": {
         "wrong": "— How long will your dad come back from Shanghai? — In three days. / — Who’s notebook is that? — Mine.",
         "correct": "— How soon will your dad come back from Shanghai? — In three days. / — Whose notebook is that? — Mine.",
-        "analysis": "第一组问句为将来时 will come back，答语“In three days（三天以后）”指距离动作发生还要过多久，必须用 How soon（How long 只能对应 for three days 持续三天）；第二组空格后紧跟名词 notebook 且答语为名词性物主代词 Mine（我的），问归属必须用所有格疑问词 Whose，而 Who’s 是 Who is 的缩写。"
+        "analysis": "In three days 表示三天以后回来，不是持续三天，要用 How soon。Mine 表示“我的”，所以第二句要问 Whose notebook，不能写成 Who’s notebook。"
       },
       "quick_checks": [
         {
-          "question": "答语里同样都有“two hours”，回答“For two hours.”和回答“In two hours.”提问词有什么本质区别？",
-          "answer": "“For two hours.（持续两小时）”描述动作延续的时长，用 How long 提问；“In two hours.（两小时以后）”配合将来时描述还要等多久才发生，必须用 How soon 提问。"
+          "question": "For two hours. 和 In two hours. 分别可以回答什么问题？",
+          "answer": "问持续多久用 How long。问还要过多久才到用 How soon。"
         },
         {
-          "question": "新转来一位同学，问“What does he look like?”“What is he like?”和“What does he like?”分别在问什么？",
-          "answer": "What does he look like? 问高矮胖瘦等外貌长相；What is he like? 主要问友善或内向等性格品质；What does he like? 问他喜欢踢球还是看书等个人喜好。"
+          "question": "“What does he look like?”“What is he like?”和“What does he like?”分别问什么？",
+          "answer": "第一句问长相，第二句常问性格，第三句问爱好。"
         }
       ]
     },
@@ -5206,44 +5206,44 @@
     "curriculum_ref": "英语课标（2022）三级语法；人教版（2024）七年级下册 Unit 3《Keep Fit》语法：Adverbs of frequency、Unit 4《Eat Well》语法：Alternative questions 及书末 Grammar 附录（p.90, p.96）",
     "mastery": "能按“be/情态/助动词之后、实义动词之前”安放频度副词且不漏掉三单动词 -s/-es，不在 seldom/hardly ever/never 句中重复加 not，能区分 How often 与 How many times/How long/How soon，并对含 or 的选择疑问句直接择一或用 Both/Either/Neither 作答而不用 Yes/No",
     "study_guide": {
-      "concept_plain": "这一节连接七年级下册“运动健身”和“健康饮食”两个核心生活话题。第一部分是“频度副词”：用来说明做一件事有多频繁，按频率从高到低依次是 always（总是，100%）→ usually（通常）→ often（经常）→ sometimes（有时）→ seldom / hardly ever（很少/几乎从不）→ never（从不，0%）。它们在句子里的标准位置是“站在 am/is/are、情态动词或助动词后面，站在实义动词前面”，而且主语是第三人称单数时，后面的实义动词照样要加 -s/-es。第二部分是“选择疑问句”：用连词 or 提供两个或多个选项让对方挑（如吃米饭还是面条），回答时绝对不能说 Yes 或 No，必须直接说出选哪一个，或者用 Both / Either / Neither 回答。朗读选择疑问句要用“前升后降”的语调（rice↗ or noodles↘），这也是它和一般疑问句在口语中的区别。",
+      "concept_plain": "频度副词告诉我们一件事多久发生一次。比如 I often run. 就是“我经常跑步”。从最常到最少，大致是 always、usually、often、sometimes、seldom、hardly ever、never。问别人吃米饭还是面条，可以用 or 把两样食物连起来。这叫选择疑问句，回答时要说清选什么。",
       "core_rules": [
-        "频度梯度与位置口诀：always (100%) > usually > often > sometimes > seldom / hardly ever > never (0%)；位置记住“be 情助后，实义前”（如 She is always friendly. / He often plays badminton.），三单主语后的实义动词仍须加 -s/-es。",
-        "隐形否定不叠加规则：seldom（很少）、hardly ever（几乎从不）、never（从不）本身已经自带否定含义，同一个分句里不能再加 don't / doesn't / not（严禁写 *He doesn't never eat sweets.）。",
-        "频率提问四词分工：问频度副词或“次数 + 时间段”（once a week / twice a month / every day）一律用 How often；只问次数（three times）用 How many times；问持续时长（for an hour）用 How long；问还要多久（in ten minutes）用 How soon。",
-        "选择疑问句双结构与应答准则：① 一般疑问句 + or + 备选项（Do you eat rice or noodles?）；② 特殊疑问句, A, B, or C?（What would you like, tea, juice, or coffee?）。回答时严禁用 Yes / No，必须择一作答，或答 Both. / Either is OK. / Neither.；朗读时用“升—降”语调：or 前的选项读升调（↗），最后一个选项读降调（↘），如 Do you eat rice↗ or noodles↘?（若整句都读升调，就变成问“吃不吃米饭或面条”的一般疑问句，可用 Yes/No 回答）。"
+        "频度副词通常放在 be、情态动词或助动词后，实义动词前。比较 She is always friendly. 和 He often plays badminton.，注意 plays 还有 -s。",
+        "seldom（很少）、hardly ever（几乎从不）和 never（从不）已经有否定的意思。说“从不吃糖”用 never eats sweets，不再加 doesn't。",
+        "问多久一次用 How often，问一共几次用 How many times。问持续多久用 How long，问还要等多久用 How soon。",
+        "你可以问 Do you eat rice↗ or noodles↘? 也可以问 What would you like, tea, juice, or coffee? 前面的选项读升调，最后一个读降调。两样都要说 Both.，随便哪样说 Either.，都不要说 Neither."
       ],
       "steps": [
-        "第一步定频度副词位置并查三单：先找句中的谓语动词——若是 am/is/are 或 can/will，把频度副词放在它后面；若是 play/eat/drink 等实义动词，把频度副词放在它前面，并立刻核对主语是否为 he/she/单数名词，若是则实义动词必须保持 -s/-es。",
-        "第二步排查双重否定病句：只要句中出现了 seldom、hardly ever 或 never，检查前面有没有多余的 don't / doesn't / isn't，若有必须删去否定助动词并恢复实义动词的正常时态人称变形。",
-        "第三步看答语尾巴选疑问词：答语是频度副词或“次数 + a week/month/year”选 How often；答语只有“次数”没有周期选 How many times；答语是 for + 时间段选 How long。",
-        "第四步识别 or 选择疑问句并淘汰 Yes/No：只要疑问句里用 or 给出并列备选项供对方挑选，做应答题时先把所有带 Yes 或 No 开头的选项全部划掉，再选符合语境的具体选项或 Both / Either / Neither。"
+        "先找动词。说“经常打球”，often 放在 play 前面。主语是 he 或 she 时，一般现在时要写 often plays。",
+        "再看看有没有重复否定。例如 He doesn't never eat sweets. 要去掉 doesn't，把 eat 改成 eats。",
+        "看答语说的是每周几次、一共几次，还是持续多久。比如 twice a week 是每周两次，要用 How often 问。",
+        "读到 or 时，看看对方是不是在让你选。要是问你选哪样，就直接说出你的选择。"
       ],
-      "pitfall": "① 在三单主语加了频度副词后忘记给实义动词加 -s（误写为 *She never eat junk food.）；② 把 hardly ever / never 与 doesn't 叠用造成双重否定错误；③ 看到选择疑问句以 Do you... 或 Is he... 开头，顺口用 Yes 或 No 回答。",
-      "parent_tip": "用早餐场景用英语问孩子：“Would you like bread or eggs for breakfast?”如果孩子脱口而出“Yes”，就笑着提醒孩子：“问你选面包还是鸡蛋，说 Yes 我该给你端哪样呢？”再让孩子把“爸爸很少喝咖啡”说出来，检查有没有说对 Dad seldom drinks coffee（注意 drinks 的 -s）。",
+      "pitfall": "别因为多了 never 就漏掉 eats 的 -s。She never eats junk food. 已经说了“从不吃”，不用再加 doesn't。遇到 Do you... 开头的问句，先听完再决定能不能答 Yes 或 No。",
+      "parent_tip": "早餐时问孩子：“Would you like bread or eggs for breakfast?” 如果孩子只说 Yes，就问：“那该端哪样呢？”再请孩子说“爸爸很少喝咖啡”。能直接说选哪样，也能说对 Dad seldom drinks coffee. 里的 drinks，就学会了。",
       "worked_example": {
         "problem": "按要求完成填空与选择：① Peter ______ (often / play) badminton after school, and he ______ (always / be) full of energy. ② — ______ ______ does your grandma go to the morning market? — Twice a week. ③ — Would you like warm milk↗ or soy milk↘ for breakfast? — ______ (Yes, I'd like warm milk. / Soy milk, please.)",
         "walkthrough": [
-          "按“be 后实义前 + 三单检查”解第①题：第一空 play 是实义动词，often 放在前面，主语 Peter 是第三人称单数，play 加 -s 写成 often plays；第二空谓语是 be 动词，主语 he 配 is，always 放在 is 后面写成 is always。",
-          "看答语识别频率解第②题：答语 Twice a week（每周两次）属于“次数 + 时间周期”的频率短语，对动作发生的频率提问固定用 How often。",
-          "按选择疑问句应答规则解第③题：问句用 or 连接 warm milk 与 soy milk 供对方二选一，不能用 Yes 回答，应直接说出所选饮品 Soy milk, please.。",
-          "通读复核：① often plays；is always ② How often ③ Soy milk, please.，词序、三单与交际应答全部准确。"
+          "第一步：第①句说彼得常打羽毛球。often 放在 plays 前，always 放在 is 后，所以写 often plays 和 is always。",
+          "第二步：第②句的 Twice a week 是“每周两次”。问多久去一次早市，用 How often。",
+          "第三步：第③句让你选热牛奶还是豆浆。想喝豆浆就说 Soy milk, please.，不用先说 Yes。",
+          "第四步：再读一遍。看看 plays 有没有加 -s，问句和答语能不能对上。"
         ],
         "answer": "① often plays；is always　② How often　③ Soy milk, please."
       },
       "mistake_contrast": {
         "wrong": "— Does your brother usually walk↗ or ride a bike↘ to school? — Yes, he rides a bike. He doesn't never take a taxi.",
         "correct": "— Does your brother usually walk↗ or ride a bike↘ to school? — He usually rides a bike. He never takes a taxi.",
-        "analysis": "原对话连续出现两处典型错误：第一，问句含有 walk or ride a bike，是用 or 连接的选择疑问句而非普通一般疑问句，回答时必须删去句首的 Yes，直接说明选哪一种方式；第二，后一句中 never（从不）本身已表达完全否定，前面不能再叠加 doesn't，删去 doesn't 后主语 He 是第三人称单数，动词 take 必须变回三单形式 takes。"
+        "analysis": "对方问走路还是骑车，直接回答骑车，不用 Yes。never 已经是“从不”，去掉 doesn't。主语是 He，所以 take 要改成 takes。"
       },
       "quick_checks": [
         {
           "question": "同样含有次数，为什么对“twice a month（每月两次）”提问用 How often，而对“twice（两次）”提问却用 How many times？",
-          "answer": "因为 twice a month 带有时间周期“a month”，表达的是动作重复的密度（频率“多久一次”），所以用 How often；而单独一个 twice 只表示累计发生了多少回，不涉及周期，所以用 How many times（多少次）。"
+          "answer": "twice a month 是“每个月两次”，问多久一次用 How often。twice 只说“两次”，问几次用 How many times。"
         },
         {
           "question": "回答选择疑问句“Do you want the blue notebook or the green one?”时，如果想表达“两个随便哪个都行”或者“两个都不要”，分别可以用哪个词简答？",
-          "answer": "表示“两者中任意一个都可以”可以说 Either. / Either is OK.；表示“两个都不要”可以说 Neither.；如果“两个都想要”可以说 Both.——无论哪一种，前面都不能加 Yes 或 No。"
+          "answer": "哪个都行说 Either is OK.，两个都不要说 Neither.，两个都要说 Both."
         }
       ]
     },
@@ -5264,42 +5264,42 @@
     "curriculum_ref": "英语课标（2022）二级至三级核心动词搭配与句式：人教PEP版五上至六上及人教版（2024）七年级上下册意愿建议与花费表达",
     "mastery": "能根据空格前是介词（at / in / about）还是建议结构（Why not / Let’s / had better）快速判断填 V-ing、to do 或原形；熟记 Would you like some...? 与 Yes, I’d love to.；能按“人作主语 spend/pay、物作主语 cost、It 作形式主语 take”准确选准四大花费动词及词形",
     "study_guide": {
-      "concept_plain": "一些常用结构后面的动词形式是固定的：be good at、do well in、What/How about 的末尾是介词，后面的动词用 V-ing；would like（想要）后面接 to do；Let's、Why not、had better (not) 后面直接接动词原形。表示“花费”的四个词：spend 的主语是人（spend time/money on sth. 或 doing sth.）；pay 的主语是人（pay money for sth.）；cost 的主语是物（sth. costs sb. money）；take 常用 It takes sb. time to do sth.。先看主语是人、物还是 It，就能选对。",
+      "concept_plain": "想约人一起打球，可以说 “Why not play?”，也可以说 How about playing? 意思相近，动词的写法却不同。说一件事花了多少钱或时间时，也要先看谁作主语。比如“我花了十元”和“这本书值十元”就可以用不同的动词。",
       "core_rules": [
-        "礼貌意愿与擅长口诀：would like (sb) to do sth（招待询问“Would you like some tea?”保留 some 不用 any；肯定答语“Yes, I’d love to.”绝不能漏掉末尾的 to！）；be good at / do well in + V-ing。",
-        "提建议句型两分法：What / How about + V-ing（about 是介词）；而 Why not + 动词原形（= Why don’t you + 动词原形）、Let’s + 动词原形、had better (not) + 动词原形（否定直接写 had better not do，不加 to 也不借 don’t）。",
-        "四大“花费”主语骨架规则：人作主语 → sb spend(s) + 时间/金钱 + on sth / (in) doing sth（严禁接 to do！）或 sb pay(s) + 金钱 + for sth；物作主语 → sth cost(s) (sb) + 金钱（过去式仍为 cost，无 costed！）；形式主语 It → It takes / took sb + 时间 + to do sth。"
+        "be good at、do well in、What about 和 How about 都以介词结尾。后面接动作时用 -ing 形式，如 How about swimming?",
+        "would like 后接 to do，也可以在 to 前加人，表示想让谁做。Let’s、Why not、had better (not) 后面都接动词原形。",
+        "人花时间或钱可用 spend...doing 或 spend...on，付钱买东西用 pay...for。物品花了某人多少钱用 cost，做事花时间常用 It takes someone time to do something."
       ],
       "steps": [
-        "第一步（遇到动词搭配先看“尾巴”）：盯紧空格前最后一个词——若是介词 at / in / about / on / for，后面动词果断变 V-ing；若是 would like (sb)，后面锁死 to do；若是 Why not / Why don’t you / Let’s / had better (not)，直接填动词原形。",
-        "第二步（遇到“花费”先圈主语性质）：圈出句首主语是“人”、“物”还是“It”——主语是人只能在 spend 和 pay 中二选一；主语是某件物品直接锁死 cost；主语是形式主语 It 且后面带 to do，直接锁死 take / took。",
-        "第三步（人作主语再辨后置介词与动词形态）：看到“金钱 + for sth”选 pay / paid；看到“on sth”或后面直接跟做某事的动作，选 spend / spent，并确保后面的动词写成 (in) doing 而非 to do。",
-        "第四步（复查时态与不规则变化）：核对三单词尾（spends / pays / costs / takes）及过去式（spent / paid / cost / took），尤其警惕物作主语的过去式 cost 绝不能画蛇添足写成 costed。"
+        "第一步：找出空前的短语，看看最后一个词是不是 at、in、about 这样的介词。",
+        "第二步：分清是在邀请还是提建议。比较“Would you like to go?”和“Why not go?”。",
+        "第三步：说花费时先找主语，再看说的是时间还是钱，后面有没有 on、for 或 to。",
+        "第四步：检查时态和拼写。昨天付款用 paid，昨天花时间用 spent 或 took，表示花费的 cost 过去式还是 cost。"
       ],
-      "pitfall": "四大高频失分陷阱：① 把“花时间做某事”混搭成“I spent an hour to finish the poster.”（spend 后只能接 (in) doing，只有 It takes/took sb... 才接 to do！）；② 回答“Would you like to go...?”时漏掉末尾的 to 写成“Yes, I’d love.”；③ 把 had better 的否定写成“had better not to do”或“hadn’t better do”；④ 把 cost 的过去式误写为 costed。",
-      "parent_tip": "让孩子把“做这顿晚餐花了妈妈四十分钟”分别用 Mum 开头和 It 开头各说一句英语：如果孩子能流利说出“Mum spent forty minutes cooking dinner.”和“It took Mum forty minutes to cook dinner.”，说明动词形态与花费句型骨架已经掌握。",
+      "pitfall": "别把 Why not go 和 How about going 混成 Why not going。说花时间练习时，人作主语用 spend time practicing，换成 It takes... 就用 to practice。",
+      "parent_tip": "请孩子用两种方式建议去散步，再说说为什么一个用 go、一个用 going。能说出 “Why not go for a walk?”和“How about going for a walk?”，并指出 about 是介词，就懂了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式或恰当的花费动词填空：① — Would you like ______ (go) cycling by the lake? — Yes, I’d love ______. ② How about ______ (ask) Clara for advice? She does well in ______ (design) class newspapers. ③ Yesterday that canvas backpack ______ Leo eighty yuan, and it took him ten minutes ______ (walk) back home.",
         "walkthrough": [
-          "析①礼貌邀请与简略答语：would like 后接动词不定式 → to go；肯定答语“Yes, I’d love to.”必须保留不定式符号 to 以承接前文动作 → 填 to。",
-          "析②介词后接动名词：How about 中的 about 和 does well in 中的 in 都是介词，后面跟动词必须变 V-ing → asking；designing。",
-          "析③花费句型看主语与时态：前半句时间是 Yesterday（过去时），主语 that canvas backpack 是“物品”，花钱用 cost，且 cost 过去式与原形同形 → 填 cost；后半句套用“It took sb + 时间 + to do sth”骨架 → 填 to walk。"
+          "第一步：邀请别人骑车，用 Would you like to go cycling? 答应时说“Yes, I’d love to.”，保留 to。",
+          "第二步：about 和 in 都是介词。ask 和 design 都加 -ing，填 asking 和 designing。",
+          "第三步：背包作主语，昨天花了八十元，用过去式 cost。后面 It took him ten minutes 接 to walk。"
         ],
         "answer": "① to go; to　② asking; designing　③ cost; to walk"
       },
       "mistake_contrast": {
         "wrong": "Why not going to bed early? You had better not to spend too much time to play video games.",
         "correct": "Why not go to bed early? You had better not spend too much time playing video games.",
-        "analysis": "短短两句连犯三个核心搭配错误：① Why not（= Why don’t you）后必须直接接动词原形 go（What/How about 后才接 going）；② had better 的否定式是 had better not + 动词原形 spend，绝不能加 to；③ spend + 时间 + (in) doing sth 后面只能用 V-ing（playing），严禁接不定式 to play。"
+        "analysis": "Why not 和 had better not 后都直接接动词原形，分别用 go 和 spend。花时间玩游戏用 spend time playing，不是 to play。"
       },
       "quick_checks": [
         {
-          "question": "礼貌询问“Would you like ___ (some / any) warm tea?”该填哪个？回答“Would you like to join our club?”为什么不能说“Yes, I’d love.”？",
-          "answer": "第一空填 some，因为“Would you like...?”表礼貌招待并期待对方肯定回答，不用 any；第二问必须回答“Yes, I’d love to.”，末尾的不定式符号 to 代表“to join your club”，语法上绝不能省略。"
+          "question": "请别人喝茶，Would you like ___ warm tea? 选 some 还是 any？答应加入俱乐部能说 I’d love 吗？",
+          "answer": "请人喝茶常用 some。答应邀请要保留 to，说 I’d love to."
         },
         {
-          "question": "想表达“买这本画册花了我 35 元”，分别用 I 和 The picture book 作主语，该怎样用 pay、spend、cost 表达？",
-          "answer": "人（I）作主语有两种标准写法：“I paid 35 yuan for the picture book.”或“I spent 35 yuan on the picture book.”；物（The picture book）作主语只能用 cost：“The picture book cost me 35 yuan.”（过去式仍为 cost）。"
+          "question": "“这本画册花了我 35 元”怎么用 pay、spend、cost 分别来说？",
+          "answer": "I paid 35 yuan for the picture book. I spent 35 yuan on the picture book. The picture book cost me 35 yuan."
         }
       ]
     },
@@ -5320,43 +5320,43 @@
     "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 1 语法：Indefinite pronouns（含复合不定代词与 few/a few/little/a little 辨析）；英语课标（2022）三级词法与句法",
     "mastery": "自觉把修饰复合不定代词的形容词与不定式后置（something important to do）并配单数谓语；遇范围代词先划“2 还是 ≥3”与“肯/否/任一”二维坐标，分清 few/a few（接可数复数）与 little/a little（接不可数）的肯否定语气、none（可接 of、答 How many/much）与 no one（只指人、不接 of、答 Who），以及有 the 特指剩余全部（the other / the others）与无 the 泛指（another / others）",
     "study_guide": {
-      "concept_plain": "不定代词用来泛指人、物或数量。① 复合不定代词（something、anyone、nobody、everything 等）：肯定句和表示邀请、希望对方同意的问句（Would you like something…?）用 some- 开头的，否定句和一般疑问句用 any- 开头的；形容词要放在它们后面（something special）；作主语时谓语用单数。② 表示范围与少量：两者之间，“都”用 both，“都不”用 neither，“任何一个”用 either；三者及以上，“都”用 all，“都不”用 none（none 可接 of、答 How many/much；no one 只指人、不接 of、答 Who）；修饰或指代少量时，可数复数用 a few（有几个，肯定）/ few（几乎没有，否定），不可数用 a little（有一点，肯定）/ little（几乎没有，否定）。③ other 的用法：特指封闭范围剩下的唯一一个用 the other，其余的全部用 the others；泛指“另一个”用 another，泛指“别的人或物”用 others。",
+      "concept_plain": "不知道某个人是谁，可以说 someone。想说“有趣的东西”，可以说 something interesting。这些不点出具体人或事物的词叫不定代词。要选哪一个，先想说的是几个，再看是全都、都不，还是任意一个。",
       "core_rules": [
-        "复合不定代词三规则：肯与礼邀（Would you like / Could I have）用 some-，否疑用 any-；定语（形容词 + to do）必须后置；作主语谓语一律用三单。",
-        "范围与少量肯定否定对照表：【两者】都 both（复数谓语）/ 都不 neither / 任一 either（后接单数名词）；【三者及以上】都 all / 都不 none；【少量四胞胎】可数复数 a few（有）/ few（几乎无），不可数 a little（有）/ little（几乎无）——“有 a 就有，无 a 几乎无”。",
-        "none 与 no one 分水岭：none 指人或物、可接 of 短语、回答 How many / How much；no one（= nobody）只指人、绝不接 of、专门回答 Who。",
-        "other 四象限口诀：有 the 特指剩余全（单数 the other 常用 one... the other...，复数 the others）；无 the 泛指不封顶（单数 another 或 another + 数词 + 复数，复数 others 常用 some... others...）。"
+        "肯定句常用 something，否定句和普通问句常用 anything。请人吃点东西时，常说 Would you like something to eat?",
+        "修饰复合不定代词的形容词放在后面，如 nothing new。它们作主语时按单数看，如 Everyone is here.",
+        "说两个“都”用 both，“任选一个”用 either，“两个都不”用 neither。三个或更多时，相应地用 all、any、none。",
+        "两件中的另一件是 the other。没指定哪件，想再要一件用 another。另一些叫 others，剩下的全部叫 the others。"
       ],
       "steps": [
-        "第一步（判复合不定代词句式与语序）：看句型是肯定/礼貌邀请（选 some-）还是否定/普通疑问（选 any-），再检查修饰它的形容词和 to do 是否严格排在代词后面，作主语时谓语确定单数（is / was / has / 动词第三人称单数形式）。",
-        "第二步（划范围人数“2”还是“≥3”）：找题干里的数量信号词（twin, parents, two sides, between 确定“2”，在 both / neither / either 中选；three, all my classmates, among 确定“≥3”，在 all / none / another 中选）。",
-        "第三步（核对肯否语义与问答暗号）：根据转折词 but / and 判断是“都”还是“都不”；若是简短答语，回看问句开头——问 Who 选 No one，问 How many / How much 或后接 of 短语必选 None。",
-        "第四步（定 other 家族“特指 vs 泛指、单数 vs 复数”）：题干给出明确总数且指“其余全部”必加 the（剩 1 个填 the other，剩多个填 the others）；没给封顶范围表“再换/再来一个”填 another，泛指“另一些人/物”且后面无名词填 others。"
+        "先圈出表示数量的词，如 two、five，看看说的是几个。",
+        "再看是肯定还是否定，问话时还要分清是在打听还是在邀请。",
+        "找出 of 后面说的范围。问其中有几个可以答 None，问谁可以答 No one。",
+        "再看表示多少的词。a few books 是有几本书，few books 是几乎没书。水不可数，a little water 是有点水，little water 是几乎没水。最后检查形容词放在哪里。若主语是 everyone 这类词，再看谓语有没有用单数。"
       ],
-      "pitfall": "三大高频丢分错误：① 受汉语语序影响把“重要的某事”错写成 *important something（必为 something important）；② 看到 Everyone / Everything 觉得“大家、一切”很多就误配复数谓语 are / have（语法上一律按单数配 is / has）；③ 看到“我们中没有人”随手写 *no one of us（no one 严禁接 of，接 of 只能写 none of us 或 neither of us）。",
-      "parent_tip": "请孩子翻译两句：“没什么有趣的事”（nothing interesting）和“我的两只手都不脏”（Neither of my hands is dirty.）。能把 interesting 放在 nothing 后面，并说出“两者用 neither，三者及以上才用 none”，这节的难点就掌握了。",
+      "pitfall": "别按中文词序写 interesting something。先说 something，再说它有趣，写 something interesting。",
+      "parent_tip": "请孩子翻译两句：“没什么有趣的事”（nothing interesting）和“我的两只手都不脏”（Neither of my hands is dirty.）。能把 interesting 放在 nothing 后面，并说出“一共两只手，所以用 neither 表示两只都不脏”，这节的难点就掌握了。",
       "worked_example": {
         "problem": "用括号内恰当的词或词组填空：① —Would you like ______ (something / anything) warm to drink? —Yes, hot milk, please. ② Listen! Everyone in the hall ______ (is / are) cheering for the winners. ③ Lin Tao held two tickets: ______ (one / another) was for himself, and ______ (the other / others) was for his grandpa.",
         "walkthrough": [
-          "审第①空：虽然是疑问句，但“Would you like...?”是热情招待、希望对方回答 Yes 的礼貌提议句，不用 anything 而保留 something（注意形容词 warm 和不定式 to drink 都后置在它后面）。",
-          "审第②空：主语是复合不定代词 Everyone（别被介词短语 in the hall 干扰），复合不定代词作主语时谓语一律用单数，故填 is。",
-          "审第③空：题干 two tickets 明确确定总数为“2 张票”，“两张中的一张……另一张（特指剩下的唯一一张）……”必须套用固定搭配 one... the other...。"
+          "第一步：对方在请人喝点热饮，期待对方接受，用 something。warm 放在它后面。",
+          "第二步：Everyone 指每个人。即使大厅里人很多，动词也按单数用，填 is。",
+          "第三步：一共两张票，一张给自己，另一张给爷爷。先填 one，再填 the other。"
         ],
         "answer": "① something　② is　③ one; the other"
       },
       "mistake_contrast": {
         "wrong": "Everyone in our group have special something to share, and no one of us wants to give up.",
         "correct": "Everyone in our group has something special to share, and none of us wants to give up.",
-        "analysis": "原句连踩三处核心易错点：① Everyone 作主语谓语必须用三单 has，不能用复数 have；② 形容词 special 修饰复合不定代词 something 必须后置为 something special；③ 后面紧跟介词短语 of us 表示“我们当中没有一人”，绝不能用 no one（no one 不可接 of），必须改用 none of us。"
+        "analysis": "Everyone 作主语时用 has。要分享的是“特别的东西”，写 something special。说“我们当中一个也没有”用 none of us，不能把 no one 直接接到 of us 前。"
       },
       "quick_checks": [
         {
-          "question": "为什么“有一些新消息要告诉你”不能说 some new thing，用复合不定代词该怎么摆词序？",
-          "answer": "应说 something new to tell you。形容词（new）和动词不定式（to tell you）同时修饰复合不定代词 something 时，必须遵循“复合不定代词 + 形容词 + to do”的后置规则。"
+          "question": "怎么用 something 和 new 说“我有新消息要告诉你”？",
+          "answer": "先说 something，再用 new 说明是新的。可以说 I have something new to tell you."
         },
         {
-          "question": "同样回答“没有”，什么时候必须答 None，什么时候必须答 No one？",
-          "answer": "看问句问什么：问数量（How many books / How much water...?）强调特定对象数量为 0，必须答 None；问人（Who is in the lab?）不限定小范围谁，必须答 No one（或 Nobody）。"
+          "question": "同样回答“没有”，什么时候用 None，什么时候用 No one？",
+          "answer": "问 How many，回答数量是零，常用 None。问 Who，回答没有人，常用 No one。"
         }
       ]
     },
@@ -5377,44 +5377,44 @@
     "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 3（比较级与 as … as）、Unit 4（最高级）；八年级下册 Unit 4 复习；英语课标（2022）二级至三级词法与句法",
     "mastery": "做题先判用形容词还是副词底板，熟练掌握规则变化（重读闭音节双写 bigger/hotter/thinner、辅音+y 变 ier、多音节前加 more/most）与不规则变化（good/well→better→best，bad/badly→worse→worst）；杜绝 more better 双重比较与 very + 比较级（改用 much/even/far/a little），掌握 one of the + 最高级 + 复数名词",
     "study_guide": {
-      "concept_plain": "做比较级、最高级的题，先确定用形容词还是副词：系动词后、名词前用形容词，修饰动词用副词。再看比较的范围：两者比较（常有 than）用比较级（-er / more），三者或以上比较（常有 in / of 引出的范围）用最高级（-est / most，形容词最高级前一般加 the）。very、so、quite、too 只能修饰原级；修饰比较级要用 much、even、far、a little（如 much taller）。不能说 more better 这样的双重比较级。",
+      "concept_plain": "说“小林跑得快”，用副词说明怎么跑。说“小林个子高”，用形容词说明人怎么样。跟同桌比谁更高时用比较级，问全班谁最高时用最高级。",
       "core_rules": [
-        "词性先行与等级定位：先看谓语是系动词（选形容词底板）还是实义动词（选副词底板）；as + 原级 + as 中间永远放原级，两者比较（than / A or B / 比较级 + and + 比较级 / The + 比较级…, the + 比较级…）用比较级，三者及以上范围（in / of…）用最高级。",
-        "规则变形四口诀：一般加 -er / -est；哑音 e 结尾只加 -r / -st；“辅音字母 + y”改 y 为 i 加 -er / -est（heavy→heavier, early→earlier）；重读闭音节“辅元辅”双写尾字母（big→bigger, hot→hotter, thin→thinner, wet→wetter）；多音节及多数 -ly 副词前加 more / most（严禁 more + -er 双重比较）。",
-        "五大必背不规则表：good / well → better → best；bad / badly / ill → worse → worst；many / much → more → most；little（少）→ less → least；far → farther / further → farthest / furthest。",
-        "专属修饰语与常用结构：much / even / far / a little / a bit + 比较级（绝对禁用 very / too + 比较级）；one of the + 形容词最高级 + 可数名词复数（“最……的……之一”，末尾名词必变复数！）。"
+        "说两者一样用 as 加原级再加 as，如 as fast as Tom。比较谁更快用 faster than Tom，表示快得多用 much faster。",
+        "短词常加 er 或 est，如 taller、tallest。末尾有不发音的 e 时只加 r 或 st，如 nicer、nicest。长词和多数以 ly 结尾的副词常在前面加 more 或 most，如 more carefully。",
+        "说“最……的……之一”用 one of the 加最高级和可数名词复数，如 one of the best players。副词最高级前的 the 常可省。",
+        "说越来越长用 longer and longer。说“越……就越……”用两次 the 加比较级，如 The more you read, the more you learn."
       ],
       "steps": [
-        "第一步抓谓语定词性底板：归系动词（be / look / get / feel）管或修饰名词选形容词；修饰实义动作（run / speak / check）选副词。",
-        "第二步找信号词定等级：看到 as…as 或 very / quite / so / too 填原级；看到 than、much / even / a little 或两者二选一填比较级；看到三者以上范围（in the world / of the three）填最高级。",
-        "第三步过拼写与不规则安检：检查重读闭音节（big / hot / thin）双写了没？不规则词（good / well / bad / little）变对了没？有没有误叠出 more better 或 more cheaper？",
-        "第四步查冠词 the 与名词复数：形容词最高级前一般加 the（已有 my / Tom’s 等限定词时不再加 the）；遇到 one of the + 最高级，务必核对后面的可数名词是否已变复数。"
+        "先看说的是人或东西怎么样，还是动作做得怎么样。前者常用形容词，后者常用副词。",
+        "再圈出比较的范围。看见 as ... as 用原级，看见 than 想比较级，在一群里选最突出的用最高级。",
+        "写出正确的词形。hot 要双写 t 再加 er，busy 要把 y 换成 i 再加 er。不是每个词都这样变。good 和 well 变成 better、best，bad、badly 和 ill 变成 worse、worst。many 和 much 变成 more、most，表示“少”的 little 变成 less、least。far 的变化有两组：farther、farthest 或 further、furthest。",
+        "最后检查比较级前的词。说“好得多”用 much better 或 far better，不用 very better 或 more better。说“好一点”用 a little better 或 a bit better。"
       ],
       "worked_example": {
         "problem": "用括号内单词的适当形式填空：① July in Chongqing is much ______ (hot) than that in Qingdao. ② Of the three boys, Eric jumped ______ (high) in P.E. class, while Sam did ______ (badly). ③ Suzhou is one of the most famous ______ (garden) cities—in fact, one of the prettiest ______ (place) I know.",
         "walkthrough": [
-          "第 ① 空：句中有比较标志 than 和比较级修饰语 much → 用形容词比较级；hot 是“辅+元+辅”重读闭音节，先双写 t 再加 -er → hotter。",
-          "第 ② 空：范围“Of the three boys”是三者比较 → 都用副词最高级修饰动作 jumped / did：high 形副同形 → (the) highest；badly 不规则变形 → (the) worst。",
-          "第 ③ 空：第一处 garden 作定语修饰 cities 用单数 garden；第二处套用“one of the + 最高级 + 可数名词复数”（我所知最美的地方之一），place 必须变复数 → places。",
-          "检查：没有误写 very hotter 或 badliest，重读闭音节双写与复数词尾均准确无误。"
+          "第一步：比较两地七月的气温，看到 than 就知道要用比较级。hot 末尾双写 t，再加 er，填 hotter。",
+          "第二步：三个男孩中跳得最高，用 high 的最高级 highest。",
+          "第三步：表现最差用 badly 的最高级 worst。这两个词都说明动作做得怎么样，前面的 the 可以省。",
+          "第四步：garden 修饰 cities，保留单数。one of 表示许多地方中的一个，所以 place 要用复数 places。"
         ],
         "answer": "① hotter　② highest（或 the highest）；worst（或 the worst）　③ garden；places"
       },
       "mistake_contrast": {
         "wrong": "My sister writes very more carefully than me, and she is one of the best student in her grade.",
         "correct": "My sister writes much more carefully than me, and she is one of the best students in her grade.",
-        "analysis": "第一处修饰实义动词 writes 选用多音节副词比较级 more carefully 方向正确，但 very 只能修饰原级，修饰比较级“认真得多”必须换用 much / far / even；第二处“one of the + 最高级”表示众多最优秀学生当中的一员，后面的可数名词 student 必须变为复数 students。"
+        "analysis": "more carefully 已经是比较级，“仔细得多”要用 much，不能用 very。姐姐是年级里最好的学生之一，one of 后面要用复数 students。"
       },
-      "pitfall": "① 中文说“非常高”是 very tall，一说“更高”就顺嘴写出 very taller 或叠出 more better；② 在 as…as 中间只记得放原级，却忘了看动词词性，把修饰动作的句子错写成 He listens as careful as Lucy（应为 as carefully as）。",
+      "pitfall": "cheaper 已经表示更便宜，不要再加 more。说“便宜得多”可以用 much cheaper。",
       "parent_tip": "请孩子用英语说三个短语：“好得多”（much better，不能说 very better 或 more better）、“瘦一点”（a little thinner，要双写 n）、“最繁忙的机场之一”（one of the busiest airports，airport 要加 s）。",
       "quick_checks": [
         {
-          "question": "为什么能说“very fast”和“much faster”，却绝对不能说“very faster”？",
-          "answer": "因为原级和比较级各有专属修饰词：very / so / quite / too 只修饰原级；修饰比较级表示程度差距（“快得多 / 快一点”），必须换用 much / even / far / a little / a bit。"
+          "question": "为什么能说“very fast”和“much faster”，却不说“very faster”？",
+          "answer": "very 修饰原级 fast，表示很快。要说快得多，用 much 修饰比较级 faster。"
         },
         {
           "question": "“The harder you practice, the ___ (few / less) mistakes you will make.”空格该填 fewer 还是 less？为什么？",
-          "answer": "填 fewer。“The + 比较级…, the + 比较级…”表示“越……就越……”；后面被修饰的 mistakes（错误）是可数名词复数，所以要用 few 的比较级 fewer，不能用修饰不可数名词的 less。"
+          "answer": "填 fewer。mistakes 可以一个个数，比较时用 fewer。less 常用来修饰不可数名词。"
         }
       ]
     },
@@ -5436,43 +5436,43 @@
     "curriculum_ref": "人教版初中英语（2024）七年级上册 Unit 4（and, but, because）、八年级上册 Unit 5（感叹句）、八年级下册 Unit 3（although）；英语课标（2022）三级句法",
     "mastery": "熟练运用“括掉句末主谓看尾巴”准确选用 What a/an（可数单数）、What（不可数如 weather/news/advice/information/work/fun 或复数）与 How（形容词/副词），避免 although...but... 与 because...so... 中式双连词病句",
     "study_guide": {
-      "concept_plain": "感叹句用 What 还是 How，可以先去掉句末的主语和谓语（如 it is、she runs）来判断：剩下的部分以名词结尾，用 What（可数名词单数前加 a/an，不可数名词和复数名词前不加）；以形容词或副词结尾，用 How。连词方面：英语连接两个分句只用一个连词，中文说“虽然……但是……”“因为……所以……”，英语里 although/though 和 but 不能同时用，because 和 so 也不能同时用。",
+      "concept_plain": "看到漂亮的风筝，可以说 What a beautiful kite! 也可以说 How beautiful it is! 前一句感叹的是风筝，后一句强调它有多漂亮。把两件事连起来说，还要看它们之间是因果、转折还是别的关系。",
       "core_rules": [
-        "感叹句“断尾定词”口诀：从句末括掉“主语 + 谓语”（若省略主谓则直接看感叹号前最后一个词），括号前最后一个词是名词就用 What，是形容词或副词就用 How！",
-        "What 冠词排查清单：可数单数用 What + a/an + adj. + 单数名词（useful / university 辅音音素 /j/ 开头用 a；honest / unusual 元音音素开头用 an）；复数名词与六大高频不可数名词（weather, news, advice, information, work, fun）前一律不加 a/an！",
-        "复合句“单连词”规则（n 个分句只需 n - 1 个连词）：句中已有让步连词 although / though / even though，主句严禁再用并列连词 but（但可用副词 still / yet）；句中已有原因连词 because / since / as，主句严禁再用结果连词 so。"
+        "感叹名词短语用 What。可数名词单数前要有 a 或 an，如 What a nice day! 复数和不可数名词前不用，如 What nice weather! 和 weather 类似，news、advice、information、fun 和表示“工作”的 work 都不可数。",
+        "只感叹形容词或副词用 How，如 How fast he runs! 后面和陈述句一样，先说谁，再说做什么。",
+        "连接同一对分句时，because 和 so 选一个，although 和 but 也选一个。提醒别人照做用 and 说这样做的结果，用 or 说不这样做的后果。"
       ],
       "steps": [
-        "做感叹句第 1 步——“括主谓”：从感叹号往前倒着找出主语和谓语用括号括住，例如 `______ good news (it is)!` 或 `______ fast (the boy runs)!`。",
-        "做感叹句第 2 步——“看尾巴查可数”：括号前只剩形容词或副词 → 直接填 How；括号前以名词收尾 → 确定 What，再查该名词是可数单数（按紧邻词读音加 a 或 an）还是不可数/复数（只填 What，不加冠词）。",
-        "做连词题第 1 步——“扫全句防重连”：落笔前务必扫一眼逗号另一侧的分句！看到 Although / Though 就把选项里的 but 划掉，看到 Because 就把选项里的 so 划掉（反之亦然）。",
-        "做连词题第 2 步——“判逻辑选准词”：转折让步二选一（although 引导从句，或 but 连接后半句）；前因后果二选一（because 接原因，或 so 接结果）；“祈使句 + and / or + 陈述句”中顺承好结果用 and，警告坏结果（“否则”）用 or。"
+        "先找到感叹句的主语和谓语，暂时遮住它们和后面的内容。",
+        "再看前面剩什么。有名词短语想一想 What，只剩形容词或副词就用 How。",
+        "看看名词能不能数。可数名词单数需要 a 或 an，读一读紧接着的词，看开头是不是元音。如 a useful book 和 an honest boy。",
+        "最后读两句话，想清楚意思怎么连。检查有没有把“虽然”和“但是”都译出来。"
       ],
-      "pitfall": "① 见到 What 感叹句就顺手加 a/an，在不可数名词前频频踩雷（错写 What a fine weather / What a good news / What a great fun，或把 useful 错配成 an useful）；② 只看半句顺着中文习惯选出 Although..., but... 或 Because..., so...。",
+      "pitfall": "别看到 exciting 读音以元音开头就加 an。先看 news 能不能数。也不要把 although 和 but 一起用来连接同一对分句。",
       "parent_tip": "问孩子两个小问题：把 What a nice day! 里的 day 换成 weather 怎么说？（What nice weather!，weather 不可数，要去掉 a）“虽然雨很大，但比赛继续进行”能同时用 although 和 but 吗？（不能，只能用其中一个）",
       "worked_example": {
         "problem": "按要求填入恰当的感叹词或连词（不填词处写“/”）：① ______ exciting news our coach brought us! ② ______ carefully the nurse looked after the sick child! ③ ______ the mountain road was steep, ______ all the hikers reached the top before noon.",
         "walkthrough": [
-          "切主谓解第①题：把句末主语和谓语 `(our coach brought us)` 括掉，前面剩下 `exciting news`，落脚在名词 news 上 → 用 What；news 是不可数名词，绝不能加 an → 只填 What。",
-          "切主谓解第②题：括掉主谓宾 `(the nurse looked after the sick child)`，括号前只剩修饰动作的副词 `carefully` → 直接填 How。",
-          "查连词解第③题：两分句意为“虽然山路很陡，但所有徒步者都在中午前登顶了”，两个分句只能用 1 个连词 → 填“Although（或 Though）；/”，或者填“/；but”，绝不两空都填。",
-          "通读核验：① What exciting news…! ② How carefully…! ③ Although…, all the hikers… 冠词与连词数量完全合乎规范。"
+          "第一步：our coach brought us 前面是 exciting news。news 是不可数名词，不加 a 或 an，填 What。",
+          "第二步：the nurse 前面只剩 carefully，说明护士照顾孩子有多细心，用 How。",
+          "第三步：山路虽然陡，大家却在中午前到了山顶。开头用 Although 或 Though，后面就不填 but。",
+          "第四步：也可以先说山路陡，第一空不填，后面用 but 说大家还是到了山顶。"
         ],
         "answer": "① What　② How　③ Although（或 Though）；/（或第一空填 /，第二空填 but）"
       },
       "mistake_contrast": {
         "wrong": "What an useful advice Ms. Wang gave me! Because I followed it, so I made rapid progress.",
         "correct": "What useful advice Ms. Wang gave me! Because I followed it, I made rapid progress.",
-        "analysis": "第一句连犯两处错误：advice（建议）是不可数名词，前面根本不能加任何不定冠词 a/an（退一步说，即便修饰可数单数如 book，useful 以辅音音素 /j/ 开头也只能用 a 而不用 an），应改为 What useful advice；第二句把从属连词 Because 与并列连词 so 叠用，违反英语“两句一连词”规则，必须删去 so（或删去 Because 保留 so）。"
+        "analysis": "advice 不可数，所以去掉 an。后一句已经用 Because 说明原因，直接说结果，不再加 so。"
       },
       "quick_checks": [
         {
           "question": "同样感叹雨下得大，为什么“___ heavy the rain is!”填 How，而“___ heavy rain it is!”却填 What？",
-          "answer": "用“括主谓”一秒就能分清：第一句括掉主谓 (the rain is)，前面只剩形容词 heavy，所以填 How；第二句括掉主谓 (it is)，前面剩名词短语 heavy rain（rain 是不可数名词），落脚在名词上所以填 What。"
+          "answer": "第一句的主语是 the rain，前面只有 heavy，用 How。第二句的主语是 it，前面是名词短语 heavy rain，用 What。"
         },
         {
           "question": "“Although Grandpa is over seventy, he still goes jogging every morning.”句中既有 although 又有 still，算病句吗？",
-          "answer": "不算病句，完全正确！still（仍然）是副词而不是连词，它可以和连词 although 正常搭配来加强语气；英语真正禁止的是把连词 although 与并列连词 but 叠用在同一个复合句里。"
+          "answer": "没错。still 是“仍然”，不是连接两部分的 but，所以能和 although 一起用。"
         }
       ]
     },
@@ -5493,34 +5493,34 @@
     "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 6（不定式作宾语）、八年级下册 Unit 1（不定式作状语和宾补）、九年级下册 Unit 3 复习；英语课标（2022）三级语法",
     "mastery": "句中已有谓语动词时第二个动词自觉变非谓语，熟记 enjoy/finish/practice/mind + doing 与 want/decide/promise + to do，介词后一律用 doing",
     "study_guide": {
-      "concept_plain": "英语的一个简单句里只能有一个谓语动词。如果句子已经有了谓语，后面再出现动词，就要变成非谓语形式：① 表示“为了做某事”（目的），或跟在 want / decide / hope 等动词后面，用 to do；② 放在介词（in, on, at, without, for，以及 look forward to 中的 to）后面，或跟在 enjoy / finish / practice / keep 后面，用 doing。",
+      "concept_plain": "“想去游泳”说 want to swim，“喜欢游泳”却说 enjoy swimming。这里的 swim 不单独作谓语，要换成合适的形式，这叫非谓语动词。选 to swim 还是 swimming，先看前面的词和整句的意思。",
       "core_rules": [
-        "“一句一谓”总原则：没有连词连接时，一个简单句只能有一个谓语动词；多出来的动词必须变为 to do、doing（或使役动词后的不带 to 原形）。",
-        "只接 doing 口诀：“喜欢完成多练习（enjoy / finish / practice），介意保持别放弃（mind / keep / give up），建议避免加想象（suggest / avoid / imagine）”；一切介词（含 look forward to / pay attention to / be used to 的 to）后必用 doing。",
-        "接 to do 与双意辨析：want / decide / plan / promise / hope 后接 to do，表目的（为了……）用 to do；使役动词 make / let / have sb. do 不带 to；remember / forget / stop 接 to do 表“未做/去做另一件事”，接 doing 表“已做过/停止正在做的事”。"
+        "同一句里有两个动作，先看它们是不是并列的。I sing and dance. 里两个动作并列。I want to dance. 里 to dance 说明想做什么。",
+        "enjoy、finish、practice、mind、keep、give up、suggest、avoid、imagine 后面接动词时，常用 doing。介词后也用 doing，如 look forward to seeing you。",
+        "want、decide、plan、promise、hope 后常接 to do。make、let、have 后可以接“某人 + 动词原形”。还要看意思：stop doing 是停下正在做的事，stop to do 是停下来去做另一件事。"
       ],
       "steps": [
-        "先找句子里已经有的谓语动词；如果后面还要再出现动词，它就不能再用原形或时态变化形式，而要变成 to do 或 doing。",
+        "先找谓语，再看后面的动词跟谁搭配。例如想唱歌是 want to sing，让我唱是 let me sing。",
         "看到介词（of, about, for, without, instead of，以及 look forward to 中的 to）后面接动词 → 用 doing。",
         "表示“为了……”的目的状语（如早起是为了赶早班车）→ 用 to do。",
-        "背熟只接 doing 的高频动词口诀：“喜欢完成多练习（enjoy, finish, practice），介意保持别放弃（mind, keep, give up）”；接 to do 的则有 want, hope, decide, plan, promise, agree, would like。"
+        "比较常见搭配。如 enjoy reading、finish reading 用 doing，want to read、plan to read 用 to do。"
       ],
       "pitfall": "把 look forward to 中的 to 当成不定式符号，写成 look forward to see you（这里的 to 是介词，应为 look forward to seeing you）。",
-      "parent_tip": "重点抽查 look forward to doing（期待做某事）、used to do（过去常常做）和 be used to doing（习惯于做），这几个是初中单选和完形的常考点。",
+      "parent_tip": "请孩子说“过去常早起”和“习惯早起”。能分清 used to get up early 和 be used to getting up early，再说出 look forward to doing 里的 to 也是介词，就学会了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：Lucy decided ______ (join) the English club. She is good at ______ (tell) stories, and she often goes to the library ______ (borrow) English storybooks. She also practices ______ (speak) English with her friends every day.",
         "walkthrough": [
-          "先找谓语：四个分句已经分别有谓语 decided / is / goes / practices，所以四个空都要用非谓语形式。",
+          "四个分句已经有了谓语 decided、is、goes 和 practices。接下来看看每个空该用哪种非谓语形式。",
           "be good at 中的 at 是介词，介词后用 doing → telling。",
           "去图书馆是“为了借英语故事书”，表示目的 → to borrow。",
-          "查动词搭配：decide 后接 to do → to join；practice 后只接 doing → speaking。检查：每个分句仍然只有一个谓语。"
+          "decide 后接 to do，所以填 to join。practice 后接 doing，所以填 speaking。"
         ],
         "answer": "to join；telling；to borrow；speaking"
       },
       "mistake_contrast": {
         "wrong": "Grandpa used to living in a noisy city, but now he is used to take a walk by the quiet lake.",
         "correct": "Grandpa used to live in a noisy city, but now he is used to taking a walk by the quiet lake.",
-        "analysis": "两处固定搭配正好混淆了：used to do sth. 表示“过去常常做某事”，to 是不定式符号，后接原形 live；be (get) used to doing sth. 表示“习惯于做某事”，这里的 to 是介词，后面必须接动名词 taking。"
+        "analysis": "used to do 是“过去常做”，to 后接原形 live。be used to doing 是“习惯做”，这里的 to 是介词，后面用 taking。"
       },
       "quick_checks": [
         {
@@ -5550,34 +5550,34 @@
     "curriculum_ref": "人教版初中英语（2024）八年级上册 Unit 8（Zero and first conditionals）、八年级下册 Unit 3（although, until, so that）与 Unit 6（unless, as soon as）；英语课标（2022）三级句法",
     "mastery": "分清 if 引导的条件状语从句（如果，主将从现）与宾语从句（是否，按实际时间用 will）",
     "study_guide": {
-      "concept_plain": "当主句和从句说的都是将来的事时，英语规定“主将从现”：主句用一般将来时（或祈使句、情态动词），而 if（如果）、unless（除非，= if…not）、when（当……时）、as soon as（一……就……）、until（直到）引导的从句用一般现在时表示将来。",
+      "concept_plain": "“如果明天下雨，我们就待在家里”说的是明天的事。英语却说 If it rains tomorrow, we will stay at home. 主句用 will 表示将来，表示条件的从句用一般现在时，这叫“主将从现”。表示时间的从句也常这样用。",
       "core_rules": [
-        "“主将从现”核心公式：主句表将来（will + 原形 / 祈使句 / 情态动词），if / unless / when / as soon as / before / until 引导的状语从句一律用一般现在时代替将来时（三单主语必加 -s）。",
-        "双面 if 辨析口诀：动词后译“是否”是宾语从句（明日之事照常用 will）；分句头译“如果”是条件状语从句（严格执行主将从现，禁用 will）。",
-        "连词换算：unless = if…not（“除非 / 如果不”，从句动词不再重复加 not）；not…until… = 直到……才……。"
+        "说将来的事，if、unless、when、as soon as、before 和 until 引导的条件或时间状语从句通常用一般现在时。主句也可以是祈使句，如 Call me when you arrive.",
+        "if 表示“如果”时是在说条件，如 If it rains, we’ll stay home. 表示“是否”时可以接将来时，如 I wonder if it will rain tomorrow.",
+        "unless 是“除非”，相当于 if…not。把 if…not 换成 unless 时，要去掉原来的 not。not…until… 表示“直到……才……”。"
       ],
       "steps": [
         "先找连词（if, unless, when, as soon as, until）：紧跟连词的那半句是从句，另一半是主句。",
         "确认说的是将来的事 → 主句用 will + 动词原形，从句用一般现在时（主语是 he / she / it 时别忘了加三单 -s）。",
         "按逻辑选连词：if 如果，unless 除非（= if…not，从句里不再加 not），as soon as 一……就……，until 直到。",
-        "最后检查：从句里不能出现 will（不写 when he will arrive），主句也别漏掉 will。"
+        "最后读一遍。比如“等他到了我就给你打电话”是 I’ll call you when he arrives，表示时间的从句不用 will。"
       ],
       "pitfall": "只记住了“从现”，遇到 If it ___ tomorrow 时直接填原形 rain，忘了主语 it 是三单，应写 rains。",
       "parent_tip": "让孩子翻译对比两句：① If it rains tomorrow, we will stay at home.（if = 如果，条件状语从句，主将从现）；② I wonder if it will rain tomorrow.（if = 是否，宾语从句，正常用 will）。能分清这两个 if，就掌握了这个难点。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：① When my sister ______ (finish) her homework tonight, she ______ (help) me with my drawing. ② The football match will start on time unless it ______ (snow) heavily.",
         "walkthrough": [
-          "找连词分主从：① When my sister ___ her homework tonight 是从句，she ___ me with my drawing 是主句；② unless 后面的 it ___ heavily 是从句。",
-          "tonight 和“按时开始”都是将来的事 → ① 主句用 will help；从句用一般现在时，my sister 是三单，finish 以 sh 结尾 → finishes；② it 是三单 → snows。",
-          "unless = if…not：“如果不下大雪，比赛就按时开始”，从句里不能再写 doesn’t snow。",
-          "检查：两个从句里都没有 will，主句的 will 也没有漏掉。"
+          "第 1 句里，When 开头的部分是从句，she 开头的部分是主句。第 2 句的从句从 unless 开始。",
+          "两句都说将来的事。第 1 句主句填 will help，从句主语 my sister 是单数，finish 变 finishes。第 2 句从句主语 it 也是单数，填 snows。",
+          "unless 已经表示“如果不”。说“如果不下大雪”，用 unless it snows heavily，不要再加 doesn’t。",
+          "把两句再读一遍。说将来时间和条件的从句都用一般现在时，主句里的 will 也要保留。"
         ],
         "answer": "① finishes；will help　② snows"
       },
       "mistake_contrast": {
         "wrong": "Don’t cross the street until the traffic light will turn green, unless a policeman won’t guide you.",
         "correct": "Don’t cross the street until the traffic light turns green, unless a policeman guides you.",
-        "analysis": "主句 Don’t cross… 是祈使句（指向将来动作），until 和 unless 引导的状语从句都必须遵循“主将从现”：不仅不能加 will / won’t，主语 the traffic light 和 a policeman 都是三单，动词要变 turns 和 guides，而且 unless 本身已含否定“除非”，不能再叠加 not。"
+        "analysis": "Don’t cross… 是祈使句。until 和 unless 引导的从句说的是将来的时间和条件，这里用一般现在时。the traffic light 和 a policeman 都是单数，所以用 turns 和 guides。unless 已经表示“除非”，这里不再加 not。"
       },
       "quick_checks": [
         {
@@ -5607,44 +5607,44 @@
     "curriculum_ref": "人教版初中英语（2024）八年级上册至九年级下册 Vocabulary 构词专栏 & 九年级下册附录五《构词法》；英语课标（2022）三级词法与派生构词",
     "mastery": "破除“物用 -ing、人用 -ed”死板规则（能准确区分 a boring speaker 与 an excited voice），语法填空先析句子成分定词性、再判正反逻辑选前缀，零拼写失误写出 truly / terribly / happily / safety / decision 并识破 friendly 等 -ly 形容词",
     "study_guide": {
-      "concept_plain": "由表示情感的动词变来的形容词有两种：-ing 形式表示“令人……的”，可以修饰事物或人（a boring speech、a boring speaker）；-ed 形式表示“（人）感到……的”，修饰人或人的表情、声音等（an excited look、an excited voice）。构词法方面：后缀常常改变词性，如 -ment、-tion、-ness、-ty 构成名词，-ful、-less、-y、-al、-ous 构成形容词，-ly 构成副词；前缀 un-、im-、in-、dis- 等通常只改变词义（变成相反意思），不改变词性。",
+      "concept_plain": "一场演出让你兴奋，可以说 The show is exciting. 你自己觉得兴奋，则说 I’m excited. 两个词都从 excite 变来，意思却不同。做词形填空时，先看这句话想说什么，再看空里需要名词、形容词还是副词。",
       "core_rules": [
-        "-ing / -ed 判据：表示“令人……的”用 -ing（amazing news，a tiring trip，a boring speaker）；表示“（人）感到……的”用 -ed（feel relaxed，且修饰人的 look / voice / smile / expression 一律用 -ed！）。",
-        "名形派生高频后缀：动/形变名词认准 -ment（achievement）、-tion/-sion（invention, decision）、-ness（kindness）、-ty（safety）；名变形认准 -ful/-less（careful/careless）、-y（lucky, healthy）、-al（traditional）、-ous（dangerous）。",
-        "形容词变 -ly 副词拼写规则：一般直加 -ly（politely, widely 保留 e！）；辅音 + y 改 ily（happily, heavily）；辅音字母 + le 结尾（如 -ble/-ple/-tle）去 e 改 y（terribly, possibly, comfortably, simply, gently）；初中最常考的去 e 特例是 true → truly（另有 whole → wholly、due → duly）！",
-        "“假副词”与反义前缀警报：friendly / lovely / lonely / lively / daily 虽以 -ly 结尾却是纯正形容词（绝不能直接修饰实义动词）；高频否定前缀牢记 unhappy、impolite / impossible、dishonest、incorrect。"
+        "表示感受时，-ing 常表示“令人……”，-ed 常表示“感到……”。声音和表情也能流露人的感受，如 an excited voice。",
+        "形容词可以修饰名词，如 friendly volunteers。副词可以修饰动作或形容词，如 smile happily 和 truly proud。",
+        "变副词时，polite 直接加 -ly，true 去掉 e 再加 -ly。happy 要把 y 换成 i 再加 -ly，possible 则把 e 换成 y，写成 possibly。",
+        "词尾能让词性改变，如 achieve 加 -ment 变成名词 achievement。词头能让意思改变，如 honest 加 dis- 变成 dishonest（不诚实的）。"
       ],
       "steps": [
-        "第一步剥句子骨架定词性：看空格担当的成分——冠词/物主代词/介词后缺主语或宾语填名词；系动词（be/feel/look/seem）后或名词前作定表填形容词；修饰实义动词、形容词或放句首修饰全句填副词。",
-        "第二步遇情感词追问“散发还是感受”：切忌一见人就填 -ed、一见物就填 -ing！问自己它是“令别人产生这种感觉”（填 -ing）还是“人内心的感受或流露在 voice / look 上的情绪”（填 -ed）。",
-        "第三步通读上下文查正负逻辑与单复数：词性确定后，必须找 without / fail / never / but 等线索核对是否要加 un-/im-/in-/dis- 或换 -less 反义词；若填可数名词还要核对单复数。",
-        "第四步落笔前过“-ly 拼写安检”：写副词时逐一排查“是不是 true → truly（去 e）？是不是辅音 + le（-ble/-ple/-tle）结尾 → 去 e 改 y？是不是辅音 + y → 改 ily？是不是 polite / wide → 保 e 直加 ly？”"
+        "第一步：读完整句，先想空里要说的是哪种意思，有没有表示否定的词。",
+        "第二步：看看空前和空后的词，判断是说的是事物的名称、形容人或物，还是说动作怎样做。",
+        "第三步：遇到感受，分清是谁感到怎样，又是什么让人有这种感受。",
+        "第四步：写出新词，检查词头和词尾。再读一遍，看看意思和用法都合不合适。"
       ],
-      "pitfall": "四大高频失分陷阱：① 把“激动的声音”错写成 an exciting voice（声音流露人的感受应用 excited）；② 拼写错写成 truely、terriblely、heavyly 或 politey；③ 把 friendly / lonely 当副词直接修饰动词（如 treated us friendly）；④ 语法填空中只变了词性却漏加否定前缀（如该填 impossible 却填了 possible）。",
-      "parent_tip": "问孩子：“激动的表情”是 exciting look 还是 excited look？（excited look，表情反映的是人的感受）true、terrible、polite 变成副词怎么拼？（truly、terribly、politely）都答对，说明这一节掌握了。",
+      "pitfall": "不要按“人还是物”来选 -ed 和 -ing，一个人也能让人觉得无聊，如 a boring speaker。也别把所有以 -ly 结尾的词都当成副词，friendly 和 lively 都能作形容词。",
+      "parent_tip": "请孩子用“电影有趣”和“我对电影感兴趣”各说一句。能说出 “The film is interesting.”和“I’m interested in the film.”，并解释谁产生了兴趣，就掌握了。",
       "worked_example": {
         "problem": "用括号内所给单词的适当形式填空：① When Emma heard the ______ (surprise) news, she shouted in an ______ (excite) voice. ② It is ______ (honest) to copy others’ homework, and only hard work can ______ (true) bring progress.",
         "walkthrough": [
-          "审第 ① 题两空情感词：第一空修饰 news，指消息本身“令人惊讶的”，填 surprising；第二空修饰人的 voice（嗓音），流露的是 Emma 内心“感到激动的”情绪，不能按“物用 -ing”死套，填 excited。",
-          "审第 ② 题第一空：It is + adj. + to do 句型需要形容词，结合“抄别人作业”的负面语境，需给 honest 加反义前缀 dis- → 填 dishonest。",
-          "审第 ② 题第二空：空格位于情态动词 can 与实义动词 bring 之间，修饰动词 bring 需用副词。",
-          "拼写复查：true 变副词属于必去 e 的特例，写作 truly（绝不可写 truely）。"
+          "第一步：消息让人吃惊，用 surprising 修饰 news。",
+          "第二步：埃玛自己激动，声音里能听出来，所以说 in an excited voice。",
+          "第三步：抄别人的作业是不诚实的。honest 前加 dis-，填 dishonest。",
+          "第四步：最后一空说明努力确实能带来进步，用副词修饰 bring。true 去掉 e 再加 -ly，填 truly。"
         ],
         "answer": "① surprising; excited　② dishonest; truly"
       },
       "mistake_contrast": {
         "wrong": "Our new neighbor greeted us friendly, and we were truely moving by her kindness.",
         "correct": "Our new neighbor greeted us in a friendly way, and we were truly moved by her kindness.",
-        "analysis": "一句浓缩三处常考错点：① friendly 虽以 -ly 结尾却是形容词而非副词，不能直接修饰动词 greeted，应改为 in a friendly way（或 warmly）；② true 变副词必须去 e 拼作 truly；③ 主语 we 是“感到感动”，应用 -ed 形容词 moved 而非“令人感动的” moving。"
+        "analysis": "friendly 是形容词，要说 in a friendly way。true 变副词要去掉 e，写 truly。邻居的善意让我们感动，我们是有感受的人，用 moved。"
       },
       "quick_checks": [
         {
-          "question": "同样修饰人，“Mr. Brown is a boring speaker.”和“Mr. Brown feels bored.”意思有什么本质区别？",
-          "answer": "a boring speaker 用 -ing 表示“布朗先生讲课枯燥、令听众感到无聊”（描述他带给别人的感受）；feels bored 用 -ed 表示“布朗先生自己内心感到无聊”。"
+          "question": "Mr. Brown is a boring speaker. 和 Mr. Brown feels bored. 有什么不同？",
+          "answer": "第一句说布朗先生讲话让听众无聊，第二句说布朗先生自己觉得无聊。"
         },
         {
-          "question": "为什么 terrible 和 possible 变副词要去 e 改 y（terribly, possibly），而 polite 和 wide 变副词却保留 e（politely, widely）？",
-          "answer": "以辅音字母加 -le（如 -ble / -ple / -tle）结尾的形容词变副词时统一去 e 改 y；而一般以“元音 + 辅音 + 不发音 e”结尾的形容词（除 true → truly 等极个别特例外）直接保留 e 加 -ly。"
+          "question": "terrible、possible、polite、wide 变副词时，哪些要去掉 e？",
+          "answer": "前两个以辅音字母加 le 结尾，把 e 换成 y，写 terribly、possibly。后两个保留 e，写 politely、widely。"
         }
       ]
     },
@@ -5665,43 +5665,43 @@
     "curriculum_ref": "人教版初中英语（2024）八年级下册 Unit 2 语法：Reflexive pronouns；英语课标（2022）三级词法",
     "mastery": "准确拼写八个反身代词（杜绝 *hisself 与 *theirselves），能依据呼语单复数精准切换 yourself 与 yourselves；分清“主宾同人用反身代词、主宾异人用宾格”，严守反身代词不单独作主语的语法边界，并灵活运用六大高频固定短语",
     "study_guide": {
-      "concept_plain": "反身代词表示“某人自己”。当动作的执行者和承受者是同一个人（或同一群人）时，宾语要用反身代词，如 He hurt himself. 单数加 -self，复数加 -selves。第一、二人称由形容词性物主代词构成：myself、yourself、ourselves、yourselves；第三人称由宾格构成：himself、herself、itself、themselves。注意没有 hisself 和 theirselves 这样的词。",
+      "concept_plain": "“妈妈给孩子穿衣服”和“孩子自己穿衣服”有什么不同？前一句是两个人，后一句做动作和接受动作的是同一个人。英语用 myself、yourself 这类反身代词表示“自己”。反身代词还可以强调是谁亲自做了某件事。",
       "core_rules": [
-        "八词构词双轨口诀：一二人称“形容词性物主代词”打底（myself, ourselves, yourself, yourselves），第三人称“宾格”打底（himself, herself, itself, themselves——严禁写 *hisself / *theirselves！）。",
-        "单复词尾与呼语规则：单数加 -self，复数去 f 变 -selves；祈使句看呼语人数——对一人（Tom, ...）用 yourself，对多人（Boys and girls, / Kids, / Class, ...）必用 yourselves！",
-        "句法触发与禁区：动作承受者与逻辑主语“同人用反身，异人用宾格”（She hurt herself vs She helped him）；反身代词可作同位语加强语气（I myself did it），但绝不能单独或并列作主语（严禁 *Tom and myself went...）！",
-        "六大高频必背搭配：by oneself（独自 = alone，对比 for oneself 亲自/为自己）、enjoy oneself（玩得开心）、teach oneself / learn... by oneself（自学）、help oneself/yourselves to + 食物（随便吃喝）、dress oneself（自己穿衣）、lose oneself in（沉迷于）。"
+        "一个人通常用 -self，如 myself、yourself、himself、herself、itself。多个人用 -selves，如 ourselves、yourselves、themselves。",
+        "自己给自己做事，宾语用反身代词。She dressed herself. 是说女孩自己穿了衣服。",
+        "强调亲自做，可以把反身代词放在主语后，如 Tom himself made it. 不能只用 himself 代替 Tom 作主语。",
+        "看整个短语的意思。by oneself 是独自，teach oneself 是自学，enjoy oneself 是玩得开心，help oneself to 是随便吃点或喝点。lose oneself in 则是做某事入了迷。"
       ],
       "steps": [
-        "第一步（找准动作的逻辑主语）：先看这个动作到底是谁发出的——普通陈述句看句首主语；祈使句（Help... / Look after...）看句首或句末呼语是 1 个人还是多个人；不定式（tell sb. to do...）看 to do 真正的执行者 sb.。",
-        "第二步（比对主宾是否同一人）：问自己“动作落回发出者自己身上了吗？”若是同一人/同一群人，确定反身代词；若是作用于另一个人（如 Mr. Li teaches us），果断退回普通人称代词宾格。",
-        "第三步（按人称和单复数精准拼写）：一二人称用 my/our/your，第三人称用 him/her/it/them；1 个人接 -self，2 人及以上接 -selves（重点核查 himself、themselves、ourselves、yourselves 拼写）。",
-        "第四步（复核固定短语与主语禁区）：检查是否构成 by / for / enjoy / teach / help...to / dress / lose...in 等固定搭配，并确认该反身代词没有违规单独充当句子主语。"
+        "先找谁做了这个动作，再问动作落在谁身上。",
+        "分清是同一个人还是不同的人。自己照顾自己用 look after oneself，照顾别人就用普通宾格代词。",
+        "数一数说的是几个人。特别看清 you 是“你”还是“你们”。",
+        "最后检查拼写。him 加 self，them 加 selves，不从 his 或 their 开始拼。"
       ],
-      "pitfall": "最顽固的三大易错点：① 照搬 my → myself 类推写出英语里根本不存在的 *hisself 和 *theirselves（必须是宾格打底 himself / themselves）；② 看到祈使句 Help ___ to some fish! 不看前面呼语是 Children 还是 Jack，一律惯性填 yourself（多人呼语必须用 yourselves）；③ 没看清主宾异人，看到 teach 就盲填反身代词（“她教我们”主宾不同人，只能说 She teaches us，不能说 *ourselves）。",
+      "pitfall": "说“他自己”别从 his 开始拼，要写 himself。对全班说“你们自己”，不能只写单数 yourself，要写 yourselves。",
       "parent_tip": "和孩子玩个角色扮演：对一个人说“请随便吃水果”怎么说？（Help yourself to some fruit.）对好几个人说呢？（Help yourselves to some fruit.）再问“他自学游泳”里的“他自己”怎么拼（himself，不是 hisself）。都说对就过关了。",
       "worked_example": {
         "problem": "用括号内代词的恰当形式填空：① Grandpa taught ______ (he) how to edit short videos on the phone. ② \"Kids, please help ______ (you) to some fresh strawberries!\" Aunt Mei said warmly. ③ My baby sister is too young to dress ______ (she), so Mom dresses ______ (she) every morning.",
         "walkthrough": [
-          "审第①空：主语 Grandpa 教的对象就是“爷爷自己”（自学剪短视频，主宾同人），第三人称单数男性用“宾格 him + -self”，填 himself（绝不能写 *hisself）。",
-          "审第②空：祈使句隐含主语 you 指向呼语 \"Kids\"（孩子们，复数多人），搭配 help oneself to...（随便吃……），第二人称复数填 yourselves。",
-          "审第③空两处对比：前半句 to dress 的逻辑主语是 baby sister（自己给自己穿衣，主宾同人），填反身代词 herself；后半句主语换成了 Mom，妈妈给小妹妹穿衣（主宾不同人），只能填普通宾格 her。"
+          "第一步：爷爷自己学剪视频，teach oneself 表示自学。he 对应 himself。",
+          "第二步：Kids 是在招呼好几个孩子。请大家吃草莓，help 后用 yourselves。",
+          "第三步：妹妹还不能自己穿衣，先填 herself。妈妈给妹妹穿衣，是两个人，第二空填 her。"
         ],
         "answer": "① himself　② yourselves　③ herself; her"
       },
       "mistake_contrast": {
         "wrong": "Tom repaired the broken radio by hisself, and his friends enjoyed theirselves at his home.",
         "correct": "Tom repaired the broken radio by himself, and his friends enjoyed themselves at his home.",
-        "analysis": "第三人称反身代词的构词底词是“人称代词宾格”而不是形容词性物主代词：单数男性必须由宾格 him + -self 拼为 himself，复数必须由宾格 them + -selves 拼为 themselves；*hisself 和 *theirselves 是初中拼写考查中最典型的类推错词。"
+        "analysis": "Tom 独自修收音机，用 by himself，不是 by hisself。朋友们玩得高兴，说 enjoyed themselves，开头用 them 而不是 their。"
       },
       "quick_checks": [
         {
-          "question": "同样有“自己”的味道，by oneself 和 for oneself 在意思上有什么本质区别？",
-          "answer": "by oneself 强调“独自一人、没人帮忙或陪同”（= alone，如 live by himself 独居）；for oneself 强调“亲自、为自己”（= personally，如 Come and see for yourself 亲自来看看）。"
+          "question": "by oneself 和 for oneself 都有“自己”，意思有什么不同？",
+          "answer": "by oneself 强调没人陪或帮忙。see for oneself 是亲眼看看，强调自己去确认。"
         },
         {
           "question": "“My deskmate and myself made this poster.”这句话错在哪？如果想保留反身代词加强语气该怎么改？",
-          "answer": "反身代词不能作主语（也不能在并列主语中代替主格 I），应改为 My deskmate and I made this poster. 若想用反身代词作同位语强调“我们亲自做的”，可写 My deskmate and I made this poster ourselves."
+          "answer": "说谁做了海报，要用 My deskmate and I。想强调是我们亲手做的，可以说 My deskmate and I made this poster ourselves."
         }
       ]
     },
@@ -5722,43 +5722,43 @@
     "curriculum_ref": "人教版初中英语（2024）八年级下册 Unit 5 语法：Past continuous tense（when / while）；英语课标（2022）三级语法",
     "mastery": "见到过去具体时刻（at 8:00 last night / at that time）自觉用 was/were + doing；分清延续性长背景动作（while + was/were doing）与突发瞬间短动作（when + did），以及两个同时进行的持续动作（while ... was/were doing, ... was/were doing）",
     "study_guide": {
-      "concept_plain": "一般过去时表示过去发生的、已完成的动作；过去进行时（was / were + V-ing）表示过去某一时刻正在进行的动作。一句话里有两个过去的动作时：持续时间较长的背景动作用过去进行时，常放在 while 后面；突然发生的短暂动作用一般过去时，常放在 when 后面。两个动作同时持续进行时（“一边……一边……”），常用 while 连接，两边都用过去进行时。",
+      "concept_plain": "说“昨晚看了电视”和“昨晚八点正在看电视”，重点不一样。后一句把时间停在了八点，说那时在做什么，这就是过去进行时。如果这时电话响了，可以用 when 把两件事连起来。",
       "core_rules": [
-        "过去精确时刻公式：句中出现精确到点的过去时间（at 8:00 last night / at this time yesterday / at that moment / from 7 to 9 last night）→ 用 was / were + V-ing（I / he / she / it 及单数主语用 was，we / you / they 及复数主语用 were）。",
-        "长短动作“背景 + 插曲”口诀：长背景用进行（was / were doing，可配 while 或 when），短突袭用过去（一般过去时 did，只能配 when，绝不能跟在 while 后面）。",
-        "双长并行口诀：两个持续性动作在过去同一时段同时进行（没有谁打断谁）→ 连词用 while，主句和从句都用过去进行时（While Mum was cooking, Dad was washing dishes.）。"
+        "过去进行时用 was 或 were 加动词的 -ing 形式。I、he、she、it 配 was，you、we、they 配 were。",
+        "说正在做某事时突然发生另一件事，常用 when 引出突然发生的事。如 I was reading when the phone rang.",
+        "while 常表示“在……期间”。两件事同时进行，可以说 While I was reading, Mum was cooking."
       ],
       "steps": [
-        "第一步圈时间信号：分清“笼统过去”（yesterday / last night → 一般过去时 did）和“精确到点的过去时刻”（at 9 p.m. last night / at that time → 过去进行时 was / were doing）。",
-        "第二步比动作长短：同句出现两个动作时，先判谁是可持续几分钟到几小时的“长背景”（read, sleep, walk, cook, rain），谁是一秒钟发生的“短插曲”（ring, knock, arrive, go out, fall）。",
-        "第三步配准连词与时态：while 后面只接延续性长动作（while + was / were doing）；瞬间短动作（did）前面只能用 when；若两边都是平行持续的长动作，连词选 while 且两边都用 was / were doing。",
-        "第四步查主谓一致与 -ing 拼写：特别留意第一人称 I 配 was（不是 were），复数并列主语配 were；检查去不发音 e（making / writing）与重读闭音节双写（running / swimming / shopping）。"
+        "先圈出过去的时间，看看是在说当时正在做什么，还是说后来做完了什么。",
+        "再找主语，决定用 was 还是 were。提问时把它放在主语前，否定时在后面加 not。",
+        "找出能持续一段时间的动作。用 while 时，把它放在说这段时间的分句前。",
+        "最后检查突然发生的事有没有用对过去式。如 begin 变 began，ring 变 rang。"
       ],
-      "pitfall": "① 只看句末的 last night 就盲目填一般过去时，漏看了前面的精确时刻 at 8:00；② 在 while 后面误接瞬间短动作（错写成 while the bell rang 或 while the lights were going out）。",
+      "pitfall": "别把“正在写”写成 I writing，过去进行时还要有 was。也别把到达那一刻说成一段时间，用 When I arrived 更合适。",
       "parent_tip": "用一句话问孩子：“昨晚停电时，我正在写作业。”哪个动作持续的时间长（正在写作业：was doing homework），哪个是突然发生的（停电：the lights went out）？能分清长短动作，就知道 while 后面通常接持续的动作，when 后面可以接突然发生的动作。",
       "worked_example": {
         "problem": "用括号内动词的适当形式或连词 when / while 填空：① — What ______ you ______ (do) at 7:30 yesterday evening? — I ______ (practice) the violin. ② My brother was riding his bike home ______ it suddenly ______ (begin) to rain heavily. ③ ______ Grandpa was watering the flowers, Grandma ______ (make) tea in the kitchen.",
         "walkthrough": [
-          "圈精确时刻定第①题：at 7:30 yesterday evening 确定昨晚七点半正在进行的动作 → 问句主语 you 配 were doing，答句主语 I 配 was practicing（practice 去 e 加 -ing）。",
-          "比动作长短定第②题：“骑车回家（was riding）”是持续背景长动作，“突然开始下大雨”是半路发生的短插曲 → 突发短动作前填连词 when，begin 变不规则过去式 began。",
-          "看平行动作定第③题：“爷爷浇花”与“奶奶泡茶”是同一时段互不打断的两个持续长动作 → 句首填连词 While，主句也用过去进行时 was making。",
-          "复查易错点：人称搭配（you → were，I / Grandma → was）、去 e 加 -ing（practicing / making）以及 begin 的过去式 began 拼写全部准确。"
+          "第一步：昨晚七点半在做什么？主语是 you，问句把 were 放在 you 前，后面填 doing。",
+          "第二步：答句主语是 I，用 was。practice 去掉末尾的 e 再加 ing，写 was practicing。",
+          "第三步：弟弟骑车回家的时候突然开始下雨。用 when 引出这件事，begin 用过去式 began。",
+          "第四步：爷爷浇花和奶奶泡茶同时进行。句首先填 While，奶奶一个人泡茶，用 was making。"
         ],
         "answer": "① were；doing；was practicing　② when；began　③ While；was making"
       },
       "mistake_contrast": {
         "wrong": "While the alarm clock went off at 6:30 this morning, Leo and his brother was still sleeping.",
         "correct": "When the alarm clock went off at 6:30 this morning, Leo and his brother were still sleeping.",
-        "analysis": "原句踩中两处典型陷阱：第一，go off（闹钟响起）是瞬间完成的短动作，而连词 while 后面只能接延续性的长动作，必须把 While 改为 When；第二，主句主语 Leo and his brother 是两个人（复数），过去进行时的助动词必须用 were 而不能用单数的 was。"
+        "analysis": "闹钟响起说的是一个时刻，开头用 When。Leo 和兄弟是两个人，正在睡觉要说 were still sleeping。"
       },
       "quick_checks": [
         {
           "question": "同样说昨晚看纪录片：“I watched a documentary last night.”和“I was watching a documentary at 8 p.m. last night.”表达的意思有什么不同？",
-          "answer": "第一句用一般过去时 watched，强调整晚把纪录片“看了、看完了”这一事实；第二句带精确时刻 at 8 p.m.，用过去进行时 was watching，只定格昨晚八点整那一刻“正在看”的画面（当时还没看完）。"
+          "answer": "第一句只说昨晚看了纪录片。第二句说昨晚八点正在看，当时还没看完。"
         },
         {
-          "question": "为什么可以说“I was walking to school when I met Mr. Wu.”，却绝对不能说“I was walking to school while I met Mr. Wu.”？",
-          "answer": "因为 meet（偶遇）是一瞬间发生的非延续性短动作；when 既能接长动作也能接瞬间短动作，而 while 的本意是“在……持续期间”，后面只能接延续性的长动作（如 while I was walking）。"
+          "question": "为什么可以说“I was walking to school when I met Mr. Wu.”，却不说“I was walking to school while I met Mr. Wu.”？",
+          "answer": "碰见吴老师说的是那一刻，用 when。要用 while，可以说 I met Mr. Wu while I was walking to school."
         }
       ]
     },
@@ -5779,44 +5779,44 @@
     "curriculum_ref": "人教版初中英语（2024）八年级下册 Unit 3（so that）、Unit 6（so … that）；too … to / enough to 为拓展转换；英语课标（2022）三级复合句语法",
     "mastery": "能剥离 that 从句按中心词直接选出 so / such（严防不可数名词前多加 a，遇数量四词强制改用 so），准确完成 too...to（不重复尾宾 it）与 adj. + enough to do（enough 必后置）及 in order to 转换",
     "study_guide": {
-      "concept_plain": "so…that 和 such…that 都表示“如此……以至于……”：so 后面接形容词或副词；such 后面接名词（可数名词单数前加 a/an，不可数名词和复数名词前不加）。但名词前有 many、much、few、little（表示数量）时，要用 so（如 so little time）；little 表示“小的”时仍用 such（such little sheep）。“太……而不能……”可以改写成 too…to do 或 not + 形容词 + enough to do。so that 表示目的（“为了”），相当于 in order to do。",
+      "concept_plain": "“太晚了，结果没赶上车”和“早点出门，为了赶上车”有什么不同？前一句说发生了什么结果，后一句说为什么这样做。英语常用 so...that 或 such...that 说结果，用 so that 或 in order to 说目的。改写句子时，要看清谁做动作，别把意思改反了。",
       "core_rules": [
-        "中心词判据公式：so + adj./adv. + that（或 so + adj. + a/an + 单数名词）；such + a/an + adj. + 单数名词 + that，such + adj. + 不可数/复数名词 + that（严禁加 a！）。",
-        "“两多两少”特例规则：名词前有 many / much / few / little 表“数量多少”时一律用 so 绝不用 such；仅当 little 表“小的/年幼的”（如 such little sheep）时仍用 such。",
-        "否定结果三向转换：so + adj. + that + 主语 + can’t/couldn’t + do ⇄ too + adj. + (for sb) + to do（不加 not，逻辑宾语同主语时删去尾宾 it）⇄ not + 反义形容词 + enough + (for sb) + to do（enough 必放形容词后！）。",
-        "分家表结果、连写表目的：so ... that ... 中间夹词表“如此……以至于……”（结果）；so that 连写表“为了、以便”（目的，从句常含 can/could/will，等价于 in order to do）。"
+        "so 后常接形容词或副词，如 so cold。such 后常接名词短语，如 such a cold day。也可以说 so cold a day。",
+        "many、much、few、little 表示数量多少时用 so，如 so little time。little 表示“小的”时，可以说 such little sheep。",
+        "too...to 表示“太……而不能……”，not...enough to 表示“不够……去做”。比如 too young 可以换成 not old enough。",
+        "说目的时，so that 后面接句子，如 so that I can see。in order to 后接动词原形，如 in order to see，否定用 in order not to。"
       ],
       "steps": [
-        "第一步遮住 that 从句找中心词：看 that 前面被修饰部分的终点——落在形容词或副词上填 so（注意“so + adj. + a/an + 单数名词”语序）；落在名词上准备填 such，并核查不可数名词（weather, advice, music）前绝不能有 a/an。",
-        "第二步扫描“两多两少”拦截器：一旦名词前出现 many / much / few / little，立即判断词义——表“多少”强制填 so（so much homework, so little time）；表“体型小或年纪小”才填 such（such little children）。",
-        "第三步三向转换核查三件事：① 原形容词变 not...enough 时必须换成反义词，且 enough 放在形容词后面（old enough）；② 主从句主语不一致时必须补 for sb；③ 不定式的逻辑宾语若就是句子主语，句末绝不能再写 it。",
-        "第四步辨认目的状语从句：见到连写的 so that 且从句含 can / could / will / may / wouldn’t 时，按“为了”理解；主从句主语一致时可同义替换为 in order (not) to + 动词原形。"
+        "第一步：读前后两部分，想想后面说的是结果，还是做事的目的。",
+        "第二步：看空后面是形容词、名词短语还是表示多少的词。名词还要分清能不能数，是单数还是复数。",
+        "第三步：改成 too...to 或 not...enough to 时，想想谁做动作。需要说清是谁时，用 for 加人。",
+        "第四步：检查 enough 是不是在形容词后面。再看看句首说的东西是不是动作的对象，如果是，就不再重复 it。"
       ],
-      "pitfall": "四大高频丢分错误：① 在不可数名词前画蛇添足写成 such a fine weather；② 忘记数量词特例写成 such much homework 或 such little time；③ 把 enough 放到形容词前面写成 enough old；④ 简单句转换句末多留代词写成 The box is too heavy for me to carry it。",
-      "parent_tip": "问孩子：“这么少的时间”和“这么小的羊”分别用 so 还是 such？（so little time，这里 little 表示数量少；such little sheep，这里 little 表示个头小）能说出理由，说明最容易错的特殊情况掌握了。",
+      "pitfall": "把“太小”改成“不够大”要换形容词，还要说 old enough，不说 enough old。改写时别把介词和 it 一起删掉，如椅子太小不能坐，仍要用 sit on。",
+      "parent_tip": "请孩子把“这箱子太重，我提不动”换成“这箱子不够轻，我提不动”。能说出 too heavy for me to lift 和 not light enough for me to lift，并解释 lift 后不用再加 it 就好。",
       "worked_example": {
-        "problem": "按要求完成填空与同义句转换：① There was ______ (so / such) much noise outside that Leo couldn’t fall asleep. ② Ms. Wang gave us ______ (such / such a) helpful advice that we solved the conflict quickly. ③ 同义句改写：The puzzle was so difficult that little Tim couldn’t work it out. → The puzzle was ______ difficult ______ little Tim ______ work out.",
+        "problem": "按要求完成填空与同义句转换：① There was ______ (so / such) much noise outside that Leo couldn’t fall asleep. ② Ms. Wang gave us ______ (such / such a) helpful advice that we solved the conflict quickly. ③ The puzzle was so difficult that little Tim couldn’t work it out. → The puzzle was ______ difficult ______ little Tim ______ work out.",
         "walkthrough": [
-          "审第 ① 题：that 前中心词虽是不可数名词 noise，但前面有表示“数量多”的 much，触发“两多两少归 so”规则 → 填 so。",
-          "审第 ② 题：that 前中心词是 advice（建议），属于高频不可数名词，前面没有数量词，不能加不定冠词 a → 填 such。",
-          "审第 ③ 题：so + adj. + that...couldn’t 转换为简单句 too...to 结构；原句主语是 The puzzle，从句主语是 little Tim，主语不同需用 for 引出逻辑主语（for little Tim），后接 to work out。",
-          "尾宾复查：第 ③ 题不定式 to work out 的逻辑宾语就是主语 The puzzle，简单句末尾绝不能再抄原从句的 it，验证无误。"
+          "第一步：much noise 说噪声多，much 表示数量，前面用 so。",
+          "第二步：advice 是不可数名词，前面不能加 a。说 such helpful advice，填 such。",
+          "第三步：题太难，蒂姆做不出来。用 too difficult 表示太难，用 for little Tim 说明谁做题。",
+          "第四步：最后接 to work out。要解的题就是句首的 The puzzle，不用再加 it。"
         ],
-        "answer": "① so　② such　③ too; for; to（句末严禁保留 it）"
+        "answer": "① so　② such　③ too; for; to（句末不再加 it）"
       },
       "mistake_contrast": {
         "wrong": "The suitcase is too heavy for my grandma to lift it, because she isn’t enough strong.",
         "correct": "The suitcase is too heavy for my grandma to lift, because she isn’t strong enough.",
-        "analysis": "一句踩中两大核心易错点：① too...to 简单句中，不定式 to lift 的逻辑宾语已经是主语 The suitcase，句末再写 it 造成宾语重复，必须删去；② enough 修饰形容词或副词时必须后置，应说 strong enough 而绝不能说 enough strong。"
+        "analysis": "提的是句首的 suitcase，lift 后再加 it 就重复了。enough 修饰 strong，要放在后面，写成 strong enough。"
       },
       "quick_checks": [
         {
-          "question": "为什么说“such fine weather”不能加 a，而改成“so fine a day”又必须有 a 且放在 fine 后面？",
-          "answer": "因为 weather 是不可数名词，用 such 修饰时绝不能加 a；而 day 是可数名词单数，必须带冠词 a，且用 so 时只能套用“so + 形容词 + a/an + 单数名词”结构（等价于 such a fine day）。"
+          "question": "为什么 such fine weather 没有 a，而 so fine a day 里有 a？",
+          "answer": "weather 不可数，day 是可数名词单数。用 so 时，形容词 fine 要放在 a 前面。"
         },
         {
-          "question": "“He got up early so that he could catch the train.”里的 so that 是结果还是目的？能换成什么简单句结构？",
-          "answer": "连在一起的 so that 搭配 could 表示“为了赶上火车”，引导目的状语从句；因主从句主语都是 He，可同义替换为 He got up early in order to catch the train。"
+          "question": "He got up early so that he could catch the train. 是说结果还是目的？还能怎么说？",
+          "answer": "早点起床是为了赶火车，说的是目的。也可以说 He got up early in order to catch the train."
         }
       ]
     },
@@ -5838,15 +5838,15 @@
     "mastery": "掌握 have/has + done 结构、since/for 持续用法（瞬间动词转延续状态），看到 yesterday/ago 不误用现在完成时",
     "anchor": true,
     "study_guide": {
-      "concept_plain": "一般过去时只讲“过去那时发生了什么”，与现在无关；现在完成时（have / has + 过去分词）连接过去和现在：要么强调过去的动作对现在的影响（我已经吃过饭了 = 现在不饿），要么表示从过去一直持续到现在（在这里住了十年 = 现在还住在这儿）。正因为它和“现在”相连，所以不能与 yesterday、in 2020、three days ago 这类表示过去具体时间的词连用。",
+      "concept_plain": "“我昨天买了一本书”说的是昨天发生的事，用一般过去时。“我已经看完了”强调现在看完了，用现在完成时。现在完成时用 have 或 has 加过去分词，也能表示从过去一直持续到现在。比如 I have lived here for ten years. 表示我在这儿住了十年，现在还住在这儿。",
       "core_rules": [
-        "结构与时间边界：have / has + 过去分词（done）；常配 already / yet / ever / since / for，绝不能与 yesterday、… ago、last week、in 2020 或 When 问句连用。",
-        "since 与 for 分工公式：since + 过去时间点（since 2021 / since two days ago / since + 一般过去时从句）；for + 时间段（for three months）。",
-        "瞬间转延续与去向辨析：配 for / since 时瞬间动词须换延续状态（buy→have, borrow→keep, leave→be away, begin→be on, die→be dead）；have been to 去过已回，have gone to 去了未回。"
+        "现在完成时常和 already、yet、ever、since、for 连用。如果说的是上周、昨天或 2020 年发生的事，就用一般过去时。",
+        "since 后接开始的时间，如 since 2021、since two days ago、since he came here。for 后接持续了多久，如 for three months。",
+        "买下、借到、离开都发生在一瞬间。说状态持续了多久，可以把 buy 换成 have、borrow 换成 keep、leave 换成 be away。have been to 表示去过又回来了，have gone to 表示去了还没回来。"
       ],
       "steps": [
-        "先看时间词：already, yet, ever, never, recently, since + 过去时间点, for + 一段时间 → 用 have / has + 过去分词。",
-        "看到具体的过去时间（yesterday, last year, … ago）或用 When 提问 → 用一般过去时，不用现在完成时。",
+        "先问说的是过去某时的事，还是强调到现在的结果或经历。看到 already、yet、ever、never、recently 时，可以想想是否在说现在的情况。",
+        "找出具体的过去时间，如 yesterday、last year、two days ago。问某件事过去什么时候发生，也通常用一般过去时。",
         "与 for / since 连用时，瞬间动词要换成延续性动词或状态（buy → have had，borrow → have kept，leave → have been away，die → have been dead）。",
         "分清 since 和 for：since 后接过去的时间点（since 2018 / since three years ago / since he came here），for 后接一段时间（for three years）。"
       ],
@@ -5855,10 +5855,10 @@
       "worked_example": {
         "problem": "用括号内动词的适当形式填空，并在最后一空选填 since 或 for：My cousin ______ (join) the school band two years ago. Now he ______ (be) in the band ______ two years.",
         "walkthrough": [
-          "看时间词：第二句的 for two years 表示从过去一直持续到现在 → 用 have / has + 过去分词。",
-          "第一句有具体过去时间 two years ago → 用一般过去时 joined，不能用 has joined。",
-          "join（加入）是瞬间动词，不能持续两年，要换成状态 be in the band；主语 he 是三单 → has been。",
-          "two years 是一段时间 → 填 for；检查：也可以说 since two years ago，意思相同。"
+          "第二句说到现在已经在乐队里两年了，用现在完成时，也就是 have 或 has 加过去分词。",
+          "第一句的 two years ago 是两年前。说当时加入，用一般过去时 joined，不用 has joined。",
+          "join 是加入那一刻的动作。说两年里一直在乐队，用 be in the band。主语是 he，所以写 has been。",
+          "two years 说的是多久，填 for。换成 since two years ago 也可以，意思是从两年前到现在。"
         ],
         "answer": "joined；has been；for"
       },
@@ -5895,44 +5895,44 @@
     "curriculum_ref": "英语课标（2022）三级语法；人教版（2024）九年级上册 Unit 2《Inspiring People》语法：It is / was … (of / for sb.) to do / It is / was … that …",
     "mastery": "能用“sb is adj.”还原法快速判断形式主语中的 of sb（评价人品性格）与 for sb（评价事情客观性质），牢记 It's no use/good doing 特例，并在 find/think/make/feel/consider 后准确写出“it + 形容词/名词 + to do”而不漏写 it 或误用 that/副词",
     "study_guide": {
-      "concept_plain": "当主语或宾语是较长的不定式短语（to do sth.）或从句时，英语常用 it 代替它，把真正的主语或宾语放到句子后面，这就是形式主语和形式宾语。① It is + 形容词 + of/for sb. to do sth.：形容词描述人的品质（如 kind、careless）时用 of，描述事情本身（如 hard、important）时用 for。② find、think、make、feel、consider 等动词后面，如果宾语是不定式，要用 it 作形式宾语，结构是“动词 + it + 形容词/名词 + to do”，it 不能省略，也不能换成 that。",
+      "concept_plain": "“学英语很有趣”可以说 It is fun to learn English. 真正有趣的是学英语这件事，It 只是先占住主语的位置，叫形式主语。换成 I find it fun to learn English.，it 放在 find 后面，叫形式宾语。两句话都把较长的 to learn English 放到了最后。",
       "core_rules": [
-        "形式主语 of 与 for 检验方法（还原造句法）：试着拼一句“sb is + adj.”——如果通顺合理（kind, nice, polite, rude, brave, clever, wise, foolish, careless, generous 等评价人的品格心智），必用 of sb；如果说不通（important, necessary, easy, hard, dangerous, safe, possible, helpful 等评价做这件事的客观属性），必用 for sb！",
-        "形式主语四大高频延伸模型：① 名词型 It's one's turn / duty / a good idea to do sth；② 花费时间型 It takes / took sb + 时间 + to do sth；③ 动名词特例型 It's no use / no good / a waste of time + V-ing（表示“做某事没用/没好处/白费时间”，后接动名词 doing 作真正主语的高频形式主语特例！）；④ 主语从句型 It is said / reported / believed + that 从句。",
-        "形式宾语“五虎将”铁三角公式：find / think / make / feel / consider + it + adj./n. (+ for sb) + to do sth——其中 it 是唯一合法的形式宾语占位词，adj./n. 是宾语补足语，句末 to do sth 是真正宾语。",
-        "形式宾语“三不准”防错口诀：一不准漏写占位词 it（严禁写 *find difficult to learn）；二不准把 it 偷换成指示代词 that / this（严禁写 *make that easy）；三不准把宾补形容词误写成 -ly 副词（严禁写 *make it easily / conveniently）。"
+        "形容词说人怎么样，用 of，比如 It is kind of you to help. 说事情怎么样，用 for，比如 It is easy for you to help.",
+        "说“轮到某人做”用 It's one's turn to do，表示花多少时间用 It takes sb some time to do。说“做了没用”常用 It's no use doing。说“据报道”用 It is reported that...。",
+        "find、think、make、feel、consider 后面可以用 it 作形式宾语。比如 We think it important to read. 里，it 先占位，真正的宾语是 to read。",
+        "it 后面说明这件事怎么样的词叫宾语补足语，可以是形容词或名词。比如 make it easy to read 说的是读起来容易，用 easy，不用 easily。"
       ],
       "steps": [
-        "第一步认准替身 It 的岗位：看 It 站在句首（It is/was / It takes... 形式主语）还是紧跟在五虎将动词 find / think / make / feel / consider 后面（形式宾语），并在后半句圈出真正的主语或宾语（to do sth、V-ing 或 that 从句）。",
-        "第二步用“人品试金石”判 of / for：遇到 It is/was + adj. + ___ sb + to do sth，立刻看紧前面的形容词能不能直接说“sb is adj.”——能修饰人品格脾气的填 of，只能修饰事件难易安危重要性的填 for。",
-        "第三步排查句末非谓语与从句特例：常规形容词和 a good idea / one's duty / one's turn 后一律接 to do；一旦看见 no use 或 no good 立刻刹车改接 V-ing；看见 is said / reported / believed 后接完整的 that 陈述句。",
-        "第四步三查形式宾语 SVOC 骨架：见到 find / think / make / feel / consider 后跟形容词和不定式时，依次核对“① 有没有 it → ② 宾补是不是形容词或名词（划掉 -ly 副词）→ ③ 真正宾语是不是 to do”。"
+        "先看 it 在句首还是在 find、make 等动词后面。再找出句末真正的主语或宾语。",
+        "试着说“某人很……”，看看意思变没变。说某人有礼貌用 polite of，说做某事很重要用 important for。",
+        "看后面该用什么形式。a good idea 后接 to do，no use 后常接 doing，It is said 后可用 that 接一句完整的话。",
+        "检查 find、make 等动词后有没有漏掉 it。再看说明事情怎么样的形容词有没有错写成副词。"
       ],
-      "pitfall": "① 把评价事情的 helpful / important 误配成 of sb，或把批评人粗心的 careless / foolish 误配成 for sb；② 在 find / make 后面漏写形式宾语 it、错写成 that，或受中文“使它容易地……”误导把宾补形容词 easy 写成副词 easily；③ 在 It's no use 后面惯性误填不定式 to cry。",
-      "parent_tip": "问孩子：It's kind ___ you 和 It's necessary ___ you 分别填 of 还是 for？教一个检验方法：能说“You are kind”就用 of；“You are necessary”说不通，就用 for。再问 I find hard to remember new words 少了哪个词（少了 it：I find it hard to…）。",
+      "pitfall": "说人粗心用 careless of，别把它当成说事情难易的 for。说“让事情变容易”要写 make it easy，不能漏掉 it，也不能把 easy 写成 easily。",
+      "parent_tip": "请孩子填空：It's kind ___ you to help. / It's necessary ___ you to rest. 能说出“夸人好心用 of，说休息有必要用 for”，就分清了。再请孩子给 I find hard to remember new words. 补一个词，看看能不能在 find 后加 it。",
       "worked_example": {
         "problem": "按要求完成填空（每空一词）：① It was very polite ______ the little boy to give his seat to the elderly passenger, and it is important ______ everyone to follow public rules. ② Audio books make ______ ______ (relax) for busy commuters to enjoy classic novels on the subway. ③ It is no use ______ (argue) about the score now; let's prepare for the next match.",
         "walkthrough": [
-          "用“还原造句法”解第①题：第一空形容词 polite（有礼貌的）可以还原为 The little boy was polite，评价人的品格教养，填 of；第二空 important（重要的）评价“遵守公共规则这件事”的重要性（不能说 *Everyone is important 来表达此意），填 for。",
-          "套“五虎将公式”解第②题：动词 make 后接形式宾语骨架 make + it + adj. + for sb + to do，第一空填唯一占位词 it；第二空修饰“在地铁上听经典小说这件事”令人放松，用物作逻辑主语的 -ing 形容词 relaxing 作宾补。",
-          "抓“动名词特例”解第③题：句首出现固定句型 It is no use...（做某事是没有用的），后接动名词作真正主语；argue 去掉末尾不发音的 e 加 -ing 变为 arguing。",
-          "通读复查：① of；for ② it relaxing ③ arguing，介词判据、SVOC 骨架与分词拼写全部吻合规范。"
+          "第一步：第①句夸小男孩有礼貌，能说 The little boy was polite.，填 of。重要的是遵守公共规则这件事，所以第二空填 for。",
+          "第二步：第②句把听小说这件事放到最后，make 后先填 it。听小说让人放松，填 relaxing。",
+          "第三步：第③句说现在争论没用。no use 后接动名词，argue 去掉 e 再加 -ing，写成 arguing。",
+          "第四步：连起来读一遍，看看 polite of、important for、make it relaxing 和 no use arguing 是不是都表达了原来的意思。"
         ],
         "answer": "① of；for　② it relaxing　③ arguing"
       },
       "mistake_contrast": {
         "wrong": "It was careless for Leo to lose his lab notes, and digital folders make that conveniently for us to store files.",
         "correct": "It was careless of Leo to lose his lab notes, and digital folders make it convenient for us to store files.",
-        "analysis": "原句踩中本节三大核心易错点：第一，careless（粗心大意的）描述的是 Leo 本人的性格行为特征（可以说 Leo was careless），介词必须用 of 而不能用 for；第二，后半句动词 make 的形式宾语只能用人称代词 it，严禁用指示代词 that；第三，形式宾语后面的宾语补足语用来说明宾语状态，必须用形容词 convenient 而不能用副词 conveniently。"
+        "analysis": "说 Leo 粗心，用 careless of Leo。make 后的形式宾语是 it，不是 that。方便的是存文件这件事，所以用形容词 convenient，不用副词 conveniently。"
       },
       "quick_checks": [
         {
           "question": "同样后面跟着“sb + to do”，为什么“It is brave of Carla to speak in public.”用 of，而“It is difficult for Carla to speak in public.”却用 for？",
-          "answer": "因为 brave（勇敢的）评价的是 Carla 这个人的内在品质（可以说 Carla is brave），所以用 of；而 difficult（困难的）评价的是“当众演讲这件事”本身的客观难度，并非说 Carla 这个人很难相处，所以必须用 for。"
+          "answer": "brave 说卡拉勇敢，所以用 of。difficult 说当众演讲很难，不是说卡拉难相处，所以用 for。"
         },
         {
           "question": "“We all think it a good habit to preview lessons before class.”这句话里的 it 后接了名词短语 a good habit 而不是形容词，语法正确吗？",
-          "answer": "完全正确！形式宾语结构“find / think / make / feel / consider + it + 宾补 + to do”中，宾语补足语既可以是形容词（如 helpful / necessary），也可以是名词短语（如 a good habit / our duty / a rule）。"
+          "answer": "正确。a good habit 说明课前预习是个好习惯。这样的宾语补足语既可以是名词短语，也可以是 helpful 这样的形容词。"
         }
       ]
     },
@@ -5954,11 +5954,11 @@
     "mastery": "能把“Where does he live?”准确还原为“where he lives”，把“What is she doing?”还原为“what she is doing”",
     "anchor": true,
     "study_guide": {
-      "concept_plain": "这是学好宾语从句的关键一步。单独提问时，be 动词、情态动词或助动词要放到主语前面（疑问语序，如 Where is the bank? / Where did he go?）；一旦把问句放进另一个句子里，就要改回“疑问词 + 主语 + 谓语”的陈述语序（where the bank is / where he went）。",
+      "concept_plain": "直接问“银行在哪儿”是 Where is the bank? 放进“我知道银行在哪儿”就变成 I know where the bank is. 这时先说主语 the bank，再说 is，叫陈述语序。",
       "core_rules": [
-        "陈述语序通用模板：疑问词（或疑问词组整体，如 how many books / how often）+ 主语 + 谓语动词 + 其他。",
-        "两类动词还原法则：① 含 be 动词 / 情态动词 / will / have(助动词) 时，直接把它移回主语后面；② 含助动词 do / does / did 时，删掉助动词，并把原形、三单 -s 或过去式“物归原主”还给实义动词。",
-        "主语型问句免调特例：Who broke…? / What happened? / What’s wrong (the matter) with…? 中疑问词本身就是主语，原本就是陈述语序，一个词都不用动。"
+        "疑问词或疑问词组放在前面，再放主语和谓语。比如 how many books 要一起放在前面，不能拆开。",
+        "问句里的 be、can、will 或助动词 have 要移回主语后。用来提问的 do、does、did 则要去掉，再按主语和时间调整动词。",
+        "疑问词本身作主语时，顺序不用改。如 Who broke the cup? 放进 I know 后面，是 I know who broke the cup."
       ],
       "steps": [
         "问句用的是 be 动词或情态动词（is, was, can, will）：把主语移回它前面（Where is he? → where he is）。",
@@ -5971,10 +5971,10 @@
       "worked_example": {
         "problem": "把下面四个问句分别放进“I wonder ______.”中：① Where can we buy the tickets? ② Why did Mary cry? ③ How far is the station? ④ Who sent the flowers?",
         "walkthrough": [
-          "① 用的是情态动词 can：把主语 we 移回 can 前面 → where we can buy the tickets。",
-          "② 借用了助动词 did：去掉 did，把过去式还给 cry（辅音字母 + y，变 y 为 i 加 -ed）→ why Mary cried。",
-          "③ How far 是一个整体，放在最前面，再把主语 the station 移到 is 前 → how far the station is。",
-          "④ Who 本身就是主语，原句已是陈述语序，原样保留 → who sent the flowers。检查：四个空都是“疑问词 + 主语 + 谓语”，句末是句号不是问号。"
+          "第 1 句把主语 we 移到 can 前面，得到 where we can buy the tickets。",
+          "第 2 句去掉提问用的 did，把 cry 变成过去式 cried，得到 why Mary cried。",
+          "第 3 句把 How far 一起放在前面，主语 the station 放在 is 前，得到 how far the station is。",
+          "第 4 句的 Who 本身就是主语，保留 who sent the flowers。四句都放进 I wonder 后面，句末用句号。"
         ],
         "answer": "① I wonder where we can buy the tickets.　② I wonder why Mary cried.　③ I wonder how far the station is.　④ I wonder who sent the flowers."
       },
@@ -6011,26 +6011,26 @@
     "curriculum_ref": "人教版初中英语（2024）九年级上册 Unit 3（that, if, whether 引导的宾语从句）、Unit 4（特殊疑问词引导的宾语从句）；英语课标（2022）三级句法",
     "mastery": "按“一看语序、二看时态、三选引导词”的步骤准确完成宾语从句题",
     "study_guide": {
-      "concept_plain": "宾语从句就是用一个完整的小句子作动词（know, wonder, ask, tell）的宾语。考点主要有三条：① 语序必须是“引导词 + 主语 + 谓语”的陈述语序；② 主句是一般过去时（said, asked），从句一般也要用相应的过去时态（客观真理除外，如“地球绕太阳转”仍用一般现在时）；③ 从句意思完整用 that，表示“是否”用 if / whether，缺什么信息就用相应的疑问词。",
+      "concept_plain": "I know the answer. 里，the answer 是 know 的宾语。换成 I know where he lives，整个 where he lives 都是宾语，叫宾语从句。写宾语从句时，要想清楚前面用什么词来连接、主语和动词怎么排、事情发生在什么时候。",
       "core_rules": [
-        "做题三步口诀：一排疑问语序（助动词/be 在主语前的直接划掉），二查主从时态呼应，三按句意缺项定引导词。",
-        "时态呼应“两准一特例”：主现从任意（注意 Could/Would you…? 表委婉请求算现在，不算过去）；主过从必过（will→would, is→was, has→had）；客观真理与自然规律永远用一般现在时。",
-        "引导词分工公式：陈述事实不缺成分用 that；表“是否”用 if / whether（紧跟 or not、在介词后、后接 to do 时只用 whether）；缺人/物/时间/地点/原因/方式用对应 wh-/how 疑问词。"
+        "宾语从句用陈述语序。比如“我想知道他在哪儿”是 I wonder where he is，不能照搬问句 Where is he?",
+        "主句说现在，从句按实际时间选时态。主句说过去，从句通常也用相应的过去时态，如 will 变 would。自然规律仍用一般现在时。Could you…? 表示客气地请求，不是在说过去。",
+        "陈述一件事可以用 that，问“是否”用 if 或 whether。紧接 or not、放在介词后或接 to do 时用 whether。问谁、何时、哪里，就分别用 who、when、where。"
       ],
       "steps": [
-        "第一步看语序：what is he / where did she / how can I 这类疑问语序的选项直接排除。",
-        "第二步看时态：主句是 He asked… 等过去时，从句用相应的过去时态；主句是现在时（如 I wonder…），从句按实际时间选时态，有 next week 等将来时间就用 will。",
-        "第三步按意思选引导词：wonder（想知道）、ask（问）后面常接 if / whether（是否）或 what / where 等疑问词；紧跟 or not（whether or not）或放在介词后面（depend on whether…）时只能用 whether。"
+        "先看语序。比如问“她去了哪里”，从句要写 where she went，不能写 where did she go。",
+        "再看时间。主句是 He asked 时，从句通常也用过去的时态。主句是 I wonder 时，从句按实际时间选时态。",
+        "按意思选引导词。表示“是否”可以用 if 或 whether。留意 whether or not 和 depend on whether 这两种搭配。"
       ],
       "pitfall": "① 混淆 if 的两种意思：在 know / ask / wonder 后面，if 意为“是否”，引导宾语从句，该用将来时就用 will（I don’t know if it will rain tomorrow.）；② 把客观真理（光比声音传播得快、地球绕太阳转）误改成过去时。",
-      "parent_tip": "教孩子做宾语从句选择题时“先排除”：先划掉疑问语序的选项，剩下的再比较时态和词义，又快又准。",
+      "parent_tip": "请孩子把 Where is the bank? 放在 Can you tell me 后面。能说出 Can you tell me where the bank is? 并解释为什么 is 放在 bank 后面，就懂了。",
       "worked_example": {
         "problem": "选择正确的一项：Yesterday evening Grandpa asked me ______. A. what did I learn at school  B. what I learn at school  C. what I learned at school  D. that I learned at school",
         "walkthrough": [
-          "一看语序：A 是“what did I learn”疑问语序，直接排除。",
-          "二看时态：主句 asked 是一般过去时，爷爷昨晚问的是我当天学了什么，从句也要用过去时 → 排除一般现在时的 B。",
-          "三选引导词：爷爷问的是“学了什么”，从句缺 learned 的宾语，要用 what；that 不表示“什么”，D 句意不完整 → 排除 D。",
-          "检查：Grandpa asked me what I learned at school. 引导词、陈述语序、时态呼应三要素都正确。"
+          "A 的 what did I learn 是直接提问的顺序。放在 asked me 后面，要先说 I，再说学了什么。",
+          "爷爷昨晚问的是我当天学了什么。asked 用过去时，从句这里也要用过去时，不能选现在时的 B。",
+          "爷爷问学了“什么”，要用 what 作 learned 的宾语。D 的 that 不表示“什么”，没说清学了什么。",
+          "连起来读：Grandpa asked me what I learned at school. 说的是过去的事，I 在 learned 前面，选 C。"
         ],
         "answer": "C（what I learned at school）"
       },
@@ -6067,27 +6067,27 @@
     "curriculum_ref": "人教版初中英语（2024）九年级上册 Unit 5（一般现在时、一般过去时的被动语态）、Unit 6（一般将来时的被动语态）；英语课标（2022）三级语法",
     "mastery": "做动词题养成“先判主动 / 被动，再定时态”的习惯，不漏写 be 动词，不把 happen / take place 用成被动",
     "study_guide": {
-      "concept_plain": "当句子的主语不是动作的执行者，而是动作的承受者（被建造、被修理、被邀请的对象，如桥、书、手机）时，动词要用被动语态：be + 过去分词（done）。过去分词保持不变，时态变化全部由 be 来体现：一般现在时 am / is / are done，一般过去时 was / were done，一般将来时 will be done。",
+      "concept_plain": "工人建了这座桥，可以说 Workers built the bridge. 如果想先说桥，就说 The bridge was built. 桥是被建的，所以用被动语态，也就是 be 加过去分词。说现在、过去还是将来，要看 be 的形式。",
       "core_rules": [
-        "各时态被动拼装公式：一般现在 am / is / are + done；一般过去 was / were + done；一般将来 will be + done；情态动词 can / must / should + be + done。",
-        "三步解题口令：一判主被动（主语是承受者就确定 be + done），二按时间定 be 的时态，三看主语单复数选 is/are 或 was/were。",
-        "无被动黑名单：不及物动词 happen / take place（发生、举行）、appear / disappear（出现、消失）、belong to（属于）以及感官系动词（taste / feel）一律不用被动语态。"
+        "比较“被邀请”的几种说法：现在用 am、is 或 are invited，过去用 was 或 were invited，将来用 will be invited。“可以被邀请”是 can be invited。",
+        "看主语和动作的关系。比如人修车，车是被修的。再看事情发生的时间和主语的单复数，决定 be 怎么写。",
+        "happen、take place、appear、disappear 和 belong to 通常不用被动语态。taste 和 feel 表示“尝起来、感觉起来”时也是如此。"
       ],
       "steps": [
-        "第一步看主语和动词的关系：桥是自己建，还是“被建”？是“被”的，就确定 be + done。",
-        "第二步按时间词给 be 变形：last year → was / were done；next month → will be done；every day → am / is / are done。",
-        "第三步按主语单复数确定 is / are 或 was / were。",
+        "先看主语和动作的关系。例如桥是被建的，所以用 be 加过去分词。",
+        "再找时间词。last year 用 was 或 were，next month 可以用 will be，every day 常用 am、is 或 are。",
+        "最后看主语的单复数。比如一座桥说 was built，两座桥说 were built。",
         "句中有情态动词时，被动语态是“情态动词 + be + done”，be 用原形（The rubbish must be taken out every day.）。"
       ],
       "pitfall": "① 只写过去分词，漏写前面的 be；② happen（发生）、take place（举行）、appear（出现）、sell well（畅销）等没有被动语态。",
-      "parent_tip": "提醒孩子做动词填空时默念：“一判主被动，二定时态，三看单复数”。先判断主动还是被动，能避免一大半粗心错误。",
+      "parent_tip": "让孩子把“工人去年建了这座桥”改成以“这座桥”开头。能说出 The bridge was built last year，并说清桥是被建的、去年要用 was，就懂了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：① The old school gate ______ (paint) green last week. ② Our test papers ______ (check) by Ms. Lin tomorrow. ③ Many trees ______ (plant) on the hill every spring.",
         "walkthrough": [
-          "判主被动：校门不会自己刷漆、试卷不会自己批改、树不会自己种，主语都是动作的承受者 → 都用 be + 过去分词（painted / checked / planted）。",
-          "定时态：① last week → was / were done；② tomorrow → will be done；③ every spring → am / is / are done。",
-          "看单复数：① gate 是单数 → was painted；③ trees 是复数 → are planted；② will be 不分单复数 → will be checked。",
-          "检查：每个空都有 be，没有只写过去分词；② 的 by Ms. Lin 正好说明动作的执行者是林老师。"
+          "校门是被刷漆的，试卷是被批改的，树是被种下的。三处都用 be 加过去分词，分别是 painted、checked 和 planted。",
+          "第 1 句说上周，用 was 或 were。第 2 句说明天，用 will be。第 3 句说每年春天，用一般现在时。",
+          "gate 是单数，填 was painted。trees 是复数，填 are planted。will be 不分单复数，第 2 空填 will be checked。",
+          "再读一遍，看看三处有没有漏掉 be 的相应形式。第 2 句的 by Ms. Lin 还告诉我们是林老师批改试卷。"
         ],
         "answer": "① was painted　② will be checked　③ are planted"
       },
@@ -6103,7 +6103,7 @@
         },
         {
           "question": "主动句“Mum made me clean my desk.”（make sb. do 不带 to）改成被动语态“I was made ___ my desk.”时，clean 前面要补什么？",
-          "answer": "要补回不定式符号 to，写成 I was made to clean my desk.（口诀：“使役动词 make 主动省 to，变被动把 to 还回来”）。"
+          "answer": "要补上 to，写成 I was made to clean my desk. 主动句里是 make me clean，变成被动句后是 I was made to clean。"
         }
       ]
     },
@@ -6124,44 +6124,44 @@
     "curriculum_ref": "英语课标（2022）三级语法；人教版（2024）九年级上册 Unit 2《Inspiring People》Grammar Focus：It is / was … (of / for sb.) to do … 与 It is / was … that …（p.15）；另将被动报道句型 It is said / reported / believed that … 与表存疑的 whether 主语从句（It is uncertain whether …）作为九上 Unit 2 形式主语句型的拓展一并纳入",
     "mastery": "能用形式主语 It（不用 This/That）将长主语从句后置构成 It is/was + amazing/clear/true/a pity/no wonder/said/reported + that 从句；能根据后半句是完整主谓分句还是动词原形准确区分 that 从句与 (for/of sb.) to do；在存疑表语（uncertain/doubtful/a question）后改用 whether 并保持从句陈述语序",
     "study_guide": {
-      "concept_plain": "当我们要评价“某一件具体的事情（一个完整的句子）”很令人惊叹、很明显、很遗憾或者据报道如何时，如果把整个长句子直接放在句首当主语（比如 That tall trees can grow from tiny seeds is amazing），句子就会显得头重脚轻。英语的做法和“It is + adj. + to do”一脉相承：在句首放一个没有实际意思的替身词 It 作形式主语，把真正的主语——由 that 引导的完整陈述句挪到后面，变成 It is amazing that tall trees can grow from tiny seeds.。只要记住“句首占位只能用 It，后面跟完整句子用 that（表存疑‘是否’用 whether），后面跟动词原形才用 to do”，就能把九年级上册这两套双生句型分辨得清清楚楚。",
+      "concept_plain": "“小小的种子能长成大树，这真神奇！”用英语说就是 It is amazing that tall trees can grow from tiny seeds. 真正让人惊叹的是 that 后面那件事。为了不让句子开头太长，英语常把它放在后面，先用 It 占住主语的位置。这个 It 就叫形式主语。",
       "core_rules": [
-        "形式主语从句核心模型：It is / was + 形容词（amazing / inspiring / wonderful / clear / true / natural / strange / obvious）+ that + 完整陈述句。句首形式主语必须用 It，严禁用指示代词 This 或 That 替代！",
-        "两大同源高频句式：① 名词表语型 It is a pity / a shame / a fact / an honour / no wonder + that 从句（真遗憾/难怪……）；② 被动报道型 It is said / believed / reported / known / expected + that 从句（据说/人们相信/据报道……，可与 Sb. is said to do... 对照理解）。",
-        "同单元双句型分水岭（that 从句 vs to do 不定式）：看形容词后面紧跟的是什么结构——若后面自带“主语 + 谓语动词”完整句子，必用 that 引导主语从句；若后面是“动词原形”，必用 (of / for sb.) to do 不定式。",
-        "引导词与从句内部语序准则：表达确定事实且不缺成分时用 that（形式主语句型中 that 一般保留不省略）；当表语是 uncertain / doubtful / a question 等表示“不确定是否”时改用 whether（不用 that）；从句内部一律用“主语 + 谓语”陈述语序，且当主句为 It was... 时注意主从时态呼应（客观真理仍保持一般现在时）。"
+        "说一件事很明显、很神奇，可以用 It is clear that... 或 It is amazing that...。这里的 It 不是指“这个”或“那个”，不能换成 This 或 That。",
+        "说“真遗憾”用 It is a pity that...，说“难怪”用 It is no wonder that...。说“据说”或“据报道”用 It is said that... 或 It is reported that...。",
+        "形容词后面要接一句完整的话，可以用 that。要说“某人做某事”，可以用 for 或 of 加人，再接 to do。",
+        "说事实用 that，表示“不确定是否”用 whether。从句里先说主语，再说谓语，比如 whether the concert will start on time。"
       ],
       "steps": [
-        "第一步查句首替身代词：凡是后半句带着 that / whether 主语从句的评价句或报道句，先确认句首主语是不是唯一合法的形式主语 It，见到 This is clear that... 或 That is a pity that... 立即判错改成 It。",
-        "第二步看后半句骨架选 that 还是 to：扫描空格后面——有独立主语和限定谓语动词（如 tall trees can grow...）就填从属连词 that；只有动词原形（如 grow / finish...）就填 (for / of sb.) to。",
-        "第三步看表语确定性分清 that 与 whether：表语是 amazing / clear / true / a fact / reported / no wonder 等确定语气时填 that；表语是 uncertain / doubtful / a question 等存疑语气（意为“是否”）时填 whether。",
-        "第四步核对从句陈述语序与时态：确认 that / whether 后面的从句没有把 will / is / does 倒装到主语前；若主句是过去时 It was...，从句一般相应退为过去类时态（科学事实与客观真理除外）。"
+        "先找出句子在评价或报道哪件事。那件事放在句末作主语时，句首用 It。",
+        "再看空后有没有主语和谓语。比如 tall trees can grow... 是完整的句子，和 to grow 的写法不同。",
+        "看说话的人是否确定。说“很明显”用 clear that，说“不确定是否”用 uncertain whether。",
+        "检查从句里 will、is 等有没有跑到主语前面。主句用 It was 时，从句一般也用相应的过去时态。说科学事实时仍可用一般现在时。"
       ],
-      "pitfall": "① 受汉语“那真是太神奇了 / 这很明显”影响，把句首形式主语 It 误写成 That 或 This；② 把“It is amazing that + 句子”和“It is amazing for sb. to do”混搭成 *It is amazing for him that won the prize；③ 在 uncertain / doubtful 后面仍惯性填 that，或把 whether 从句写成疑问倒装语序。",
-      "parent_tip": "拿课本原句模型考孩子两句话的差别：“It is amazing ___ a tiny seed can grow into a tall tree.”和“It is amazing ___ us to see the tall tree.”分别填什么？孩子能说出“第一句后面是个完整句子填 that，第二句后面是 to see 不定式填 for”，再追问一句“能把开头的 It 换成 That 吗？（不能，形式主语只用 It）”，就完全掌握了。",
+      "pitfall": "汉语说“这很明显”，这里却要写 It is clear that...。别把 that he won 写成 for him that won。whether 后虽然是个问题，仍要写 whether he will...，不是 whether will he...。",
+      "parent_tip": "请孩子填空：It is amazing ___ a tiny seed can grow into a tall tree. / It is amazing ___ us to see the tall tree. 能说出第一句接完整的句子，填 that，第二句接 us to see，填 for，就分清了。",
       "worked_example": {
         "problem": "按要求完成句子改写与对比填空：① Tall trees can grow from tiny seeds.（用形容词 amazing 改写为形式主语 It 句型）→ ______ ______ ______ ______ tall trees can grow from tiny seeds. ② 对比填空（填 that 或 for）：It is inspiring ______ the blind runner finished the marathon. / It is inspiring ______ us to watch the blind runner finish the marathon. ③ It remains uncertain ______ (that / whether) the outdoor concert will be held tomorrow.",
         "walkthrough": [
-          "套教材核心句式解第①题：原句是一句一般现在时的完整陈述句，把形容词 amazing 放入“It is + adj. + that + 完整陈述句”框架中，句首用形式主语 It 占位，改写为 It is amazing that tall trees can grow from tiny seeds.。",
-          "拆后半句结构解第②题：第一句空格后“the blind runner finished the marathon”拥有完整的主谓宾结构，必须用连词 that 引导主语从句；第二句空格后接“us + 不定式 to watch...”，属于“It is + adj. + for sb. to do”结构，填介词 for。",
-          "抓表语存疑含义解第③题：主句表语 uncertain 表示“不确定的”，后置主语从句表达“明天户外音乐会是否举行”的疑问意义，因此不能用陈述事实的 that，应填 whether。",
-          "检查语序与拼写：三处从句内部均为“主语 + 谓语”陈述语序，句首形式主语均为 It，无误。"
+          "第一步：第①句要说“这真神奇”。原句有主语 tall trees 和谓语 can grow，前面加 It is amazing that。",
+          "第二步：第②题里，the blind runner finished the marathon 能独立成句，前面填 that。us to watch 表示“我们去看”，前面填 for。",
+          "第三步：第③句说还不确定音乐会明天是否举行。“是否”用 whether，不用 that。",
+          "第四步：检查句首是不是 It，从句里是不是先说谁或什么，再说怎么了。"
         ],
         "answer": "① It is amazing that　② that；for　③ whether"
       },
       "mistake_contrast": {
         "wrong": "That is a pity that our captain hurt his ankle, and it is uncertain that will he play in Friday's final.",
         "correct": "It is a pity that our captain hurt his ankle, and it is uncertain whether he will play in Friday's final.",
-        "analysis": "原句包含三处典型语法错误：第一，前半句“It is a pity + that 从句”中句首需要形式主语 It 占位，不能按中文“那真遗憾”写成指示代词 That；第二，后半句表语 uncertain（不确定）带有存疑意味，引导主语从句表示“是否”必须用 whether 而不能用 that；第三，whether 引导的主语从句内部必须使用陈述语序 he will play，不能用一般疑问句倒装语序 will he play。"
+        "analysis": "表示“真遗憾”，开头用 It is a pity，不用 That。后面说队长能否参加决赛还不确定，要写 whether he will play，不是 that will he play。"
       },
       "quick_checks": [
         {
           "question": "“It is said that the 80-year-old craftsman still makes bamboo flutes by hand.”这句话里真正的主语是谁？句首的 It 有实际意思吗？",
-          "answer": "句首的 It 没有实际词汇意义，只是占位的“形式主语”；真正的主语是后面整句 that the 80-year-old craftsman still makes bamboo flutes by hand（“八十岁老手艺人仍手工制作竹笛”这件事）。"
+          "answer": "It 只占住主语的位置，不指具体东西。真正的主语是 that 后面说的那件事，八十岁的手艺人还在手工制作竹笛。"
         },
         {
           "question": "主句是过去时“It was obvious last night that...”，后面的从句一定都要用过去时吗？什么时候例外？",
-          "answer": "绝大多数过去具体事件要随之用过去类时态（如 It was obvious that she was tired）；但当 that 从句陈述的是不受时间限制的客观真理或自然规律时（如 light travels faster than sound），从句仍然保持一般现在时。"
+          "answer": "不一定。说当时的情况可以用过去时，比如 It was obvious that she was tired. 说自然规律仍用一般现在时，比如 light travels faster than sound。"
         }
       ]
     },
@@ -6182,27 +6182,27 @@
     "curriculum_ref": "人教版初中英语（2024）九年级上册 Unit 7 语法：Relative clauses with that, which and who；英语课标（2022）三级句法",
     "mastery": "先行词指人用 who / that、指物用 which / that、表示所属用 whose，并熟悉只能用 that 的几种情况",
     "study_guide": {
-      "concept_plain": "中文说“我昨天买的那本书”，修饰语放在“书”前面；英语习惯先说出核心名词 the book（先行词），再在后面接一个小句子 that I bought yesterday 来修饰它。连接先行词和从句的词叫关系代词：先行词是人用 who / that，是物用 which / that，表示“……的”（后面紧跟名词）用 whose。",
+      "concept_plain": "中文说“我昨天买的那本书”，先说“我昨天买的”。英语先说 the book，再加 that I bought yesterday，说明是哪本书。后面这一小句叫定语从句，前面的 the book 叫先行词，连接两者的 that 叫关系代词。",
       "core_rules": [
-        "关系代词选词公式：先行词指人 + 从句缺主/宾 → who / that（宾语可用 whom）；先行词指物 + 从句缺主/宾 → which / that；表“先行词的……”（后紧跟名词）人/物通吃 → whose。",
-        "只用 that 不用 which 四大规则：① 先行词是 all / everything / nothing / anything 等不定代词；② 被最高级或序数词修饰；③ 被 the only / the very / the same 修饰；④ 先行词既有人又有物。",
-        "主谓一致双保险：关系代词作从句主语时，从句谓语单复数听先行词的（注意 one of + 复数名词 + that/who + 复数谓语，而 the only one of + 复数名词 + that/who + 单数谓语）。"
+        "从句缺主语或宾语时，指人可用 who 或 that，指物可用 which 或 that。指人作宾语也可用 whom。表示“谁的”用 whose，后面接名词，如 whose bike。",
+        "先行词是 everything、nothing 等不定代词，或同时指人和物时，通常用 that。有最高级、序数词、the only、the very 等修饰时，也常用 that。",
+        "关系代词作主语时，看它指的是谁。one of the students who play football 里，who 指一群学生，用 play。the only one who plays football 里，who 指一个人，用 plays。"
       ],
       "steps": [
-        "第一步圈出空格前面的名词（先行词），判断是人还是物。",
-        "第二步看从句缺什么成分：缺主语或宾语 → 人用 who / that，物用 which / that；空格后紧跟名词、表示“先行词的……” → 用 whose。",
-        "特别注意：先行词是 all / everything / nothing 等不定代词，或被最高级、序数词、the only 修饰，或者既指人又指物时，只用 that。",
-        "最后把定语从句用括号括起来检查：从句谓语与先行词的单复数一致，括号外主句的谓语也要和主语一致。"
+        "先圈出从句说明的名词，也就是先行词。看看它指人还是物。",
+        "再看从句缺什么。缺主语或宾语，指人用 who 或 that，指物用 which 或 that。要说“谁的东西”，就用 whose 加名词。",
+        "检查有没有 everything、the only、序数词或最高级等提示。这样的题通常选 that。",
+        "最后把定语从句括起来。关系代词作主语时，从句动词跟先行词的单复数一致。再读括号外的主句，看看主语和谓语是否一致。"
       ],
       "pitfall": "关系代词作主语时，从句谓语的单复数要和先行词一致（The boys who are playing…，先行词 boys 是复数，所以用 are）。",
       "parent_tip": "找课文里含 who / that 的长句，教孩子用括号把定语从句括起来，先读主干，再把括号里的内容译成“……的”，长难句就容易读懂了。",
       "worked_example": {
         "problem": "用 who / which / whose / that 填空：① The woman ______ is standing at the gate is our new music teacher. ② I can’t find the pen ______ my aunt bought for me. ③ Do you know the boy ______ bike was stolen yesterday? ④ This is the first English song ______ I have learned by heart.",
         "walkthrough": [
-          "圈先行词：① the woman（人）② the pen（物）③ the boy（人）④ the first English song（物）。",
-          "看从句缺什么：① 从句 is standing 缺主语，指人 → who / that；② bought 缺宾语，指物 → which / that；③ 空格后紧跟名词 bike，意思是“男孩的自行车” → whose。",
-          "④ 先行词被序数词 first 修饰 → 只能用 that，不用 which。",
-          "括号检查：The woman (who is standing at the gate) is our new music teacher.——woman 是单数，从句用 is standing，主句也用 is，都一致。"
+          "先找每句说的是谁或什么。the woman 和 the boy 指人，the pen 和 the first English song 指物。",
+          "第 1 空说谁站在门口，填 who 或 that。第 2 空说买了什么，填 which 或 that。第 3 空说男孩的自行车，bike 前用 whose。",
+          "第 4 句的 English song 前有序数词 first，这里选 that。",
+          "把从句括起来：The woman (who is standing at the gate) is our new music teacher. woman 是单数，所以括号内外都用 is。"
         ],
         "answer": "① who（或 that）　② which（或 that）　③ whose　④ that"
       },
@@ -6239,44 +6239,44 @@
     "curriculum_ref": "英语课标（2022）三级句法；人教版（2024）九年级上册 Unit 8《More than a Game》语法：Subject-verb agreement",
     "mastery": "遇到 either...or / neither...nor / not only...but also / There be 自觉按紧邻主语定单复数（含疑问句句首倒装）；遇到 with / together with / as well as / except 自觉剥离修饰语看前主语；精准区分 the number of（单数）与 a number of（复数）及时间距离金钱整体单数、the+形容词复数等特殊规则",
     "study_guide": {
-      "concept_plain": "谓语动词的单复数要和主语保持一致：主语是单数，用 is、was、has 或动词第三人称单数形式；主语是复数，用 are、were、have 或动词原形。主语比较复杂时，有三条常用规则：① 就近原则：either…or、neither…nor、not only…but also、There be 等结构中，谓语和离它最近的主语一致；② 主语后面带有 with、as well as、together with、except 等引出的短语时，谓语和前面的主语一致；③ 意义一致：根据主语表达的意思是整体还是个体来决定单复数，不只看词尾有没有 -s。",
+      "concept_plain": "一个孩子在读书，说 A child is reading. 两个孩子在读书，就说 Two children are reading. 主语从一个变成了两个，谓语也要跟着变，这叫主谓一致。遇到长句子，先弄清说的是谁，再选动词形式。",
       "core_rules": [
-        "就近一致四大结构：There be...、either A or B、neither A nor B、not only A but also B 连接主语时，谓语单复数只跟离它最近的那个主语对齐（一般疑问句动词提至句首时同样看紧邻主语！）。",
-        "就远一致剥离规则：主语 A 后带有 with / together with / along with / as well as / except / besides / including / like + B 时，用括号剥离该短语，谓语永远只跟核心主语 A 对齐（对比 both A and B 永远用复数！）。",
-        "数量双胞胎口诀：the number of + 复数名词（“……的数量”，中心词是单数 number）谓语必用单数；a number of + 复数名词（“许多……”，相当于 many）谓语必用复数。",
-        "意义一致高频特例：时间/距离/金钱/重量作整体、-s 结尾学科与不可数词（physics / maths / politics / news）、单项 Doing / To do 作主语一律用单数；the + 形容词（the old / the disabled）表一类人用复数；分数/百分数/half/rest/most + of + 名词看 of 后名词单复数。"
+        "There be、either...or、neither...nor 和 not only...but also 这几种句型通常看离谓语最近的主语。这叫就近一致。比如 There is a pen and two books. 先说一支笔，用 is。",
+        "with、together with、along with、as well as、except 等引出的短语是补充说明。比如 Tom with his friends 说的是汤姆，谓语看 Tom。换成 Both Tom and his friends，就要用复数。",
+        "the number of students 是“学生的人数”，说的是一个数，谓语用单数。a number of students 是“许多学生”，谓语用复数。",
+        "表示一整段时间或距离、一笔钱、一份重量，谓语用单数。physics、news 和单个动名词或不定式作主语也用单数。the old 指一类人，用复数。遇到分数、百分数或 most of，要看 of 后面的名词。"
       ],
       "steps": [
-        "第一步：先扫并列与介词信号词——找句中有无 There be、either...or、neither...nor、not only...but also（触发就近一致），或 with、together with、along with、as well as、except、besides（触发就远剥离）。",
-        "第二步：圈出唯一有投票权的主语——就近结构直接圈紧挨谓语动词的那个名词（注意疑问句 Is/Are either A or B... 中紧挨动词的是 A）；就远结构把介词短语打括号划掉，只圈句首真正的主语 A。",
-        "第三步：核查意义一致与特殊主语——若无上述连接结构，检查是否为时间/距离/金钱整体、physics/news、the number of、动名词/不定式（判单数），或 a number of、the + 形容词、both A and B（判复数）；遇到分数/百分数/most of 则圈 of 后面的核心名词判单复数。",
-        "第四步：结合时间状语确定最终词形——确定主语单复数后，再看 now / every day / yesterday / since 等时态标志，准确落到 is/are、was/were、has/have 或实义动词第三人称单数形式/原形上。"
+        "先找连接两个人或事物的词。看看是 either...or 这类要看最近主语的词，还是 with 这类补充说明的词。",
+        "圈出决定谓语形式的主语。遇到 with 或 as well as，可以先把它带出的短语括起来不读。",
+        "想想主语说的是一个整体还是许多个体。比如 twenty minutes 说的是一整段时间，就用单数。",
+        "再找表示时间的词。比如 now 说现在，yesterday 说昨天，据此选择 is、are、was 或 were。"
       ],
-      "pitfall": "四大最高频失分错误：① 把 A as well as B 或 A together with B 当成 A and B，误把人数相加用复数；② 混淆 the number of（单数）与 a number of（复数）；③ 一般疑问句“Is there a pen and two rulers...?”看到后面有复数就误填 Are；④ 看到 physics、news、twenty kilometers 词尾带 -s 就误当复数。",
+      "pitfall": "看到 as well as 别像看到 and 那样把人数加起来。遇到 Is there a pen and two rulers...?，先看 there 后的 a pen。也别只看词尾，physics 有 -s，却只是一门课。",
       "parent_tip": "请孩子填空：“The teacher with twenty students ___ here.”和“Not only the teacher but also twenty students ___ here.”能答出 is 和 are，并说出“with 后面的部分不影响谓语；not only…but also 看离谓语最近的主语”，就掌握了主谓一致的主要规则。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：① Neither my classmates nor Lin Tao ______ (have) watched this space documentary yet. ② Miss Zhao, together with three student volunteers, ______ (be) tidying up the reading room now. ③ The number of electric buses in our city ______ (grow) rapidly every year.",
         "walkthrough": [
-          "扫信号词定原则：① 含 neither...nor...（就近一致）；② 含 together with...（就远剥离）；③ 含 the number of...（特殊数量主语）。",
-          "确定计票主语：① 离谓语最近的是单数人名 Lin Tao；② 括起划掉“, together with three student volunteers,”后，真正核心主语是单数 Miss Zhao；③ the number of 表示“……的数量”，中心词是单数名词 number 而非 buses。",
-          "结合时态填词形：① 句末 yet 提示现在完成时，配单数填 has；② 句末 now 提示现在进行时，配单数填 is；③ 句末 every year 提示一般现在时，配单数填三单形式 grows。",
-          "对比验算：若 ② 改为“Both Miss Zhao and three student volunteers”才填 are；若 ③ 改为“A number of electric buses”（许多电动公交车）才填原形 grow。"
+          "第一步：找出三句话里要留意的词，分别是 neither...nor、together with 和 the number of。",
+          "第二步：第①句看最近的 Lin Tao。第②句先不读 together with 引出的部分，看 Miss Zhao。第③句说的是公交车的数量，看 number。三个都是单数。",
+          "第三步：第①句有 yet 和 watched，用现在完成时，填 has。第②句有 now 和 tidying，填 is。第③句的 every year 表示每年都这样，填 grows。",
+          "第四步：换个说法试试。第②句改成 Both Miss Zhao and three student volunteers，就填 are。第③句改成 A number of electric buses，就填 grow。"
         ],
         "answer": "① has　② is　③ grows"
       },
       "mistake_contrast": {
         "wrong": "Physics are quite challenging for me, and a number of extra time is needed, while the number of exercises are increasing.",
         "correct": "Physics is quite challenging for me, and plenty of extra time is needed, while the number of exercises is increasing.",
-        "analysis": "第一处 physics（物理学科）虽以 -s 结尾但表示单一学科，谓语必用单数 is；第二处 a number of 只能修饰可数名词复数，不能修饰不可数名词 time；第三处 the number of exercises 中心词是单数 number（练习题的数量），谓语必须用单数 is 而非 are。"
+        "analysis": "physics 是一门学科，用 is。time 在这里不可数，不能用 a number of，可以用 plenty of。最后说的是练习题的数量，number 是单数，也用 is。"
       },
       "quick_checks": [
         {
           "question": "为什么“Twenty kilometers is a long walk.”里 kilometers 明明是复数，谓语却用单数 is？",
-          "answer": "时间、距离、金钱、重量等复数名词短语在句中当作一个不可分割的“整体概念”（一段二十公里的路程）看待时，遵循意义一致原则，谓语动词一律用单数。"
+          "answer": "这里说的是一整段二十公里的路程，所以用 is。表示一段时间、一笔钱或一份重量时也一样。"
         },
         {
           "question": "一般疑问句“______ (Is / Are) there a dictionary and three notebooks on the teacher's desk?”该选哪个？为什么？",
-          "answer": "选 Is。There be 句型哪怕变成一般疑问句把 be 动词提到句首，依然遵循就近一致原则：紧跟在 there 后面的第一个主语是单数 a dictionary，所以必须用 Is。"
+          "answer": "选 Is。问句里 be 虽然移到了句首，还是看 there 后面第一个主语。a dictionary 是单数，所以用 Is。"
         }
       ]
     },
@@ -6297,44 +6297,44 @@
     "curriculum_ref": "英语课标（2022）三级语法；人教版（2024）八年级上册 Unit 2（Can / Could 礼貌请求）、八年级下册 Unit 2（should / could 提建议）、九年级下册 Unit 2《A Look into the Past》语法：Modal verbs for possibilities",
     "mastery": "能依据上下文证据强度准确选用 must（100%一定）、may/might/could（30%~60%可能，非过去时）与 can't（0%绝不可能，严禁误用只表禁止的 mustn't）；准确区分 belong to + 宾格/人名 与 be + 所有格/名词性物主代词；对 Could I...? 委婉请求坚持用 can / can't 明确作答",
     "study_guide": {
-      "concept_plain": "情态动词可以表示推测，语气由强到弱：有充分证据、很肯定时，用 must（一定）；不太确定时，用 may、might 或 could（也许、可能）——这里的 might、could 不表示过去，只是语气更不确定；有充分证据、肯定不是时，用 can't（不可能）。注意：表示“一定不是”不能用 mustn't，mustn't 表示“禁止”，不用于推测。另外，回答用 Could I…? 提出的请求时，用 can 回答（Yes, you can.）。",
+      "concept_plain": "看到书上写着同桌的名字，你可能会说：“这一定是同桌的书。”英语用情态动词 must 表示这样的推测。没把握时用 may、might 或 could，觉得不可能时用 can't。could 还可以让请求听起来更客气，比如 Could I borrow your book?",
       "core_rules": [
-        "可能性推测三阶梯度公式：100% 有确凿证据肯定推测（“一定/准是”）→ must + 动词原形（或 be doing 表此刻正在做）；30%~60% 不确定推测（“可能/也许”，否定“可能不”用 may not / might not）→ may / might / could + 原形（或 be doing）；0% 有反证否定推测（“绝不可能”）→ can't + 原形（或 be doing）！",
-        "最重要的规则：“肯定推测找 must，否定推测找 can't；mustn't 永远只表‘严禁/不许’，绝不表‘不可能’！”（例如：那个人不可能是张老师，他去北京出差了 → That man can't be Mr. Zhang. 绝不能写 mustn't be！）。",
-        "物品归属权同义转换双结构：物 + must / might / can't + belong to + 人名 / 代词宾格（me / him / her / us / them）⇄ 物 + must / might / can't + be + 名词所有格（Carla's） / 名词性物主代词（mine / his / hers / ours / theirs）。牢记 belong to 既无被动语态也无进行时，后面绝不加 's 或名词性物主代词！",
-        "委婉请求许可“问虚答实”规则：用 Could I borrow your camera? 提问时，Could 仅用来软化语气表客气礼貌（不是过去时！）；同意许可必须回归干脆明确的现在时 Yes, you can. / Of course you can.（严禁答 *Yes, you could.!），委婉拒绝常答 Sorry, you can't. I'm using it."
+        "说“一定”用 must，说“可能”用 may、might 或 could，说“可能不”用 may not 或 might not。后面接动词原形。猜现在正在做什么，可以接 be doing。",
+        "推测“不可能”用 can't，不用 mustn't。比如张老师出差了，说“那人不可能是张老师”用 That man can't be Mr. Zhang. 说“不许进”才用 You mustn't enter.",
+        "说吉他是卡拉的，可以说 The guitar belongs to Carla. 或 The guitar is Carla's. 换成代词，分别是 belongs to her 和 is hers。表示归属的 belong to 不用被动语态，也不用进行时。",
+        "Could I borrow your camera? 是在客气地问现在能否借相机。同意可以说 Yes, you can.，不同意可以说 Sorry, you can't. I'm using it."
       ],
       "steps": [
-        "第一步读上下文抓“证据温度”：看见 I'm sure / her name is on it / hasn't slept all night 等强证据锁 100% 档 must；看见 I'm not sure / have no idea / maybe 等犹豫词锁不确定档 may / might / could；看见 flew to Beijing / hates sweet food / lost it yesterday 等排他反证锁 0% 档 can't。",
-        "第二步定情态动词后的动词结构：推测静态身份、特征或归属用“情态动词 + be / belong to / know”；推测说话这一刻正在发生的画面用“情态动词 + be + V-ing”（如 He must be running to catch a bus）。",
-        "第三步严查归属句尾巴：空格前是 belong to 时，后面只准放“人名或宾格代词（Carla / her）”；空格前是系动词 be 时，后面必须放“所有格或名词性物主代词（Carla's / hers）”，同时一眼划掉任何 *is belonged to 或 *belongs（情态动词后必用原形）。",
-        "第四步区分“礼貌请求”与“规章禁令”：见到 Could I...? 问许可，答语里凡是带 could 的选项直接淘汰，选 can / Sorry, you can't；只有见到交通法规、考场实验室禁令时才选 mustn't。"
+        "先看说话的人有多大把握。比如 I'm not sure 是说“我不确定”，这时用 may、might 或 could 比 must 合适。",
+        "再看猜的是身份还是正在做的事。比较 He must be Tom.（一定是汤姆）和 He must be running.（一定在跑步）。",
+        "检查物品归属的说法。写 belong to Carla 或 belong to her，换成 be 就写 be Carla's 或 be hers。",
+        "分清是在请求许可还是在说规定。答应现在的请求用 can，表示禁止用 mustn't。"
       ],
-      "pitfall": "① 受中文“一定不可能是”干扰，在否定推测题中误选只表“禁止”的 mustn't；② 把归属结构混搭成 *must belong to Carla's / hers 或造出伪被动 *must be belonged to；③ 见到 Could I...? 顺嘴照搬答成 *Yes, you could.；④ 误以为 might / could 只能用于过去时，不敢用来推测现在或明天的事。",
+      "pitfall": "别把“一定不是”照着中文写成 mustn't be，要用 can't be。说“属于卡拉”别写成 belong to Carla's，因为 to 后要说的是谁，不是谁的。Could I...? 问的是现在能不能做，不必照着 could 回答。",
       "parent_tip": "用生活场景问孩子：“爸爸刚发消息说在高铁上，那敲门的不可能是爸爸”——英语用 mustn't be 还是 can't be？（can't be；mustn't 表示“禁止”，不表示推测）再请孩子把“这把吉他一定是她的”用两种方式说：It must belong to her. / It must be hers.",
       "worked_example": {
         "problem": "根据语境填入恰当的情态动词或归属词：① Look at the \"Class 3, Grade 9\" badge on the jacket—it ______ belong to a student from that class, and it ______ be Tony's because his jacket is much smaller. ② This dictionary must be hers. = This dictionary must ______ ______ ______. ③ — Could I try on this VR headset now? — Of course you ______. Go ahead!",
         "walkthrough": [
-          "抓证据解第①题：前半句夹克上明明白白印着“九年三班”专属班徽，有 100% 确凿证据推断物主来自该班，填肯定推测词 must；后半句“托尼的夹克小得多”给出 100% 排他反证，表“绝不可能”填否定推测词 can't（严禁填 mustn't！）。",
-          "转归属结构解第②题：原句 must be + 名词性物主代词 hers，同义转换为“情态动词 must + 动词原形 belong to + 人称代词宾格 her”，故填 belong to her。",
-          "套委婉应答解第③题：问句 Could I try on...? 中的 Could 表客气请求现在试戴，肯定授权必须回归明确的 can，绝不能填 could。",
-          "全面复核：① must；can't ② belong to her ③ can，情态动词后均接原形且代词格位准确无误。"
+          "第一步：第①题的班徽让人很有把握地说夹克属于九年三班的学生，填 must。托尼的夹克小得多，这件不可能是托尼的，填 can't。",
+          "第二步：第②题的 be hers 表示“是她的”。换成“属于她”，用 belong to her。",
+          "第三步：第③题是在客气地问现在能不能试戴。对方说 Go ahead!，说明同意了，填 can。",
+          "第四步：再检查一遍。must 后用原形 belong，to 后用宾格 her。"
         ],
         "answer": "① must；can't　② belong to her　③ can"
       },
       "mistake_contrast": {
         "wrong": "— Could I use your umbrella? — Yes, you could. Wait, this black one mustn't belong to mine; mine is yellow.",
         "correct": "— Could I use your umbrella? — Yes, you can. Wait, this black one can't belong to me; mine is yellow.",
-        "analysis": "这段简短对话连踩三处高频陷阱：第一，对委婉请求 Could I...? 作肯定回答时，必须用明确的现在时 Yes, you can.，不能含糊答成 Yes, you could.；第二，根据“我的伞是黄色的”推断黑伞“不可能是我的”，否定推测必须用 can't 而绝不能用只表“禁止”的 mustn't；第三，belong to 后面必须接人称代词宾格 me，不能接名词性物主代词 mine（若保留 mine 则应改为 can't be mine）。"
+        "analysis": "对方问现在能不能借伞，同意就说 Yes, you can. 我的伞是黄色的，所以黑伞不可能是我的，用 can't，不用表示禁止的 mustn't。说“属于我”用 belong to me，说“是我的”用 be mine。"
       },
       "quick_checks": [
         {
           "question": "在句子“Take a raincoat with you—it might rain this evening.”里，might 是 may 的过去式吗？为什么能和今晚（this evening）连用？",
-          "answer": "这里的 might 不是过去式！在表示可能性推测时，might 和 could 都可以直接用来推测现在或将来的情况，它们只是比 may 的把握更小、语气更委婉不确定（大约 30%~40% 的可能性），因此完全可以和 this evening / tomorrow 连用。"
+          "answer": "这里的 might 说的是“可能”，不表示过去。might 和 could 都可以用来猜现在或将来的事，所以能和 this evening 或 tomorrow 一起用。"
         },
         {
-          "question": "为什么“The wooden guitar is belonged to Carla's.”这句话一处对的地方都没有？应该怎样改成正确的两种说法？",
-          "answer": "原句犯了双重错误：① belong to 是不及物动词短语，永远没有被动语态（不能写 is belonged to）；② belong to 后面只能接人名 Carla，不能加所有格 's。正确的两种说法是：The wooden guitar belongs to Carla. 或 The wooden guitar is Carla's."
+          "question": "The wooden guitar is belonged to Carla's. 哪里写错了？能用两种说法改对吗？",
+          "answer": "表示归属的 belong to 不用被动语态，to 后直接写人名。可以说 The wooden guitar belongs to Carla. 或 The wooden guitar is Carla's."
         }
       ]
     },
@@ -6355,44 +6355,44 @@
     "curriculum_ref": "人教版初中英语（2024）七年级下册 Unit 7 词汇 used to（过去常常）、八年级下册 Unit 6 词汇 be used to（习惯于），教材未单列语法专章；英语课标（2022）三级语法",
     "mastery": "牢记 used to + 动词原形表“过去常做（现在已不再）”及借 did 还原 use、存现只用 There used to be 的规则；掌握“一查有无 be/get，二看主语是人适应习惯（接 V-ing）还是物被用作某用途（接原形）”的两步判断法",
     "study_guide": {
-      "concept_plain": "三个结构容易混淆：① used to do（前面没有 be 或 get），表示“过去常常做某事”，暗含现在已不再这样；否定和疑问借助 didn't / Did，used 要还原成 use。② be / get used to doing，主语通常是人，表示“习惯于做某事”，这里的 to 是介词，后面接名词或 V-ing。③ be used to do，主语通常是物，是 use 的被动语态，表示“被用来做某事”，to do 表示目的，相当于 be used for doing。",
+      "concept_plain": "“过去常常早起”和“现在习惯早起”不一样。I used to get up early. 说的是过去的习惯，现在通常不这样了。I'm used to getting up early. 说的是现在已经适应了。说闹钟的用途又不同，比如 An alarm clock is used to wake us up.",
       "core_rules": [
-        "过去习惯与存现公式：主语 + used to + 动词原形（过去常做/曾是，暗含现在不再如此，无人称和数的变化）；表达“某地过去有……”固定用 There used to be...（严禁写 There used to have！）。",
-        "否定与疑问还原规则：否定句用 didn't use to + 原形，一般疑问句用 Did + 主语 + use to + 原形...?（只要前面借出了助动词 did / didn't，used 末尾的 d 必须脱掉还原为 use！）。",
-        "习惯适应公式：人（有意识主体）+ be / get / become used to + 名词 / 代词 / V-ing 动名词（习惯于、适应于……），此处 to 是介词而非不定式符号，接动词必须变 -ing！",
-        "被动用途公式：物（工具/材料/发明）+ be used to + 动词原形 = be used for + V-ing（被用来做某事），本质是被动语态 be used 加目的状语不定式 to do。"
+        "说过去常做的事，用 used to 加动词原形。说过去某地有某物，用 There used to be...，比如 There used to be a park here.",
+        "否定句用 didn't use to，问句用 Did you use to...?。did 已经表示过去，后面写 use，不加 d。",
+        "表示“习惯于”用 be、get 或 become used to。这里的 to 是介词，后面接名词、代词或动名词，比如 get used to walking。",
+        "表示“被用来做某事”用 be used to do，也可以说 be used for doing。比如 is used to cut paper 和 is used for cutting paper 都是“用来剪纸”。"
       ],
       "steps": [
-        "第一步：先看 used 前面有没有 be / get / become——如果没有，直接确定“过去常常”used to + 动词原形（常伴随 but now... 今昔对比信号）。",
-        "第二步：若考句型转换或存现句，紧盯两处变形——借了 didn't 或 Did 后立刻检查 use 有没有去掉 d；看到“过去某地有”立刻检查写的是不是 There used to be。",
-        "第三步：如果 used 前面有 be / get / become，立刻看主语是谁——主语是有意识的“人（或动物）”表示“习惯/适应于……”，判定 to 为介词，后面动词一律写成 V-ing 动名词（注意去 e 或双写尾字母）。",
-        "第四步：如果前面有 be 且主语是无生命的“工具、材料、设备”（如 wood, knife, app），表示“被用来做某事”，看清紧跟的是 to 还是 for：跟 to 填动词原形（be used to do），跟 for 填动名词（be used for doing）。"
+        "先看 used 前有没有 be、get 或 become。没有这些词，又在比较过去和现在，就想想是不是在说“过去常常”。",
+        "看前面有没有 Did 或 didn't。有的话就写 use。要说“过去这里有”，检查写的是不是 There used to be。",
+        "再看说的是不是已经习惯某件事。如果是，to 后接动词时就用 -ing 形式，比如 is used to swimming。",
+        "看句子是不是在介绍用途。如果是，再看用的是 to 还是 for。to 后用动词原形，for 后用动名词。"
       ],
-      "pitfall": "四大高频丢分陷阱：① 否定句和疑问句忘了去 d，写成 didn't used to 或 Did you used to；② 受汉语“过去有”影响写成中式英语 There used to have；③ 把“爷爷习惯晚饭后散步”写成 Grandpa is used to take a walk（漏变 taking）；④ 看到主语是物却没看清后面介词已经换成了 for，把 is used for making 误填成原形 make。",
+      "pitfall": "别把“过去有”直接翻成 There used to have，要用 There used to be。说爷爷习惯散步，要写 Grandpa is used to taking a walk. 介绍用途时也要看清介词，写 is used for making，不写 is used for make。",
       "parent_tip": "用三句话问孩子：“爸爸过去常常早起”“爸爸现在习惯早起了”“闹钟被用来叫醒我们”。能分别说出 used to get up、is used to getting up、is used to wake us up，说明这三种结构分清了。",
       "worked_example": {
         "problem": "用括号内动词的适当形式填空：① Uncle Wang used to ______ (drive) to his office, but now he rides a shared bike. ② Now he has got used to ______ (ride) to work in different seasons. ③ This smart watch can be used to ______ (record) heart rate during running.",
         "walkthrough": [
-          "查前面有无 be / get：① 中 used 前面直接是主语 Uncle Wang，没有 be 或 get，且有 but now 今昔对比 → 表“过去常常”，填动词原形 drive。",
-          "有 be / get 时判主语角色：② 中有 got used to，主语 he 是有意识的人，句意为“现在他已经习惯了骑车上班” → 此处 to 是介词，ride 去不发音 e 加 -ing，填 riding。",
-          "判无生命工具被动用途：③ 中有 can be used to，主语 This smart watch 是无生命电子设备，句意为“智能手表可被用来记录心率” → 被动语态加目的不定式，填动词原形 record。",
-          "变式复核：若把 ① 改成否定句应写 Uncle Wang didn't use to drive；若把 ③ 的 to 换成介词 for，则应写 can be used for recording。"
+          "第一步：第①句说王叔叔现在骑车，以前常开车。used 前没有 be 或 get，后面填原形 drive。",
+          "第二步：第②句说已经习惯骑车上班。got used to 后接动名词，ride 去掉 e 再加 -ing，填 riding。",
+          "第三步：第③句说手表可以用来记录心率。to 后接动词原形，填 record。",
+          "第四步：换个说法试试。第①句改成否定句是 Uncle Wang didn't use to drive...。第③句把 to 换成 for，就写 can be used for recording。"
         ],
         "answer": "① drive　② riding　③ record"
       },
       "mistake_contrast": {
         "wrong": "There used to have a paper mill here, and my uncle didn't used to working on night shifts.",
         "correct": "There used to be a paper mill here, and my uncle didn't use to work on night shifts.",
-        "analysis": "前半句“某地过去有……”必须把存现句 There be 与 used to 结合写成 There used to be，绝不能与 have 混搭；后半句助动词 didn't 后面必须把 used 还原为原形 use，且“过去不常上夜班”是 didn't use to + 动词原形 work（若想表达“过去不习惯上夜班”才说 wasn't used to working）。"
+        "analysis": "“过去这里有”要用 There used to be，不能用 have。didn't 后用原形 use，所以“过去不常上夜班”是 didn't use to work on night shifts。“过去不习惯上夜班”才是 wasn't used to working on night shifts。"
       },
       "quick_checks": [
         {
           "question": "为什么“My grandpa is used to taking a walk after dinner.”里面 to 后面要加 -ing，而不能用原形 take？",
-          "answer": "因为 be used to 表示“某人习惯于某事”时，其中的 to 是介词（就像 is used to city life 里直接接名词一样），英语中介词后面接动词必须变成动名词 V-ing 形式 taking。"
+          "answer": "be used to 在这里表示“习惯于”，to 是介词。后面可以接名词，比如 city life。接动词就用动名词，所以写 taking。"
         },
         {
           "question": "把“She used to wear glasses.”改成一般疑问句和否定句时，最容易写错的那个字母是什么？正确写法是什么？",
-          "answer": "最容易多写 used 末尾的字母 d！因为借用了过去时助动词 Did 或 didn't，后面的动词必须还原为原形 use：疑问句为“Did she use to wear glasses?”，否定句为“She didn't use to wear glasses.”。"
+          "answer": "最容易多写 d。Did 或 didn't 已经表示过去，后面用原形 use。问句是 Did she use to wear glasses? 否定句是 She didn't use to wear glasses."
         }
       ]
     },
@@ -6413,44 +6413,44 @@
     "curriculum_ref": "英语课标（2022）三级语法；人教版（2024）九年级下册 Unit 1《Let's Celebrate!》Grammar Focus：Simple, compound, and complex sentences（p.5）及书末 Grammar 附录四《句子类型》（p.84）",
     "mastery": "能按“独立主谓分句套数 + 连接词性质”准确区分简单句（含并列主语/并列谓语/非谓语短语仍为简单句）、and/but/or/so 连接的并列句与含宾语/状语/定语/主语从句（含省略 that 或关系代词）的复合句；熟练互换“祈使句 + and/or + will”与 If 复合句，彻底消除 although...but、because...so 与逗号粘连（含 however 误当连词）错误",
     "study_guide": {
-      "concept_plain": "到了九年级下册，我们把整个初中阶段学过的句子组装方式汇总成三大家族：①“简单句”只有一套主谓框架——哪怕主语是两个人（Tom and I），或者一个人连做两个动作（walk or ride bicycles to school），又或者带了 called Houyi 这样的非谓语修饰语，只要没拆成两个各自带主谓的独立分句，它依然是简单句；②“并列句”像两节平起平坐的火车车厢，用并列连词 and、but、or、so 把两个独立简单句钩在一起；③“复合句”则是“主句带着从句”，其中一方充当另一方的宾语、主语、定语或状语（有时引导词 that 或关系代词还会隐身省略）。搞清这三类结构，既能读懂长难句，也能一眼揪出英语作文里最常见的“双连词打架”和“只用逗号不加连词”两类结构病句。",
+      "concept_plain": "要看懂一个长句，可以先找出谁做了什么。简单句只有一组主谓，哪怕两个人一起做事，也可能是简单句。并列句把能各自说完整的话连在一起。复合句里，一句话是另一句话的一部分，比如说明“我相信什么”。",
       "core_rules": [
-        "三大句型结构判据：① 简单句 = 仅含一套主谓框架（含并列主语 A and B、并列谓语 walk or ride 或分词/不定式短语 a hero called Houyi 仍是简单句！）；② 并列句 = 简单句 + and（顺承）/ but（转折）/ or（选择或“否则”）/ so（结果）+ 简单句；③ 复合句 = 主句 + 一个或多个从句（宾语从句、状语从句、定语从句、主语从句）。",
-        "语篇“隐形复合句”识别法：口语和阅读中常省略宾语从句的 that（如 I believe (that) it's hot）以及定语从句中作宾语的关系代词（如 friends (that/whom) they love and miss）；只要拆出两套具有修饰或主宾依附关系的主谓结构，依然属于主从复合句！",
-        "英文写译两大结构禁令：① 严禁中式双连词叠用——从属连词 although / though 绝不与并列连词 but 共存，because 绝不与 so 共存；② 严禁无连词逗号粘连（Comma splice）——两个独立主谓分句不能只靠一个逗号直接相连（注意副词 however / luckily / therefore 不是连词，前面必须用句号或分号，不能只用逗号连接两句！）。",
-        "并列句与条件复合句同义互换公式：“祈使句, and + 主语 + will...” ⇄ “If you ..., 主语 + will...”（顺承好结果）；“祈使句, or + 主语 + will...” ⇄ “If you don't ... / Unless you ..., 主语 + will...”（警告坏结果，or 译为“否则”）。"
+        "看 and、or 连的是什么。Tom and I 是并列主语，walk or ride 是并列谓语，都可以出现在简单句中。用 and、but、or、so 连接两个独立的简单句，才构成并列句。",
+        "有些从句省去了连接词。I believe it's hot. 里的 it's hot 说明相信的内容，是宾语从句。friends they miss 里的 they miss 说明是哪些朋友，是定语从句。",
+        "表示同一个转折，although 或 though 不和 but 一起用。表示同一个因果，because 和 so 也只用一个。两个独立的句子不能只用逗号连接，however 是副词，也不能当连词用。",
+        "祈使句后用 and 说照做会怎样，可以改成 If you...。用 or 说不照做会怎样，可以改成 If you don't... 或 Unless you...。"
       ],
       "steps": [
-        "第一步圈出所有“限定谓语动词”数主谓套数：不看 to do / V-ing / 过去分词短语，只看带时态的谓语动词并找它对应的主语——如果全句共用同一套主语（哪怕是并列谓语 danced and sang），直接判定为“简单句”。",
-        "第二步查两套主谓之间的“连接词身份”：有两套及以上主谓时，若连接词是平等的 and / but / or / so，判定为“并列句”；若连接词是 when / if / unless / because / although / so...that / who / which / that / whether（或紧贴在动词/名词后隐去了引导词），判定为“复合句”。",
-        "第三步给长句做“连词数量体检”：记住“N 套主谓分句，恰好需要 N - 1 个连词”——2 套主谓如果出现了 2 个连词（如 Although...but / Because...so），必删其一；2 套主谓如果出现了 0 个连词（中间只有逗号，或只有副词 however），必须补连词或改句号/分号。",
-        "第四步精准转换“祈使句 + and/or”：见到祈使句后跟“, and + will”改写为肯定条件句“If you + 动词原形...”；见到“, or + will（否则就会……）”改写为否定条件句“If you don't + 动词原形...”。"
+        "先找出谁做了什么。注意 called Houyi 只是说“叫后羿的”，不算另一个句子。",
+        "再看两部分能否各自成句。若其中一部分说明时间、原因或条件等，就看看是不是从句。",
+        "检查两部分怎样连接。比如用了 although 就不再加 but。要是两个独立的句子之间只有逗号，就加上合适的连词，或改用句号、分号。",
+        "改写祈使句时先读懂意思。比如 Hurry up, or you'll be late. 可以改为 If you don't hurry up, you'll be late."
       ],
-      "pitfall": "① 只要看见句子里有 and 或 or 就盲目判成并列句（忽略了 walk or ride bicycles 只连接两个动词，没有第二个独立主语，仍是简单句）；② 漏看省略了 that 或关系代词的从句（误把 people they miss 当成简单句）；③ 误以为 however 和 but 词性一样，写出 *It rained heavily, however, we arrived on time. 的逗号粘连病句。",
+      "pitfall": "看到 or 别急着选并列句，先看它连的是两个动作还是两句话。没看到 that 也别漏掉从句，比如 people they miss 里的 they miss 就说明是哪些人。",
       "parent_tip": "给孩子看课本里的对比：“Some students walk or ride bicycles to school.”和“Some students walk to school, and others ride bicycles.”让孩子数数每句话有几套“谁+做什么”：第一句只有一个主语 Some students，是简单句；第二句有 Some students walk 和 others ride 两套主谓，才是并列句。",
       "worked_example": {
-        "problem": "判断下列 ①~③ 句的句子类型（填“简单句”“并列句”或“复合句”），并修改第 ④ 句的结构错误：① Some students walk or ride bicycles to school every morning. ② Lanterns lit up the street, and children guessed lantern riddles happily. ③ Many families gather to remember relatives they love and miss. ④ 病句修改：Although the traditional dragon dance looked difficult, but our team mastered it, we performed it at the lantern fair.",
+        "problem": "判断第①到③句是简单句、并列句还是复合句，再改正第④句的错误。①Some students walk or ride bicycles to school every morning. ②Lanterns lit up the street, and children guessed lantern riddles happily. ③Many families gather to remember relatives they love and miss. ④Although the traditional dragon dance looked difficult, but our team mastered it, we performed it at the lantern fair.",
         "walkthrough": [
-          "数主谓套数判第①句：句中虽然有并列连词 or 连接两个动词 walk 和 ride，但全句只有一个主语 Some students，仅构成一套“主语 + 并列谓语”结构，属于简单句。",
-          "看并列连词判第②句：前半句 Lanterns lit up... 与后半句 children guessed... 各自拥有独立的主谓宾结构，地位平等且由并列连词 and 连接，属于并列句。",
-          "挖隐省从句判第③句：主句是 Many families gather to remember relatives，名词 relatives 后面紧跟着一套主谓“they love and miss”，这是省略了关系代词 that/whom 的定语从句，因此全句属于主从复合句。",
-          "按“连词体检公式”改第④句：全句有 3 套主谓，第一处 Although 与 but 双连词叠用冲突，须删去 but；第二处 our team mastered it 与 we performed it at the lantern fair 两个独立分句之间只用了逗号粘连，须在逗号后补上并列连词 and 或 so。"
+          "第一步：第①句里的 walk 和 ride 用的是同一个主语 Some students。or 只连了两个动作，所以是简单句。",
+          "第二步：第②句里，灯笼照亮街道和孩子们猜灯谜各自都能说成一句话。and 把两句连成了并列句。",
+          "第三步：第③句里，they love and miss 说明是哪些亲人。这个定语从句省略了 that 或 whom，全句是复合句。",
+          "第四步：第④句有 Although，去掉 but。our team mastered it 和 we performed it... 都能独立成句，不能只靠逗号连接。可以在逗号后补上 and 或 so。"
         ],
         "answer": "① 简单句　② 并列句　③ 复合句　④ Although the traditional dragon dance looked difficult, our team mastered it, and (或 so) we performed it at the lantern fair."
       },
       "mistake_contrast": {
         "wrong": "Because the handmade zongzi tasted delicious, so everyone wanted another one, however, the bamboo basket was already empty.",
         "correct": "Because the handmade zongzi tasted delicious, everyone wanted another one; however, the bamboo basket was already empty.（或把 ; however, 改为 , but）",
-        "analysis": "这句作文高频病句同时犯了九年级句法综合的两大错误：第一，前半部分同时使用了从属连词 Because 和并列连词 so（双连词叠用），必须删去 so；第二，后半部分把连接副词 however 当成了并列连词，仅用逗号连接两个独立分句造成逗号粘连（Comma splice），必须把 however 前面的逗号改为分号（或句号大写），或者直接把 however 换成真正的并列连词 but。"
+        "analysis": "前面用 Because 说明原因，就不用再加 so。后面的 however 不是连词，要把它前面的逗号改成分号。也可以把 , however, 换成 , but。"
       },
       "quick_checks": [
         {
           "question": "“There is a famous folk story about a brave hero called Houyi.”这句话里有 There is 和 called 两个动词形式，它是复合句吗？",
-          "answer": "不是复合句，它是简单句！全句真正的限定谓语动词只有 There is；后面的 called Houyi 是过去分词短语作后置定语（没有 who was 引导词和从句助动词），不构成独立从句，因此全句只有一套主谓结构。"
+          "answer": "是简单句。called Houyi 是过去分词短语，只说明这位英雄叫什么名字。全句只有一个谓语 is。"
         },
         {
           "question": "为什么“Practice every day, or you won't pass the piano test.”是并列句，而“If you don't practice every day, you won't pass the piano test.”却是复合句？",
-          "answer": "看连接词的句法身份：第一句用的是并列连词 or（否则），连接前面的祈使句与后面的陈述句，两句语法地位平等，是并列句；第二句用的是从属连词 If（如果），引导条件状语从句依附于主句，因此是主从复合句。"
+          "answer": "第一句用 or（否则）把命令和结果连起来，是并列句。第二句里的 If 引出条件状语从句，说明什么情况下会考不过，所以是复合句。"
         }
       ]
     },

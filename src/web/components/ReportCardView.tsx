@@ -38,13 +38,16 @@ import { MathText } from './MathText.tsx';
 import { RemediationRetestBox, type RetestAttemptResult } from './RemediationRetestBox.tsx';
 import { StudyGuideBox } from './StudyGuideBox.tsx';
 
-const QUESTION_BY_ID = new Map<string, Question>(DATASET.questions.map((q) => [q.id, q]));
-
 /**
  * Ordered verification questions for a step: the report's retest question, then alternates.
  * Reports saved before alternates existed fall back to the topic's other unseen questions.
+ * Requires the report's subjects to be loaded (App wraps this view in <QuestionBankGate>).
  */
-function retestSequence(step: RemediationStep, answeredIds: ReadonlySet<string>): Question[] {
+function retestSequence(
+  step: RemediationStep,
+  answeredIds: ReadonlySet<string>,
+  questionById: ReadonlyMap<string, Question>,
+): Question[] {
   const altIds =
     step.retestAlternateIds ??
     DATASET.questions
@@ -55,7 +58,7 @@ function retestSequence(step: RemediationStep, answeredIds: ReadonlySet<string>)
       .sort((a, b) => Number(a.question_type === 'true_false') - Number(b.question_type === 'true_false'))
       .map((q) => q.id);
   const alternates = altIds
-    .map((id) => QUESTION_BY_ID.get(id))
+    .map((id) => questionById.get(id))
     .filter((q): q is Question => Boolean(q));
   return [step.retestQuestion, ...alternates];
 }
@@ -180,13 +183,12 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     () => new Set((report.allQuestionReviews ?? []).map((r) => r.question.id)),
     [report],
   );
-  const sequences = useMemo(
-    () =>
-      Object.fromEntries(
-        report.remediationSteps.map((s) => [s.topicId, retestSequence(s, answeredIds)]),
-      ) as Record<string, Question[]>,
-    [report, answeredIds],
-  );
+  const sequences = useMemo(() => {
+    const questionById = new Map(DATASET.questions.map((q) => [q.id, q]));
+    return Object.fromEntries(
+      report.remediationSteps.map((s) => [s.topicId, retestSequence(s, answeredIds, questionById)]),
+    ) as Record<string, Question[]>;
+  }, [report, answeredIds]);
 
   const totalSteps = report.remediationSteps.length;
   const passedSteps = countPassedSteps(report, progress);

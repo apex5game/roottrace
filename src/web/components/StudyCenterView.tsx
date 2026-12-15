@@ -28,6 +28,8 @@ import { QuestionInteractiveControls } from './QuestionInteractiveControls.tsx';
 import { QuestionSolutionCard } from './QuestionSolutionCard.tsx';
 import { StudyGuideBox } from './StudyGuideBox.tsx';
 import { recordQuestionExposure } from '../storage.ts';
+import { QUESTION_INDEX, useQuestionBank } from '../questionBank.ts';
+import { QuestionBankStatus } from './QuestionBankGate.tsx';
 
 interface StudyCenterViewProps {
   initialSubject?: SubjectId;
@@ -85,9 +87,10 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
     return subjectTopics[0] ?? DATASET.topics.find((t) => t.subject === subject) ?? DATASET.topics[0];
   }, [subjectTopics, selectedTopicId, subject]);
 
+  const bank = useQuestionBank([activeTopic.subject]);
   const activeQuestions = useMemo(
-    () => DATASET.questions.filter((q) => q.topic_id === activeTopic.id),
-    [activeTopic.id],
+    () => (bank.ready ? DATASET.questions.filter((q) => q.topic_id === activeTopic.id) : []),
+    [activeTopic.id, bank.ready],
   );
 
   const prereqEdges = useMemo(
@@ -136,7 +139,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full bg-teal-50 px-3 py-1 text-xs font-bold text-teal-900 border border-teal-200">
               <BookOpenCheck className="h-3.5 w-3.5" />
-              七步结构化教案与八题型深度精讲（每节 9 题 · 配齐破题口 · 分步详解 · 易错排雷 · 核心理解 · 变式追问）
+              七步结构化教案与八题型深度精讲（每节 9–12 题 · 配齐破题口 · 分步详解 · 易错排雷 · 核心理解 · 变式追问）
             </div>
             <h1 className="mt-2 text-xl font-bold text-slate-900">
               孩子怎么一步步把薄弱点真正学懂？
@@ -171,10 +174,7 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
             {VISIBLE_SUBJECT_IDS.map((subId) => {
               const sMeta = SUBJECT_META[subId];
               const count = DATASET.topics.filter((t) => t.subject === subId).length;
-              const qCount = DATASET.questions.filter((q) => {
-                const t = DATASET.topics.find((tp) => tp.id === q.topic_id);
-                return t?.subject === subId;
-              }).length;
+              const qCount = QUESTION_INDEX.bySubject[subId] ?? 0;
               const isActive = subject === subId;
 
               return (
@@ -359,8 +359,12 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
           {/* Practice & Explained Questions */}
           <div className="space-y-4">
             <h3 className="text-base font-bold text-slate-900">
-              本节配套题（共 {activeQuestions.length} 题 · 先自己做，提交或点「直接看答案与解析」即可看到详解）
+              本节配套题（共 {QUESTION_INDEX.byTopic[activeTopic.id] ?? 0} 题 · 先自己做，提交或点「直接看答案与解析」即可看到详解）
             </h3>
+
+            {!bank.ready && (
+              <QuestionBankStatus subjects={[activeTopic.subject]} state={bank} compact />
+            )}
 
             {activeQuestions.map((q, idx) => {
               const att = attempts[q.id];

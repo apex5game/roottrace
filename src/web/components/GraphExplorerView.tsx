@@ -24,6 +24,8 @@ import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
 import { QuestionSolutionCard } from './QuestionSolutionCard.tsx';
 import { StudyGuideBox } from './StudyGuideBox.tsx';
+import { QUESTION_INDEX, useQuestionBank } from '../questionBank.ts';
+import { QuestionBankStatus } from './QuestionBankGate.tsx';
 
 let dagreRegistered = false;
 function ensureDagreRegistered() {
@@ -286,9 +288,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
     [selectedTopic.id],
   );
 
+  const bank = useQuestionBank([selectedTopic.subject]);
   const topicQuestions = useMemo(
-    () => DATASET.questions.filter((q) => q.topic_id === selectedTopic.id),
-    [selectedTopic.id],
+    () => (bank.ready ? DATASET.questions.filter((q) => q.topic_id === selectedTopic.id) : []),
+    [selectedTopic.id, bank.ready],
   );
 
   const canDiagnoseSelected = isVerifyEligible(selectedTopic.verify.status, false);
@@ -564,7 +567,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
           <div className="space-y-3 border-t border-stone-100 pt-3">
             <div className="flex items-center justify-between">
               <h3 className="text-xs font-bold text-slate-900">
-                本节配套题目、标准答案与详解（共 {topicQuestions.length} 道）
+                本节配套题目、标准答案与详解（共 {QUESTION_INDEX.byTopic[selectedTopic.id] ?? 0} 道）
               </h3>
               <button
                 type="button"
@@ -582,6 +585,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                 )}
               </button>
             </div>
+
+            {!bank.ready && (
+              <QuestionBankStatus subjects={[selectedTopic.subject]} state={bank} compact />
+            )}
 
             {topicQuestions.map((q, idx) => (
               <div

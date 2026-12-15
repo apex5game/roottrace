@@ -12,7 +12,17 @@ import {
   type Question,
   type RootTraceDataset,
 } from '../src/schema/index.ts';
-import { MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../src/web/dataset.ts';
+import {
+  MODULE_META,
+  SUBJECT_META,
+  VISIBLE_SUBJECT_IDS,
+  subjectsForDiagnosis,
+} from '../src/web/dataset.ts';
+import { QUESTION_INDEX } from '../src/web/questionBank.ts';
+import {
+  buildQuestionIndex,
+  splitQuestionsBySubject,
+} from '../scripts/vite-question-bank-plugin.ts';
 import {
   buildDiagnosticReport,
   buildIndexedGraph,
@@ -435,6 +445,47 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
 
     const otherEntry = runSimulatedStudent(dataset, 'eng.object-clause', []).report;
     expect(compareWithPreviousReport(before, otherEntry)).toBeNull();
+  });
+});
+
+describe('Per-subject lazy question bank', () => {
+  const dataset = loadRealDataset();
+
+  it('splits every question into exactly one subject chunk matching its topic', () => {
+    const chunks = splitQuestionsBySubject(dataset.questions, dataset.topics);
+    const subjectOf = new Map(dataset.topics.map((t) => [t.id, t.subject]));
+    let total = 0;
+    for (const [subject, qs] of chunks) {
+      total += qs.length;
+      for (const q of qs) expect(subjectOf.get(q.topic_id), q.id).toBe(subject);
+    }
+    expect(total).toBe(dataset.questions.length);
+    expect([...chunks.keys()].sort()).toEqual([...VISIBLE_SUBJECT_IDS].sort());
+  });
+
+  it('serves a static count index identical to the real data (home page needs no download)', () => {
+    const expected = buildQuestionIndex(dataset.questions, dataset.topics);
+    expect(QUESTION_INDEX).toEqual(expected);
+    expect(QUESTION_INDEX.total).toBe(dataset.questions.length);
+    for (const t of dataset.topics) expect(QUESTION_INDEX.byTopic[t.id] ?? 0).toBeGreaterThan(0);
+  });
+
+  it('loads every subject a diagnosis can reach, so the engine graph is never truncated', () => {
+    for (const entry of dataset.topics) {
+      const subjects = new Set(subjectsForDiagnosis(entry.id));
+      expect(subjects.has(entry.subject)).toBe(true);
+      const partial: RootTraceDataset = {
+        ...dataset,
+        questions: dataset.questions.filter((q) =>
+          subjects.has(dataset.topics.find((t) => t.id === q.topic_id)!.subject),
+        ),
+      };
+      const full = createDiagnosticSession(dataset, entry.id);
+      const lazy = createDiagnosticSession(partial, entry.id);
+      expect(Object.keys(lazy.nodeStates).sort(), entry.id).toEqual(
+        Object.keys(full.nodeStates).sort(),
+      );
+    }
   });
 });
 

@@ -689,7 +689,7 @@ const QUESTIONS: Question[] = [
       },
       {
         id: 'step3',
-        label: '第三步（远处复数问答）：—What are those under the chair? —Those are my new shoes.',
+        label: '第三步（远处复数问答）：—What are those under the chair? —It is my new shoes.',
       },
       {
         id: 'step4',
@@ -722,13 +722,13 @@ const QUESTIONS: Question[] = [
     misconception_hint: '第一步用 it 代替 this。第三步能用哪个词代替 those？',
     solving_tip: '从第一步开始，检查冠词和问答中指东西的词。',
     explanation:
-      '①umbrella 以元音开头，用 an umbrella。Is this...? 用 Yes, it is. 回答，第一步对。\n②太阳用 the sun，Lucy’s 前不再加冠词，old 前用 an。第二步也对。\n③第三步问 “What are those...?”，按课本的答法说“They are my new shoes.”。日常对话里也能听到“Those are...”，这里按课本的答法来选。\n④A 在 my 前多加了 a，B 把复数 those 和 is 放在了一起。D 把“那些”改成了“这些”，也没换成人称代词。\n⑤第四步的 After lunch、plays the piano 和 plays football 都对。最先要改的是第三步，选 C。',
-    pitfall_summary: '只看 are 和 shoes 都是复数，容易漏掉答句里要用的人称代词。',
+      '①umbrella 以元音开头，用 an umbrella。Is this...? 用 Yes, it is. 回答，第一步对。\n②太阳用 the sun，Lucy’s 前不再加冠词，old 前用 an。第二步也对。\n③第三步问的是 those，指好几样东西，鞋子 shoes 也是复数。答句不能用 It is，要用 They are：“They are my new shoes.”。\n④A 在 my 前多加了 a，B 把复数 those 和 is 放在了一起。D 把“那些”改成了“这些”，意思变了。\n⑤第四步的 After lunch、plays the piano 和 plays football 都对。最先要改的是第三步，选 C。',
+    pitfall_summary: '答句只盯着 my new shoes，容易忘了问句里的 those 指好几样东西，答句要用 They are。',
     core_understanding: '答句里用 it 指一件东西，用 they 指多件东西。',
     extension_tip: 'Are those your new shoes? 怎么作否定回答？（答：No, they aren’t.）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: 'step1, step2, step4 valid; step3 answers "What are those...?" with "Those are..." instead of textbook-standard "They are..." -> fix C',
+      rule_note: 'step1, step2, step4 valid; step3 answers plural "What are those...?" with singular "It is my new shoes" -> fix C (They are...)',
     },
     verify: V,
   },

@@ -23,9 +23,9 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
     // =========================================================================
     'q.eng.present-perfect.1': {
       solving_tip:
-        '先看 three times 说的是几次，再看 last month 说的是哪一次。',
+        '先看 so far 和 three times 说的是到现在为止的几次，再看 last month 说的是哪一次。',
       explanation:
-        '①这句话的意思是：“格林先生去过北京三次，上个月他又去了一次。”\n②前半句说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 没说出到现在一共去了几次。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。',
+        '①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。',
       pitfall_summary:
         '两处都说去北京，容易填成同一种时态。前面数次数，后面只说上个月那一次。',
       core_understanding:

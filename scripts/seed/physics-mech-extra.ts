@@ -1124,7 +1124,7 @@ const EXTRA_QUESTIONS: Question[] = [
     topic_id: 'phy.pressure-solid-liquid',
     role: 'practice',
     question_type: 'numeric_or_fraction',
-    prompt: '质量为 $60\\text{ kg}$ 的中学生在水平操场上正常步行（步行时每次只有一只脚着地），已知他每只鞋底与地面的接触面积为 $150\\text{ cm}^2$，取 $g = 10\\text{ N/kg}$。他在正常步行时对水平地面的压强是多少帕？',
+    prompt: '质量为 $60\\text{ kg}$ 的中学生在水平操场上正常步行（步行时每次只有一只脚着地），已知他每只鞋底与地面的接触面积为 $150\\text{ cm}^2$，取 $g = 10\\text{ N/kg}$。按每次一只鞋底整个着地来估算，他在正常步行时对水平地面的压强约为多少帕？',
     unit: 'Pa',
     input_hint: '只填数字',
     correct_value: '40000',

@@ -19567,7 +19567,7 @@
       "斜边直角边"
     ],
     "case_sensitive": false,
-    "placeholder": "填写两个大写英文字母简称（格式如：SAS）",
+    "placeholder": "填写两个大写英文字母（格式如：XY）",
     "misconception_hint": "斜边（Hypotenuse）首字母是 H，直角边（Leg）首字母是 L；注意 90° 不是斜边与直角边的夹角，所以不能写成 SAS，也不能写无效的 SSA。",
     "solving_tip": "已知的是直角 $90^\\circ$ $+$ 斜边 $+$ 一条直角边。直角不是这两边的夹角，不能用 $\\text{SAS}$。想想斜边（$\\text{H}$）和直角边（$\\text{L}$）的英文首字母。",
     "explanation": "①这里不能用 $\\text{SAS}$。在 $\\text{Rt}\\triangle ABC$ 中，斜边 $AB$ 和直角边 $AC$ 的夹角是锐角 $\\angle A$。已知的直角 $\\angle C = 90^\\circ$ 正对斜边 $AB$，不是夹角。\n②一般不能用 $\\text{SSA}$ 判定全等。已知两边和其中一边的对角，可能画出两个不同的三角形。但对角为 $90^\\circ$ 时，从一点到直线只能作一条垂线。用勾股定理也能算出另外两条直角边相等，$BC = \\sqrt{AB^2 - AC^2} = \\sqrt{DE^2 - DF^2} = EF$，就能用 $\\text{SSS}$ 判定全等。\n③两个直角三角形的斜边（Hypotenuse）和一条直角边（Leg）分别相等，就能判定全等。简记为“斜边、直角边”或“$\\text{HL}$”。",
@@ -29905,7 +29905,7 @@
     "misconception_hint": "“一次性同时摸出 2 个球”绝不可能把同一个球分身摸出两次。列表时主对角线 (1,1),(2,2),(3,3),(4,4) 必须全部划掉。",
     "solving_tip": "同时摸出 $2$ 个球，同一个球不能算两次。第二步如果写了 $n \\times n$（如 $4 \\times 4 = 16$），检查表格对角线上重复的结果有没有划掉。",
     "explanation": "①第一步用有序数对列表，这个办法没错。\n②第二步开始出错。同时摸 $2$ 个球，可以当作分两次摸，摸完不放回。同一个球不能摸到两次，所以在 $4 \\times 4$ 的表格里，要划掉对角线上的 $(1,1), (2,2), (3,3), (4,4)$ 这 $4$ 格。剩下 $4 \\times 3 = 12$ 种等可能的结果，最早出错的是 `step2`。\n③在剩下的 $12$ 种结果里，满足 $x + y > 5$ 的和只有 $6$ 或 $7$。符合条件的是 $(2,4), (4,2), (3,4), (4,3)$，共 $4$ 种。原来第三步里的 $(3,3)$ 和 $(4,4)$ 已经划掉了。所以 $P = \\frac{4}{12} = \\frac{1}{3}$，选 C。",
-    "pitfall_summary": "只把分母改成 $12$，就会错选 D。原来算和时列出的 $(3,3)=6$ 和 $(4,4)=8$ 都在划掉的对角线上。分子也要在剩下的格子里重新数。",
+    "pitfall_summary": "只把分母改成 $12$，就会错选 D。原来数到的 $(3,3)$（和为 $6$）和 $(4,4)$（和为 $8$）都在划掉的对角线上。分子也要在剩下的格子里重新数。",
     "core_understanding": "“同时抽取 $2$ 个”既可以按有序不放回算（分母 $4 \\times 3 = 12$，分子 $4$），也可以按无序组合对算（$\\{1,2\\}, \\{1,3\\}, \\{1,4\\}, \\{2,3\\}, \\{2,4\\}, \\{3,4\\}$ 共 $6$ 组，和大于 $5$ 的为 $\\{2,4\\}, \\{3,4\\}$ 共 $2$ 组，$P = \\frac{2}{6} = \\frac{1}{3}$），两种视角结果恒相等。",
     "extension_tip": "仍从标有 $1, 2, 3, 4$ 的 $4$ 个球中一次性同时摸出 $2$ 个球，两球数字之积为偶数的概率是多少？（答：只有摸到 $\\{1, 3\\}$ 这一组两奇数时积才为奇数，占 $\\frac{2}{12} = \\frac{1}{6}$，故积为偶数的概率为 $1 - \\frac{1}{6} = \\frac{5}{6}$）",
     "math_check": {
@@ -32192,7 +32192,7 @@
       },
       {
         "id": "step3",
-        "label": "第三步（远处复数问答）：—What are those under the chair? —Those are my new shoes."
+        "label": "第三步（远处复数问答）：—What are those under the chair? —It is my new shoes."
       },
       {
         "id": "step4",
@@ -32224,13 +32224,13 @@
     "correct_option": "C",
     "misconception_hint": "第一步用 it 代替 this。第三步能用哪个词代替 those？",
     "solving_tip": "从第一步开始，检查冠词和问答中指东西的词。",
-    "explanation": "①umbrella 以元音开头，用 an umbrella。Is this...? 用 Yes, it is. 回答，第一步对。\n②太阳用 the sun，Lucy’s 前不再加冠词，old 前用 an。第二步也对。\n③第三步问 “What are those...?”，按课本的答法说“They are my new shoes.”。日常对话里也能听到“Those are...”，这里按课本的答法来选。\n④A 在 my 前多加了 a，B 把复数 those 和 is 放在了一起。D 把“那些”改成了“这些”，也没换成人称代词。\n⑤第四步的 After lunch、plays the piano 和 plays football 都对。最先要改的是第三步，选 C。",
-    "pitfall_summary": "只看 are 和 shoes 都是复数，容易漏掉答句里要用的人称代词。",
+    "explanation": "①umbrella 以元音开头，用 an umbrella。Is this...? 用 Yes, it is. 回答，第一步对。\n②太阳用 the sun，Lucy’s 前不再加冠词，old 前用 an。第二步也对。\n③第三步问的是 those，指好几样东西，鞋子 shoes 也是复数。答句不能用 It is，要用 They are：“They are my new shoes.”。\n④A 在 my 前多加了 a，B 把复数 those 和 is 放在了一起。D 把“那些”改成了“这些”，意思变了。\n⑤第四步的 After lunch、plays the piano 和 plays football 都对。最先要改的是第三步，选 C。",
+    "pitfall_summary": "答句只盯着 my new shoes，容易忘了问句里的 those 指好几样东西，答句要用 They are。",
     "core_understanding": "答句里用 it 指一件东西，用 they 指多件东西。",
     "extension_tip": "Are those your new shoes? 怎么作否定回答？（答：No, they aren’t.）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "step1, step2, step4 valid; step3 answers \"What are those...?\" with \"Those are...\" instead of textbook-standard \"They are...\" -> fix C"
+      "rule_note": "step1, step2, step4 valid; step3 answers plural \"What are those...?\" with singular \"It is my new shoes\" -> fix C (They are...)"
     },
     "verify": {
       "status": "blind_solved",
@@ -36665,11 +36665,11 @@
     "topic_id": "eng.indefinite-pronouns",
     "role": "practice",
     "question_type": "true_false",
-    "prompt": "【判断正误】判断下面这句英文中 other 家族代词的用法是否**完全正确**：\n\"There are twenty-four apples in the basket; six of them are red, and others are green.\"",
+    "prompt": "【判断正误】判断下面这句英文中 other 家族代词的用法是否**完全正确**（篮子里的苹果只有红色和绿色两种）：\n\"There are twenty-four apples in the basket; six of them are red, and others are green.\"",
     "correct_boolean": false,
     "misconception_hint": "24 个里去掉 6 个，还剩几个？要说其余全部是绿的，others 前面还要加什么？",
     "solving_tip": "算算去掉红苹果后还剩几个，想想后半句是不是要把它们全说完。",
-    "explanation": "①篮子里有 24 个苹果，其中 6 个是红的，还剩 18 个。\n②要说剩下的 18 个全是绿的，得用 the others，也就是 the other eighteen apples。\n③原句的 others 只表示“另一些”，没有说剩下的全是绿的。按题目要表达的意思，判断为错误。",
+    "explanation": "①篮子里有 24 个苹果，其中 6 个是红的，还剩 18 个。\n②要说剩下的 18 个全是绿的，得用 the others，也就是 the other eighteen apples。\n③题目说了苹果只有红、绿两种，剩下的 18 个就全是绿的。原句的 others 只表示“另一些”，没说出“剩下的全部”，判断为错误。",
     "pitfall_summary": "别以为知道总数，others 就自动表示剩下的全部。要把“其余全都”说清楚，还得加 the。",
     "core_understanding": "others 是另一些，the others 是指定范围里剩下的全部。",
     "extension_tip": "一些人在踢球，另一些人在跳绳，还有人在跑步。“另一些”用什么？（答：others。跳绳的并不是剩下的所有人。）",
@@ -39675,8 +39675,8 @@
       },
       {
         "key": "C",
-        "label": "把第 3 步改为：把 while 移到句首并将从句改为过去式 While Dad watched the news, the phone suddenly rang.",
-        "misconception": "把 while 移到了看新闻前面，却没保留“当时正在看”的意思。"
+        "label": "把第 3 步改为：把 while 移到句首，并把两个时态对调，写成 While Dad watched the news, the phone was suddenly ringing.",
+        "misconception": "把 while 放对了，却把时态弄反了。看新闻是持续的，要用 was watching；电话响是一下子的事，要用 rang。"
       },
       {
         "key": "D",
@@ -39687,7 +39687,7 @@
     "correct_option": "B",
     "misconception_hint": "前两步分别写出了正在看新闻和电话突然响起。再想想 while 应该放在哪件事前面。",
     "solving_tip": "看看 while 后面接的是看新闻的过程，还是电话响起的那一刻。",
-    "explanation": "①第 1、2 步用 Dad was watching the news 说爸爸正在看新闻，用 the phone suddenly rang 说电话突然响了，都对。\n②第 3 步把 while 放到了电话突然响起之前。这里要说“在爸爸看新闻期间”，while 应该放在 Dad 前。\n③A 把突然响起改成了正在响。C 没说出爸爸当时正在看，D 的 Dad 是一个人，不能配 were。\n④最早错在第 3 步。改成 While Dad was watching the news, the phone suddenly rang. 选 B。",
+    "explanation": "①第 1、2 步用 Dad was watching the news 说爸爸正在看新闻，用 the phone suddenly rang 说电话突然响了，都对。\n②第 3 步把 while 放到了电话突然响起之前。这里要说“在爸爸看新闻期间”，while 应该放在 Dad 前。\n③A 把突然响起改成了正在响。C 把两个时态对调了，D 的 Dad 是一个人，不能配 were。\n④最早错在第 3 步。改成 While Dad was watching the news, the phone suddenly rang. 选 B。",
     "pitfall_summary": "中文先说“爸爸在看新闻”，再说“这时电话响了”。别把“这时”直接换成 while。",
     "core_understanding": "while 后面说的是持续一段时间的事，这件事不一定排在句子的后半段。",
     "extension_tip": "把 while 放在中间怎么说？（答：The phone suddenly rang while Dad was watching the news.）",
@@ -40109,7 +40109,7 @@
     "topic_id": "eng.present-perfect",
     "role": "primary",
     "question_type": "choice",
-    "prompt": "时态辨析：Mr. Green ______ to Beijing three times, and he ______ there again last month.",
+    "prompt": "时态辨析：So far Mr. Green ______ to Beijing three times, and he ______ there again last month.",
     "options": [
       {
         "key": "A",
@@ -40128,11 +40128,11 @@
       {
         "key": "D",
         "label": "went; went",
-        "misconception": "前半句 three times 表示到目前为止的经历，要用现在完成时 has been to。"
+        "misconception": "前半句有 so far（到目前为止），说的是到现在为止的经历，要用现在完成时 has been to。"
       }
     ],
     "correct_option": "B",
-    "explanation": "①这句话的意思是：“格林先生去过北京三次，上个月他又去了一次。”\n②前半句说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 没说出到现在一共去了几次。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。",
+    "explanation": "①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。",
     "core_understanding": "说去过某地又回来了，用 have 或 has been to。说去了还没回来，用 have 或 has gone to。",
     "math_check": {
       "kind": "rule_verified",
@@ -40143,7 +40143,7 @@
       "reviewer": "RootTrace 英语教研组（双人核验）",
       "date": "2026-12-05"
     },
-    "solving_tip": "先看 three times 说的是几次，再看 last month 说的是哪一次。",
+    "solving_tip": "先看 so far 和 three times 说的是到现在为止的几次，再看 last month 说的是哪一次。",
     "pitfall_summary": "两处都说去北京，容易填成同一种时态。前面数次数，后面只说上个月那一次。",
     "extension_tip": "如果格林先生去了北京还没回来，怎么说？（答：He has gone to Beijing.）"
   },
@@ -43623,7 +43623,7 @@
       },
       {
         "id": "s2",
-        "label": "第 2 步（依据证据选情态动词）：后半句“她今天生病在家”提供了排除她的确凿证据，表达“绝不可能”选用情态动词 mustn't。"
+        "label": "第 2 步（依据证据选情态动词）：后半句“她今天生病在家”是说话人作出判断的理由，表达“绝不可能”选用情态动词 mustn't。"
       },
       {
         "id": "s3",
@@ -46857,8 +46857,8 @@
       },
       {
         "key": "C",
-        "label": "若将入射光线向法线靠拢 $10^\\circ$，因为入射角等于反射角，所以入射角随之减小为 $50^\\circ$",
-        "misconception": "把两个角相等当成了入射角变小的原因。其实是先移动入射光线，入射角变小，反射角才跟着变小"
+        "label": "若将入射光线向法线靠拢 $10^\\circ$，反射光线将远离法线，反射角增大为 $70^\\circ$",
+        "misconception": "入射光线靠近法线，入射角变小为 $60^\\circ - 10^\\circ = 50^\\circ$。反射角等于入射角，也变小为 $50^\\circ$，反射光线同样靠近法线，不会远离"
       },
       {
         "key": "D",
@@ -46868,7 +46868,7 @@
     ],
     "correct_option": "B",
     "solving_tip": "光线与镜面成$30^\\circ$角。画出法线，先算入射角$90^\\circ - 30^\\circ$。再想想哪个角随另一个角变化，漫反射是否也遵守反射定律。",
-    "explanation": "①法线垂直于镜面，夹角是 $90^\\circ$。光线与镜面的夹角为 $30^\\circ$，所以光线与法线的夹角，也就是入射角，为 $i = 90^\\circ - 30^\\circ = 60^\\circ$。反射角等于入射角，得到反射角 $r = i = 60^\\circ$，两条光线的夹角为 $120^\\circ$。A 错。\n②入射光线向法线靠拢，入射角就变小，反射角才跟着变小。C 把原因说反了。\n③白纸表面凹凸不平，就像许多朝向不同的小镜子。各处的法线方向不同，光就反射到不同方向。每条光线仍遵循反射定律，所以 D 错，选 B。",
+    "explanation": "①法线垂直于镜面，夹角是 $90^\\circ$。光线与镜面的夹角为 $30^\\circ$，所以光线与法线的夹角，也就是入射角，为 $i = 90^\\circ - 30^\\circ = 60^\\circ$。反射角等于入射角，得到反射角 $r = i = 60^\\circ$，两条光线的夹角为 $120^\\circ$。A 错。\n②入射光线向法线靠拢 $10^\\circ$，入射角变成 $60^\\circ - 10^\\circ = 50^\\circ$。反射角跟着变成 $50^\\circ$，反射光线也靠近法线。C 说反射角增大为 $70^\\circ$，错。\n③白纸表面凹凸不平，就像许多朝向不同的小镜子。各处的法线方向不同，光就反射到不同方向。每条光线仍遵循反射定律，所以 D 错，选 B。",
     "pitfall_summary": "算入射角要用$90^\\circ -$镜面夹角，不能直接抄$30^\\circ$。还要注意先有入射光，反射角才跟着入射角变化。",
     "core_understanding": "无论是光滑镜面的镜面反射，还是粗糙纸面、电影银幕的漫反射，微观上每一束单光线的反射都满足“三线共面、法线居中、反射角等于入射角、光路可逆”。",
     "extension_tip": "如果保持入射光线方向不变，将平面镜绕入射点顺时针转过 $10^\\circ$，反射光线会转过多少度？（答：法线随镜面转过 $10^\\circ$，入射角和反射角各改变 $10^\\circ$，故反射光线转过 $20^\\circ$。）",
@@ -49826,7 +49826,7 @@
     "topic_id": "phy.pressure-solid-liquid",
     "role": "practice",
     "question_type": "numeric_or_fraction",
-    "prompt": "质量为 $60\\text{ kg}$ 的中学生在水平操场上正常步行（步行时每次只有一只脚着地），已知他每只鞋底与地面的接触面积为 $150\\text{ cm}^2$，取 $g = 10\\text{ N/kg}$。他在正常步行时对水平地面的压强是多少帕？",
+    "prompt": "质量为 $60\\text{ kg}$ 的中学生在水平操场上正常步行（步行时每次只有一只脚着地），已知他每只鞋底与地面的接触面积为 $150\\text{ cm}^2$，取 $g = 10\\text{ N/kg}$。按每次一只鞋底整个着地来估算，他在正常步行时对水平地面的压强约为多少帕？",
     "unit": "Pa",
     "input_hint": "只填数字",
     "correct_value": "40000",

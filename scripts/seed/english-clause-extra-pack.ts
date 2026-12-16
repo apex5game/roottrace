@@ -570,9 +570,9 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label:
-          '把第 3 步改为：把 while 移到句首并将从句改为过去式 While Dad watched the news, the phone suddenly rang.',
+          '把第 3 步改为：把 while 移到句首，并把两个时态对调，写成 While Dad watched the news, the phone was suddenly ringing.',
         misconception:
-          '把 while 移到了看新闻前面，却没保留“当时正在看”的意思。',
+          '把 while 放对了，却把时态弄反了。看新闻是持续的，要用 was watching；电话响是一下子的事，要用 rang。',
       },
       {
         key: 'D',
@@ -588,7 +588,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '看看 while 后面接的是看新闻的过程，还是电话响起的那一刻。',
     explanation:
-      '①第 1、2 步用 Dad was watching the news 说爸爸正在看新闻，用 the phone suddenly rang 说电话突然响了，都对。\n②第 3 步把 while 放到了电话突然响起之前。这里要说“在爸爸看新闻期间”，while 应该放在 Dad 前。\n③A 把突然响起改成了正在响。C 没说出爸爸当时正在看，D 的 Dad 是一个人，不能配 were。\n④最早错在第 3 步。改成 While Dad was watching the news, the phone suddenly rang. 选 B。',
+      '①第 1、2 步用 Dad was watching the news 说爸爸正在看新闻，用 the phone suddenly rang 说电话突然响了，都对。\n②第 3 步把 while 放到了电话突然响起之前。这里要说“在爸爸看新闻期间”，while 应该放在 Dad 前。\n③A 把突然响起改成了正在响。C 把两个时态对调了，D 的 Dad 是一个人，不能配 were。\n④最早错在第 3 步。改成 While Dad was watching the news, the phone suddenly rang. 选 B。',
     pitfall_summary:
       '中文先说“爸爸在看新闻”，再说“这时电话响了”。别把“这时”直接换成 while。',
     core_understanding:

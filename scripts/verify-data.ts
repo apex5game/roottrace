@@ -297,6 +297,26 @@ for (const [tid, list] of qsByTopic) {
 }
 console.log(`Type Mix       : ${qsByTopic.size - new Set(typeMixErrors.map((e) => e.split(':')[0])).size}/${qsByTopic.size} topics meet multi-type & anti-guess rules`);
 
+// Diagnostic parallels: at most one per slot per topic, practice role, never true/false.
+const parallelErrors: string[] = [];
+let parallelPrimary = 0;
+let parallelConfirm = 0;
+for (const [tid, list] of qsByTopic) {
+  for (const slot of ['primary', 'confirm'] as const) {
+    const picks = list.filter((q) => q.diagnostic_parallel_of === slot);
+    if (picks.length > 1) parallelErrors.push(`${tid}: ${picks.length} parallels of ${slot} (max 1)`);
+    for (const q of picks) {
+      if (q.role !== 'practice') parallelErrors.push(`${String(q.id)}: parallel of ${slot} must be a practice question`);
+      if (q.question_type === 'true_false') parallelErrors.push(`${String(q.id)}: parallel of ${slot} must not be true/false`);
+    }
+    if (picks.length > 0) {
+      if (slot === 'primary') parallelPrimary += 1;
+      else parallelConfirm += 1;
+    }
+  }
+}
+console.log(`Parallels      : ${parallelPrimary}/${qsByTopic.size} topics with a diagnostic parallel of primary, ${parallelConfirm}/${qsByTopic.size} of confirm`);
+
 const balanceWarnings: string[] = [];
 for (const [k, v] of Object.entries(keyCounts)) {
   if (choiceTotal >= 20 && v / choiceTotal > 0.4) {
@@ -322,6 +342,9 @@ for (const le of lessonErrors) {
 }
 for (const te of typeMixErrors) {
   console.log(`❌ ERROR [QUESTION_TYPE_MIX] ${te}`);
+}
+for (const pe of parallelErrors) {
+  console.log(`❌ ERROR [DIAGNOSTIC_PARALLEL] ${pe}`);
 }
 
 // Learning order: the study list shows topics in file order, so within a subject
@@ -362,7 +385,11 @@ if (result.issues.length > 0) {
 }
 
 const extraErrorCount =
-  depthErrors.length + lessonErrors.length + typeMixErrors.length + orderErrors.length;
+  depthErrors.length +
+  lessonErrors.length +
+  typeMixErrors.length +
+  parallelErrors.length +
+  orderErrors.length;
 if (!result.valid || extraErrorCount > 0) {
   console.error(
     `❌ Dataset validation FAILED with ${

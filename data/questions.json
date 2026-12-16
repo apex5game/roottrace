@@ -117,7 +117,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.add-sub-within-100.4",
@@ -2183,7 +2184,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.rect-perim-area.4",
@@ -2660,7 +2662,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.large-numbers-mul-2digit.6",
@@ -3049,7 +3052,8 @@
     },
     "solving_tip": "围绕点 $O$ 转满一圈是周角 $360^\\circ$，不是半圈的平角 $180^\\circ$。",
     "pitfall_summary": "把周角当成平角，算到 $100^\\circ + 150^\\circ = 250^\\circ > 180^\\circ$ 就没法再减了。还要看清 $360 - 250 = 110$，别减错百位和十位。",
-    "extension_tip": "家长追问：“如果从一点引出四条射线，把一个周角平均分成 $4$ 个相等的角，每个角是多少度、是什么角？”（答：$360^\\circ \\div 4 = 90^\\circ$，每个都是直角。）"
+    "extension_tip": "家长追问：“如果从一点引出四条射线，把一个周角平均分成 $4$ 个相等的角，每个角是多少度、是什么角？”（答：$360^\\circ \\div 4 = 90^\\circ$，每个都是直角。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.angle-measure.6",
@@ -3416,7 +3420,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.perp-parallel-triangle4.6",
@@ -3771,7 +3776,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.num.int-ops-laws.4",
@@ -4571,7 +4577,8 @@
     },
     "solving_tip": "两条邻边分别是 $12\\text{ cm}$ 和 $8\\text{ cm}$，高是 $5\\text{ cm}$。先看这条高和哪条边垂直。",
     "pitfall_summary": "底和高没配对，就会算成 $8 \\times 5 = 40\\text{ cm}^2$。把两条邻边相乘，会算成 $12 \\times 8 = 96\\text{ cm}^2$。如果套用三角形的公式，还会多除以 $2$，得到 $30\\text{ cm}^2$。",
-    "extension_tip": "家长追问：“既然这个平行四边形面积算出来是 $60\\text{ cm}^2$，那另一条 $8\\text{ cm}$ 底边上对应的高是多少？”（答：$60 \\div 8 = 7.5\\text{ cm}$。）"
+    "extension_tip": "家长追问：“既然这个平行四边形面积算出来是 $60\\text{ cm}^2$，那另一条 $8\\text{ cm}$ 底边上对应的高是多少？”（答：$60 \\div 8 = 7.5\\text{ cm}$。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geo.area-triangle-quad.4",
@@ -4643,7 +4650,8 @@
     },
     "solving_tip": "找出夹着直角的两条边。一条作底，另一条就是高，不用最长的斜边。",
     "pitfall_summary": "随便选两条边（如 $10$ 和 $8$，或 $10$ 和 $6$）相乘再除以 $2$，可能选到斜边。要用两条直角边相乘，算完 $6 \\times 8 = 48$ 还得除以 $2$。",
-    "extension_tip": "家长追问：“这个直角三角形面积是 $24\\text{ cm}^2$，如果反过来以斜边 $10\\text{ cm}$ 为底，斜边上的高是多少厘米？”（答：$24 \\times 2 \\div 10 = 4.8\\text{ cm}$。）"
+    "extension_tip": "家长追问：“这个直角三角形面积是 $24\\text{ cm}^2$，如果反过来以斜边 $10\\text{ cm}$ 为底，斜边上的高是多少厘米？”（答：$24 \\times 2 \\div 10 = 4.8\\text{ cm}$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.area-triangle-quad.6",
@@ -5353,7 +5361,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.classic-models-chicken-tree.4",
@@ -5427,7 +5436,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.num.classic-models-chicken-tree.6",
@@ -5754,7 +5764,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.factors-primes.4",
@@ -6229,7 +6240,8 @@
     },
     "solving_tip": "求“A 占 B 的几分之几”，先找 B。本题问的是占全班人数的几分之几，要先把男生和女生人数加起来。",
     "pitfall_summary": "直接拿题里的两个数写成 $\\frac{12}{13}$，就用错了总人数。$\\frac{12}{13}$ 表示女生人数是男生人数的几分之几，不是占全班的几分之几。",
-    "extension_tip": "如果这个班又转来 $2$ 名女生，现在女生占全班人数的几分之几？答：$\\frac{14}{27}$。因为女生增加 $2$ 人的同时，全班总人数也增加了 $2$ 人（$25+2=27$）。"
+    "extension_tip": "如果这个班又转来 $2$ 名女生，现在女生占全班人数的几分之几？答：$\\frac{14}{27}$。因为女生增加 $2$ 人的同时，全班总人数也增加了 $2$ 人（$25+2=27$）。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.meaning.6",
@@ -6529,7 +6541,8 @@
     },
     "solving_tip": "求 $6$ 和 $9$ 的最小公倍数，先试试较大的数 $9$ 的倍数能不能被 $6$ 整除。",
     "pitfall_summary": "直接填 $6 \\times 9 = 54$，就没考虑到 $6$ 和 $9$ 有公因数 $3$。这样算多乘了一个 $3$。",
-    "extension_tip": "那如果求 $7$ 和 $9$ 的最小公倍数，还能比 $7 \\times 9$ 小吗？答：不能，就是 $63$。因为 $7$ 和 $9$ 互质（公因数只有 $1$），最小公倍数就等于两数之积。"
+    "extension_tip": "那如果求 $7$ 和 $9$ 的最小公倍数，还能比 $7 \\times 9$ 小吗？答：不能，就是 $63$。因为 $7$ 和 $9$ 互质（公因数只有 $1$），最小公倍数就等于两数之积。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.factors-lcm.4",
@@ -7062,7 +7075,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.frac.basic-property-simplify.8",
@@ -7361,7 +7375,8 @@
     },
     "solving_tip": "先用 $9$ 和 $12$ 的最小公倍数 $36$ 作公分母。通分后，谁的分子大，谁用的时间就长。",
     "pitfall_summary": "A 只改了分母，没把分子也乘上相同的数。B 看到 $\\frac{5}{12}$ 的分子 $5>4$、分母 $12>9$，就以为这个分数更大。D 把数学和语文的用时弄反了。",
-    "extension_tip": "小明做数学作业比做语文作业多用了几分之几小时？合多少分钟？答：多用了 $\\frac{16}{36} - \\frac{15}{36} = \\frac{1}{36}$ 小时（合 $60 \\div 36 = \\frac{5}{3}$ 分钟）。"
+    "extension_tip": "小明做数学作业比做语文作业多用了几分之几小时？合多少分钟？答：多用了 $\\frac{16}{36} - \\frac{15}{36} = \\frac{1}{36}$ 小时（合 $60 \\div 36 = \\frac{5}{3}$ 分钟）。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.common-denominator.6",
@@ -7707,7 +7722,8 @@
     },
     "solving_tip": "把大于 $1$ 的小数（如 $1.2$）化成分数，可以直接写成 $\\frac{12}{10}$ 再约分。也可以保留整数部分 $1$，只把小数部分 $0.2$ 化成分数。",
     "pitfall_summary": "写成 `12/10` 或 `1又2/10`，还要约分。别写成 $\\frac{12}{100}$，这是一位小数，先用 $10$ 作分母，也就是 $1$ 后面写 $1$ 个 $0$。",
-    "extension_tip": "用同样的方法把 $2.25$ 化成最简假分数，结果是多少？答：$\\frac{9}{4}$，先拆成 $2 + 0.25 = 2\\frac{1}{4}$，再化假分数 $\\frac{2 \\times 4 + 1}{4} = \\frac{9}{4}$ 最快。"
+    "extension_tip": "用同样的方法把 $2.25$ 化成最简假分数，结果是多少？答：$\\frac{9}{4}$，先拆成 $2 + 0.25 = 2\\frac{1}{4}$，再化假分数 $\\frac{2 \\times 4 + 1}{4} = \\frac{9}{4}$ 最快。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.decimal-convert.6",
@@ -8029,7 +8045,8 @@
     },
     "solving_tip": "同样是分母 $6$ 和 $8$，先确定最小公倍数 $24$ 作公分母，注意 $\\frac{1}{6}$ 乘 $4$、$\\frac{5}{8}$ 乘 $3$，两边乘的倍数不同，落笔要稳。",
     "pitfall_summary": "把 $\\frac{5}{8}$ 通分时，如果乘错了数，乘了 $4$，就会得到 $\\frac{20}{24}$。相加时只加分子，别把分母也加成 $24 + 24 = 48$。",
-    "extension_tip": "算出来的这个结果 $\\frac{19}{24}$，还需要再加上几分之几才能正好凑成整数 $1$？答：还需要再加上 $\\frac{5}{24}$。因为把整体 $1$ 看成 $\\frac{24}{24}$，用 $1 - \\frac{19}{24} = \\frac{5}{24}$。"
+    "extension_tip": "算出来的这个结果 $\\frac{19}{24}$，还需要再加上几分之几才能正好凑成整数 $1$？答：还需要再加上 $\\frac{5}{24}$。因为把整体 $1$ 看成 $\\frac{24}{24}$，用 $1 - \\frac{19}{24} = \\frac{5}{24}$。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.add-sub-unlike.4",
@@ -9165,7 +9182,8 @@
     },
     "solving_tip": "一题双问“最简整数比 $+$ 比值”，先利用比的基本性质把小数比扩大 $10$ 倍去小数点、再约到互质；最后严查写法——前一个空带冒号，后一个空是个数。",
     "pitfall_summary": "选 B 是去完小数点得 $6 : 15$ 后忘了约分；选 C 是最典型的概念混淆——把“最简整数比”和“比值”的书写形式颠倒了；选 D 则是前后项顺序反了。",
-    "extension_tip": "把 $0.25 : 1$ 化成最简整数比是多少？比值又是多少？答：最简整数比是 $1 : 4$（前后项同乘 $4$ 最快），比值是 $\\frac{1}{4}$（或 $0.25$）。"
+    "extension_tip": "把 $0.25 : 1$ 化成最简整数比是多少？比值又是多少？答：最简整数比是 $1 : 4$（前后项同乘 $4$ 最快），比值是 $\\frac{1}{4}$（或 $0.25$）。",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.ratio-proportion.5",
@@ -9997,7 +10015,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.letters-percent.6",
@@ -10354,7 +10373,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.stat.avg-bar-line-pie.5",
@@ -10831,7 +10851,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.num.negative-numbers-intro.6",
@@ -11592,7 +11613,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.frac.direct-inverse-proportion.5",
@@ -11687,7 +11709,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.frac.direct-inverse-proportion.8",
@@ -12764,7 +12787,8 @@
     },
     "solving_tip": "从早晨的 $-5^\\circ\\text{C}$ 算起，气温上升就加，下降就减，按时间顺序写出算式。",
     "pitfall_summary": "算第一步 $-5 + 8$ 时容易当成 $-(5 + 8) = -13$；算第二步 $3 - 6$ 时不够减，不要反过来写成 $6 - 3 = 3$ 而漏掉零下的负号！",
-    "extension_tip": "这一天里中午的气温（$3^\\circ\\text{C}$）和早晨的气温（$-5^\\circ\\text{C}$）相差多少度？（答：温差用高减低，$3 - (-5) = 8^\\circ\\text{C}$）"
+    "extension_tip": "这一天里中午的气温（$3^\\circ\\text{C}$）和早晨的气温（$-5^\\circ\\text{C}$）相差多少度？（答：温差用高减低，$3 - (-5) = 8^\\circ\\text{C}$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.rat.add-sub.4",
@@ -12883,7 +12907,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.rat.add-sub.7",
@@ -13110,7 +13135,8 @@
     },
     "solving_tip": "几个不为 $0$ 的数相乘，先数负因数。负因数有奇数个，积是负数；有偶数个，积是正数。",
     "pitfall_summary": "把“负负得正”理解成只要全是负数，积就是正数，就会把 $3$ 个负数的积算成 $+1$。每 $2$ 个负号能配成一对，第 $3$ 个负号还在，结果是负数。",
-    "extension_tip": "如果有 $4$ 个 $(-1)$ 连乘和 $5$ 个 $(-1)$ 连乘，结果分别是多少？（答：$4$ 个负号是偶数得 $+1$；$5$ 个负号是奇数得 $-1$）"
+    "extension_tip": "如果有 $4$ 个 $(-1)$ 连乘和 $5$ 个 $(-1)$ 连乘，结果分别是多少？（答：$4$ 个负号是偶数得 $+1$；$5$ 个负号是奇数得 $-1$）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.rat.mul-div.4",
@@ -13182,7 +13208,8 @@
     },
     "solving_tip": "①先数出有 $3$ 个负号，所以结果是负数。②把除法改成乘倒数，再约分相乘。",
     "pitfall_summary": "在 $a \\div b \\times c$ 中，不能先算后面的乘法。乘除同级，要从左往右算。把 $\\div b$ 改成 $\\times \\frac{1}{b}$ 后，才可以用乘法结合律。",
-    "extension_tip": "计算 $18 \\div (-3) \\times (-\\frac{1}{3})$ 等于多少？提醒孩子别先算后面两个数相乘。（答：从左到右 $(-6) \\times (-\\frac{1}{3}) = 2$）"
+    "extension_tip": "计算 $18 \\div (-3) \\times (-\\frac{1}{3})$ 等于多少？提醒孩子别先算后面两个数相乘。（答：从左到右 $(-6) \\times (-\\frac{1}{3}) = 2$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.rat.mul-div.6",
@@ -13604,7 +13631,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.rat.mixed-ops.7",
@@ -14052,7 +14080,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eq.alg-expr-combine.8",
@@ -14265,7 +14294,8 @@
     },
     "solving_tip": "注意等号右边是“$19 - 2x$”：$-2x$ 前面带的是负号，跨过等号搬到左边要变成“$+2x$”；左边的 $+7$ 搬到右边变成“$-7$”！",
     "pitfall_summary": "右边开头的 $19$ 是正数，但 $2x$ 前面是减号“-”。把 $-2x$ 移到左边要变号。忘了变号就会写成 $4x - 2x = 2x$，错算出 $x = 6$。",
-    "extension_tip": "解方程 $5x - 4 = 16 - 3x$，$x$ 的值是多少？（答：移项得 $5x + 3x = 16 + 4 \\Rightarrow 8x = 20 \\Rightarrow x = \\frac{5}{2}$ 或 $2.5$）"
+    "extension_tip": "解方程 $5x - 4 = 16 - 3x$，$x$ 的值是多少？（答：移项得 $5x + 3x = 16 + 4 \\Rightarrow 8x = 20 \\Rightarrow x = \\frac{5}{2}$ 或 $2.5$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eq.transpose-solve.4",
@@ -14364,7 +14394,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eq.transpose-solve.7",
@@ -14696,7 +14727,8 @@
     },
     "solving_tip": "分母 $4$ 和 $6$ 的最小公倍数是 $12$，用 $4 \\times 6 = 24$ 也行，只是数更大。右边是“$1 -$ 分数”。同乘 $12$ 时，$1$ 要变成 $12$，分子 $x + 2$ 要加括号再乘 $-2$。",
     "pitfall_summary": "用最小公倍数 $12$ 比用 $24$ 更好算。展开 $-2(x + 2)$ 时，不能只乘 $x$。括号里的 $+2$ 也要乘 $-2$，否则就会错写成 $+4$，得到 $12 - 2x + 4$。",
-    "extension_tip": "解方程 $\\frac{2x + 1}{4} = 1 - \\frac{x - 1}{6}$，两边同乘 $12$ 后带括号的那一行怎么写？$x$ 等于几？（答：$3(2x + 1) = 12 - 2(x - 1)$，解得 $8x = 11 \\Rightarrow x = \\frac{11}{8}$）"
+    "extension_tip": "解方程 $\\frac{2x + 1}{4} = 1 - \\frac{x - 1}{6}$，两边同乘 $12$ 后带括号的那一行怎么写？$x$ 等于几？（答：$3(2x + 1) = 12 - 2(x - 1)$，解得 $8x = 11 \\Rightarrow x = \\frac{11}{8}$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eq.clear-denominator.6",
@@ -15415,7 +15447,8 @@
     },
     "solving_tip": "两个解的和不一定是 $0$。先让绝对值里的式子分别等于 $+9$ 和 $-9$，解出两个数再相加。",
     "pitfall_summary": "别直接猜两解互为相反数，填成 $0$。解 $3x + 6 = -9$ 时，还要注意移项的符号，别把 $-9 - 6$ 算成 $-3$，误得 $x_2 = -1$。",
-    "extension_tip": "不改变左边，把右边的 $9$ 换成 $12$，即 $|3x + 6| = 12$，两个解分别是多少？它们的和变了吗？（答：两解是 $2$ 和 $-6$，和仍是 $2 + (-6) = -4$，对称中心没变。）"
+    "extension_tip": "不改变左边，把右边的 $9$ 换成 $12$，即 $|3x + 6| = 12$，两个解分别是多少？它们的和变了吗？（答：两解是 $2$ 和 $-6$，和仍是 $2 + (-6) = -4$，对称中心没变。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eq.abs-value-linear.6",
@@ -16165,7 +16198,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geo.comp-supp-angles.7",
@@ -17332,7 +17366,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.coord-point.7",
@@ -17388,7 +17423,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.func.coord-point.9",
@@ -18331,7 +18367,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eq.inequality-system.5",
@@ -19084,7 +19121,8 @@
     },
     "solving_tip": "三个内角的比是 $2 : 3 : 4$。把内角和 $= 180^\\circ$ 按这个比分，先求每份是多少度。",
     "pitfall_summary": "常见失误是只求出每份 $20^\\circ$ 或最小角 $40^\\circ$ 就填上去，看漏“最大的内角”；或者误用周角 $360^\\circ$ 去按比例分配算成 $160^\\circ$。",
-    "extension_tip": "家长追问：“如果另一个三角形三个内角之比是 $1 : 2 : 3$，它最大的角是多少度？是什么三角形？”（答：共 $6$ 份，每份 $30^\\circ$，最大角 $30^\\circ \\times 3 = 90^\\circ$，是直角三角形！）"
+    "extension_tip": "家长追问：“如果另一个三角形三个内角之比是 $1 : 2 : 3$，它最大的角是多少度？是什么三角形？”（答：共 $6$ 份，每份 $30^\\circ$，最大角 $30^\\circ \\times 3 = 90^\\circ$，是直角三角形！）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geo.triangle-angles.4",
@@ -19159,7 +19197,8 @@
     },
     "solving_tip": "已知外角 $\\angle ACD = 120^\\circ$，减去和它不相邻的内角 $\\angle A = 45^\\circ$，就能求出另一个不相邻的内角 $\\angle B$。",
     "pitfall_summary": "最容易把外角定理记混成加法算成 $120^\\circ + 45^\\circ = 165^\\circ$，或者误用 $180^\\circ - 120^\\circ = 60^\\circ$（这求出的是相邻内角 $\\angle ACB$，不是题目问的 $\\angle B$）。",
-    "extension_tip": "家长追问：“在这道题里，如果再问 $\\triangle ABC$ 的三个内角中哪个角最大，是哪个角、多少度？”（答：$\\angle A = 45^\\circ$，$\\angle B = 75^\\circ$，$\\angle ACB = 60^\\circ$，最大的是 $\\angle B = 75^\\circ$。）"
+    "extension_tip": "家长追问：“在这道题里，如果再问 $\\triangle ABC$ 的三个内角中哪个角最大，是哪个角、多少度？”（答：$\\angle A = 45^\\circ$，$\\angle B = 75^\\circ$，$\\angle ACB = 60^\\circ$，最大的是 $\\angle B = 75^\\circ$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.triangle-angles.6",
@@ -19503,7 +19542,8 @@
     },
     "solving_tip": "题目给了 $AB = AD$、$CB = CD$。再看看对角线 $AC$，它是不是两个三角形的公共边？",
     "pitfall_summary": "只数题目写出来的等式，容易漏掉公共边，误选 D。选 A（把 $\\angle B = \\angle D$ 当成已知条件，用 $\\text{SAS}$）则是把图上看起来相等当成了真的相等。",
-    "extension_tip": "家长追问：“既然用 $\\text{SSS}$ 证出了 $\\triangle ABC \\cong \\triangle ADC$，那对角线 $AC$ 会平分 $\\angle BAD$ 吗？为什么？”（答：会！因为全等三角形对应角相等，所以 $\\angle BAC = \\angle DAC$，即 $AC$ 平分 $\\angle BAD$。）"
+    "extension_tip": "家长追问：“既然用 $\\text{SSS}$ 证出了 $\\triangle ABC \\cong \\triangle ADC$，那对角线 $AC$ 会平分 $\\angle BAD$ 吗？为什么？”（答：会！因为全等三角形对应角相等，所以 $\\angle BAC = \\angle DAC$，即 $AC$ 平分 $\\angle BAD$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.congruent-triangles.6",
@@ -19551,7 +19591,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geo.congruent-triangles.7",
@@ -20208,7 +20249,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.alg.powers-poly-mul.4",
@@ -20605,7 +20647,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.alg.mul-formulas-factor.4",
@@ -20637,7 +20680,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.alg.mul-formulas-factor.5",
@@ -21045,7 +21089,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.isosceles-pythagorean.5",
@@ -21507,7 +21552,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.alg.rational-expr-eq.6",
@@ -22635,7 +22681,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.rect-rhombus-square.4",
@@ -23451,7 +23498,8 @@
     },
     "solving_tip": "怎么判断点 $(a, b)$ 在不在图像上？把横坐标 $a$ 代入 $x$ 的位置，看算出的值是不是纵坐标 $b$。",
     "pitfall_summary": "一是在检验 $(-1, -3)$ 时把 $-2 - 1$ 错算成 $-1$ 而漏选 D。二是代入时把横、纵坐标位置弄颠倒，拿纵坐标代进了 $x$。",
-    "extension_tip": "已知点 $(a, 7)$ 也在一次函数 $y = 2x - 1$ 的图像上，你能倒推出横坐标 $a$ 是几吗？（答：$2a - 1 = 7$，解得 $a = 4$）"
+    "extension_tip": "已知点 $(a, 7)$ 也在一次函数 $y = 2x - 1$ 的图像上，你能倒推出横坐标 $a$ 是几吗？（答：$2a - 1 = 7$，解得 $a = 4$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.concept-eval.4",
@@ -23476,7 +23524,8 @@
     },
     "solving_tip": "图像经过点 $(2, -1)$，也就是 $x = 2, y = -1$。把这两个数一起代入 $y = kx + 3$，就能求 $k$。",
     "pitfall_summary": "最容易把已知点坐标 $(2, -1)$ 的横纵顺序代反写成 $2 = -k + 3$（误得 $k = 1$），或者移项计算有理数减法时把 $-1 - 3$ 错算成 $+2$。",
-    "extension_tip": "求出系数 $k = -2$ 以后，这个一次函数 $y = -2x + 3$ 的图像还会经过点 $(-1, 5)$ 吗？（答：代入横坐标 $x = -1$ 得 $y = -2 \\times (-1) + 3 = 5$，与纵坐标一致，确实经过。）"
+    "extension_tip": "求出系数 $k = -2$ 以后，这个一次函数 $y = -2x + 3$ 的图像还会经过点 $(-1, 5)$ 吗？（答：代入横坐标 $x = -1$ 得 $y = -2 \\times (-1) + 3 = 5$，与纵坐标一致，确实经过。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.func.concept-eval.5",
@@ -23845,7 +23894,8 @@
     },
     "solving_tip": "花 $5$ 秒画张草图。根据 $b = -3$，在 $y$ 轴上原点下方标出交点。再根据 $k = 2 > 0$ 画一条从左往右上升的直线，看它没经过哪个象限。",
     "pitfall_summary": "只背结论容易把 $k > 0, b < 0$ 和 $k < 0, b > 0$ 弄反。画图时别只画两个交点之间的线段，直线向两端延伸还会进入第一和第三象限。",
-    "extension_tip": "如果把 $y = 2x - 3$ 向上平移，至少要把 $-3$ 改成大于或等于几，直线才不再经过第四象限？（答：改成 $b \\ge 0$，例如 $y = 2x$ 过一、三象限，$y = 2x + 1$ 过一、二、三象限）"
+    "extension_tip": "如果把 $y = 2x - 3$ 向上平移，至少要把 $-3$ 改成大于或等于几，直线才不再经过第四象限？（答：改成 $b \\ge 0$，例如 $y = 2x$ 过一、三象限，$y = 2x + 1$ 过一、二、三象限）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.graph-properties.4",
@@ -24454,7 +24504,8 @@
     },
     "solving_tip": "仔细看两个点的横坐标 $-1$ 和 $+1$ 互为相反数。代入得到 $-k + b = 4$ 和 $k + b = 0$ 后，两式直接相加就能把 $k$ 消掉先算出 $b$，又快又准。",
     "pitfall_summary": "一是在把 $(-1, 4)$ 代入 $kx + b$ 时漏写了负号写成 $k + b = 4$。二是求出 $k = -2, b = 2$ 后只写了系数没写自变量 $x$，或把 $-2x + 2$ 的符号写反成 $2x - 2$。",
-    "extension_tip": "如果一次函数图像经过 $(-2, 7)$ 和 $(2, -1)$，用“两式相加先求 $b$”的小方法口算一下，$b$ 和 $k$ 分别是多少？（答：$2b = 7 + (-1) = 6 \\Rightarrow b = 3$，代回 $2k + 3 = -1 \\Rightarrow k = -2$）"
+    "extension_tip": "如果一次函数图像经过 $(-2, 7)$ 和 $(2, -1)$，用“两式相加先求 $b$”的小方法口算一下，$b$ 和 $k$ 分别是多少？（答：$2b = 7 + (-1) = 6 \\Rightarrow b = 3$，代回 $2k + 3 = -1 \\Rightarrow k = -2$）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.find-formula.6",
@@ -24817,7 +24868,8 @@
     },
     "solving_tip": "每月去 $6$ 次，就知道了 $x = 6$ 的值。分别算出 $x = 6$ 时两种方案的费用，选便宜的。",
     "pitfall_summary": "选 B 可能是觉得甲方案要先交 $200$ 元卡费，不划算。但每去一次就省 $(75 - 25) = 50$ 元，去得多就能省回卡费。",
-    "extension_tip": "如果李叔叔出差那个月只能去健身 $3$ 次，这次该选甲方案还是乙方案？能省多少元？（答：甲 $275$ 元，乙 $225$ 元，选乙方案能省 $50$ 元）"
+    "extension_tip": "如果李叔叔出差那个月只能去健身 $3$ 次，这次该选甲方案还是乙方案？能省多少元？（答：甲 $275$ 元，乙 $225$ 元，选乙方案能省 $50$ 元）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.intersection-application.4",
@@ -24993,7 +25045,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.func.intersection-application.8",
@@ -25373,7 +25426,8 @@
     },
     "solving_tip": "水费是 $24$ 元，该用哪一档的单价？先花 $2$ 秒算算用满 $10$ 吨要交多少钱，再看 $24$ 元够不够付 $10$ 吨的水费。",
     "pitfall_summary": "C 的 $8.8$ 吨是直接用了超出第一档的公式。先检查算出的用水量在哪一档，没超过第一档就不能用第二档的公式。",
-    "extension_tip": "如果小丽家下个月缴了 $45$ 元水费，这次有没有超过 $10$ 吨？用了多少吨水？（答：$45 > 30$ 超过了 $10$ 吨，由 $30 + 5(x - 10) = 45$ 解得用水 $13$ 吨）"
+    "extension_tip": "如果小丽家下个月缴了 $45$ 元水费，这次有没有超过 $10$ 吨？用了多少吨水？（答：$45 > 30$ 超过了 $10$ 吨，由 $30 + 5(x - 10) = 45$ 解得用水 $13$ 吨）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.func.piecewise-linear.5",
@@ -25510,7 +25564,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.piecewise-linear.8",
@@ -26544,7 +26599,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.func.inverse-quadratic.6",
@@ -26900,7 +26956,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.alg.vieta-quad-modeling.5",
@@ -26943,7 +27000,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.alg.vieta-quad-modeling.6",
@@ -27295,7 +27353,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geo.rotation-central-symmetry.5",
@@ -28460,7 +28519,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 数学教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geo.similar-triangles.4",
@@ -29727,7 +29787,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.stat.probability.7",
@@ -30048,7 +30109,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.phonics-vowels-combos.4",
@@ -30549,7 +30611,8 @@
     },
     "solving_tip": "说“两片面包”时，想想 two 数的是片还是面包。",
     "pitfall_summary": "中文的“片”看不出单复数。英语里两片要说 two pieces。",
-    "extension_tip": "三张纸怎么说？（答：three pieces of paper。）"
+    "extension_tip": "三张纸怎么说？（答：three pieces of paper。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.nouns-count-plural.6",
@@ -30642,7 +30705,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.nouns-count-plural.9",
@@ -30868,7 +30932,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.imperatives-and-rules.6",
@@ -31310,7 +31375,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.pronouns-cases.7",
@@ -31337,7 +31403,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.pronouns-cases.8",
@@ -31650,7 +31717,8 @@
     },
     "solving_tip": "读完整个主语，再看看答句里的 they 指谁。",
     "pitfall_summary": "只看到 Lily 容易填 Does。别漏掉 and her brother。",
-    "extension_tip": "只问莉莉一个人呢？（答：Does Lily like swimming? — Yes, she does.）"
+    "extension_tip": "只问莉莉一个人呢？（答：Does Lily like swimming? — Yes, she does.）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.be-vs-aux-do.6",
@@ -31974,7 +32042,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.articles-demonstratives.4",
@@ -32447,7 +32516,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.there-be-quantifiers.7",
@@ -32779,7 +32849,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.numbers-ordinals-possessive.5",
@@ -33155,7 +33226,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.prepositions-time-place.4",
@@ -33251,7 +33323,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.prepositions-time-place.7",
@@ -33627,7 +33700,8 @@
     },
     "solving_tip": "主语里一共有几个人？every day 说明什么？",
     "pitfall_summary": "只看离空格最近的 Jim，容易填 goes。要把 Tom and Jim 一起看。",
-    "extension_tip": "只有 Tom 呢？（答：Tom goes to school by bike every day.）"
+    "extension_tip": "只有 Tom 呢？（答：Tom goes to school by bike every day.）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.present-simple-3sg.6",
@@ -33720,7 +33794,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.present-simple-3sg.9",
@@ -34052,7 +34127,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.sentence-skeleton.8",
@@ -34273,7 +34349,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.present-continuous.4",
@@ -34368,7 +34445,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.present-continuous.7",
@@ -34702,7 +34780,8 @@
     },
     "solving_tip": "前半句和后半句各说的是什么时候的事？",
     "pitfall_summary": "看到后面的 works 容易跟着写 teaches。先把去年和现在分开。",
-    "extension_tip": "如果说王老师现在教我们英语呢？（答：Mr. Wang teaches us English now.）"
+    "extension_tip": "如果说王老师现在教我们英语呢？（答：Mr. Wang teaches us English now.）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.past-simple-irregular.5",
@@ -34768,7 +34847,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.past-simple-irregular.7",
@@ -35160,7 +35240,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.future-and-modals.7",
@@ -35433,7 +35514,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.wh-family-questions.4",
@@ -35529,7 +35611,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.wh-family-questions.7",
@@ -35905,7 +35988,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.adverbs-freq-alt-questions.6",
@@ -36325,7 +36409,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.verb-patterns-starter.7",
@@ -36631,7 +36716,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.indefinite-pronouns.4",
@@ -37097,7 +37183,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.adj-adv-comparative.5",
@@ -37193,7 +37280,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.adj-adv-comparative.8",
@@ -37510,7 +37598,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.exclamative-and-conjunctions.6",
@@ -37979,7 +38068,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.non-finite-verbs.8",
@@ -38266,7 +38356,8 @@
     },
     "solving_tip": "先看 as soon as 后面是谁到上海。",
     "pitfall_summary": "只记得不能用 will，容易直接写 arrive。还要看看主语 he，别漏了 s。",
-    "extension_tip": "换成昨天爸爸一到上海就打了电话，怎么说？（答：My dad called me as soon as he arrived in Shanghai.）"
+    "extension_tip": "换成昨天爸爸一到上海就打了电话，怎么说？（答：My dad called me as soon as he arrived in Shanghai.）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.adverbial-clause.5",
@@ -38610,7 +38701,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.participle-adj-word-form.4",
@@ -38637,7 +38729,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.participle-adj-word-form.5",
@@ -39012,7 +39105,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.reflexive-pronouns.4",
@@ -39038,7 +39132,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.reflexive-pronouns.5",
@@ -39414,7 +39509,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.past-continuous-when-while.4",
@@ -39487,7 +39583,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 英语教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.past-continuous-when-while.6",
@@ -40258,7 +40355,8 @@
     },
     "solving_tip": "看看 He’ll be back in an hour，汤姆现在回来了吗？",
     "pitfall_summary": "只看到“去图书馆”就容易选 has been。看看还要多久才回来，就知道现在人不在。",
-    "extension_tip": "汤姆已经回来了，想说“汤姆去过图书馆”，怎么说？（答：Tom has been to the library.）"
+    "extension_tip": "汤姆已经回来了，想说“汤姆去过图书馆”，怎么说？（答：Tom has been to the library.）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.present-perfect.5",
@@ -40286,7 +40384,8 @@
     },
     "solving_tip": "比较 a week ago 和 for a week，想想这一周里书在谁手上。",
     "pitfall_summary": "看见 borrowed 就想照抄。用 for a week 改写时，要说借来以后书一直在手上。",
-    "extension_tip": "“电影已经开始五分钟了”怎么说？（答：The movie has been on for five minutes.）"
+    "extension_tip": "“电影已经开始五分钟了”怎么说？（答：The movie has been on for five minutes.）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.present-perfect.6",
@@ -40689,7 +40788,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.formal-it-structures.6",
@@ -41104,7 +41204,8 @@
     },
     "solving_tip": "问年龄用 how old，这两个词要放在一起。",
     "pitfall_summary": "想把 is 挪到后面时，容易把 old 也挪走。问年龄的 how old 不拆开。",
-    "extension_tip": "把 How far is the station? 放进 Can you tell me 后呢？（答：Can you tell me how far the station is?）"
+    "extension_tip": "把 How far is the station? 放进 Can you tell me 后呢？（答：Can you tell me how far the station is?）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.wh-question-order.6",
@@ -41793,7 +41894,8 @@
     },
     "solving_tip": "看 next year，再想想桥能自己建东西吗？",
     "pitfall_summary": "记得要用 built，却忘了 will 后不能直接接过去分词。检查中间有没有 be。",
-    "extension_tip": "“这座桥今年能建成”怎么说？（答：The bridge can be built this year.）"
+    "extension_tip": "“这座桥今年能建成”怎么说？（答：The bridge can be built this year.）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.passive-voice.4",
@@ -42626,7 +42728,8 @@
     },
     "solving_tip": "把 my uncle gave me last week 暂时遮住，先看看有趣的是什么。",
     "pitfall_summary": "看到 my uncle 是一个人就想用 is。检查一下，是舅舅有趣，还是那些书有趣？",
-    "extension_tip": "第一空的 which 可以省吗？（答：可以。它在这里作 gave 的宾语，也能换成 that。）"
+    "extension_tip": "第一空的 which 可以省吗？（答：可以。它在这里作 gave 的宾语，也能换成 that。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.relative-clause.5",
@@ -42983,7 +43086,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.subject-verb-agreement.4",
@@ -43010,7 +43114,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.subject-verb-agreement.5",
@@ -43432,7 +43537,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.modals-inference-polite.5",
@@ -43811,7 +43917,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.eng.used-to-habit-contrast.5",
@@ -44233,7 +44340,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.eng.sentence-types-synthesis.5",
@@ -44593,7 +44701,8 @@
     },
     "solving_tip": "换算 $\\text{g/cm}^3 \\to \\text{kg/m}^3$ 时，想想水的密度：$1\\text{ g/cm}^3 = 1000\\text{ kg/m}^3$。所以要乘 $1000$。",
     "pitfall_summary": "很多同学看到“$\\text{g} \\to \\text{kg}$、$\\text{cm}^3 \\to \\text{m}^3$”都是小单位变大单位，就凭直觉除以 $1000$ 错选 B（$0.0027$）。其实分母除以了 $10^6$，整体反而放大了 $1000$ 倍。",
-    "extension_tip": "冰的密度是 $0.9\\times 10^3\\text{ kg/m}^3$，如果换算成实验室常用的克每立方厘米（$\\text{g/cm}^3$）是多少呢？（答：除以一千，等于 $0.9\\text{ g/cm}^3$。）"
+    "extension_tip": "冰的密度是 $0.9\\times 10^3\\text{ kg/m}^3$，如果换算成实验室常用的克每立方厘米（$\\text{g/cm}^3$）是多少呢？（答：除以一千，等于 $0.9\\text{ g/cm}^3$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.unit-conversion.4",
@@ -44624,7 +44733,8 @@
     },
     "solving_tip": "先记住 $1\\text{ L} = 1\\text{ dm}^3$。题目给的是 $\\text{m}^3$，只要把 $\\text{m}^3$ 换成 $\\text{dm}^3$ 就行，进率是 $10^3 = 1000$。",
     "pitfall_summary": "按长度进率 $10$ 或面积进率 $100$ 算，会误填 $2$ 或 $20$。长、宽、高各乘一次 $10$，相邻这两级体积单位的进率是 $1000$。",
-    "extension_tip": "家里厨房买的一桶 $5\\text{ L}$ 装食用油，它的体积换算成国际单位立方米（$\\text{m}^3$）应该等于多少？（答：除以一千，得 $0.005\\text{ m}^3$。）"
+    "extension_tip": "家里厨房买的一桶 $5\\text{ L}$ 装食用油，它的体积换算成国际单位立方米（$\\text{m}^3$）应该等于多少？（答：除以一千，得 $0.005\\text{ m}^3$。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.unit-conversion.5",
@@ -45180,7 +45290,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.length-time-relativity.9",
@@ -45471,7 +45582,8 @@
     },
     "solving_tip": "等红灯停了 $5\\text{ min}$，也要算进总时间。答案用千米每时（$\\text{km/h}$），所以要把分钟（$\\text{min}$）除以 $60$，换成小时（$\\text{h}$）。",
     "pitfall_summary": "①等红灯时虽然没骑车，但漏加 $5\\text{ min}$ 会算成 $9 \\div \\frac{25}{60} = 21.6\\text{ km/h}$。②直接用千米除以分钟，也会算错，得到 $9 \\div 30 = 0.3$。",
-    "extension_tip": "小明算出来的全程平均速度 $18\\text{ km/h}$，如果换算成米每秒（$\\text{m/s}$）是多少？（答：$18 \\div 3.6 = 5\\text{ m/s}$。）"
+    "extension_tip": "小明算出来的全程平均速度 $18\\text{ km/h}$，如果换算成米每秒（$\\text{m/s}$）是多少？（答：$18 \\div 3.6 = 5\\text{ m/s}$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.speed-ratio.6",
@@ -45747,7 +45859,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.sound-properties-control.4",
@@ -46648,7 +46761,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.phase-six-changes.7",
@@ -47345,7 +47459,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.convex-lens-eye.4",
@@ -47749,7 +47864,8 @@
     },
     "solving_tip": "瓶子是密封的，水有没有增减？水从液态变成固态后，密度还一样吗？",
     "pitfall_summary": "选 C 可能是因为只记住了“同种物质密度不变”，没注意水的状态变了。水结冰后密度变小、体积变大，装满水的玻璃瓶就可能被撑裂。",
-    "extension_tip": "冬天室外的自来水管为什么容易冻裂？请用 $V = m/\\rho$ 解释一下。（答：管内水结冰时质量 $m$ 不变，冰的密度 $\\rho$ 比水小，导致体积 $V$ 变大，就把水管胀裂了。）"
+    "extension_tip": "冬天室外的自来水管为什么容易冻裂？请用 $V = m/\\rho$ 解释一下。（答：管内水结冰时质量 $m$ 不变，冰的密度 $\\rho$ 比水小，导致体积 $V$ 变大，就把水管胀裂了。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.mass-density.4",
@@ -47774,7 +47890,8 @@
     },
     "solving_tip": "算 $m = \\rho V$ 前，先看体积用 $\\text{cm}^3$，密度却用 $\\text{kg/m}^3$。题目问多少克，把密度换成 $\\text{g/cm}^3$ 最方便。",
     "pitfall_summary": "不换单位就直接相乘，会算出 $2700 \\times 20 = 54000\\text{ g}$，足有 $54$ 千克，比一袋大米还重。计算时把单位也写出来，看看能不能配得上。",
-    "extension_tip": "如果有一块质量为 $81\\text{ g}$ 的实心铝块（$\\rho_{\\text{铝}} = 2.7\\times 10^3\\text{ kg/m}^3$），它的体积是多少 $\\text{cm}^3$？（答：化成 $2.7\\text{ g/cm}^3$，$V = 81 \\div 2.7 = 30\\text{ cm}^3$。）"
+    "extension_tip": "如果有一块质量为 $81\\text{ g}$ 的实心铝块（$\\rho_{\\text{铝}} = 2.7\\times 10^3\\text{ kg/m}^3$），它的体积是多少 $\\text{cm}^3$？（答：化成 $2.7\\text{ g/cm}^3$，$V = 81 \\div 2.7 = 30\\text{ cm}^3$。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.mass-density.5",
@@ -48288,7 +48405,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.force-effects-spring-scale.7",
@@ -48663,7 +48781,8 @@
     },
     "solving_tip": "这道“密度 $+$ 重力”的题要先算质量。已知 $V = 200\\text{ cm}^3$ 和 $\\rho = 2.5\\text{ g/cm}^3$，要求重力 $G$。先用 $m = \\rho V$ 求质量，换成 $\\text{kg}$，再用 $G = mg$ 求重力。",
     "pitfall_summary": "用 $\\text{g/cm}^3$ 算出的 $500$ 以克（$\\text{g}$）为单位。没换成千克就乘 $10$，会算成 $5000\\text{ N}$，差了 $1000$ 倍。每一步都写上单位，能帮你发现这个问题。",
-    "extension_tip": "如果把这块重 $5\\text{ N}$、体积 $200\\text{ cm}^3$ 的石块完全浸没在水中（$\\rho_{\\text{水}} = 1.0\\times 10^3\\text{ kg/m}^3$，$g = 10\\text{ N/kg}$），它受到水的浮力是多少牛？（答：排开 $200\\text{ cm}^3$ 即 $200\\text{ g}$ 水，浮力 $F_{\\text{浮}} = 2\\text{ N}$。）"
+    "extension_tip": "如果把这块重 $5\\text{ N}$、体积 $200\\text{ cm}^3$ 的石块完全浸没在水中（$\\rho_{\\text{水}} = 1.0\\times 10^3\\text{ kg/m}^3$，$g = 10\\text{ N/kg}$），它受到水的浮力是多少牛？（答：排开 $200\\text{ cm}^3$ 即 $200\\text{ g}$ 水，浮力 $F_{\\text{浮}} = 2\\text{ N}$。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.force-gravity-friction.6",
@@ -48706,7 +48825,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.force-gravity-friction.7",
@@ -49344,7 +49464,8 @@
     },
     "solving_tip": "钩码向上做匀速直线运动，和静止时一样，受力平衡。速度是 $2\\text{ m/s}$ 并不表示向上的力更大。",
     "pitfall_summary": "看到向上运动，容易以为拉力要比重力 $8\\text{ N}$ 大，比如填 $10\\text{ N}$。如果拉力一直比重力大，钩码就会越升越快，不是匀速上升。",
-    "extension_tip": "如果接着让这个重 $8\\text{ N}$ 的钩码以 $0.5\\text{ m/s}$ 的速度竖直向下做匀速直线运动，弹簧测力计的示数会比 $8\\text{ N}$ 小吗？（答：不会，依然等于 $8\\text{ N}$。）"
+    "extension_tip": "如果接着让这个重 $8\\text{ N}$ 的钩码以 $0.5\\text{ m/s}$ 的速度竖直向下做匀速直线运动，弹簧测力计的示数会比 $8\\text{ N}$ 小吗？（答：不会，依然等于 $8\\text{ N}$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.two-force-balance.4",
@@ -49505,7 +49626,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.two-force-balance.9",
@@ -49747,7 +49869,8 @@
     },
     "solving_tip": "①小明双脚站立，每只鞋底的面积 $200\\text{ cm}^2$ 要乘 $2$。②面积单位是 $\\text{cm}^2$，还要除以 $10000$ 换成 $\\text{m}^2$。",
     "pitfall_summary": "A（$25000\\text{ Pa}$）只算了一只脚的面积，忘了乘 $2$。C（$1.25\\text{ Pa}$）没换算 $\\text{cm}^2$。D（$125\\text{ Pa}$）把面积的进率当成了 $100$。",
-    "extension_tip": "小明从双脚静止站立改为抬起一只脚‘单脚站立’（或迈步正常行走），对地面的压力和压强分别怎么变？（答：压力不变仍为 $500\\text{ N}$，受力面积减半，压强翻倍变成 $25000\\text{ Pa}$。）"
+    "extension_tip": "小明从双脚静止站立改为抬起一只脚‘单脚站立’（或迈步正常行走），对地面的压力和压强分别怎么变？（答：压力不变仍为 $500\\text{ N}$，受力面积减半，压强翻倍变成 $25000\\text{ Pa}$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.pressure-solid-liquid.5",
@@ -49819,7 +49942,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.pressure-solid-liquid.7",
@@ -50448,7 +50572,8 @@
     },
     "solving_tip": "比较测力计在空气中的示数 $5\\text{ N}$ 和浸没后的示数 $3.2\\text{ N}$。液体向上托石块，示数减小了多少，浮力就有多大。这叫称重法。",
     "pitfall_summary": "浸没后的示数 $3.2\\text{ N}$ 不是浮力。$3.2\\text{ N}$ 是液体向上托住石块后，测力计还要用的拉力。两次示数之差 $5 - 3.2 = 1.8\\text{ N}$ 才是浮力。",
-    "extension_tip": "如果把这块重 $5\\text{ N}$ 的石块再往该液体深处多下放 $5\\text{ cm}$（未碰杯底，依然完全浸没），弹簧测力计的示数会比 $3.2\\text{ N}$ 更小吗？（答：不会，完全浸没后 $V_{\\text{排}}$ 不再增加，浮力不变，示数仍为 $3.2\\text{ N}$。）"
+    "extension_tip": "如果把这块重 $5\\text{ N}$ 的石块再往该液体深处多下放 $5\\text{ cm}$（未碰杯底，依然完全浸没），弹簧测力计的示数会比 $3.2\\text{ N}$ 更小吗？（答：不会，完全浸没后 $V_{\\text{排}}$ 不再增加，浮力不变，示数仍为 $3.2\\text{ N}$。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.buoyancy-archimedes.4",
@@ -50894,7 +51019,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.work-power-mech.6",
@@ -51234,7 +51360,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.kinetic-potential-energy.5",
@@ -52417,7 +52544,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.heat-engine-efficiency.4",
@@ -53386,7 +53514,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.circuit-series-parallel.8",
@@ -53605,7 +53734,8 @@
     },
     "solving_tip": "先分清干路和支路。干路电流 $I_{\\text{干}} = 0.9\\text{ A}$ 是总和，支路电流 $I_1 = 0.4\\text{ A}$ 只是其中一部分，求另一部分要用减法。",
     "pitfall_summary": "直接相加得到 $0.9 + 0.4 = 1.3\\text{ A}$，就把总电流也当成了支路电流。两条支路都通电时，干路电流比任何一条支路的电流都大。",
-    "extension_tip": "在这道并联题中，第一条支路电流是 $0.4\\text{ A}$，第二条支路电流是 $0.5\\text{ A}$，哪一条支路上的电阻更小？（答：第二条支路的电阻更小，因为并联各支路电压相等，电流大的那条路阻碍更小。）"
+    "extension_tip": "在这道并联题中，第一条支路电流是 $0.4\\text{ A}$，第二条支路电流是 $0.5\\text{ A}$，哪一条支路上的电阻更小？（答：第二条支路的电阻更小，因为并联各支路电压相等，电流大的那条路阻碍更小。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.current-voltage-rules.4",
@@ -53973,7 +54103,8 @@
     },
     "solving_tip": "两根镍铬合金丝的材料、长度和温度都相同。甲比乙粗，哪根对电流的阻碍更小？",
     "pitfall_summary": "选 A 是以为导线越粗电阻越大，选 C 是以为不通电就比不了。想想粗管子更容易通水，同样长的同种导线也是越粗电阻越小。",
-    "extension_tip": "如果甲和乙改成粗细（横截面积）完全相同的镍铬合金丝，甲的长度是 $1\\text{ m}$，乙的长度是 $0.5\\text{ m}$，谁的电阻更大？（答：甲的电阻更大，且 $R_{\\text{甲}}$ 是 $R_{\\text{乙}}$ 的 $2$ 倍。）"
+    "extension_tip": "如果甲和乙改成粗细（横截面积）完全相同的镍铬合金丝，甲的长度是 $1\\text{ m}$，乙的长度是 $0.5\\text{ m}$，谁的电阻更大？（答：甲的电阻更大，且 $R_{\\text{甲}}$ 是 $R_{\\text{乙}}$ 的 $2$ 倍。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.resistance-rheostat.4",
@@ -54016,7 +54147,8 @@
     },
     "solving_tip": "先想怎样让灯变暗，再看滑片往哪儿移：灯变暗 $\\rightarrow$ 电流变小 $\\rightarrow$ 电阻变大 $\\rightarrow$ 滑片远离接入的下接线柱。",
     "pitfall_summary": "下方接左端 $A$ 时，向右滑才会让电阻变大。这题接的是右端 $B$，如果还照原来的方向滑，就会误填 B。",
-    "extension_tip": "保持这道题下方接右端 $B$ 不变，如果想让小灯泡变得更亮，滑片 $P$ 应该向哪一端移动？（答：向 $B$ 端移动，靠近下接线柱 $B$ 使接入电阻变小、电流变大。）"
+    "extension_tip": "保持这道题下方接右端 $B$ 不变，如果想让小灯泡变得更亮，滑片 $P$ 应该向哪一端移动？（答：向 $B$ 端移动，靠近下接线柱 $B$ 使接入电阻变小、电流变大。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.resistance-rheostat.5",
@@ -54336,7 +54468,8 @@
     },
     "solving_tip": "两条支路的电压都是 $6\\text{ V}$。分别用 $I = \\dfrac{U}{R}$ 算出各支路电流，再相加。",
     "pitfall_summary": "一不小心看漏“并联”当成串联，把总电阻算成 $15 + 30 = 45\\text{ }\\Omega$。记住并联总电阻“越并越小，比最小的那只支路电阻还要小”（$10\\text{ }\\Omega < 15\\text{ }\\Omega$），干路总电流一定比任意单条支路电流都大。",
-    "extension_tip": "如果在这题电路中把 $R_2$ 所在的支路开关断开，只留 $R_1 = 15\\text{ }\\Omega$ 接在 $6\\text{ V}$ 电源上，干路电流会从 $0.6\\text{ A}$ 变成多少安？（答：变成 $0.4\\text{ A}$，因为 $R_1$ 支路不受影响，只是少了 $R_2$ 支路的 $0.2\\text{ A}$。）"
+    "extension_tip": "如果在这题电路中把 $R_2$ 所在的支路开关断开，只留 $R_1 = 15\\text{ }\\Omega$ 接在 $6\\text{ V}$ 电源上，干路电流会从 $0.6\\text{ A}$ 变成多少安？（答：变成 $0.4\\text{ A}$，因为 $R_1$ 支路不受影响，只是少了 $R_2$ 支路的 $0.2\\text{ A}$。）",
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.ohms-law.4",
@@ -54810,7 +54943,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-07"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.electric-power.7",
@@ -55051,7 +55185,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.va-experiment-bulb-curve.4",
@@ -55532,7 +55667,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.joules-law-heat.6",
@@ -55860,7 +55996,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 物理教研扩充组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.phy.household-safety.4",
@@ -56712,7 +56849,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.phy.em-waves-nuclear-energy.6",
@@ -57594,7 +57732,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.air-oxygen-properties.4",
@@ -57920,7 +58059,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.air-oxygen-properties.11",
@@ -58119,7 +58259,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.oxygen-lab-preparation.4",
@@ -58440,7 +58581,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.oxygen-lab-preparation.11",
@@ -58987,7 +59129,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.molecules-atoms-ions.12",
@@ -59515,7 +59658,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.elements-periodic-intro.12",
@@ -59714,7 +59858,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.water-purification-electrolysis.4",
@@ -60301,7 +60446,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.valence-chemical-formulas.6",
@@ -60589,7 +60735,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.valence-chemical-formulas.12",
@@ -60782,7 +60929,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.mass-conservation-equations.4",
@@ -61108,7 +61256,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.mass-conservation-equations.11",
@@ -61854,7 +62003,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.combustion-fuels-energy.4",
@@ -62717,7 +62867,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.metals-activity-series.11",
@@ -62922,7 +63073,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.iron-smelting-rust-protection.4",
@@ -63443,7 +63595,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.solutions-solubility-percent.4",
@@ -63769,7 +63922,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.solutions-solubility-percent.11",
@@ -63985,7 +64139,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.acids-bases-neutralization.4",
@@ -64311,7 +64466,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.acids-bases-neutralization.11",
@@ -64847,7 +65003,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.salts-metathesis-fertilizers.11",
@@ -65063,7 +65220,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.chem.health-materials-sustainability.4",
@@ -65389,7 +65547,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.chem.health-materials-sustainability.11",
@@ -65904,7 +66063,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.characteristics-microscope.11",
@@ -66127,7 +66287,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.cell-structure-life.4",
@@ -66479,7 +66640,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.cell-structure-life.12",
@@ -66644,7 +66806,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.cell-division-hierarchy.4",
@@ -66970,7 +67133,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.cell-division-hierarchy.11",
@@ -67189,7 +67353,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.algae-plants-groups.4",
@@ -67541,7 +67706,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.algae-plants-groups.12",
@@ -67717,7 +67883,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.invertebrates-vertebrates.4",
@@ -68038,7 +68205,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.invertebrates-vertebrates.11",
@@ -68237,7 +68405,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.microbes-classification.4",
@@ -68558,7 +68727,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.microbes-classification.11",
@@ -69082,7 +69252,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.seed-growth-flowering.11",
@@ -69261,7 +69432,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.transpiration-photosynthesis-respiration.4",
@@ -69614,7 +69786,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.transpiration-photosynthesis-respiration.12",
@@ -69788,7 +69961,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.human-reproduction-nutrition.4",
@@ -70114,7 +70288,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.human-reproduction-nutrition.11",
@@ -70328,7 +70503,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.human-respiration-circulation.4",
@@ -70654,7 +70830,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.human-respiration-circulation.11",
@@ -70850,7 +71027,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.human-excretion-urinary.4",
@@ -71176,7 +71354,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.human-excretion-urinary.11",
@@ -71391,7 +71570,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.sensory-nervous-movement.4",
@@ -71743,7 +71923,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.sensory-nervous-movement.12",
@@ -71900,7 +72081,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.hormones-infectious-immunity.4",
@@ -72226,7 +72408,8 @@
     "explanation": "①HIV可通过血液、性接触和母婴途径传播。A握手和B同桌吃饭都是普通日常接触，不传播HIV。②蚊虫叮咬也不会传播HIV，所以C不对。③共用未消毒的针具可能把带病毒的血液带进另一人体内，属于血液传播，选D。",
     "pitfall_summary": "不要因为蚊子能传播疟疾，就认为所有传染病都能通过蚊子传播。",
     "core_understanding": "不同病原体的传播途径不同，普通的学习和生活接触不会传播HIV。",
-    "extension_tip": "和感染者一起上课会传播HIV吗？（答：不会，可以正常相处。）"
+    "extension_tip": "和感染者一起上课会传播HIV吗？（答：不会，可以正常相处。）",
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.hormones-infectious-immunity.11",
@@ -72423,7 +72606,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.ecosystem-foodchain-biosphere.4",
@@ -72946,7 +73130,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.reproduction-asexual-sexual.4",
@@ -73272,7 +73457,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.reproduction-asexual-sexual.11",
@@ -73493,7 +73679,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.genes-inheritance-mendel.4",
@@ -74026,7 +74213,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.origin-evolution-selection.4",
@@ -74352,7 +74540,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.origin-evolution-selection.11",
@@ -74535,7 +74724,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.bio.biodiversity-conservation.4",
@@ -74888,7 +75078,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.bio.biodiversity-conservation.12",
@@ -75069,7 +75260,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.earth-latlon-hemispheres.4",
@@ -75395,7 +75587,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.earth-latlon-hemispheres.11",
@@ -75613,7 +75806,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.earth-motions-seasons.4",
@@ -75939,7 +76133,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.earth-motions-seasons.11",
@@ -76120,7 +76315,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.maps-contour-topography.4",
@@ -76446,7 +76642,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.maps-contour-topography.11",
@@ -76662,7 +76859,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.continents-oceans-plates.4",
@@ -76988,7 +77186,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.continents-oceans-plates.11",
@@ -77208,7 +77407,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.weather-climate-types.4",
@@ -77534,7 +77734,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.weather-climate-types.11",
@@ -77714,7 +77915,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.population-culture-development.4",
@@ -78040,7 +78242,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.population-culture-development.11",
@@ -78244,7 +78447,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.asia-environment-human.4",
@@ -78570,7 +78774,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.asia-environment-human.11",
@@ -78790,7 +78995,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.neighbors-jp-sea-in-ru.4",
@@ -79116,7 +79322,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.neighbors-jp-sea-in-ru.11",
@@ -79297,7 +79504,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.east-hemisphere-regions.4",
@@ -79623,7 +79831,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.east-hemisphere-regions.11",
@@ -79837,7 +80046,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.west-hemisphere-polar.4",
@@ -80163,7 +80373,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.west-hemisphere-polar.11",
@@ -80343,7 +80554,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-territory-population.4",
@@ -80669,7 +80881,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-territory-population.11",
@@ -80884,7 +81097,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-terrain-climate-rivers.4",
@@ -81210,7 +81424,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-terrain-climate-rivers.11",
@@ -81390,7 +81605,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-natural-resources.4",
@@ -81716,7 +81932,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-natural-resources.11",
@@ -81931,7 +82148,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-economy-beautiful.4",
@@ -82257,7 +82475,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-economy-beautiful.11",
@@ -82767,7 +82986,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-divide-north.11",
@@ -82982,7 +83202,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-south-delta-hmt.4",
@@ -83308,7 +83529,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-south-delta-hmt.11",
@@ -83522,7 +83744,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.geog.china-northwest-qinghai-tibet.4",
@@ -83848,7 +84071,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.geog.china-northwest-qinghai-tibet.11",
@@ -84354,7 +84578,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.prehistory-xia-shang-zhou.11",
@@ -84569,7 +84794,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.qin-han-unification-silkroad.4",
@@ -84895,7 +85121,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.qin-han-unification-silkroad.11",
@@ -85076,7 +85303,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.three-kingdoms-ethnic-fusion.4",
@@ -85402,7 +85630,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.three-kingdoms-ethnic-fusion.11",
@@ -85604,7 +85833,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.sui-tang-prosperity-openness.4",
@@ -85930,7 +86160,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.sui-tang-prosperity-openness.11",
@@ -86110,7 +86341,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.song-yuan-economy-tech.4",
@@ -86436,7 +86668,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.song-yuan-economy-tech.11",
@@ -86650,7 +86883,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.ming-qing-consolidation.4",
@@ -86976,7 +87210,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.ming-qing-consolidation.11",
@@ -87157,7 +87392,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.opium-wars-early-modernization.4",
@@ -87483,7 +87719,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.opium-wars-early-modernization.11",
@@ -87698,7 +87935,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.xinhai-mayfourth-ccp-birth.4",
@@ -88024,7 +88262,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.xinhai-mayfourth-ccp-birth.11",
@@ -88204,7 +88443,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.united-front-jinggangshan-longmarch.4",
@@ -88530,7 +88770,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.united-front-jinggangshan-longmarch.11",
@@ -88710,7 +88951,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.anti-japanese-liberation-wars.4",
@@ -89036,7 +89278,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.anti-japanese-liberation-wars.11",
@@ -89250,7 +89493,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.prc-founding-socialist-system.4",
@@ -89576,7 +89820,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.prc-founding-socialist-system.11",
@@ -89790,7 +90035,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.reform-opening-socialism-road.4",
@@ -90116,7 +90362,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.reform-opening-socialism-road.11",
@@ -90300,7 +90547,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.new-era-national-rejuvenation.4",
@@ -90626,7 +90874,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.new-era-national-rejuvenation.11",
@@ -90840,7 +91089,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.world-ancient-medieval.4",
@@ -91166,7 +91416,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.world-ancient-medieval.11",
@@ -91673,7 +91924,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.renaissance-bourgeois-revolutions.11",
@@ -91888,7 +92140,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.industrial-rev-capitalism-expansion.4",
@@ -92214,7 +92467,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.industrial-rev-capitalism-expansion.11",
@@ -92395,7 +92649,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.world-wars-interwar-order.4",
@@ -92721,7 +92976,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.world-wars-interwar-order.11",
@@ -92939,7 +93195,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "primary"
   },
   {
     "id": "q.hist.cold-war-multipolar-modern.4",
@@ -93265,7 +93522,8 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-10"
-    }
+    },
+    "diagnostic_parallel_of": "confirm"
   },
   {
     "id": "q.hist.cold-war-multipolar-modern.11",

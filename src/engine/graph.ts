@@ -120,13 +120,23 @@ function rankByExposure(
     .map((x) => x.q);
 }
 
+const isParallel = (q: Question) => q.diagnostic_parallel_of !== undefined;
+
+/** Parallels of primary, then of confirm (see `diagnostic_parallel_of`). */
+function parallelsOf(pair: TopicQuestionPair): Question[] {
+  return (['primary', 'confirm'] as const).flatMap((slot) =>
+    pair.extras.filter((q) => q.diagnostic_parallel_of === slot),
+  );
+}
+
 /**
  * Picks the two questions used to probe a topic during diagnosis.
  *
  * - Nothing seen yet → the curated `primary` + `confirm` pair (classic behaviour).
  * - On re-diagnosis → the least-seen questions win, so a child who memorised last time's answers
- *   gets fresh parallel questions from the topic's practice pool. True/false practice items are
- *   never rotated in (50% guess rate is too weak as diagnostic evidence).
+ *   gets fresh questions. Among equally unseen ones, the marked diagnostic parallels come first
+ *   (same skill, same or lower difficulty), then the other practice items in authoring order.
+ *   True/false practice items are never rotated in (50% guess rate is too weak as evidence).
  */
 export function selectDiagnosticQuestions(
   pair: TopicQuestionPair,
@@ -135,7 +145,8 @@ export function selectDiagnosticQuestions(
   const pool = [
     pair.primary,
     pair.confirm,
-    ...pair.extras.filter((q) => q.question_type !== 'true_false'),
+    ...parallelsOf(pair),
+    ...pair.extras.filter((q) => q.question_type !== 'true_false' && !isParallel(q)),
   ];
   const [first, second] = rankByExposure(pool, exposure, false);
   return [first, second];
@@ -144,7 +155,8 @@ export function selectDiagnosticQuestions(
 /**
  * Picks the report-card verification question for a remediation step plus a few alternates for
  * "换一道同类题再试". Questions asked in this diagnosis are excluded whenever possible; among the
- * rest, least-seen first and true/false last.
+ * rest, least-seen first and true/false last. Diagnostic parallels go after the other practice
+ * items so they stay unseen for the re-diagnosis that decides whether the root is fixed.
  */
 export function selectRetestQuestions(
   pair: TopicQuestionPair,
@@ -152,7 +164,12 @@ export function selectRetestQuestions(
   exposure: QuestionExposure = {},
   alternateCount = 3,
 ): { retest: Question; alternates: Question[] } {
-  const all = [...pair.extras, pair.confirm, pair.primary];
+  const all = [
+    ...pair.extras.filter((q) => !isParallel(q)),
+    ...parallelsOf(pair),
+    pair.confirm,
+    pair.primary,
+  ];
   const fresh = all.filter((q) => !askedInSession.has(q.id));
   const ranked = rankByExposure(fresh.length > 0 ? fresh : all, exposure, true);
   return { retest: ranked[0], alternates: ranked.slice(1, 1 + alternateCount) };

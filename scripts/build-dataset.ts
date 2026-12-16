@@ -59,6 +59,7 @@ import { TOPIC_PACK as ENG_CLAUSE_EXTRA_PACK } from './seed/english-clause-extra
 import { TOPIC_PACK as ENG_PRIM_PHONICS_ART_PACK } from './seed/english-prim-phonics-art-pack.ts';
 import { TOPIC_PACK as ENG_PRIM_RULES_NUM_PACK } from './seed/english-prim-rules-num-pack.ts';
 import { LEARNING_SEQUENCE } from './seed/learning-order.ts';
+import { DIAGNOSTIC_PARALLELS } from './seed/diagnostic-parallels.ts';
 import { TOPIC_PACK as ENG_PRIM_PREP_WH_PACK } from './seed/english-prim-prep-wh-pack.ts';
 import { TOPIC_PACK as ENG_MID7_CONT_PACK } from './seed/english-mid7-cont-pack.ts';
 import { TOPIC_PACK as ENG_MID8_PRONOUNS_PACK } from './seed/english-mid8-pronouns-pack.ts';
@@ -418,7 +419,7 @@ function parseQuestionNumericSuffix(id: string): number {
   return m ? Number(m[1]) : 999;
 }
 
-const questions: Question[] = [
+const sortedQuestions: Question[] = [
   ...enrichedBaseQuestions,
   ...allExtraQuestions,
   ...allPackQuestions,
@@ -427,6 +428,37 @@ const questions: Question[] = [
   const tb = topicOrderIndex.get(b.topic_id) ?? 9999;
   if (ta !== tb) return ta - tb;
   return parseQuestionNumericSuffix(a.id) - parseQuestionNumericSuffix(b.id);
+});
+
+// Diagnostic parallels (see scripts/seed/diagnostic-parallels.ts): validate, then tag the questions.
+const parallelOf = new Map<string, 'primary' | 'confirm'>();
+{
+  const byId = new Map(sortedQuestions.map((q) => [q.id, q]));
+  const errors: string[] = [];
+  for (const [topicId, pick] of Object.entries(DIAGNOSTIC_PARALLELS)) {
+    if (!topicOrderIndex.has(topicId)) errors.push(`unknown topic ${topicId}`);
+    for (const slot of ['primary', 'confirm'] as const) {
+      const id = pick[slot];
+      if (id === null) continue;
+      const q = byId.get(id);
+      if (!q) errors.push(`${topicId}.${slot}: unknown question ${id}`);
+      else if (q.topic_id !== topicId) errors.push(`${topicId}.${slot}: ${id} belongs to ${q.topic_id}`);
+      else if (q.role !== 'practice') errors.push(`${topicId}.${slot}: ${id} is not a practice question`);
+      else if (q.question_type === 'true_false') errors.push(`${topicId}.${slot}: ${id} is true/false`);
+      else if (parallelOf.has(id)) errors.push(`${topicId}.${slot}: ${id} is picked twice`);
+      else parallelOf.set(id, slot);
+    }
+  }
+  if (errors.length > 0) {
+    console.error('❌ Invalid diagnostic parallels (scripts/seed/diagnostic-parallels.ts):');
+    for (const e of errors) console.error(`  ${e}`);
+    process.exit(1);
+  }
+}
+
+const questions: Question[] = sortedQuestions.map((q) => {
+  const slot = parallelOf.get(q.id);
+  return slot ? { ...q, diagnostic_parallel_of: slot } : q;
 });
 
 const manifest: Manifest = {

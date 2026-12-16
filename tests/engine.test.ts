@@ -449,6 +449,28 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
     const otherEntry = runSimulatedStudent(dataset, 'eng.object-clause', []).report;
     expect(compareWithPreviousReport(before, otherEntry)).toBeNull();
   });
+
+  it('compares against the remediation steps when the previous run skipped everything (no confirmed root)', () => {
+    const entry = 'num.mul-table-div-remainder';
+    let session = createDiagnosticSession(dataset, entry, {}, undefined, {});
+    let guard = 0;
+    while (session.status === 'active' && guard < 60) {
+      guard += 1;
+      session = submitDiagnosticAnswer(dataset, session, { kind: 'skip', responseMs: 5000 });
+    }
+    const skipped = buildDiagnosticReport(dataset, session);
+    expect(skipped.rootWeakTopicIds).toHaveLength(0);
+    const stepIds = skipped.remediationSteps.map((s) => s.topicId);
+    expect(stepIds.length).toBeGreaterThan(0);
+
+    const seen = skipped.allQuestionReviews.map((r) => r.question.id);
+    const fixed = runSimulatedStudent(dataset, entry, [], exposureOf(seen)).report;
+    const cmp = compareWithPreviousReport(skipped, fixed)!;
+    expect(cmp).not.toBeNull();
+    expect(cmp.remaining).toHaveLength(0);
+    expect([...cmp.resolved, ...cmp.unchecked].map((r) => r.topicId).sort()).toEqual([...stepIds].sort());
+    expect(cmp.resolved.length).toBeGreaterThan(0);
+  });
 });
 
 describe('Per-subject lazy question bank', () => {

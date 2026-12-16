@@ -105,6 +105,30 @@ test('diagnose → report card → step retests → retest shows new questions a
   }
 });
 
+test('a run where the child skipped everything is still compared on the next retest', async ({
+  page,
+}) => {
+  const entry = topicById(ENTRY_ID);
+  const topicRow = page.locator('li').filter({ hasText: entry.name });
+
+  // 1. "这题不会" on every question: topics end up unstable (no confirmed root), but the report
+  //    still lists remediation steps.
+  await page.goto('./');
+  await topicRow.getByRole('button', { name: '测这一节' }).click();
+  await runDiagnosis(page, 'skip');
+  await expect(page.locator('[data-retest-topic-id]').first()).toBeVisible();
+  await expect(page.locator('section').filter({ hasText: '相比' })).toHaveCount(0);
+
+  // 2. Test the same topic again, answering correctly: the steps from last time count as fixed.
+  await page.getByRole('button', { name: '找漏洞（选起点）' }).click();
+  await topicRow.getByRole('button', { name: '测这一节' }).click();
+  await runDiagnosis(page, 'correct');
+  const comparison = page.locator('section').filter({ hasText: `测「${entry.name}」相比` });
+  await expect(comparison).toBeVisible();
+  await expect(comparison.getByText('已经补上：')).toBeVisible();
+  await expect(comparison.getByText('还需要再补：')).toHaveCount(0);
+});
+
 const SUBJECT_NAMES: Record<string, string> = {
   math: '数学',
   english: '英语',

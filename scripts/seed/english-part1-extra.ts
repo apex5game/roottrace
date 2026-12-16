@@ -192,7 +192,7 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
     solving_tip:
       '看 like 在这里是“喜欢”还是“像”。',
     explanation:
-      '①这句话想说“我哥哥不喜欢打篮球”。\n' +
+      '①这句话想说“我弟弟不喜欢打篮球”。\n' +
       '②like 在这里表示“喜欢”，是实义动词，不能在前面加 isn’t 来否定。\n' +
       '③My brother 是第三人称单数，否定用 doesn’t，后面跟原形 like。\n' +
       '④应该说 My brother doesn’t like playing basketball. 原句不对。',

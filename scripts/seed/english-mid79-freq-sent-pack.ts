@@ -376,7 +376,7 @@ const QUESTIONS: Question[] = [
     question_type: 'fill_blank',
     prompt:
       '对括号内表示频率的短语提问，补全特殊疑问词组（填入两个英文单词）：My cousin goes swimming at the sports center (three times a week). → ______ ______ does your cousin go swimming at the sports center?',
-    accepted_answers: ['How often', 'how often'],
+    accepted_answers: ['How often', 'how often', 'How frequently', 'how frequently'],
     case_sensitive: false,
     placeholder: '输入两个英文单词，如 How long',
     misconception_hint:
@@ -384,7 +384,7 @@ const QUESTIONS: Question[] = [
     solving_tip:
       '看看括号里有没有把 a week 也括进去。',
     explanation:
-      '①three times a week 是“每周三次”，说的是游泳的频率。\n②只问几次才用 How many times，问游多久才用 How long。这里问多久一次，用 How often。\n③句首的 How 要大写，后面已有 does your cousin go。\n④问“多久去游一次泳”，答“每周三次”，所以填 How often。',
+      '①three times a week 是“每周三次”，说的是游泳的频率。\n②只问几次才用 How many times，问游多久才用 How long。这里问多久一次，用 How often。\n③句首的 How 要大写，后面已有 does your cousin go。\n④问“多久去游一次泳”，答“每周三次”，所以填 How often，也可填 How frequently。',
     pitfall_summary:
       '只看 three times 容易填 How many times，别漏看 a week。',
     core_understanding:
@@ -394,7 +394,7 @@ const QUESTIONS: Question[] = [
     math_check: {
       kind: 'rule_verified',
       rule_note:
-        'questioning frequency phrase "three times a week" (count + period) uniquely requires "How often" (not How many times / How long)',
+        'questioning frequency phrase "three times a week" (count + period) allows "How often" or "How frequently" (not How many times / How long)',
     },
     verify: V,
   },

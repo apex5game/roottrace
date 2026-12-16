@@ -141,7 +141,7 @@ const TOPICS: Topic[] = [
         },
         {
           question:
-            '“The harder you practice, the ___ (few / less) mistakes you will make.”空格该填 fewer 还是 less？为什么？',
+            '“The harder you practice, the ___ (fewer / less) mistakes you will make.”空格该填 fewer 还是 less？为什么？',
           answer:
             '填 fewer。mistakes 可以一个个数，比较时用 fewer。less 常用来修饰不可数名词。',
         },
@@ -216,7 +216,7 @@ const QUESTIONS: Question[] = [
     role: 'primary',
     question_type: 'choice',
     prompt:
-      '选择正确的一项：Look! There ______ a dictionary and three storybooks on Miss Wang’s desk, and there ______ some hot tea in her cup.',
+      '按就近原则选择正确的一项：Look! There ______ a dictionary and three storybooks on Miss Wang’s desk, and there ______ some hot tea in her cup.',
     options: [
       {
         key: 'A',
@@ -346,7 +346,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'true_false',
     prompt:
-      '【病句辨析】判断句子是否正确：“Are there any bread and eggs on the kitchen table for breakfast?”',
+      '【病句辨析】按就近原则判断句子是否正确：“Are there any bread and eggs on the kitchen table for breakfast?”',
     correct_boolean: false,
     misconception_hint:
       '把问句改回 There ... 的说法，看看先说到的食物是 bread 还是 eggs。',
@@ -555,7 +555,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'error_spot',
     prompt:
-      '小宇在把“餐桌上没有热牛奶，但有一片面包和三颗草莓”译成英文时，写下了以下 4 步推导。请找出他**最早出错**的那一步，并选出正确的修改方案：',
+      '本题要求按就近原则选用 be 动词。小宇在把“餐桌上没有热牛奶，但有一片面包和三颗草莓”译成英文时，写下了以下 4 步推导。请找出他**最早出错**的那一步，并选出正确的修改方案：',
     steps: [
       {
         id: 's1',
@@ -800,7 +800,7 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'choice',
     prompt:
-      '选择正确的一项：The Yangtze River is one of ______ in the world, and millions of people live along it.',
+      '要表达“世界上最长的河流之一”，应选哪一项？The Yangtze River is one of ______ in the world, and millions of people live along it.',
     options: [
       {
         key: 'A',

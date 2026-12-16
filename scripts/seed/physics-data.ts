@@ -424,7 +424,7 @@ export const PHYSICS_TOPICS: Topic[] = [
         },
         {
           question: '做实验时不小心把电压表串联进了电路（与小灯泡串联接在电源上），会出现什么现象？会烧坏电表吗？',
-          answer: '小灯泡不亮（电路中电流几乎为 $0$），电压表示数接近电源电压；因为电压表电阻极大、电路中电流极小，不会烧坏电表或电源。',
+          answer: '小灯泡不亮，电路中电流很小。电压表两端的电压接近电源电压。接线正确、量程足够时，电压表一般不会损坏；若超过量程，仍可能损坏。',
         },
       ],
     },
@@ -624,7 +624,7 @@ export const PHYSICS_TOPICS: Topic[] = [
         answer: '(1) 实际功率为 16 W，比正常发光时暗；(2) 消耗 0.18 度电（0.18 kW·h）。',
       },
       mistake_contrast: {
-        wrong: '把 $L_1$（“$4\\text{ V } 2\\text{ W}$”）和 $L_2$（“$6\\text{ V } 6\\text{ W}$”）串联，以为两灯安全工作时电源最大电压为 $4\\text{ V} + 6\\text{ V} = 10\\text{ V}$',
+        wrong: '把 $L_1$（“$4\\text{ V } 2\\text{ W}$”）和 $L_2$（“$6\\text{ V } 6\\text{ W}$”）串联，忽略温度对灯丝电阻的影响。以为两灯安全工作时电源最大电压为 $4\\text{ V} + 6\\text{ V} = 10\\text{ V}$',
         correct: '$I_{\\text{额1}} = 0.5\\text{ A}$、$R_1 = 8\\text{ }\\Omega$，$I_{\\text{额2}} = 1\\text{ A}$、$R_2 = 6\\text{ }\\Omega$；串联保安全取较小电流 $I_{\\max} = 0.5\\text{ A}$，最大电源电压 $U_{\\max} = 0.5\\text{ A} \\times (8 + 6)\\text{ }\\Omega = 7\\text{ V}$',
         analysis: '两灯串联，通过它们的电流相等。两灯的额定电流不同，就不能同时正常发光。为保护两灯，电流不能超过较小的额定电流 $0.5\\text{ A}$。接上 $10\\text{ V}$ 电压，$L_1$ 会因电流过大而烧毁。',
       },
@@ -1366,9 +1366,9 @@ export const PHYSICS_QUESTIONS: Question[] = [
     prompt: '下列各组中，连接方式属于并联的有哪些？（多选）',
     options: [
       { key: 'A', label: '家里同时工作的电冰箱和电视机' },
-      { key: 'B', label: '马路两旁同时亮、同时灭的路灯' },
+      { key: 'B', label: '马路两旁同时亮、同时灭的路灯，其中一盏断路后，其余路灯仍正常发光' },
       { key: 'C', label: '一串节日小彩灯，其中一只灯丝断了，整串都不亮', misconception: '一只坏了整串都不亮，说明只有一条路可供电流通过，是串联。' },
-      { key: 'D', label: '教室里由一个开关同时控制的两盏日光灯' },
+      { key: 'D', label: '教室里由一个开关同时控制的两盏日光灯，其中一盏断路后，另一盏仍正常发光' },
       { key: 'E', label: '楼道里的声控开关、光控开关和电灯（天黑且有声音时灯才亮）', misconception: '两个开关都闭合灯才亮，说明两个开关与电灯是串联的。' },
     ],
     correct_options: ['A', 'B', 'D'],
@@ -1389,7 +1389,7 @@ export const PHYSICS_QUESTIONS: Question[] = [
     options: [
       { key: 'A', label: '$I_1 = I_2$' },
       { key: 'B', label: '$I_1 > I_2$', misconception: '被“更亮”误导了。串联电路只有一条路，电流处处相等；L1 更亮是因为它的电阻大、分得的电压多，实际功率大。' },
-      { key: 'C', label: '$I_1 < I_2$', misconception: '以为电流流过灯泡后会被“消耗”变小。用电器消耗的是电能，电流不会被消耗。' },
+      { key: 'C', label: '$I_1 < I_2$', misconception: '把串联当成并联，以为电阻较大的 $L_1$ 通过的电流较小。其实两灯串联，电流相等。' },
       { key: 'D', label: '靠近电源正极的那只灯电流更大', misconception: '串联电路中电流处处相等，与灯的位置无关。' },
     ],
     correct_option: 'A',

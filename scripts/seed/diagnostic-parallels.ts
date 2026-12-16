@@ -237,6 +237,8 @@ export const DIAGNOSTIC_PARALLELS: Record<string, DiagnosticParallelPick> = {
   'hist.world-ancient-medieval': { primary: 'q.hist.world-ancient-medieval.3', confirm: 'q.hist.world-ancient-medieval.10' },
   'hist.renaissance-bourgeois-revolutions': { primary: null, confirm: 'q.hist.renaissance-bourgeois-revolutions.10' },
   'hist.industrial-rev-capitalism-expansion': { primary: 'q.hist.industrial-rev-capitalism-expansion.3', confirm: 'q.hist.industrial-rev-capitalism-expansion.10' },
-  'hist.world-wars-interwar-order': { primary: 'q.hist.world-wars-interwar-order.3', confirm: 'q.hist.world-wars-interwar-order.10' },
-  'hist.cold-war-multipolar-modern': { primary: 'q.hist.cold-war-multipolar-modern.3', confirm: 'q.hist.cold-war-multipolar-modern.10' },
+  'hist.world-wars-interwar-order': { primary: 'q.hist.world-wars-interwar-order.3', confirm: 'q.hist.world-wars-interwar-order.4' },
+  'hist.depression-wwii': { primary: 'q.hist.depression-wwii.3', confirm: 'q.hist.depression-wwii.4' },
+  'hist.cold-war-multipolar-modern': { primary: 'q.hist.cold-war-multipolar-modern.3', confirm: 'q.hist.cold-war-multipolar-modern.4' },
+  'hist.peace-development-world': { primary: 'q.hist.peace-development-world.3', confirm: 'q.hist.peace-development-world.4' },
 };

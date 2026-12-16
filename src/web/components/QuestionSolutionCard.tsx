@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   AlertCircle,
   AlertTriangle,
@@ -7,11 +7,15 @@ import {
   HelpCircle,
   Lightbulb,
   ListChecks,
+  Loader2,
+  RefreshCw,
   Sparkles,
 } from 'lucide-react';
 import type { Question } from '../../schema/index.ts';
 import { formatCorrectAnswer } from '../../engine/index.ts';
 import { MathText } from './MathText.tsx';
+import { DATASET } from '../dataset.ts';
+import { ensureSubjectsLoaded, useQuestionBankVersion } from '../questionBank.ts';
 
 interface QuestionSolutionCardProps {
   question: Question;
@@ -27,6 +31,8 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
   studentAnswerLabel,
   misconception,
 }) => {
+  // Explanation texts arrive in a separate chunk shortly after the questions (questionBank.ts).
+  useQuestionBankVersion();
   const correctLabel = formatCorrectAnswer(question);
 
   const optionBreakdowns =
@@ -122,7 +128,11 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
       <div className="rounded-xl border border-stone-200 bg-white p-3.5 text-xs leading-relaxed text-slate-700 sm:text-sm">
         <div className="font-bold text-slate-900">📝 详细分步解析与验算：</div>
         <div className="mt-1.5 whitespace-pre-line">
-          <MathText text={question.explanation} />
+          {question.explanation === undefined ? (
+            <ExplanationLoading topicId={question.topic_id} />
+          ) : (
+            <MathText text={question.explanation} />
+          )}
         </div>
       </div>
 
@@ -185,5 +195,43 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
         </div>
       )}
     </div>
+  );
+};
+
+/** Shown until the subject's explanation texts have arrived; retries the download on failure. */
+const ExplanationLoading: React.FC<{ topicId: string }> = ({ topicId }) => {
+  const subject = DATASET.topics.find((t) => t.id === topicId)?.subject;
+  const [failed, setFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    if (!subject) return;
+    let cancelled = false;
+    setFailed(false);
+    ensureSubjectsLoaded([subject]).catch(() => {
+      if (!cancelled) setFailed(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [subject, attempt]);
+
+  return failed ? (
+    <span className="inline-flex flex-wrap items-center gap-2 text-slate-600">
+      解析没有下载成功，请检查网络。
+      <button
+        type="button"
+        onClick={() => setAttempt((n) => n + 1)}
+        className="inline-flex items-center gap-1 rounded-lg bg-teal-800 px-2.5 py-1 text-xs font-bold text-white hover:bg-teal-900"
+      >
+        <RefreshCw className="h-3.5 w-3.5" />
+        重新加载
+      </button>
+    </span>
+  ) : (
+    <span className="inline-flex items-center gap-1.5 text-slate-500">
+      <Loader2 className="h-3.5 w-3.5 animate-spin text-teal-700" />
+      正在加载解析…
+    </span>
   );
 };

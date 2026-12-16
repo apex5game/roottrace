@@ -4,6 +4,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import {
+  EXPLANATIONS_MODULE_PREFIX,
   questionBankPlugin,
   subjectOfVirtualModule,
 } from './scripts/vite-question-bank-plugin.ts';
@@ -29,9 +30,12 @@ export default defineConfig({
           if (/[\\/]data[\\/](manifest|dependencies)\.json$/.test(id) || id.endsWith('virtual:rt-topics')) {
             return 'dataset-graph';
           }
-          // One lazily loaded chunk per subject (questions + lessons): subject-math, subject-english, ...
+          // Per subject, two lazily loaded chunks: questions + lessons (subject-math, ...) needed to
+          // start a diagnosis, and explanation texts (explain-math, ...) fetched right after.
           const subject = subjectOfVirtualModule(id);
-          if (subject) return `subject-${subject}`;
+          if (subject) {
+            return id.includes(EXPLANATIONS_MODULE_PREFIX) ? `explain-${subject}` : `subject-${subject}`;
+          }
           return undefined;
         },
       },

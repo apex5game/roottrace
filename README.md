@@ -131,10 +131,10 @@ pnpm preview
 | `pnpm run build:data` | 从 `scripts/seed/*.ts` 模块重新生成并校验 `data/*.json` 四份静态数据文件（加 `--check` 参数即 `pnpm exec tsx scripts/build-dataset.ts --check`，只校验不写文件） |
 | `pnpm run verify:data` | 运行图谱 Schema、唯一 ID、DAG 无环、必填先修理由、精确有理数答案自动验算，并统计答案分布（防止“总选 B”之类的规律猜题） |
 | `pnpm run typecheck` | 执行 `tsconfig.engine.json`（强制引擎零 DOM 依赖）与全仓严格 TypeScript 类型检查 |
-| `pnpm test` | 运行 Vitest 校验器单测、七学科模拟学生答题轨迹回归测试与可读性审计规则测试（3 个测试文件 · 40 个用例） |
-| `pnpm run test:e2e` | 浏览器端到端测试（Playwright，对生产构建运行，桌面 Chrome、安卓 Chrome、iPhone Safari 三种尺寸各跑一遍）：首页选一节 → 答错诊断 → 报告卡 → 验收题答错、换同类题再答对 → 补学进度刷新后仍在 → 全部过关后复测，确认换了新题且出现「和上次相比」；另验证“每题都点这题不会”后再测同一节也会出现对比，检查自学中心七科讲义都能打开，以及各页面在手机上不会左右晃动（不超出屏幕宽度）。首次运行前执行 `pnpm exec playwright install chromium webkit` |
+| `pnpm test` | 运行 Vitest 校验器单测、七学科模拟学生答题轨迹回归测试与可读性审计规则测试（3 个测试文件 · 42 个用例） |
+| `pnpm run test:e2e` | 浏览器端到端测试（Playwright，对生产构建运行，桌面 Chrome、安卓 Chrome、iPhone Safari 三种尺寸各跑一遍）：首页选一节 → 答错诊断 → 报告卡 → 验收题答错、换同类题再答对 → 补学进度刷新后仍在 → 全部过关后复测，确认换了新题且出现「和上次相比」；另验证“每题都点这题不会”后再测同一节也会出现对比，验证解析还没下载完也能开始答题、下载失败时最后一题可重新提交，检查自学中心七科讲义都能打开，以及各页面在手机上不会左右晃动（不超出屏幕宽度）。首次运行前执行 `pnpm exec playwright install chromium webkit` |
 | `pnpm run audit:readability [-- --details 学科或ID前缀]` | 讲义与解析的“大白话”可读性审计：扫描 `data/*.json` 中全部讲义、五维解析与错因文字，按学科统计行话步骤标签、[`writing-style.md`](./docs/curriculum/writing-style.md) 禁用词与超长句（英文按词计长度）；`-- --check` 对照 `scripts/readability-baseline.json` 只许下降不许上升，`-- --update-baseline` 在改写后下调基线 |
-| `pnpm run build` | 类型检查通过后打包生成纯静态 `dist/` 目录（代码与 KaTeX 字体自动分块；题库与讲义按学科拆成 7 个按需加载的分块） |
+| `pnpm run build` | 类型检查通过后打包生成纯静态 `dist/` 目录（代码与 KaTeX 字体自动分块；题库与讲义按学科拆成按需加载的分块，每科“题目 + 讲义”与“解析”各一块） |
 | `pnpm run check:prose-only -- <git引用>` | 大白话改写守卫：对比指定版本的 `data/*.json`，只允许讲解文字变化，答案、选项、题干、验算断言与先修边必须完全一致，并列出公式有变化的解析供人工复核 |
 | `pnpm run check` | **一键全检流水线**：依次执行 `verify:data` → `audit:readability -- --check` → `typecheck` → `test` → `build` |
 
@@ -262,14 +262,14 @@ roottrace/
 │     │  ├─ MathText.tsx                   # 行内/块级 KaTeX 公式混排渲染
 │     │  └─ MathDiagram.tsx                # 分数条、数轴、直角坐标系等本地 SVG 矢量配图
 │     ├─ dataset.ts                        # 静态导入图谱数据（知识点/连线），生成学科、模块与推荐起点等 UI 元数据
-│     ├─ questionBank.ts                   # 题库与讲义按学科按需加载与缓存（首页只用静态题量索引与图谱骨架）
+│     ├─ questionBank.ts                   # 题库、讲义与解析按学科按需加载与缓存（首页只用静态题量索引与图谱骨架；开测只等题目与讲义，解析后台补齐）
 │     └─ storage.ts                        # localStorage 进度暂存、历史报告、补学进度与做题记录（用于复测换题）
 ├─ scripts/
 │  ├─ seed/                    # 按学科模块拆分的题库与深度解析源码（共 90 个模块文件；含 validate-slice.ts 分片核验器）
 │  ├─ build-dataset.ts         # 合并校验并生成 data/*.json 的构建脚本（--check 只比对不写入，CI 使用）
 │  ├─ verify-data.ts           # CI 数据完整性、图无环与数学答案精确核验 CLI
 │  ├─ audit-readability.ts     # 讲义与解析“大白话”可读性审计（readability-baseline.json 为只降不升的基线）
-│  └─ vite-question-bank-plugin.ts # 构建时把题目与讲义（study_guide）拆成按学科的虚拟模块 + 图谱骨架 + 题量索引（data/ 仍是单文件）
+│  └─ vite-question-bank-plugin.ts # 构建时把题目、讲义（study_guide）与解析拆成按学科的虚拟模块 + 图谱骨架 + 题量索引（data/ 仍是单文件）
 ├─ tests/                      # Vitest 数据校验器单测与跨学科模拟学生轨迹回归测试
 ├─ e2e/                        # Playwright 浏览器端到端测试（主流程：诊断 → 报告卡 → 补学验收 → 复测；手机端页面宽度）
 ├─ docs/                       # 数据规范 · 原创出题版权三道关 · 教师审核指南
@@ -305,13 +305,13 @@ roottrace/
 
 | 维度 | 现状 | 说明 |
 | :--- | :--- | :--- |
-| 工程质量门禁 | ✅ 全部通过 | `pnpm run check`（数据核验 → 可读性只降不升检查 → 引擎零 DOM 类型检查 → 40 个单测 → 生产构建）本地与 CI 一致通过；CI 另以 `build-dataset.ts --check` 保证 `data/*.json` 与种子源码一致 |
+| 工程质量门禁 | ✅ 全部通过 | `pnpm run check`（数据核验 → 可读性只降不升检查 → 引擎零 DOM 类型检查 → 42 个单测 → 生产构建）本地与 CI 一致通过；CI 另以 `build-dataset.ts --check` 保证 `data/*.json` 与种子源码一致 |
 | 学科覆盖 | ✅ 七科义务教育主干 | 数学小一至初三、英语小四至初三、物理初二至初三、化学初三、生物初一至初二、地理初一至初二、历史初一至初三 |
 | 内容审核层级 | ⚠️ 全部为 `blind_solved` | 2,133 题与 214 讲均为“课程扩充教研组双人盲解”层级，**尚无 `teacher_signed`（一线教师实名签字）条目**；知识关系地图与审题工作台会标注每讲审核层级，欢迎教师通过「老师审题入口」参与把关 |
 | 补学闭环 | ✅ 已打通 | 报告卡验收题可作答判分并记录进度；全部过关后一键复测，复测自动换用未见过的同类题（判断题不参与轮换），新报告对比上次病根是否已补上 |
 | 讲解可读性 | ✅ 七科完成 | 七门学科的讲义与解析均已按[写作规范](./docs/curriculum/writing-style.md)改成大白话：化学、生物、地理、历史（v0.0.6），英语（[改写记录](./docs/curriculum/content-audit-2026-12-15-english.md)）、物理（[改写记录](./docs/curriculum/content-audit-2026-12-16-physics.md)）与数学（[改写记录](./docs/curriculum/content-audit-2026-12-16-math.md)）（v0.0.7）。`pnpm run audit:readability -- --check` 在 CI 中保证步骤标签与术语腔只降不升；改写只动讲解文字，由 `pnpm run check:prose-only` 保证答案、选项与题干不变 |
-| 测试覆盖 | ✅ 引擎 + 主流程 | 40 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比、题库与讲义按学科拆分、可读性审计规则与“只改讲解文字”守卫；CI 另跑 Playwright 浏览器测试（桌面、安卓、iPhone 三种尺寸），覆盖“测一节 → 报告卡 → 补学验收 → 复测”主流程、七科讲义页与手机端页面宽度 |
-| 首屏体积 | ✅ 题库与讲义按需加载 | 首屏只下载代码与图谱骨架（gzip 约 0.53 MB，最初约 2.5 MB）；占 `topics.json` 近八成的七步讲义（`study_guide`）与题目一起拆进 7 个学科分块（gzip 129–645 KB），进入答题/讲义/报告/知识地图时才加载对应学科，空闲时预取当前学科。图谱数据分块 gzip 由 416 KB 降至 108 KB |
+| 测试覆盖 | ✅ 引擎 + 主流程 | 42 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比、题库与讲义按学科拆分、可读性审计规则与“只改讲解文字”守卫；CI 另跑 Playwright 浏览器测试（桌面、安卓、iPhone 三种尺寸），覆盖“测一节 → 报告卡 → 补学验收 → 复测”主流程、七科讲义页与手机端页面宽度 |
+| 首屏体积 | ✅ 题库与讲义按需加载 | 首屏只下载代码与图谱骨架（gzip 约 0.53 MB，最初约 2.5 MB）；占 `topics.json` 近八成的七步讲义（`study_guide`）与题目一起拆进各学科的“题目 + 讲义”分块（gzip 73–306 KB），约占题库一半的五维解析另成“解析”分块（gzip 60–332 KB）。进入答题/讲义/报告/知识地图时才加载对应学科；开始诊断只需等前者（数学由 645 KB 降至 306 KB），解析在答题时后台补齐，生成报告前确保已就绪；空闲时预取当前学科。图谱数据分块 gzip 由 416 KB 降至 108 KB |
 
 ### 2. 后续改进方向
 

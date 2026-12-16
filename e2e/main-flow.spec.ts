@@ -4,7 +4,9 @@ import {
   TOPICS,
   fillAnswer,
   questionById,
+  quizCard,
   remediationProgress,
+  reportHeading,
   runDiagnosis,
   topicById,
 } from './helpers.ts';
@@ -127,6 +129,72 @@ test('a run where the child skipped everything is still compared on the next ret
   await expect(comparison).toBeVisible();
   await expect(comparison.getByText('已经补上：')).toBeVisible();
   await expect(comparison.getByText('还需要再补：')).toHaveCount(0);
+});
+
+test('a diagnosis starts before the explanation texts arrive and shows them once they do', async ({
+  page,
+}) => {
+  const entry = topicById(ENTRY_ID);
+  // Hold back the math explanation chunk until the first question is on screen.
+  let release!: () => void;
+  const released = new Promise<void>((resolve) => (release = resolve));
+  await page.route(/explain-math-[^/]+\.js$/, async (route) => {
+    await released;
+    await route.continue();
+  });
+
+  await page.goto('./');
+  await page.locator('li').filter({ hasText: entry.name }).getByRole('button', { name: '测这一节' }).click();
+  const card = page.locator('main [data-question-id]:not([data-retest-topic-id])');
+  await expect(card).toBeVisible();
+
+  const question = questionById((await card.getAttribute('data-question-id'))!);
+  await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
+  await expect(page.getByText('正在加载解析…')).toBeVisible();
+  release();
+  await expect(page.getByText('正在加载解析…')).toHaveCount(0);
+  // Leading plain-text part of the explanation (before any formula or line break).
+  const plain = question.explanation.split(/[$\n]/)[0].slice(0, 12);
+  expect(plain.trim().length).toBeGreaterThan(0);
+  await expect(page.getByText('📝 详细分步解析与验算：').locator('..')).toContainText(plain);
+});
+
+test('if the explanation texts fail to download, the last answer can be resubmitted', async ({
+  page,
+}) => {
+  const entry = topicById(ENTRY_ID);
+  let offline = true;
+  await page.route(/explain-math-[^/]+\.js$/, (route) => (offline ? route.abort() : route.continue()));
+
+  await page.goto('./');
+  await page.locator('li').filter({ hasText: entry.name }).getByRole('button', { name: '测这一节' }).click();
+  const card = quizCard(page);
+  const failure = page.getByText('报告卡需要的解析没有下载成功，请检查网络后再提交一次这道题。');
+
+  // Skip through the diagnosis; the report cannot be built without the texts.
+  for (let i = 0; i < 40 && !(await failure.isVisible()); i++) {
+    await expect(card).toBeVisible();
+    const id = (await card.getAttribute('data-question-id'))!;
+    await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
+    await expect(card.getByText('解析没有下载成功，请检查网络。')).toBeVisible();
+    await card.getByRole('button', { name: '看懂了，下一题' }).click();
+    await expect
+      .poll(async () => (await failure.isVisible()) || (await card.getAttribute('data-question-id')) !== id)
+      .toBe(true);
+  }
+  await expect(failure).toBeVisible();
+  await expect(reportHeading(page)).toHaveCount(0);
+
+  // Back online: the same question is shown again; submitting it now opens the report.
+  offline = false;
+  const last = questionById((await card.getAttribute('data-question-id'))!);
+  await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
+  const retry = card.getByRole('button', { name: '重新加载' });
+  if (await retry.isVisible()) await retry.click();
+  const plain = last.explanation.split(/[$\n]/)[0].slice(0, 12);
+  await expect(card.getByText('📝 详细分步解析与验算：').locator('..')).toContainText(plain);
+  await card.getByRole('button', { name: '看懂了，下一题' }).click();
+  await expect(reportHeading(page)).toBeVisible();
 });
 
 const SUBJECT_NAMES: Record<string, string> = {

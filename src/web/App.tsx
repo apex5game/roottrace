@@ -23,7 +23,12 @@ import {
   VISIBLE_SUBJECT_IDS,
   subjectsForDiagnosis,
 } from './dataset.ts';
-import { QUESTION_INDEX, ensureSubjectsLoaded } from './questionBank.ts';
+import {
+  QUESTION_INDEX,
+  ensureQuestionsLoaded,
+  ensureSubjectsLoaded,
+  isSubjectLoaded,
+} from './questionBank.ts';
 import { QuestionBankGate } from './components/QuestionBankGate.tsx';
 import {
   clearAllLocalData,
@@ -88,7 +93,7 @@ export const App: React.FC = () => {
   useEffect(() => {
     if (!activeSession) return;
     const session = activeSession;
-    ensureSubjectsLoaded(subjectsForDiagnosis(session.entryTopicId))
+    ensureQuestionsLoaded(subjectsForDiagnosis(session.entryTopicId))
       .then(() => {
         const ids = new Set(DATASET.questions.map((q) => q.id));
         if (session.currentQuestionId && !ids.has(session.currentQuestionId)) {
@@ -120,7 +125,8 @@ export const App: React.FC = () => {
 
     setLoadNotice('正在加载题库…');
     try {
-      await ensureSubjectsLoaded(subjectsForDiagnosis(entryTopicId));
+      // Questions + lessons are enough to start; explanation texts keep loading in the background.
+      await ensureQuestionsLoaded(subjectsForDiagnosis(entryTopicId));
     } catch {
       setLoadNotice('题库加载失败，请检查网络后再点一次「测这一节」。');
       return;
@@ -149,12 +155,26 @@ export const App: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleAnswerSubmit = (submission: AnswerSubmission) => {
+  const handleAnswerSubmit = async (submission: AnswerSubmission) => {
     if (!activeSession) return;
-    if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
     const nextSession = submitDiagnosticAnswer(DATASET, activeSession, submission);
 
     if (nextSession.status === 'completed') {
+      // The report embeds every explanation (it is saved and exported as a self-contained file), so
+      // wait for the explanation texts — normally downloaded long before the last answer.
+      const subjects = subjectsForDiagnosis(nextSession.entryTopicId);
+      if (!subjects.every(isSubjectLoaded)) {
+        setLoadNotice('正在生成报告卡…');
+        try {
+          await ensureSubjectsLoaded(subjects);
+        } catch {
+          // The last answer is not recorded: the child can submit it again once back online.
+          setLoadNotice('报告卡需要的解析没有下载成功，请检查网络后再提交一次这道题。');
+          return;
+        }
+        setLoadNotice(null);
+      }
+      if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
       const report = buildDiagnosticReport(DATASET, nextSession);
       const updatedHistory = saveReportToHistory(report);
       saveActiveSession(null);
@@ -164,6 +184,7 @@ export const App: React.FC = () => {
       setRoute('report');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
+      if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
       setActiveSession(nextSession);
       saveActiveSession(nextSession);
     }
@@ -345,7 +366,7 @@ export const App: React.FC = () => {
         )}
 
         {route === 'quiz' && activeSession && (
-          <QuestionBankGate subjects={subjectsForDiagnosis(activeSession.entryTopicId)}>
+          <QuestionBankGate subjects={subjectsForDiagnosis(activeSession.entryTopicId)} questionsOnly>
             <QuizView
               session={activeSession}
               onSubmitAnswer={handleAnswerSubmit}

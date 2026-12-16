@@ -15,6 +15,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   // G1–G3：加减 → 乘除 → 常见量 → 多位数乘除 → 分数小数初步 → 周长面积（三下）
   'num.add-sub-within-100',
   'num.mul-table-div-remainder',
+  'num.within-10000-add-sub',
   'num.units-length-mass-time',
   'num.multidigit-mul-div-1digit',
   'frac.intro-fractions-decimals',
@@ -23,6 +24,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'num.large-numbers-mul-2digit',
   'geo.angle-measure',
   'geo.perp-parallel-triangle4',
+  'num.div-2digit',
   'num.int-ops-laws',
   // G5：五上（小数乘除、多边形面积、图形运动）→ 鸡兔同笼 → 五下（因数倍数、分数）
   'num.decimals-meaning-ops',

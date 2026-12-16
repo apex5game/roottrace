@@ -186,7 +186,7 @@ const ENRICHMENTS: Record<string, QuestionDeepExplanation> = {
     explanation:
       '①因为 $1\\text{ kg} = 1000\\text{ g}$，所以篮球质量 $m = 600\\text{ g} = \\frac{600}{1000}\\text{ kg} = 0.6\\text{ kg}$。\n' +
       '②代入重力公式，得到 $G = mg = 0.6\\text{ kg} \\times 10\\text{ N/kg} = 6\\text{ N}$。篮球飞在空中时仍受地球吸引，重力还是 $6\\text{ N}$。\n' +
-      '③两个鸡蛋约重 $1\\text{ N}$，一瓶 $500\\text{ mL}$ 矿泉水重 $5\\text{ N}$。篮球比这瓶水略重，算得 $6\\text{ N}$ 很合理。如果算成 $6000\\text{ N}$，就相当于半吨重的小汽车了。填 $6$。',
+      '③两个鸡蛋约重 $1\\text{ N}$，一瓶 $500\\text{ mL}$ 矿泉水重 $5\\text{ N}$。篮球比这瓶水略重，算得 $6\\text{ N}$ 很合理。如果算成 $6000\\text{ N}$，就相当于质量为 $600\\text{ kg}$ 的小汽车所受的重力了。填 $6$。',
     pitfall_summary: '忘了把克（$\\text{g}$）换成千克（$\\text{kg}$），就会算成 $600 \\times 10 = 6000\\text{ N}$。球飞离地面并不表示重力变小，在地面附近重力仍是 $G = mg$。',
     core_understanding: '在 $G = mg$ 中，$g = 10\\text{ N/kg}$ 的单位表示每 $1\\text{ kg}$ 质量受到 $10\\text{ N}$ 重力。把质量换成 $\\text{kg}$，才能约去 $\\text{kg}$，得到牛顿（$\\text{N}$）。',
     extension_tip: '如果用弹簧测力计称得一个书包重 $35\\text{ N}$（取 $g = 10\\text{ N/kg}$），这个书包的质量是多少千克？（答：$m = G/g = 35 \\div 10 = 3.5\\text{ kg}$。）',
@@ -552,7 +552,7 @@ const EXTRA_QUESTIONS: Question[] = [
       '②超声波从船底到海底，再反射回船底，往返路程是水深的两倍。所以海水深度为 $h = \\frac{s_{\\text{总}}}{2} = \\frac{6000\\text{ m}}{2} = 3000\\text{ m}$。\n' +
       '③往返用了四秒，声速不变，所以单程用时 $t_{\\text{单}} = 2\\text{ s}$。算出水深 $h = 1500\\text{ m/s} \\times 2\\text{ s} = 3000\\text{ m}$，和前面相同，填 $3000$。',
     pitfall_summary: '忘了除以 $2$，就会把往返路程 $1500 \\times 4 = 6000\\text{ m}$ 当成水深。用回声、声呐、雷达或激光测距时，若给的是往返时间，就要用 $\\div 2$。',
-    core_understanding: '汽车对山崖鸣笛、声呐测海深、激光测地月距离，都要等信号返回。单程距离 $s = \\frac{1}{2}vt$。真空不能传声，所以测地月距离可以用激光，不能用超声波。',
+    core_understanding: '发射点和接收点重合，反射面静止，信号往返速度相同时，单程距离 $s = \\frac{1}{2}vt$。汽车驶向山崖时鸣笛，声音去、回的路程不同，不能直接平分。真空不能传声，所以测地月距离可以用激光，不能用超声波。',
     extension_tip: '人站在山崖前拍一下手，经过 $2\\text{ s}$ 听到回声（空气中声速约 $340\\text{ m/s}$），人离山崖有多远？（答：$340 \\times 2 \\div 2 = 340\\text{ m}$。）',
     math_check: { kind: 'rational_eval', expression: '(1500 * 4) / 2', expected: '3000' },
     verify: V_EXTRA,

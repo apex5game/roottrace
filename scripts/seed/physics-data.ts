@@ -1014,7 +1014,7 @@ export const PHYSICS_QUESTIONS: Question[] = [
     topic_id: 'phy.force-gravity-friction',
     role: 'practice',
     question_type: 'multi_choice',
-    prompt: '用弹簧测力计水平拉着木块在水平桌面上匀速滑动。下列做法中，能使木块受到的滑动摩擦力大小发生改变的有哪些？（多选）',
+    prompt: '用弹簧测力计水平拉着木块在水平桌面上匀速滑动。木块各面一样粗糙，毛巾比桌面粗糙。分别尝试下列做法，其中能使木块受到的滑动摩擦力大小发生改变的有哪些？（多选）',
     options: [
       { key: 'A', label: '在木块上再放一个砝码' },
       { key: 'B', label: '把木块由平放改为侧放（接触面积变小）', misconception: '以为接触面积越大，滑动摩擦力就越大。其实压力和粗糙程度不变，只改变接触面积，滑动摩擦力不变。' },

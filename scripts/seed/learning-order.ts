@@ -12,7 +12,7 @@
  */
 export const LEARNING_SEQUENCE: readonly string[] = [
   // ── 数学 · 小学 ──
-  // G1–G3：认识图形 → 加减 → 乘除 → 常见量 → 多位数乘除 → 分数小数初步 → 周长面积（三下）
+  // G1–G3：认识图形 → 加减 → 乘除 → 常见量 → 多位数乘除 → 分数小数初步 → 周长面积（三下）→ 统计表
   'geo.shapes-intro',
   'num.add-sub-within-100',
   'num.mul-table-div-remainder',
@@ -21,6 +21,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'num.multidigit-mul-div-1digit',
   'frac.intro-fractions-decimals',
   'geo.rect-perim-area',
+  'stat.classify-tables',
   // G4：四上（大数、角、平行与垂直）→ 四下（除数是两位数的除法、观察物体、运算律）
   'num.large-numbers-mul-2digit',
   'geo.angle-measure',
@@ -33,6 +34,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'geo.area-triangle-quad',
   'geo.motion-sym-trans-rot',
   'num.classic-models-chicken-tree',
+  'stat.possibility',
   'num.factors-primes',
   'frac.meaning',
   'frac.factors-lcm',

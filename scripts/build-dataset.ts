@@ -49,6 +49,7 @@ import { TOPIC_PACK as MATH_PRIM_SPACE_PACK } from './seed/math-prim-space-pack.
 import { TOPIC_PACK as MATH_PRIM_GEO1_PACK } from './seed/math-prim-geo1-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_GEO2_PACK } from './seed/math-prim-geo2-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_MODEL_STAT_PACK } from './seed/math-prim-model-stat-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_STAT_PROB_PACK } from './seed/math-prim-stat-prob-pack.ts';
 import { TOPIC_PACK as MATH_MID7_REAL_INEQ_PACK } from './seed/math-mid7-real-ineq-pack.ts';
 import { TOPIC_PACK as MATH_MID78_GEO_PACK } from './seed/math-mid78-geo-pack.ts';
 import { TOPIC_PACK as MATH_MID8_ALG_PACK } from './seed/math-mid8-alg-pack.ts';
@@ -146,6 +147,7 @@ const allPacks: SeedTopicPack[] = [
   MATH_PRIM_G56_MOTION_POS_PACK,
   MATH_PRIM_G6_NEG_PROP_PACK,
   MATH_PRIM_MODEL_STAT_PACK,
+  MATH_PRIM_STAT_PROB_PACK,
   MATH_MID7_REAL_INEQ_PACK,
   MATH_MID78_GEO_PACK,
   MATH_MID78_STAT_FUNC_PACK,

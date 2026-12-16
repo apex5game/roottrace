@@ -1220,7 +1220,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         '在一般三角形中，“两边及其中一边的对角分别相等（$\\text{SSA}$）”不能判定全等；但在两个直角三角形 $\\text{Rt}\\triangle ABC$ 和 $\\text{Rt}\\triangle DEF$ 中，已知 $\\angle C = \\angle F = 90^\\circ$，若斜边 $AB = DE$ 且一条直角边 $AC = DF$，则这两个直角三角形一定全等。这一直角三角形专有的全等判定定理用两个大写英文字母简记为______。',
       accepted_answers: ['HL', 'H.L.', 'H-L', '斜边、直角边', '斜边直角边'],
       case_sensitive: false,
-      placeholder: '填写两个大写英文字母简称（格式如：SAS）',
+      placeholder: '填写两个大写英文字母（格式如：XY）',
       misconception_hint: '斜边（Hypotenuse）首字母是 H，直角边（Leg）首字母是 L；注意 90° 不是斜边与直角边的夹角，所以不能写成 SAS，也不能写无效的 SSA。',
       solving_tip:
         '已知的是直角 $90^\\circ$ $+$ 斜边 $+$ 一条直角边。直角不是这两边的夹角，不能用 $\\text{SAS}$。想想斜边（$\\text{H}$）和直角边（$\\text{L}$）的英文首字母。',

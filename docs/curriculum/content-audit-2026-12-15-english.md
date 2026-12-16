@@ -34,3 +34,15 @@
 | `q.eng.indefinite-pronouns.5` | 如果剩下的苹果只有一部分是绿的，用 others 也合乎语法；标准答案默认剩下的全是绿的。建议题干写明“其余的都是”。 |
 | `q.eng.past-continuous-when-while.9` | 选项 C（While Dad watched...）在自然英语里也能成立，只是 B 更明确表达“正在进行”。建议调整 C 让答案唯一。 |
 | 情态动词推测题（`english-mid9-it-modals-pack.ts` 中关于物品归属的推断） | “Linda 生病在家”并不能逻辑上排除她把东西落在别处。解析已改为“说话人的判断”，题干可考虑补充条件。 |
+
+## 四、后续修正（2026-12-16）
+
+上表 5 处已逐一修正，答案字母均不变：
+
+| 位置 | 修正 |
+| :--- | :--- |
+| `q.eng.articles-demonstratives.9` | 第三步改为真正有错的“—What are those under the chair? —It is my new shoes.”（问句是复数 those，答句却用 It is），订正仍选 C（They are my new shoes.），解析与错因同步改写。 |
+| `q.eng.present-perfect.1` | 题干加上 So far（到目前为止），前半空只能用现在完成时，D（went; went）错得明确。 |
+| `q.eng.indefinite-pronouns.5` | 题干写明“篮子里的苹果只有红色和绿色两种”，剩下的 18 个全是绿的，必须用 the others。 |
+| `q.eng.past-continuous-when-while.9` | 选项 C 改为两个时态对调的 While Dad watched the news, the phone was suddenly ringing.，与正确答案 B 区分清楚。 |
+| `q.eng.modals-inference-polite.9` | 第 2 步把“确凿证据”改为“说话人作出判断的理由”，不再把“生病在家”说成逻辑上的绝对证明。 |

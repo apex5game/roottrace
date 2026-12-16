@@ -293,13 +293,13 @@ const QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'true_false',
     prompt:
-      '【判断正误】判断下面这句英文中 other 家族代词的用法是否**完全正确**：\n"There are twenty-four apples in the basket; six of them are red, and others are green."',
+      '【判断正误】判断下面这句英文中 other 家族代词的用法是否**完全正确**（篮子里的苹果只有红色和绿色两种）：\n"There are twenty-four apples in the basket; six of them are red, and others are green."',
     correct_boolean: false,
     misconception_hint:
       '24 个里去掉 6 个，还剩几个？要说其余全部是绿的，others 前面还要加什么？',
     solving_tip: '算算去掉红苹果后还剩几个，想想后半句是不是要把它们全说完。',
     explanation:
-      '①篮子里有 24 个苹果，其中 6 个是红的，还剩 18 个。\n②要说剩下的 18 个全是绿的，得用 the others，也就是 the other eighteen apples。\n③原句的 others 只表示“另一些”，没有说剩下的全是绿的。按题目要表达的意思，判断为错误。',
+      '①篮子里有 24 个苹果，其中 6 个是红的，还剩 18 个。\n②要说剩下的 18 个全是绿的，得用 the others，也就是 the other eighteen apples。\n③题目说了苹果只有红、绿两种，剩下的 18 个就全是绿的。原句的 others 只表示“另一些”，没说出“剩下的全部”，判断为错误。',
     pitfall_summary:
       '别以为知道总数，others 就自动表示剩下的全部。要把“其余全都”说清楚，还得加 the。',
     core_understanding:

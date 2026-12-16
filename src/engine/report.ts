@@ -157,7 +157,11 @@ export interface RootProgressItem {
   topicName: string;
 }
 
-/** How the root weaknesses found by an earlier report on the same entry look in a newer report. */
+/**
+ * How the root weaknesses found by an earlier report on the same entry look in a newer report.
+ * When the earlier run found no confirmed root (e.g. the child pressed "这题不会" on everything, which
+ * marks topics unstable rather than weak), the topics of its remediation steps are compared instead.
+ */
 export interface RootProgressComparison {
   previousReportId: string;
   previousGeneratedAtIso: string;
@@ -173,7 +177,14 @@ export function compareWithPreviousReport(
   previous: DiagnosticReport,
   current: DiagnosticReport,
 ): RootProgressComparison | null {
-  if (previous.entryTopicId !== current.entryTopicId || previous.rootWeakTopicIds.length === 0) {
+  if (previous.entryTopicId !== current.entryTopicId) {
+    return null;
+  }
+  const trackedIds =
+    previous.rootWeakTopicIds.length > 0
+      ? previous.rootWeakTopicIds
+      : [...new Set(previous.remediationSteps.map((s) => s.topicId))];
+  if (trackedIds.length === 0) {
     return null;
   }
   const masteredNow = new Set([...current.masteredTopicIds, ...current.inferredMasteredTopicIds]);
@@ -194,7 +205,7 @@ export function compareWithPreviousReport(
     remaining: [],
     unchecked: [],
   };
-  for (const id of previous.rootWeakTopicIds) {
+  for (const id of trackedIds) {
     const item = { topicId: id, topicName: nameOf(id) };
     // Mastering a later topic prunes its hard ancestors to inferred_mastered, so those count as fixed too.
     if (masteredNow.has(id)) {

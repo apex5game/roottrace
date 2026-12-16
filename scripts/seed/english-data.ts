@@ -149,7 +149,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'Are your grandparents live in the countryside? — No, they aren’t live there.',
         correct: 'Do your grandparents live in the countryside? — No, they don’t live there.',
-        analysis: 'live（居住）是实义动词，句中已经有了实义动词就不能再用 be 动词（Are / aren’t）提问或否定；主语 your grandparents 是复数，必须请助动词 Do 和 don’t 帮忙。',
+        analysis: 'live（居住）是实义动词，这里说的是平时住在哪里，用一般现在时，不能直接用 be 动词提问或否定；主语 your grandparents 是复数，必须请助动词 Do 和 don’t 帮忙。',
       },
       quick_checks: [
         {
@@ -532,7 +532,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         },
         {
           question: '“He left the room without ___ (say) goodbye.”为什么不能填 say 或 to say？',
-          answer: '句子已经有谓语 left，而且 without（没有）是介词，任何介词后面的动词都必须变成动名词 -ing 形式，所以只能填 saying。',
+          answer: '句子已经有谓语 left，而且 without（没有）是介词，这里跟在 without 后的动词要用 -ing 形式，所以只能填 saying。',
         },
       ],
     },
@@ -1716,7 +1716,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     role: 'practice',
     question_type: 'fill_blank',
     prompt: '把问句 “What did your sister buy?” 放进句子 I don’t know ______. 中，写出空格处的完整内容（不含句号）：',
-    accepted_answers: ['what your sister bought', 'what your sister bought.'],
+    accepted_answers: ['what your sister bought'],
     case_sensitive: false,
     placeholder: '输入空格处的内容',
     misconception_hint: '去掉 did 以后，buy 要变成什么形式？',

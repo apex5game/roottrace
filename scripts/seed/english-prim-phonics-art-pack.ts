@@ -455,7 +455,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label: 'an; an; a; an',
-        misconception: '以为两个 u 的读音一样。umbrella 以 /ʌ/ 开头，useful 以 /j/ 开头。',
+        misconception: '把两个词前的 a 和 an 用反了。umbrella 以 /ʌ/ 开头，useful 以 /j/ 开头。',
       },
       {
         key: 'D',

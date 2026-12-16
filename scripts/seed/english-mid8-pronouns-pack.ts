@@ -42,7 +42,7 @@ const TOPICS: Topic[] = [
         "请孩子翻译两句：“没什么有趣的事”（nothing interesting）和“我的两只手都不脏”（Neither of my hands is dirty.）。能把 interesting 放在 nothing 后面，并说出“一共两只手，所以用 neither 表示两只都不脏”，这节的难点就掌握了。",
       worked_example: {
         problem:
-          '用括号内恰当的词或词组填空：① —Would you like ______ (something / anything) warm to drink? —Yes, hot milk, please. ② Listen! Everyone in the hall ______ (is / are) cheering for the winners. ③ Lin Tao held two tickets: ______ (one / another) was for himself, and ______ (the other / others) was for his grandpa.',
+          '用括号内恰当的词或词组填空：①（热情招待客人，希望对方接受）—Would you like ______ (something / anything) warm to drink? —Yes, hot milk, please. ② Listen! Everyone in the hall ______ (is / are) cheering for the winners. ③ Lin Tao held two tickets: ______ (one / another) was for himself, and ______ (the other / others) was for his grandpa.',
         walkthrough: [
           '第一步：对方在请人喝点热饮，期待对方接受，用 something。warm 放在它后面。',
           '第二步：Everyone 指每个人。即使大厅里人很多，动词也按单数用，填 is。',
@@ -105,7 +105,7 @@ const TOPICS: Topic[] = [
         "和孩子玩个角色扮演：对一个人说“请随便吃水果”怎么说？（Help yourself to some fruit.）对好几个人说呢？（Help yourselves to some fruit.）再问“他自学游泳”里的“他自己”怎么拼（himself，不是 hisself）。都说对就过关了。",
       worked_example: {
         problem:
-          '用括号内代词的恰当形式填空：① Grandpa taught ______ (he) how to edit short videos on the phone. ② "Kids, please help ______ (you) to some fresh strawberries!" Aunt Mei said warmly. ③ My baby sister is too young to dress ______ (she), so Mom dresses ______ (she) every morning.',
+          '用括号内代词的恰当形式填空：①（爷爷自学）Grandpa taught ______ (he) how to edit short videos on the phone. ② "Kids, please help ______ (you) to some fresh strawberries!" Aunt Mei said warmly. ③ My baby sister is too young to dress ______ (she), so Mom dresses ______ (she) every morning.',
         walkthrough: [
           '第一步：爷爷自己学剪视频，teach oneself 表示自学。he 对应 himself。',
           '第二步：Kids 是在招呼好几个孩子。请大家吃草莓，help 后用 yourselves。',
@@ -167,7 +167,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'C',
         label: 'something unusual; look',
-        misconception: '把普通询问当成邀请用了 something，又把 Everything 当成复数写了 look。',
+        misconception: '怀疑有异常时可以问 something unusual，但 Everything 后要用 looks。',
       },
       {
         key: 'D',

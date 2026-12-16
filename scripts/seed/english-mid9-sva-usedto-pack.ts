@@ -40,7 +40,7 @@ const TOPICS: Topic[] = [
           '第一步：找出三句话里要留意的词，分别是 neither...nor、together with 和 the number of。',
           '第二步：第①句看最近的 Lin Tao。第②句先不读 together with 引出的部分，看 Miss Zhao。第③句说的是公交车的数量，看 number。三个都是单数。',
           '第三步：第①句有 yet 和 watched，用现在完成时，填 has。第②句有 now 和 tidying，填 is。第③句的 every year 表示每年都这样，填 grows。',
-          '第四步：换个说法试试。第②句改成 Both Miss Zhao and three student volunteers，就填 are。第③句改成 A number of electric buses，就填 grow。',
+          '第四步：换个说法试试。第②句改成 Both Miss Zhao and three student volunteers，就填 are。第③句换成 A number of electric buses run on this road.（这条路上有许多电动公交车在行驶。）主语是许多辆车，用 run。',
         ],
         answer: '① has　② is　③ grows',
       },
@@ -214,7 +214,7 @@ const QUESTIONS: Question[] = [
     topic_id: 'eng.subject-verb-agreement',
     role: 'practice',
     question_type: 'fill_blank',
-    prompt: '用 be 动词的一般现在时正确形式填空（限填一词）：\n—Excuse me, ______ there a post office and two bookstores on Green Street?\n—Yes, walk straight for five minutes and you will see them.',
+    prompt: '按就近原则，用 be 动词的一般现在时正确形式填空（限填一词）：\n—Excuse me, ______ there a post office and two bookstores on Green Street?\n—Yes, walk straight for five minutes and you will see them.',
     accepted_answers: ['is'],
     case_sensitive: false,
     placeholder: '请填写 am / is / are 中的一个',
@@ -738,7 +738,7 @@ const QUESTIONS: Question[] = [
     steps: [
       {
         id: 'step1',
-        label: '第一步（分析第①空主语与语境）：第①句 used 前面有系动词 is，主语 This medical robot 是无生命的医疗设备，句意为“这台医疗机器人被用来在病房送药”。',
+        label: '第一步（分析第①空主语与语境）：第①句 used 前面有助动词 is，主语 This medical robot 是无生命的医疗设备，句意为“这台医疗机器人被用来在病房送药”。',
       },
       {
         id: 'step2',
@@ -766,7 +766,7 @@ const QUESTIONS: Question[] = [
       },
       {
         key: 'C',
-        label: '表达“机器人被用来送药”不能保留系动词 is，必须把原句改成 used to deliver medicine。',
+        label: '表达“机器人被用来送药”不能保留助动词 is，必须把原句改成 used to deliver medicine。',
         misconception: '去掉 is 就变成机器人过去常送药。原句说的是现在的用途，所以要保留 is。',
       },
       {

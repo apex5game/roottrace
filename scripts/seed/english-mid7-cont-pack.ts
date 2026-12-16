@@ -501,7 +501,7 @@ const QUESTIONS: Question[] = [
     role: 'primary',
     question_type: 'choice',
     prompt:
-      '单项选择：— Would you like ______ fresh orange juice? And would you like ______ table tennis with us later?\n— Yes, please. And I’d love ______!',
+      '主人热情地请客人喝果汁，希望对方接受。选出最合适的一项：— Would you like ______ fresh orange juice? And would you like ______ table tennis with us later?\n— Yes, please. And I’d love ______!',
     options: [
       {
         key: 'A',

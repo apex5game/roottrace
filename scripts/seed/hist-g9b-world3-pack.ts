@@ -209,7 +209,7 @@ const DEPENDENCIES: Dependency[] = [
     from: 'hist.industrial-rev-capitalism-expansion',
     to: 'hist.world-wars-interwar-order',
     strength: 'soft',
-    reason: '比较第二次工业革命后英德工业实力的变化和两国占有的殖民地，理解列强为什么要求重新瓜分世界。',
+    reason: '先分清巴黎公社建立无产阶级政权的尝试，再比较俄国十月革命建立苏维埃政权的历史意义。',
     verify: V,
   },
   {

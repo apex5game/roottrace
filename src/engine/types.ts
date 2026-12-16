@@ -7,7 +7,6 @@ import type {
   StudyGuide,
   SubjectId,
   VerifyMetadata,
-  VerifyStatus,
 } from '../schema/index.ts';
 
 export interface DiagnosticConfig {
@@ -17,8 +16,6 @@ export interface DiagnosticConfig {
   maxDurationSec: number;
   /** Minimum response time in ms; faster correct answers are flagged as rapid guesses (no pruning) */
   minResponseMs: number;
-  /** When true, only `teacher_signed` nodes/edges/questions may enter diagnosis */
-  strictSignedOnly: boolean;
   /** Enable topological midpoint cut-point jumping when unvisited hard chain depth > 4 */
   enableAnchorJump: boolean;
   /** Probe direct soft prerequisites as non-binding hints once hard roots are localized */
@@ -187,11 +184,6 @@ export interface DiagnosticReport {
   entryTopicName: string;
   terminationReason: TerminationReason;
   isCompleteLocalization: boolean;
-  trustSummary: {
-    lowestTierUsed: VerifyStatus;
-    signedCount: number;
-    blindSolvedCount: number;
-  };
   headline: string;
   summaryDetail: string;
   rootWeakTopicIds: string[];

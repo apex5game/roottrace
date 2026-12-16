@@ -1,8 +1,8 @@
 import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 物理教研组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 物理教研组（逐题确认）',
   date: '2026-12-05',
 };
 
@@ -676,7 +676,7 @@ export const PHYSICS_DEPENDENCIES: Dependency[] = [
     to: 'phy.electric-power',
     strength: 'soft',
     reason: '功率时间单位 h/min↔s 与倍率词头 kW↔W 换算是电能与电功率计算的基础',
-    verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
+    verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
   },
 ];
 

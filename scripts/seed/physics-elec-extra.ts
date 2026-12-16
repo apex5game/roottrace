@@ -2,8 +2,8 @@ import type { Question, QuestionDeepExplanation, VerifyMetadata } from '../../sr
 import type { SeedSliceExpansion } from './validate-slice.ts';
 
 const V_EXTRA: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 物理教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 物理教研扩充组（逐题确认）',
   date: '2026-12-07',
 };
 

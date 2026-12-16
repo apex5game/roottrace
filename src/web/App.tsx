@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import {
   BookOpenCheck,
-  ClipboardCheck,
+  MessageSquareWarning,
   Compass,
   FileSpreadsheet,
   Lock,
@@ -46,9 +46,9 @@ import { HomeView } from './components/HomeView.tsx';
 import { QuizView } from './components/QuizView.tsx';
 import { ReportCardView } from './components/ReportCardView.tsx';
 import { StudyCenterView } from './components/StudyCenterView.tsx';
-import { WorkbenchView } from './components/WorkbenchView.tsx';
+import { FeedbackView } from './components/FeedbackView.tsx';
 
-type ActiveRoute = 'home' | 'quiz' | 'report' | 'study' | 'explorer' | 'workbench';
+type ActiveRoute = 'home' | 'quiz' | 'report' | 'study' | 'explorer' | 'feedback';
 
 const topicCountBySubject: Record<SubjectId, number> = {
   math: 0,
@@ -312,15 +312,15 @@ export const App: React.FC = () => {
 
             <button
               type="button"
-              onClick={() => setRoute('workbench')}
+              onClick={() => setRoute('feedback')}
               className={`inline-flex shrink-0 items-center gap-1 rounded-xl border border-stone-300 px-2.5 whitespace-nowrap py-1.5 text-xs font-medium transition ${
-                route === 'workbench'
+                route === 'feedback'
                   ? 'border-teal-900 bg-teal-900 text-white'
                   : 'bg-white text-slate-600 hover:bg-stone-50'
               }`}
             >
-              <ClipboardCheck className="h-3.5 w-3.5" />
-              老师审题入口
+              <MessageSquareWarning className="h-3.5 w-3.5" />
+              错题反馈
             </button>
           </nav>
         </div>
@@ -411,7 +411,7 @@ export const App: React.FC = () => {
           />
         )}
 
-        {route === 'workbench' && <WorkbenchView />}
+        {route === 'feedback' && <FeedbackView />}
       </main>
 
       {/* Friendly Footer */}

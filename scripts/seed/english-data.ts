@@ -1,8 +1,8 @@
 import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 英语教研组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 英语教研组（逐题确认）',
   date: '2026-12-05',
 };
 
@@ -774,11 +774,11 @@ export const ENGLISH_DEPENDENCIES: Dependency[] = [
   { from: 'eng.sentence-skeleton', to: 'eng.relative-clause', strength: 'hard', reason: '选准定语从句关系代词（who/which/whose）必须先分析从句内部缺主语、宾语还是定语成分', verify: V },
   { from: 'eng.pronouns-cases', to: 'eng.relative-clause', strength: 'hard', reason: '关系代词本质就是代替先行词在从句中充当主格、宾格或所有格（whose 对应物主代词）', verify: V },
   { from: 'eng.nouns-count-plural', to: 'eng.relative-clause', strength: 'soft', reason: '关系代词作从句主语时，从句谓语动词单复数必须与前面先行词的单复数保持一致', verify: V },
-  { from: 'eng.pronouns-cases', to: 'eng.present-simple-3sg', strength: 'soft', reason: '辨认第三人称单数代词（he/she/it）与复数代词（they/we）是一般现在时动词是否加三单词尾的前提', verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
-  { from: 'eng.present-simple-3sg', to: 'eng.past-simple-irregular', strength: 'soft', reason: '结合时间状语与三单主语（如 She read / cut 未加 -s）区分一般现在时与一般过去时', verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
-  { from: 'eng.future-and-modals', to: 'eng.wh-question-order', strength: 'soft', reason: '含 will 或情态动词 can 的特殊疑问句转陈述语序需将助动词/情态动词移回主语之后', verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
-  { from: 'eng.future-and-modals', to: 'eng.passive-voice', strength: 'soft', reason: '一般将来时被动语态（will be done）与含情态动词的被动语态（must/should/can be done）直接依赖将来时与情态动词结构', verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
-  { from: 'eng.non-finite-verbs', to: 'eng.passive-voice', strength: 'soft', reason: '使役动词与感官动词（make/see sb do）变被动语态时必须还原不定式符号 to（be made to do）', verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
+  { from: 'eng.pronouns-cases', to: 'eng.present-simple-3sg', strength: 'soft', reason: '辨认第三人称单数代词（he/she/it）与复数代词（they/we）是一般现在时动词是否加三单词尾的前提', verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
+  { from: 'eng.present-simple-3sg', to: 'eng.past-simple-irregular', strength: 'soft', reason: '结合时间状语与三单主语（如 She read / cut 未加 -s）区分一般现在时与一般过去时', verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
+  { from: 'eng.future-and-modals', to: 'eng.wh-question-order', strength: 'soft', reason: '含 will 或情态动词 can 的特殊疑问句转陈述语序需将助动词/情态动词移回主语之后', verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
+  { from: 'eng.future-and-modals', to: 'eng.passive-voice', strength: 'soft', reason: '一般将来时被动语态（will be done）与含情态动词的被动语态（must/should/can be done）直接依赖将来时与情态动词结构', verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
+  { from: 'eng.non-finite-verbs', to: 'eng.passive-voice', strength: 'soft', reason: '使役动词与感官动词（make/see sb do）变被动语态时必须还原不定式符号 to（be made to do）', verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' } },
 ];
 
 export const ENGLISH_QUESTIONS: Question[] = [

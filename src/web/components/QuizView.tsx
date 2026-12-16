@@ -323,7 +323,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                 rel="noreferrer"
                 className="inline-flex items-center gap-1 rounded-lg border border-amber-400 bg-white px-3 py-1.5 font-medium text-amber-900 hover:bg-amber-100/50"
               >
-                反馈给题库老师
+                反馈这道题
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>

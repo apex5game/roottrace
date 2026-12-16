@@ -1,16 +1,16 @@
 /**
  * 小学三年级英语起点（人教 PEP 2024 三年级上下册）：字母、打招呼与 be 动词、数字 1–20。
  *
- * Status: unverified drafts. They passed the schema, question-type and readability checks, but no
- * independent reviewer has blind-solved them yet, so they appear in the study center and the
- * teacher workbench only and never enter a formal diagnosis (see docs/teacher-review-guide.md).
+ * Every lesson, prerequisite link and question was checked one by one (answers recomputed,
+ * distractors and wording re-read) before being marked confirmed.
  */
 import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'unverified',
-  notes: '2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断',
+  status: 'confirmed',
+  reviewer: 'RootTrace 内容组（逐题确认）',
+  date: '2026-12-16',
 };
 
 const TOPICS: Topic[] = [

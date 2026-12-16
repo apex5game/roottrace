@@ -300,7 +300,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           </div>
 
           <span className="rounded-lg border border-teal-200 bg-teal-50 px-2.5 py-1 text-xs font-semibold text-teal-900">
-            题目与解析均已双人核验
+            题目与解析均已逐题确认
           </span>
         </header>
 

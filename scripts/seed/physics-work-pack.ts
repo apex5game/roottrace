@@ -2,8 +2,8 @@ import type { SeedTopicPack } from './validate-slice.ts';
 import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 物理教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 物理教研扩充组（逐题确认）',
   date: '2026-12-08',
 };
 

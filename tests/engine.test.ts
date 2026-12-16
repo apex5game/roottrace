@@ -138,7 +138,7 @@ function runSimulatedStudent(
   latentRootIds: string[],
   exposure: QuestionExposure = {},
 ) {
-  const graph = buildIndexedGraph(dataset, false);
+  const graph = buildIndexedGraph(dataset);
   const brokenTopics = new Set<string>(latentRootIds);
   for (const tId of graph.topics.keys()) {
     const ancs = getProperHardAncestors(graph, tId);
@@ -381,7 +381,7 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
 
 describe('Re-diagnosis question rotation & remediation loop', () => {
   const dataset = loadRealDataset();
-  const graph = buildIndexedGraph(dataset, false);
+  const graph = buildIndexedGraph(dataset);
   const exposureOf = (ids: string[]): Record<string, number> =>
     Object.fromEntries(ids.map((id) => [id, 1]));
 
@@ -510,40 +510,51 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
   });
 });
 
-describe('Unreviewed draft topics', () => {
-  const dataset = loadRealDataset();
-  const drafts = dataset.topics.filter((t) => t.verify.status === 'unverified');
+describe('Unconfirmed drafts', () => {
+  const real = loadRealDataset();
 
-  it('stay out of formal diagnosis: not an entry, not in the graph, no edges used', () => {
-    expect(drafts.length).toBeGreaterThan(0);
-    const graph = buildIndexedGraph(dataset, false);
-    for (const t of drafts) {
-      expect(() => createDiagnosticSession(dataset, t.id), t.id).toThrow(/not eligible/);
-      expect(graph.topics.has(t.id), t.id).toBe(false);
-      expect(graph.questionsByTopic.has(t.id), t.id).toBe(false);
-      for (const q of dataset.questions.filter((x) => x.topic_id === t.id)) {
-        expect(q.verify.status, q.id).toBe('unverified');
+  it('the shipped data has every topic, link and question confirmed', () => {
+    for (const t of real.topics) expect(t.verify.status, t.id).toBe('confirmed');
+    for (const d of real.dependencies) expect(d.verify.status, `${d.from} -> ${d.to}`).toBe('confirmed');
+    for (const q of real.questions) expect(q.verify.status, q.id).toBe('confirmed');
+  });
+
+  // A future draft pack ships as `unverified` until it is checked question by question.
+  const DRAFT = { status: 'unverified' as const, notes: 'test draft' };
+  const draftTopicId = 'eng.letters-case-sounds';
+  const draftExtraTopicId = 'geo.similar-triangles';
+  const draftExtraId = 'q.geo.similar-triangles.10';
+  const dataset: RootTraceDataset = {
+    ...real,
+    topics: real.topics.map((t) => (t.id === draftTopicId ? { ...t, verify: DRAFT } : t)),
+    dependencies: real.dependencies.map((d) =>
+      d.from === draftTopicId || d.to === draftTopicId ? { ...d, verify: DRAFT } : d,
+    ),
+    questions: real.questions.map((q) =>
+      q.topic_id === draftTopicId || q.id === draftExtraId ? { ...q, verify: DRAFT } : q,
+    ),
+  };
+
+  it('a draft topic stays out of formal diagnosis: not an entry, not in the graph', () => {
+    const graph = buildIndexedGraph(dataset);
+    expect(() => createDiagnosticSession(dataset, draftTopicId)).toThrow(/not eligible/);
+    expect(graph.topics.has(draftTopicId)).toBe(false);
+    expect(graph.questionsByTopic.has(draftTopicId)).toBe(false);
+    for (const deps of [...graph.incomingHard.values(), ...graph.incomingSoft.values()]) {
+      for (const d of deps) {
+        expect(d.from).not.toBe(draftTopicId);
+        expect(d.to).not.toBe(draftTopicId);
       }
-    }
-    const draftIds = new Set(drafts.map((t) => t.id));
-    for (const d of dataset.dependencies.filter((x) => draftIds.has(x.from) || draftIds.has(x.to))) {
-      expect(d.verify.status, `${d.from} -> ${d.to}`).toBe('unverified');
     }
   });
 
-  it('draft practice questions inside reviewed topics never reach a diagnosis or a retest', () => {
-    const draftExtras = dataset.questions.filter(
-      (q) => q.verify.status === 'unverified' && !drafts.some((t) => t.id === q.topic_id),
-    );
-    expect(draftExtras.length).toBeGreaterThan(0);
-    const graph = buildIndexedGraph(dataset, false);
-    for (const q of draftExtras) {
-      expect(q.role, q.id).toBe('practice');
-      const pair = graph.questionsByTopic.get(q.topic_id);
-      expect(pair, q.topic_id).toBeDefined();
-      const served = [pair!.primary, pair!.confirm, ...pair!.extras].map((x) => x.id);
-      expect(served, q.id).not.toContain(q.id);
-    }
+  it('a draft practice question inside a confirmed topic never reaches a diagnosis or a retest', () => {
+    const graph = buildIndexedGraph(dataset);
+    const pair = graph.questionsByTopic.get(draftExtraTopicId);
+    expect(pair).toBeDefined();
+    const served = [pair!.primary, pair!.confirm, ...pair!.extras].map((x) => x.id);
+    expect(served).not.toContain(draftExtraId);
+    expect(served.length).toBeGreaterThanOrEqual(9);
   });
 });
 
@@ -570,7 +581,7 @@ describe('Per-subject lazy question bank', () => {
   });
 
   it('loads every subject a diagnosis can reach, so the engine graph is never truncated', () => {
-    for (const entry of dataset.topics.filter((t) => isVerifyEligible(t.verify.status, false))) {
+    for (const entry of dataset.topics.filter((t) => isVerifyEligible(t.verify.status))) {
       const subjects = new Set(subjectsForDiagnosis(entry.id));
       expect(subjects.has(entry.subject)).toBe(true);
       const partial: RootTraceDataset = {
@@ -734,7 +745,7 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 223 topics, 2219 total incl. 5 draft extras) with full 5-dimension deep explanations', () => {
+  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 223 topics, 2219 total) with full 5-dimension deep explanations', () => {
     expect(dataset.topics).toHaveLength(223);
     expect(dataset.questions).toHaveLength(2219);
 
@@ -742,8 +753,8 @@ describe('Answer-form grading details', () => {
     for (const topic of dataset.topics) {
       const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
       const expected = expanded.has(topic.subject) ? 12 : 9;
-      // Draft extras (unverified practice questions in a reviewed topic) come on top of the base set.
-      const base = topicQs.filter((q) => topic.verify.status === 'unverified' || q.verify.status !== 'unverified');
+      // A few topics carry extra practice questions added for coverage gaps (ids .10 and up).
+      const base = topicQs.filter((q) => Number(q.id.split('.').pop()) <= expected);
       expect(base.length, `Expected ${expected} questions on ${topic.id}`).toBe(expected);
     }
 

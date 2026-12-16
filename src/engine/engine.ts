@@ -27,7 +27,6 @@ export const DEFAULT_DIAGNOSTIC_CONFIG: DiagnosticConfig = {
   maxQuestions: 24,
   maxDurationSec: 720,
   minResponseMs: 2500,
-  strictSignedOnly: false,
   enableAnchorJump: true,
   probeSoftWhenRooted: true,
 };
@@ -458,7 +457,7 @@ export function createDiagnosticSession(
     ...partialConfig,
   };
 
-  const graph = buildIndexedGraph(dataset, config.strictSignedOnly);
+  const graph = buildIndexedGraph(dataset);
   const entryTopic = graph.topics.get(entryTopicId);
   if (!entryTopic) {
     const rawTopic = dataset.topics.find((t) => t.id === entryTopicId);
@@ -534,7 +533,7 @@ export function submitDiagnosticAnswer(
     return session;
   }
 
-  const graph = buildIndexedGraph(dataset, session.config.strictSignedOnly);
+  const graph = buildIndexedGraph(dataset);
   const question = dataset.questions.find((q) => q.id === session.currentQuestionId);
   if (!question) {
     throw new Error(`Current question "${session.currentQuestionId}" not found in dataset`);

@@ -1,7 +1,6 @@
 import type {
   Question,
   RootTraceDataset,
-  VerifyStatus,
 } from '../schema/index.ts';
 import { getMinimalWeakFrontier } from './engine.ts';
 import {
@@ -224,7 +223,7 @@ export function buildDiagnosticReport(
   session: DiagnosticSession,
   generatedAtIso: string = new Date().toISOString(),
 ): DiagnosticReport {
-  const graph = buildIndexedGraph(dataset, session.config.strictSignedOnly);
+  const graph = buildIndexedGraph(dataset);
   const entryTopic = graph.topics.get(session.entryTopicId);
   if (!entryTopic) {
     throw new Error(`Entry topic "${session.entryTopicId}" missing from eligible graph`);
@@ -347,22 +346,6 @@ export function buildDiagnosticReport(
           verify: dep.verify,
         });
       }
-    }
-  }
-
-  let signedCount = 0;
-  let blindSolvedCount = 0;
-  let lowestTierUsed: VerifyStatus = 'teacher_signed';
-  for (const n of traceNodes) {
-    if (n.verify.status === 'teacher_signed') {
-      signedCount += 1;
-    } else if (n.verify.status === 'blind_solved') {
-      blindSolvedCount += 1;
-      if (lowestTierUsed === 'teacher_signed') {
-        lowestTierUsed = 'blind_solved';
-      }
-    } else {
-      lowestTierUsed = 'unverified';
     }
   }
 
@@ -550,11 +533,6 @@ export function buildDiagnosticReport(
     entryTopicName: entryTopic.name,
     terminationReason,
     isCompleteLocalization,
-    trustSummary: {
-      lowestTierUsed,
-      signedCount,
-      blindSolvedCount,
-    },
     headline,
     summaryDetail,
     rootWeakTopicIds: effectiveRoots,

@@ -283,7 +283,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                 <ul className="mt-3 divide-y divide-stone-100">
                   {modTopics.map((topic: Topic) => {
-                    const eligible = isVerifyEligible(topic.verify.status, false);
+                    const eligible = isVerifyEligible(topic.verify.status);
 
                     return (
                       <li
@@ -319,7 +319,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                             </button>
                           ) : (
                             <span
-                              title="这一节的题目还在等老师审核，审核通过后才能用来测试；现在可以先看讲义和题目"
+                              title="这一节的题目还在逐题确认，确认后才能用来测试；现在可以先看讲义和题目"
                               className="rounded-lg border border-slate-300 bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-slate-600"
                             >
                               {VERIFY_STATUS_META[topic.verify.status].shortLabel} · 暂不能测

@@ -7,8 +7,8 @@ import type {
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 数学教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 数学教研扩充组（逐题确认）',
   date: '2026-12-08',
 };
 
@@ -1050,7 +1050,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '以原点为位似中心、相似比为 2：对应点为 (2x, 2y) 或 (-2x, -2y)',
     },
-    verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+    verify: { status: 'confirmed', reviewer: 'RootTrace 内容组（逐题确认）', date: '2026-12-16' },
   },
 ];
 

@@ -20,6 +20,12 @@ test('the feedback page opens a pre-filled GitHub issue for a question', async (
 
   // Markdown bold in prompts renders as bold, never as literal asterisks.
   expect(await page.locator('main').innerText()).not.toContain('**');
+
+  // Lessons load a few at a time so phones are not handed a whole module at once.
+  const lessonLinks = page.getByRole('link', { name: /反馈这一节/ });
+  const before = await lessonLinks.count();
+  await page.getByRole('button', { name: /^再显示 \d+ 节/ }).click();
+  await expect(lessonLinks).toHaveCount(before + 3);
 });
 
 test('explanation cards elsewhere carry a feedback link to the question', async ({ page }) => {

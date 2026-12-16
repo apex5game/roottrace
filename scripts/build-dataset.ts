@@ -77,6 +77,7 @@ import { TOPIC_PACK as PHY_HEAT9_ENGINE_PACK } from './seed/physics-heat9-engine
 import { TOPIC_PACK as PHY_ELEC9_CHARGE_EXP_PACK } from './seed/physics-elec9-charge-exp-pack.ts';
 import { TOPIC_PACK as PHY_MAG9_MODERN_PACK } from './seed/physics-mag9-modern-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G12_BASE_PACK } from './seed/math-prim-g12-base-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G24_BRIDGE_PACK } from './seed/math-prim-g24-bridge-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G34_MULTIDIGIT_PACK } from './seed/math-prim-g34-multidigit-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G3_UNITS_FRAC_PACK } from './seed/math-prim-g3-units-frac-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G56_MOTION_POS_PACK } from './seed/math-prim-g56-motion-pos-pack.ts';
@@ -133,6 +134,7 @@ const checkOnly = process.argv.includes('--check');
 const allPacks: SeedTopicPack[] = [
   // Mathematics packs (22)
   MATH_PRIM_G12_BASE_PACK,
+  MATH_PRIM_G24_BRIDGE_PACK,
   MATH_PRIM_G34_MULTIDIGIT_PACK,
   MATH_PRIM_G3_UNITS_FRAC_PACK,
   MATH_PRIM_OPS_PACK,

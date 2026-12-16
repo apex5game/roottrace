@@ -54,7 +54,7 @@ test('diagnose → report card → step retests → retest shows new questions a
   const firstRetestId = (await step1.getAttribute('data-question-id'))!;
   seen.add(firstRetestId);
   const firstRetest = questionById(firstRetestId);
-  expect(firstRetest.question_type).toBe('choice');
+  expect(ANSWERABLE_TYPES.has(firstRetest.question_type), firstRetest.question_type).toBe(true);
   await fillAnswer(step1, firstRetest, false);
   await step1.getByRole('button', { name: '提交，看看过没过关' }).click();
   await expect(step1.getByText('这次还没过关，没关系。')).toBeVisible();

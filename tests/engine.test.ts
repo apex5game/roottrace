@@ -44,6 +44,7 @@ import {
   getCurrentQuestion,
   getProperHardAncestors,
   selectDiagnosticQuestions,
+  selectRetestQuestions,
   submitDiagnosticAnswer,
   type AnswerSubmission,
   type QuestionExposure,
@@ -382,6 +383,32 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
   const graph = buildIndexedGraph(dataset, false);
   const exposureOf = (ids: string[]): Record<string, number> =>
     Object.fromEntries(ids.map((id) => [id, 1]));
+
+  it('rotates the marked diagnostic parallels in first and keeps them out of report-card retests', () => {
+    let checked = 0;
+    for (const [topicId, pair] of graph.questionsByTopic) {
+      const pP = pair.extras.find((q) => q.diagnostic_parallel_of === 'primary');
+      const pC = pair.extras.find((q) => q.diagnostic_parallel_of === 'confirm');
+      if (!pP || !pC) continue;
+      checked += 1;
+      const pairIds = [pair.primary.id, pair.confirm.id];
+      const [c, d] = selectDiagnosticQuestions(pair, exposureOf(pairIds));
+      expect([c.id, d.id], topicId).toEqual([pP.id, pC.id]);
+
+      const { retest, alternates } = selectRetestQuestions(pair, new Set(pairIds), {}, 2);
+      const nonParallelFresh = pair.extras.filter((q) => q.diagnostic_parallel_of === undefined);
+      if (nonParallelFresh.length >= 3) {
+        for (const q of [retest, ...alternates]) {
+          expect(q.diagnostic_parallel_of, `${topicId}: retest used parallel ${q.id}`).toBeUndefined();
+        }
+      }
+      // After the report-card retests were answered, re-diagnosis still gets the parallels.
+      const seen = exposureOf([...pairIds, retest.id, ...alternates.map((q) => q.id)]);
+      const [e, f] = selectDiagnosticQuestions(pair, seen);
+      expect([e.id, f.id], topicId).toEqual([pP.id, pC.id]);
+    }
+    expect(checked).toBeGreaterThan(0);
+  });
 
   it('uses the curated primary/confirm pair when nothing has been seen, and unseen non-true/false questions after', () => {
     for (const [topicId, pair] of graph.questionsByTopic) {

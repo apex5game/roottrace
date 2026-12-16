@@ -340,6 +340,13 @@ const BaseQuestionFields = {
   extension_tip: z.string().min(8).optional(),
   math_check: MathCheckSchema,
   verify: VerifyMetadataSchema,
+  /**
+   * Set on a practice question that probes the same skill as the topic's `primary` (or `confirm`)
+   * question at the same or lower difficulty. Re-diagnosis rotates these in first, so a child
+   * retested on a fixed root gets a fair parallel question rather than a harder practice item.
+   * Maintained in scripts/seed/diagnostic-parallels.ts.
+   */
+  diagnostic_parallel_of: z.enum(['primary', 'confirm']).optional(),
 };
 
 export interface QuestionDeepExplanation {

@@ -1919,7 +1919,7 @@
         "key": "B",
         "label": "第一步就错了，应订正为 $3\\text{ 米} = 30\\text{ 厘米}$，$1\\text{ 米 } 6\\text{ 厘米} = 16\\text{ 厘米}$，还剩 $14$ 厘米",
         "math_value": "14",
-        "misconception": "把“米到分米进率 $10$”错套在“米到厘米”（进率应为 $100$）上，两步换算同时缩小成了十分之一"
+        "misconception": "两次都把 $1$ 米当成 $10$ 厘米，把 $3$ 米算成 $30$ 厘米，把 $1$ 米 $6$ 厘米算成 $10 + 6 = 16$ 厘米"
       },
       {
         "key": "C",
@@ -3790,7 +3790,7 @@
       },
       {
         "id": "s2",
-        "label": "用整十估算 $250 \\times 35 = 8750$（量级吻合）及个位尾数 $8 \\times 5 = 40$（末位为 $0$）复核得数 $8680$ 无误"
+        "label": "用 $250 \\times 35 = 8750$ 减去多算的 $2 \\times 35 = 70$，核对得数 $8750 - 70 = 8680$"
       },
       {
         "id": "s3",
@@ -3807,9 +3807,9 @@
       "s4",
       "s2"
     ],
-    "misconception_hint": "先用个位上的数乘，末位对准个位 $\\rightarrow$ 再用十位上的数乘，末位对准十位 $\\rightarrow$ 把两行的积按数位对齐相加 $\\rightarrow$ 估一估，再检查个位。",
-    "solving_tip": "按竖式从上往下看。先用个位的 $5$ 乘 $248$（s3），再用十位的 $3$ 乘 $248$，末位对准十位（s1）。画横线，把两行加起来（s4），最后估算检查（s2）。",
-    "explanation": "①用乘数 $35$ 个位上的 $5$ 去乘 $248$，$248 \\times 5 = 1240$，积的末位 $0$ 与个位对齐，对应步骤 s3。\n②用乘数 $35$ 十位上的 $3$ 去乘 $248$，$248 \\times 3 = 744$，因为表示 $744$ 个十（$7440$），末位 $4$ 必须对准十位，对应步骤 s1。\n③将两层乘积按数位对齐相加 $1240 + 7440 = 8680$，对应步骤 s4。\n④$248$ 略小于 $250$，积 $8680$ 略小于 $250 \\times 35 = 8750$ 且个位为 $0$，对应步骤 s2。正确顺序为 s3 $\\rightarrow$ s1 $\\rightarrow$ s4 $\\rightarrow$ s2。",
+    "misconception_hint": "先用个位上的数乘，末位对准个位 $\\rightarrow$ 再用十位上的数乘，末位对准十位 $\\rightarrow$ 把两行的积按数位对齐相加 $\\rightarrow$ 换个算法验算。",
+    "solving_tip": "按竖式从上往下看。先用个位的 $5$ 乘 $248$（s3），再用十位的 $3$ 乘 $248$，末位对准十位（s1）。画横线，把两行加起来（s4），最后换个算法验算（s2）。",
+    "explanation": "①用乘数 $35$ 个位上的 $5$ 去乘 $248$，$248 \\times 5 = 1240$，积的末位 $0$ 与个位对齐，对应步骤 s3。\n②用乘数 $35$ 十位上的 $3$ 去乘 $248$，$248 \\times 3 = 744$，因为表示 $744$ 个十（$7440$），末位 $4$ 必须对准十位，对应步骤 s1。\n③将两层乘积按数位对齐相加 $1240 + 7440 = 8680$，对应步骤 s4。\n④把 $248$ 看成 $250$，就多算了 $2 \\times 35 = 70$。验算得 $250 \\times 35 - 70 = 8750 - 70 = 8680$，对应步骤 s2。正确顺序为 s3 $\\rightarrow$ s1 $\\rightarrow$ s4 $\\rightarrow$ s2。",
     "pitfall_summary": "笔算三位数乘两位数时，第二层乘积对错列（把 $744$ 末位对准个位算成 $1240 + 744 = 1984$）以及两层相加时把刚才乘法标的小进位数字误加进去，这两处都容易错。",
     "core_understanding": "三位数乘两位数，可以用三年级学过的方法算：把两位数拆成几十和几 $\\rightarrow$ 分两次做多位数乘一位数 $\\rightarrow$ 把两个积按数位对齐相加。",
     "extension_tip": "末尾有 0 简算追问：如果计算 $240 \\times 35$，竖式怎样对齐更简便？积是多少？（答：先把 $0$ 前面的 $24$ 与 $35$ 对齐算出 $24 \\times 35 = 840$，再把 $240$ 末尾的 $1$ 个 $0$ 添回得 $8400$）",
@@ -4333,7 +4333,7 @@
     ],
     "misconception_hint": "圆形纸片连续对折 3 次，每次都把份数变成原来的两倍（2 → 4 → 8 份）。所以要除以 8，不是除以 6。",
     "solving_tip": "钟面每大格是 $30^\\circ$，三角尺同侧叠放要相减。平角是 $180^\\circ$，圆形纸片一圈是 $360^\\circ$，每对折一次，份数就翻一倍。",
-    "explanation": "①`l1` 问 $5$ 点整的夹角。钟面一圈 $360^\\circ$，共 $12$ 大格，每格 $30^\\circ$。$5$ 点整，分针指 $12$、时针指 $5$，较短的一边隔 $5$ 大格，夹角是 $= 5 \\times 30^\\circ = 150^\\circ$。它大于 $90^\\circ$、小于 $180^\\circ$，是钝角，配 `r3`。\n②`l2` 中，$60^\\circ$ 和 $45^\\circ$ 这两个角顶点重合，一条边也重合。它们叠在同一侧，不重叠的部分就是两角之差 $60^\\circ - 45^\\circ = 15^\\circ$，是锐角，配 `r5`。\n③`l3` 中，$1$ 是平角 $= 180^\\circ$，$1$ 是直角 $= 90^\\circ$。相减得到 $180^\\circ - 90^\\circ = 90^\\circ$，还是直角，配 `r1`。\n④`l4` 要把圆纸片连续对折 $3$ 次。一圈是 $360^\\circ$，对折 $1$ 次分成 $2$ 份（$180^\\circ$），对折 $2$ 次分成 $4$ 份（$90^\\circ$）。对折 $3$ 次分成 $2 \\times 2 \\times 2 = 8$ 份，最小角是 $= 360^\\circ \\div 8 = 45^\\circ$，是锐角，配 `r2`。`r4` 的 $60^\\circ$ 是误算成 $360^\\circ \\div 6$ 得到的。",
+    "explanation": "①`l1` 问 $5$ 点整的夹角。钟面一圈 $360^\\circ$，共 $12$ 大格，每格 $30^\\circ$。$5$ 点整，分针指 $12$、时针指 $5$，较短的一边隔 $5$ 大格，夹角是 $= 5 \\times 30^\\circ = 150^\\circ$。它大于 $90^\\circ$、小于 $180^\\circ$，是钝角，配 `r3`。\n②`l2` 中，$60^\\circ$ 和 $45^\\circ$ 这两个角顶点重合，一条边也重合。它们叠在同一侧，不重叠的部分就是两角之差 $60^\\circ - 45^\\circ = 15^\\circ$，是锐角，配 `r5`。\n③`l3` 中，$1$ 个平角是 $180^\\circ$，$1$ 个直角是 $90^\\circ$。相减得到 $180^\\circ - 90^\\circ = 90^\\circ$，还是直角，配 `r1`。\n④`l4` 要把圆纸片连续对折 $3$ 次。一圈是 $360^\\circ$，对折 $1$ 次分成 $2$ 份（$180^\\circ$），对折 $2$ 次分成 $4$ 份（$90^\\circ$）。对折 $3$ 次分成 $2 \\times 2 \\times 2 = 8$ 份，最小角是 $= 360^\\circ \\div 8 = 45^\\circ$，是锐角，配 `r2`。`r4` 的 $60^\\circ$ 是误算成 $360^\\circ \\div 6$ 得到的。",
     "pitfall_summary": "`l4` 连续对折 $3$ 次，误以为分成 $3 \\times 2 = 6$ 份，就会算成 $360^\\circ \\div 6 = 60^\\circ$，选 `r4`。其实每对折一次，份数都要乘 $2$，最后有 $2 \\to 4 \\to 8$ 份。`l2` 同侧叠放要相减，不能加成 $105^\\circ$。",
     "core_understanding": "算钟面、拼三角尺、折圆纸片时，可以先找熟悉的角。直角是 $90^\\circ$，平角是 $180^\\circ$，周角是 $360^\\circ$。",
     "extension_tip": "家长追问：“如果把圆形纸片经过圆心只连续对折 $2$ 次，折出来的是多少度的什么角？对折 $4$ 次呢？”（答：对折 $2$ 次分成 $4$ 份，是 $360^\\circ \\div 4 = 90^\\circ$ 直角；对折 $4$ 次分成 $16$ 份，是 $45^\\circ \\div 2 = 22.5^\\circ$ 锐角。）",
@@ -4624,7 +4624,7 @@
       },
       {
         "id": "L4",
-        "label": "笔直铁路的两条平行钢轨之间，铺设的每根轨枕有效间距都相同"
+        "label": "在笔直的铁路上，沿每根垂直于两条平行钢轨的轨枕量，两条钢轨内侧之间的距离都相同"
       }
     ],
     "right_options": [
@@ -6665,7 +6665,7 @@
     "explanation": "①A 里的一般长方形可以上下对折，也可以左右对折（$2$ 条）。沿对角线剪开虽能得到两个一样的直角三角形，但沿这条线折，顶点却对不上。所以只有 $2$ 条对称轴，A 错。\n②B 里的等边三角形，从每个顶点到对边中点画一条线，就能找到 $3$ 条对称轴。等腰梯形只有上下底中点的连线这 $1$ 条对称轴，B 对。\n③C 里的一般平行四边形怎么对折都不能完全重合，有 $0$ 条对称轴。D 里的正方形有 $2$ 条对边中点连线和 $2$ 条对角线，共 $4$ 条对称轴。选 B。",
     "pitfall_summary": "很容易把“对角线能将平行四边形或长方形分成两个大小一样的三角形”误当成“沿对角线对折能重合”，面积平分不等于轴对称重合。",
     "core_understanding": "沿对称轴折起来，对应的顶点正好重合。一般长方形的两条对角线不垂直，沿一条对角线折，另外两个顶点就对不上。",
-    "extension_tip": "如果一个平行四边形的四条边都相等（即八年级要学的菱形），它有几条对称轴？（答：四边相等时沿两条对角线对折都能重合，此时就有 $2$ 条对称轴了。）",
+    "extension_tip": "如果一个平行四边形的四条边都相等（即八年级要学的菱形），它有几条对称轴？（答：如果是正方形，有 $4$ 条对称轴。如果不是正方形，只有两条对角线是对称轴，共 $2$ 条。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "等边三角形有 3 条对称轴、等腰梯形有 1 条对称轴（B正确）；一般长方形仅 2 条、一般平行四边形 0 条、正方形 4 条"
@@ -6681,7 +6681,7 @@
     "topic_id": "geo.motion-sym-trans-rot",
     "role": "confirm",
     "question_type": "numeric_or_fraction",
-    "prompt": "在方格纸上，一张底边占 $4$ 格宽的小旗子图案沿水平方向向右平移。平移完成后，原来小旗子的最右边缘与新位置小旗子的最左边缘之间恰好隔着 $5$ 个空白方格。这张小旗子图案实际向右平移了多少格？",
+    "prompt": "在方格纸上，一张小旗子图案的水平底边长 $4$ 格，两端分别在图案的最左边和最右边。把图案向右平移。平移完成后，原来小旗子的最右边缘与新位置小旗子的最左边缘之间恰好隔着 $5$ 个空白方格。这张小旗子图案实际向右平移了多少格？",
     "correct_value": "9",
     "unit": "格",
     "input_hint": "直接填写整数数值（无需填写单位）",
@@ -9377,7 +9377,7 @@
       "date": "2026-12-05"
     },
     "solving_tip": "先把分母变成同一个数。每个分数的分母乘了几，它的分子就乘几，最后比较新分子。",
-    "pitfall_summary": "A 只改了分母，没把分子也乘上相同的数。C 看到 $7>5, 9>6$，就以为分子和分母都大的分数更大。D 把两个分数各自该乘的数弄反了。",
+    "pitfall_summary": "A 只改了分母，没把分子也乘上相同的数。C 看到 $7>5, 9>6$，就以为分子和分母都大的分数更大。D 把 $\\frac{5}{6}$ 的分母乘了 $3$，分子却只乘了 $2$。把 $\\frac{7}{9}$ 化成 $\\frac{14}{18}$ 是对的。",
     "extension_tip": "用最小公分母通分比较 $\\frac{3}{4}$ 和 $\\frac{7}{10}$ 的大小，哪一个分数更大？答：$\\frac{3}{4}$ 更大。因为最小公分母是 $20$，通分后 $\\frac{3}{4} = \\frac{15}{20} > \\frac{14}{20} = \\frac{7}{10}$。"
   },
   {
@@ -9856,7 +9856,7 @@
       "date": "2026-12-05"
     },
     "solving_tip": "要把小数 $0.6$ 和分数 $\\frac{5}{8}$、$\\frac{2}{3}$ 排大小，可以先把分数化成小数。这道题里，除不尽时算到小数点后第三位就够比较了。",
-    "pitfall_summary": "B 和 D 把分数线当成小数点，把 $\\frac{5}{8}$ 看成 $0.58$、把 $\\frac{2}{3}$ 看成 $0.23$。C 只比分母，没看分子。还要看清题目是从小到大排，还是从大到小排。",
+    "pitfall_summary": "B 只把 $\\frac{5}{8}$ 错看成 $0.58$。D 除了这个错误，还把 $\\frac{2}{3}$ 看成 $0.23$。C 只比分母，没看分子。还要看清题目是从小到大排，还是从大到小排。",
     "extension_tip": "把 $0.65$ 放进这组数里，它应该排在哪两个数中间？答：排在 $\\frac{5}{8}$（$0.625$）和 $\\frac{2}{3}$（$0.666\\dots$）之间。因为 $0.625 < 0.65 < 0.666\\dots$。"
   },
   {
@@ -10935,7 +10935,7 @@
     "prompt": "【纠错】计算 $6 \\div \\frac{2}{3}$ 时，小亮先把 $6$ 和分母 $3$ 约分，写成 $2 \\div \\frac{2}{1} = 1$。小亮算对了吗？",
     "correct_boolean": false,
     "misconception_hint": "除号还没变成乘号时，不能把 6 和 3 “斜着”约分。先改写成 6 × 3/2，再约分。",
-    "explanation": "①原式是 $6 \\div \\frac{2}{3}$，中间的 $\\div$ 表示除法。整数 $6$ 可以写成 $\\frac{6}{1}$。把除数换成倒数再相乘，原来的分母 $3$ 就到了分子的位置。小亮把 $6$ 和 $3$ 约掉了，可这两个数应该相乘。\n②必须先把除号改乘号、除数取倒数：$6 \\div \\frac{2}{3} = 6 \\times \\frac{3}{2}$。\n③变成乘法后，分子 $6$ 和分母 $2$ 同除以 $2$ 约成 $3$ 和 $1$，再算 $3 \\times 3 = 9$（而小亮算成了 $1$，相差 $9$ 倍），所以小亮算错了。\n④$6$ 米长的木头，每 $\\frac{2}{3}$ 米锯一段，除以一个比 $1$ 小的正数商应该比 $6$ 更大（能锯 $9$ 段），绝不可能只锯 $1$ 段。",
+    "explanation": "①原式是 $6 \\div \\frac{2}{3}$，中间的 $\\div$ 表示除法。整数 $6$ 可以写成 $\\frac{6}{1}$。把除数换成倒数再相乘，原来的分母 $3$ 就到了分子的位置。小亮把 $6$ 和 $3$ 约掉了，可这两个数应该相乘。\n②必须先把除号改乘号、除数取倒数：$6 \\div \\frac{2}{3} = 6 \\times \\frac{3}{2}$。\n③变成乘法后，分子 $6$ 和分母 $2$ 同除以 $2$ 约成 $3$ 和 $1$，再算 $3 \\times 3 = 9$（小亮算成了 $1$，正确结果是他所得结果的 $9$ 倍），所以小亮算错了。\n④$6$ 米长的木头，每 $\\frac{2}{3}$ 米锯一段，除以一个比 $1$ 小的正数商应该比 $6$ 更大（能锯 $9$ 段），绝不可能只锯 $1$ 段。",
     "core_understanding": "一个正数除以比 $1$ 小的正数，商比被除数大。除以 $1$，商等于被除数。除以比 $1$ 大的数，商比被除数小。可以用这个办法检查有没有把乘除弄反。",
     "math_check": {
       "kind": "rational_eval",
@@ -16867,7 +16867,7 @@
       "date": "2026-12-05"
     },
     "solving_tip": "去分母和去括号分两行写。先去分母，给分子加上括号。再去括号，移项、合并同类项，求出方程的解。",
-    "pitfall_summary": "跳过 `p1` 直接写 `p2`，容易漏掉分子前的减号。先把带括号的 `p1` 单独写一行，再看哪些项要变号。",
+    "pitfall_summary": "跳过 `p1` 直接写 `p2`，容易把 $3(x - 1)$ 错写成 $3x - 1$。先写出 $3(x - 1) - 6 = 2x$，再展开为 $3x - 3 - 6 = 2x$。",
     "extension_tip": "按照同样的三步规范，口述解方程 $\\frac{x + 2}{3} - 1 = \\frac{x}{2}$ 的第一步式子是什么？最终 $x$ 等于几？（答：第一步 $2(x + 2) - 6 = 3x$，解得 $x = -2$）"
   },
   {
@@ -20896,8 +20896,8 @@
     "solving_tip": "先想能不能逐个检查。关系到安全又不会损坏物品，可以普查。范围太大或检查会损坏物品，就抽样。简单随机抽样时，每个对象被抽到的机会应当相同。",
     "explanation": "①A 项中，神舟载人飞船关键零部件数量有限、检测无破坏性，且任何一个零件隐患都会危及航天员安全，必须逐一进行全面调查（普查），A 完全正确。\n②B、D 项中，测试灯泡寿命属于破坏性试验，全面调查会毁掉全部产品；大河流域水体范围极大，客观上无法普查，B、D 均应改用抽样调查。\n③C 项中，虽然采用了抽样调查，但只挑身高明显偏高的校篮球队员，样本缺乏代表性与随机性，无法准确估计全校学生的身高情况。综上选 A。",
     "pitfall_summary": "看到“质检、安全”别急着选全面调查。比如测灯泡寿命、火柴划燃率，或做汽车碰撞测试，测完的产品就不能再用了。这类检查适合抽样调查。",
-    "core_understanding": "抽样调查的价值在于“以小见大”，而“以小见大”可信的前提有两个：一是样本容量适当，二是简单随机抽样保证代表性，避免人为挑选特殊群体造成系统偏差。",
-    "extension_tip": "变式追问：如果为了解全校 $1500$ 名学生的身高，改为从全校各年级各班学号末尾为 $5$ 的同学中抽取样本，合理吗？（答案：合理，这种按学号均衡随机抽取的样本覆盖各年级男女生，具有良好代表性。）",
+    "core_understanding": "样本容量要适当。简单随机抽样让每个学生被抽到的机会相同，能避免人为挑选造成的偏差，但不能保证每次抽到的样本都能代表全校学生。",
+    "extension_tip": "变式追问：如果为了解全校 $1500$ 名学生的身高，改为从全校各年级各班学号末尾为 $5$ 的同学中抽取样本，合理吗？（答案：不一定合理。若学号编排与性别或身高有关，只选末尾为 $5$ 的学生可能造成偏差。可以给全校学生统一编号，再抽签随机选出适当数量的学生。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "A项飞船关键零部件安全且无破坏宜全面调查正确；B项测灯泡寿命具破坏性不可普查；C项仅抽篮球队员缺乏代表性；D项河流水质范围过大不可普查"
@@ -22168,7 +22168,7 @@
       {
         "key": "D",
         "label": "到三角形三条边所在直线垂直距离相等的点，也是这个三角形三条边垂直平分线的交点",
-        "misconception": "张冠李戴了两条定理。三角形内部到三边距离相等的点是三条角平分线的交点（内心），而不是垂直平分线的交点；把三角形外部也算上，到三边所在直线距离相等的点一共有 $4$ 个，但它们都不是三边垂直平分线的交点"
+        "misconception": "到三边所在直线距离相等的点有 $4$ 个，三角形内的那个是内心。这些点一般都不是外心，只有等边三角形的内心与外心重合。"
       }
     ],
     "correct_options": [
@@ -22831,7 +22831,7 @@
     "correct_option": "B",
     "solving_tip": "先用完全平方公式展开 $(2x - 3)^2$，检查三项里有没有中间项 $-12x$。后一部分用平方差公式。它前面是减号，展开后先用括号括起来。",
     "explanation": "①令 $a = 2x, b = 3$，则 $(2x - 3)^2 = (2x)^2 - 2 \\cdot (2x) \\cdot 3 + 3^2 = 4x^2 - 12x + 9$。\n②用平方差公式算第二部分，得到 $(2x + 1)(2x - 1) = (2x)^2 - 1^2 = 4x^2 - 1$，故原式 $= (4x^2 - 12x + 9) - (4x^2 - 1)$。\n③括号前是减号，括号内各项都变号，得 $4x^2 - 12x + 9 - 4x^2 + 1 = -12x + 10$。\n④取 $x = 2$，原式 $= (4 - 3)^2 - (4 + 1)(4 - 1) = 1 - 15 = -14$；代入 $-12x + 10 = -24 + 10 = -14$，两者一致，故选 B。",
-    "pitfall_summary": "选 C、D 可能是展开完全平方时漏了中间项 $2ab$。选 A 可能是展开平方差后，忘了前面的减号。展开时先保留括号，去括号时再把里面的每一项变号，最后合并同类项。",
+    "pitfall_summary": "选 C 可能是漏了整个中间项 $-12x$。选 D 可能是中间项漏乘了 $2$，把 $-12x$ 算成了 $-6x$。选 A 可能是展开平方差后，忘了前面的减号。展开时先保留括号，去括号时再把里面的每一项变号，最后合并同类项。",
     "core_understanding": "完全平方展开永远是三项（$a^2 \\pm 2ab + b^2$），平方差展开永远是两项（$a^2 - b^2$）；任何时候两个乘法公式相减，给后一个展开式套上保护括号是准确规则。",
     "extension_tip": "家长追问：如果把题目中间的减号改成加号，化简 $(2x - 3)^2 + (2x + 1)(2x - 1)$，$4x^2$ 还会抵消吗？结果是多少？（答案：不会抵消！$(4x^2 - 12x + 9) + (4x^2 - 1) = 8x^2 - 12x + 8$）",
     "math_check": {
@@ -24064,7 +24064,7 @@
     "correct_option": "A",
     "solving_tip": "同时检查两个条件：根号里的数不能是负数，分母不能是零。找出两个条件都满足的取值范围。",
     "explanation": "①对于 $\\sqrt{x - 4}$，被开方数必须大于或等于 $0$，即 $x - 4 \\ge 0$。\n②由于 $\\sqrt{x - 4}$ 位于分母上，分母绝不能为 $0$，即 $\\sqrt{x - 4} \\neq 0$，也就是 $x - 4 \\neq 0$。\n③既要 $x - 4 \\ge 0$ 又要 $x - 4 \\neq 0$，合起来就是严格大于零 $x - 4 > 0$，移项解得 $x > 4$。\n④若取 $x = 4$，分母 $\\sqrt{0} = 0$ 无意义（排除含 $x = 4$ 的 B）；若取 $x = 3$，被开方数 $x - 4 = -1 < 0$，二次根式在实数范围内无意义（排除含 $x = 3$ 的 C、D）；若取 $x = 5$，原式 $= \\frac{5}{1} = 5$ 有意义（与 A 一致），所以选 A。",
-    "pitfall_summary": "八年级二次根式定义域头号易错点就是“无脑写 $\\ge$”——只要根号出现在分母上，等号就会让分母归零，必须把 $\\ge$ 收紧为严格 $>$！",
+    "pitfall_summary": "本题的分母就是 $\\sqrt{x - 4}$。若 $x - 4 = 0$，分母也等于 $0$，所以必须有 $x - 4 > 0$。",
     "core_understanding": "式子里的每一步都能在实数范围内计算，整个式子才有意义。偶次根号里的数不能是负数。分母不能是零，零次幂和负整数次幂的底数也不能是零。",
     "extension_tip": "综合追问：如果是 $\\frac{\\sqrt{x - 2}}{x - 4}$ 有意义，$x$ 的取值范围是什么？（答案：分子根号得 $x \\ge 2$，分母非零得 $x \\neq 4$，即 $x \\ge 2$ 且 $x \\neq 4$。）",
     "math_check": {
@@ -25259,7 +25259,7 @@
       }
     ],
     "correct_option": "B",
-    "solving_tip": "判别 $y$ 是不是 $x$ 的函数，最快的方法是代入一个具体的正数（如 $x = 2$），看算出的 $y$ 是不是只有一个值；看图则画垂直于 $x$ 轴的竖直线看交点是否不超过 $1$ 个。",
+    "solving_tip": "可以先试代一个值。如果同一个 $x$ 对应多个 $y$，就不是函数。要判定是函数，须说明取值范围内的每个 $x$ 都恰好对应一个 $y$。看图时，每条垂直于 $x$ 轴的直线与函数图象最多有一个交点。",
     "explanation": "①在 A 项 $|y| = x$ 中取 $x = 4$，得 $y = \\pm 4$；在 C 项 $y^2 = 2x$ 中取 $x = 2$，得 $y = \\pm 2$。两者都出现了同一个 $x$ 对应两个 $y$ 的情况，故 $y$ 都不是 $x$ 的函数。\n②B 项中，对于任意一个确定的实数 $x$，它的平方减 $1$（即 $y = x^2 - 1$）结果都是唯一确定的；虽然 $x = 2$ 和 $x = -2$ 算出同一个 $y = 3$，但每个 $x$ 各自只对应唯一的 $y$，完全符合函数定义，B 正确。\n③D 项中，整圆在 $-3 < x < 3$ 范围内，任意一条垂直于 $x$ 轴的直线都与圆有 $2$ 个交点，对应两个 $y$ 值，故不是函数。综上选 B。",
     "pitfall_summary": "许多同学把“多对一”和“一对多”弄混，看到 $y = x^2 - 1$ 里 $x = \\pm 2$ 都得到 $y = 3$ 就误以为不是函数；其实函数只禁止“一个 $x$ 劈叉对应两个 $y$”，完全允许“不同的 $x$ 汇合得到同一个 $y$”。",
     "core_understanding": "想象一下用学号查班级。每个学号（自变量 $x$）只能查到一个班级（函数值 $y$）。不同学号可以查到同一个班级，这就是多对一可以、一对多不行。",
@@ -28358,7 +28358,7 @@
     "correct_value": "1/2",
     "input_hint": "填最简分数（如 1/2）或小数",
     "require_simplified": true,
-    "solving_tip": "这个方程二次项系数 $a = 2 \\neq 1$，常数项 $c = -2$ 带负号！无论用求根公式 $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ 还是十字相乘 $(2x - 1)(x + 2) = 0$，都要盯紧分母是 $2a = 4$ 而不是 $2$！",
+    "solving_tip": "用求根公式时，分母是 $2a = 4$，不是 $2$。若分解为 $(2x - 1)(x + 2) = 0$，就分别解 $2x - 1 = 0$ 和 $x + 2 = 0$。",
     "explanation": "①方程 $2x^2 + 3x - 2 = 0$ 已是一般式，其中 $a = 2,\\ b = 3,\\ c = -2$。判别式 $\\Delta = b^2 - 4ac = 3^2 - 4 \\times 2 \\times (-2) = 9 + 16 = 25 > 0$（注意 $-4 \\times 2 \\times (-2) = +16$ 负负得正）。\n②代入求根公式，得到 $x = \\frac{-b \\pm \\sqrt{\\Delta}}{2a} = \\frac{-3 \\pm \\sqrt{25}}{2 \\times 2} = \\frac{-3 \\pm 5}{4}$，解得 $x_1 = \\frac{-3 + 5}{4} = \\frac{2}{4} = \\frac{1}{2}$，$x_2 = \\frac{-3 - 5}{4} = -2$（十字相乘同样得 $(2x - 1)(x + 2) = 0$）。\n③题目要求填为正数的实数根，故取 $x = \\frac{1}{2}$（即 $0.5$）。代回原方程检验：$2 \\times \\left(\\frac{1}{2}\\right)^2 + 3 \\times \\frac{1}{2} - 2 = \\frac{1}{2} + \\frac{3}{2} - 2 = 0$，完全成立。",
     "pitfall_summary": "套求根公式有三处高频失误：一是算 $-4ac$ 时漏看 $c = -2$ 的负号算成 $9 - 16 = -7$；二是分子漏写 $-b$ 的负号写成 $\\frac{3 \\pm 5}{4}$；三是分母只除以 $2$ 忘了是 $2a = 2 \\times 2 = 4$ 而错算成 $1$。",
     "core_understanding": "当判别式 $\\Delta = b^2 - 4ac$ 恰好是完全平方数（如本题 $25 = 5^2$）时，说明该整系数一元二次方程不仅有有理数根，而且一定可以在有理数范围内完成十字相乘因式分解。",
@@ -29675,7 +29675,7 @@
     "solving_tip": "先看旋转中心能选在哪里，再算旋转后组成的等腰三角形的边长比。最后看关于原点对称的点有什么特点，边数是偶数的正多边形有哪些对称性。",
     "explanation": "①A 项中，旋转中心可以是平面内任意选定的定点（在图形上、图形内或图形外均可），它自身的对应点就是它自己，旋转过程中位置不动，A 正确。\n②B 项中，由旋转性质得 $OA = OA' = 6\\text{ cm}$，旋转角 $\\angle AOA' = 90^\\circ$，所以 $\\triangle OAA'$ 是等腰直角三角形，由勾股定理得斜边 $AA' = \\sqrt{6^2 + 6^2} = 6\\sqrt{2}\\text{ cm} \\ne 6\\text{ cm}$，所以 B 错误。\n③C 项中，点 $M(-5, 2)$ 关于原点对称的点为 $M_1(5, -2)$，两点连线中点为 $\\left(\\frac{-5+5}{2}, \\frac{2-2}{2}\\right) = (0, 0)$，且 $OM = OM_1 = \\sqrt{29}$，C 正确。\n④D 项中，正方形（$n=4$）和正八边形（$n=8$）均为偶数边正多边形，连同圆一起，绕各自中心旋转 $180^\\circ$ 均与自身重合，都是中心对称图形，D 正确。所以选 A、C、D。",
     "pitfall_summary": "选项 B 是非常隐蔽的计算陷阱：只有旋转角为 $60^\\circ$ 时才有 $AA' = OA$；当旋转角为 $90^\\circ$ 时 $AA' = \\sqrt{2}OA$，当旋转角为 $180^\\circ$ 时 $AA' = 2OA$。",
-    "core_understanding": "对应点到旋转中心距离相等（$OA = OA'$）决定了 $\\triangle OAA'$ 永远是顶角为旋转角 $\\alpha$ 的等腰三角形，一切对应点距离计算都归结为解这个等腰三角形。",
+    "core_understanding": "点 $A$ 不与旋转中心 $O$ 重合时，$OA = OA'$。若旋转角大于 $0^\\circ$ 且小于 $180^\\circ$，$\\triangle OAA'$ 是等腰三角形。若旋转 $180^\\circ$，$O$ 就是 $AA'$ 的中点。",
     "extension_tip": "变式追问：在选项 B 中，如果将长为 $6\\text{ cm}$ 的线段 $OA$ 绕端点 $O$ 旋转 $120^\\circ$ 得到 $OA'$，此时对应点之间的距离 $AA'$ 是多少？（答案：顶角 $120^\\circ$ 的等腰三角形底边为腰长的 $\\sqrt{3}$ 倍，即 $6\\sqrt{3}\\text{ cm}$）",
     "math_check": {
       "kind": "rule_verified",
@@ -30312,7 +30312,7 @@
         "key": "D",
         "label": "$17\\text{ cm}$",
         "math_value": "17",
-        "misconception": "没有利用切线垂直于过切点的半径列勾股定理，误将半径 $5\\text{ cm}$ 与切线长 $12\\text{ cm}$ 直接相加"
+        "misconception": "用勾股定理求对了 $PA = 12\\text{ cm}$，却把周长算成了 $OA + PA = 5 + 12 = 17\\text{ cm}$。应算 $PA + PB = 24\\text{ cm}$。"
       }
     ],
     "correct_option": "B",
@@ -30700,7 +30700,7 @@
     "explanation": "①因为 $DE \\parallel BC$，所以同位角 $\\angle ADE = \\angle B$，$\\angle AED = \\angle C$，由两角分别相等（AA）得 $\\triangle ADE \\sim \\triangle ABC$。\n②点 $D$ 把边 $AB$ 分成 $AD = 6\\text{ cm}$ 和 $DB = 10\\text{ cm}$ 两段，故大三角形 $\\triangle ABC$ 的完整边长 $AB = AD + DB = 6 + 10 = 16\\text{ (cm)}$。\n③再求 $DE$ 的长。由相似三角形对应边成比例得 $\\frac{DE}{BC} = \\frac{AD}{AB}$，即 $\\frac{DE}{40} = \\frac{6}{16} = \\frac{3}{8}$，解得 $DE = 40 \\times \\frac{3}{8} = 15\\text{ (cm)}$，所以选 D。A 用了下半段代替整条边，B 把下半段当成了小三角形的边。C 把 D 当成了中点，可是上下两段并不相等。",
     "pitfall_summary": "选 A（$24\\text{ cm}$）是把 $\\frac{AD}{DB} = \\frac{6}{10}$ 当成了 $\\frac{DE}{BC}$。左右两侧可以比较上段和下段（$\\frac{AD}{DB} = \\frac{AE}{EC}$）。但比较两条平行底边 $\\frac{DE}{BC}$ 时，就要用上段比整条边（$\\frac{AD}{AB}$）。",
     "core_understanding": "比的是“小三角形的边 $:$ 大三角形的对应边”。下半截 $DBCE$ 是梯形，$DB$ 只是大三角形一条边的一部分。不能拿这一段去跟两个三角形的底边 $DE$、$BC$ 列对应边的比例式。",
-    "extension_tip": "家长追问：“在这道题里，如果还知道右边整条边 $AC = 24\\text{ cm}$，你能算出 $AE$ 和 $EC$ 各长多少厘米吗？”（答：由 $\\frac{AE}{AC} = \\frac{3}{8}$ 得 $AE = 24 \\times \\frac{3}{8} = 9\\text{ cm}$，余下 $EC = 24 - 9 = 15\\text{ cm}$！）",
+    "extension_tip": "家长追问：“如果还知道 $AC = 32\\text{ cm}$，你能算出 $AE$ 和 $EC$ 各长多少厘米吗？”（答：由 $\\frac{AE}{AC} = \\frac{3}{8}$ 得 $AE = 32 \\times \\frac{3}{8} = 12\\text{ cm}$，余下 $EC = 32 - 12 = 20\\text{ cm}$。）",
     "math_check": {
       "kind": "rational_eval",
       "expression": "40 * 6 / (6 + 10)",
@@ -31110,7 +31110,7 @@
     "solving_tip": "以原点为位似中心、相似比为 $k$ 时，对应点是 $(kx, ky)$ 或 $(-kx, -ky)$，两种位置都要想到。",
     "explanation": "①位似图形的对应点和位似中心在同一条直线上。对应点到位似中心的距离之比等于相似比。\n②放大后的三角形和原三角形在原点同侧时，把 $A$ 的横、纵坐标都乘 $2$，得到 $A'(4, 6)$。\n③两个三角形在原点两侧时，横、纵坐标都乘 $-2$，得到 $A'(-4, -6)$。\n④$(1, 1.5)$ 是缩小一半的结果。$(4, -6)$ 不在直线 $OA$ 上。所以选 A、B。",
     "pitfall_summary": "只想到同侧一种情况，漏选 B；或者只给纵坐标变号，写成 $(4, -6)$。",
-    "core_understanding": "位似是特殊的相似。两个图形相似，而且对应点的连线都经过同一个点，这个点就是位似中心。",
+    "core_understanding": "位似是特殊的相似。两个图形相似，各组对应点的连线都经过同一点，且各组对应边互相平行或在同一直线上，这两个图形就是位似图形。这个点叫作位似中心。",
     "extension_tip": "以原点为位似中心，把图形缩小为原来的 $\\frac{1}{2}$，点 $(6, -4)$ 的对应点是什么？（答：$(3, -2)$ 或 $(-3, 2)$）",
     "math_check": {
       "kind": "rule_verified",
@@ -31320,9 +31320,9 @@
     "misconception_hint": "方向角“北偏东 θ”是从正北方向往东转 θ，与正东航线的夹角应为 90° - θ！判断触礁要比较灯塔到航线的垂线段长 PH 与暗礁半径 16 海里。",
     "solving_tip": "航海避礁题三步法：① 用 $90^\\circ$ 减方向角转出航线夹角；② 留意 $30^\\circ$ 与外角 $60^\\circ$ 隐藏的等腰三角形；③ 过灯塔向航线作垂线段算最短距离并与暗礁半径比平方。",
     "explanation": "①正北与正东垂直（$90^\\circ$）。在点 $A$ 处北偏东 $60^\\circ$，所以 $\\angle PAB = 90^\\circ - 60^\\circ = 30^\\circ$；在点 $B$ 处北偏东 $30^\\circ$，故正东延长线夹角（$\\triangle PAB$ 的外角）$\\angle PBC = 90^\\circ - 30^\\circ = 60^\\circ$，选项 A 正确。\n②再求 $BP$。由三角形外角性质得 $\\angle APB = \\angle PBC - \\angle PAB = 60^\\circ - 30^\\circ = 30^\\circ = \\angle PAB$，所以 $\\triangle PAB$ 为等腰三角形，$BP = AB = 20\\text{ 海里}$，选项 B 正确。\n③过点 $P$ 作 $PH \\perp AC$ 于点 $H$，则垂线段 $PH$ 为最短距离。在 $\\text{Rt}\\triangle PBH$ 中，$\\angle PBH = 60^\\circ$，斜边 $BP = 20$，所以 $PH = BP \\cdot \\sin 60^\\circ = 20 \\times \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ 海里}$（而 $BH = 10\\text{ 海里}$ 是水平距离）。\n④$(10\\sqrt{3})^2 = 300 > 16^2 = 256$，即 $10\\sqrt{3} > 16$，最短距离超过暗礁范围，无触礁危险，所以 C 错、D 正确。所以选 A、B、D。",
-    "pitfall_summary": "最常见的错法是把“北偏东 $60^\\circ$”直接标在视线与正东航线 $AB$ 之间（标成了 $60^\\circ$），忘记方向角是以正北或正南铅垂线为起始边度量的！",
+    "pitfall_summary": "最常见的错法是把“北偏东 $60^\\circ$”直接标在视线与正东航线 $AB$ 之间（标成了 $60^\\circ$）。“北偏东”要在水平面内从正北方向向东量。",
     "core_understanding": "看到 $30^\\circ$ 和外角 $60^\\circ$，先用外角的性质找出两个相等的角。这样就能用等腰三角形的性质得到 $BP = AB$，不用再列方程。",
-    "extension_tip": "变式追问：如果暗礁半径扩大为 $18\\text{ 海里}$（$18^2 = 324 > 300$），科考船从点 $B$ 继续向正东航行多少海里时刚好处在暗礁区边缘？（答案：设边缘点为 $E$，在 $\\text{Rt}\\triangle PHE$ 中 $HE = \\sqrt{18^2 - 300} = 2\\sqrt{6}$，又 $BH = 10$，故在 $B$ 东侧 $(10 - 2\\sqrt{6})\\text{ 海里}$ 处首次进入暗礁区）",
+    "extension_tip": "变式追问：如果暗礁半径扩大为 $18\\text{ 海里}$（$18^2 = 324 > 300$），科考船从点 $B$ 继续向正东航行多少海里时首次到达暗礁区边缘？（答案：设边缘点为 $E$，在 $\\text{Rt}\\triangle PHE$ 中 $HE = \\sqrt{18^2 - 300} = 2\\sqrt{6}$，又 $BH = 10$，故在 $B$ 东侧 $(10 - 2\\sqrt{6})\\text{ 海里}$ 处首次进入暗礁区）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "∠PAB=30°,∠PBC=60°=>∠APB=30°=>BP=AB=20=>最短距离PH=20sin60°=10√3，因300>256故安全，A、B、D正确"
@@ -31822,10 +31822,10 @@
       }
     ],
     "misconception_hint": "注意 L2 墙上的 2 m 竖直影子本身就是等高的一段树干（8 m 是漏加墙影高度的干扰项！）；L4 主视图底边 6 m 是底面直径，半径为 3 m。",
-    "solving_tip": "阳光下，先算同一时刻的物高 $:$ 水平影长 $= 2 : 1.5 = 4 : 3$。影子落在墙上时，过墙影顶端作太阳光线的平行线，把树干分成上下两段。看三视图时，主视图和左视图的高要平齐，主视图和俯视图的长要对正。",
-    "explanation": "①看 `L1`，同一时刻太阳平行投影下物高与地面影长成正比，设教学楼高 $H$，由 $\\frac{H}{12} = \\frac{2}{1.5} = \\frac{4}{3}$ 解得 $H = 16\\text{ m}$，故 `L1` 配 `R3`。\n②看 `L2`，过竖直墙上 $2\\text{ m}$ 影子的顶端作太阳光线的平行线交树干，把树分成上下两段——上段树干对应水平影长 $6\\text{ m}$，高为 $6 \\times \\frac{4}{3} = 8\\text{ m}$；下段树干与墙上竖直影等高，为 $2\\text{ m}$；故大树总高为 $8 + 2 = 10\\text{ m}$（`R2` 的 $8\\text{ m}$ 是漏加墙上 $2\\text{ m}$ 影高的典型干扰项），`L2` 配 `R5`。\n③看 `L3`，圆柱底面积 $S = \\pi r^2 = 4\\pi\\text{ m}^2$，由 $V = S h$ 得圆柱高 $h = \\frac{24\\pi}{4\\pi} = 6\\text{ m}$，由“主左高平齐”知主视图矩形铅直高为 $6\\text{ m}$，`L3` 配 `R4`。\n④看 `L4`，圆锥主视图底边即直径 $2r = 6\\text{ m}$，得半径 $r = 3\\text{ m}$，高 $h = 4\\text{ m}$，由勾股定理得母线长 $l = \\sqrt{3^2 + 4^2} = 5\\text{ m}$，`L4` 配 `R1`。",
+    "solving_tip": "阳光下，先算同一时刻的物高 $:$ 水平影长 $= 2 : 1.5 = 4 : 3$。影子落在墙上时，过墙影顶端作水平线交树干，把树干分成上下两段。看三视图时，主视图和左视图的高要平齐，主视图和俯视图的长要对正。",
+    "explanation": "①看 `L1`，同一时刻太阳平行投影下物高与地面影长成正比，设教学楼高 $H$，由 $\\frac{H}{12} = \\frac{2}{1.5} = \\frac{4}{3}$ 解得 $H = 16\\text{ m}$，故 `L1` 配 `R3`。\n②看 `L2`，过竖直墙上 $2\\text{ m}$ 影子的顶端作水平线交树干，把树分成上下两段——上段树干对应水平影长 $6\\text{ m}$，高为 $6 \\times \\frac{4}{3} = 8\\text{ m}$；下段树干与墙上竖直影等高，为 $2\\text{ m}$；故大树总高为 $8 + 2 = 10\\text{ m}$（`R2` 的 $8\\text{ m}$ 是漏加墙上 $2\\text{ m}$ 影高的典型干扰项），`L2` 配 `R5`。\n③看 `L3`，圆柱底面积 $S = \\pi r^2 = 4\\pi\\text{ m}^2$，由 $V = S h$ 得圆柱高 $h = \\frac{24\\pi}{4\\pi} = 6\\text{ m}$，由“主左高平齐”知主视图矩形铅直高为 $6\\text{ m}$，`L3` 配 `R4`。\n④看 `L4`，圆锥主视图底边即直径 $2r = 6\\text{ m}$，得半径 $r = 3\\text{ m}$，高 $h = 4\\text{ m}$，由勾股定理得母线长 $l = \\sqrt{3^2 + 4^2} = 5\\text{ m}$，`L4` 配 `R1`。",
     "pitfall_summary": "算 `L2` 时，不能把地面上的影长 $6\\text{ m}$ 和墙上的影长 $2\\text{ m}$ 相加再乘比例系数。墙上那一段已经对应 $1:1$ 的竖直高度。只有地面上的影长才需要按 $\\frac{4}{3}$ 换算。",
-    "core_understanding": "影子落在台阶或墙上，可以过墙上影子的顶端作光线的平行线。先算树干上段的高度，再加墙上的影长。也可以把光线延长到地面，把墙上的 $2\\text{ m}$ 换成地上的 $1.5\\text{ m}$。总影长 $7.5\\text{ m}$ 乘 $\\frac{4}{3}$，同样得到 $10\\text{ m}$。",
+    "core_understanding": "影子落在台阶或墙上，可以过墙上影子的顶端作水平线交树干。先算树干上段的高度，再加墙上的影长。也可以把光线延长到地面，把墙上的 $2\\text{ m}$ 换成地上的 $1.5\\text{ m}$。总影长 $7.5\\text{ m}$ 乘 $\\frac{4}{3}$，同样得到 $10\\text{ m}$。",
     "extension_tip": "变式追问：在 `L3` 的直立圆柱储水罐中，主视图矩形的面积是多少平方米？（答案：主视图矩形的水平宽等于底面圆直径 $2 \\times 2 = 4\\text{ m}$，铅直高为 $6\\text{ m}$，故主视图矩形面积为 $4 \\times 6 = 24\\text{ m}^2$，注意不带 $\\pi$）",
     "math_check": {
       "kind": "rule_verified",
@@ -35097,7 +35097,7 @@
     "prompt": "【病句辨析】想表达“我弟弟不喜欢打篮球”，写成：“My brother isn’t like playing basketball.” 这句对吗？",
     "correct_boolean": false,
     "misconception_hint": "这里的 like 是动词“喜欢”。否定实义动词应该用 isn’t 还是 doesn’t？",
-    "explanation": "①这句话想说“我哥哥不喜欢打篮球”。\n②like 在这里表示“喜欢”，是实义动词，不能在前面加 isn’t 来否定。\n③My brother 是第三人称单数，否定用 doesn’t，后面跟原形 like。\n④应该说 My brother doesn’t like playing basketball. 原句不对。",
+    "explanation": "①这句话想说“我弟弟不喜欢打篮球”。\n②like 在这里表示“喜欢”，是实义动词，不能在前面加 isn’t 来否定。\n③My brother 是第三人称单数，否定用 doesn’t，后面跟原形 like。\n④应该说 My brother doesn’t like playing basketball. 原句不对。",
     "core_understanding": "一般现在时里，第三人称单数作主语，否定实义动词用 doesn’t 加动词原形。",
     "math_check": {
       "kind": "rule_verified",
@@ -35445,7 +35445,7 @@
       {
         "key": "C",
         "label": "an; an; a; an",
-        "misconception": "以为两个 u 的读音一样。umbrella 以 /ʌ/ 开头，useful 以 /j/ 开头。"
+        "misconception": "把两个词前的 a 和 an 用反了。umbrella 以 /ʌ/ 开头，useful 以 /j/ 开头。"
       },
       {
         "key": "D",
@@ -35826,7 +35826,7 @@
     "topic_id": "eng.there-be-quantifiers",
     "role": "primary",
     "question_type": "choice",
-    "prompt": "选择正确的一项：Look! There ______ a dictionary and three storybooks on Miss Wang’s desk, and there ______ some hot tea in her cup.",
+    "prompt": "按就近原则选择正确的一项：Look! There ______ a dictionary and three storybooks on Miss Wang’s desk, and there ______ some hot tea in her cup.",
     "options": [
       {
         "key": "A",
@@ -35939,7 +35939,7 @@
     "topic_id": "eng.there-be-quantifiers",
     "role": "practice",
     "question_type": "true_false",
-    "prompt": "【病句辨析】判断句子是否正确：“Are there any bread and eggs on the kitchen table for breakfast?”",
+    "prompt": "【病句辨析】按就近原则判断句子是否正确：“Are there any bread and eggs on the kitchen table for breakfast?”",
     "correct_boolean": false,
     "misconception_hint": "把问句改回 There ... 的说法，看看先说到的食物是 bread 还是 eggs。",
     "solving_tip": "先找出 there any 后面排第一的食物。",
@@ -36169,7 +36169,7 @@
     "topic_id": "eng.there-be-quantifiers",
     "role": "practice",
     "question_type": "error_spot",
-    "prompt": "小宇在把“餐桌上没有热牛奶，但有一片面包和三颗草莓”译成英文时，写下了以下 4 步推导。请找出他**最早出错**的那一步，并选出正确的修改方案：",
+    "prompt": "本题要求按就近原则选用 be 动词。小宇在把“餐桌上没有热牛奶，但有一片面包和三颗草莓”译成英文时，写下了以下 4 步推导。请找出他**最早出错**的那一步，并选出正确的修改方案：",
     "steps": [
       {
         "id": "s1",
@@ -36639,7 +36639,7 @@
       {
         "key": "A",
         "label": "in; on; in",
-        "misconception": "以为说时间都用 in，没分清钟点、月份和某天的早晨。"
+        "misconception": "钟点和某天的早晨都用了 in，月份却用了 on。"
       },
       {
         "key": "B",
@@ -37034,7 +37034,7 @@
     "topic_id": "eng.prepositions-time-place",
     "role": "practice",
     "question_type": "fill_blank",
-    "prompt": "用英语说钟点：7:45 可以说成 \"It's a quarter ______ eight.\"，横线上填什么词？",
+    "prompt": "从 past 和 to 中选词说钟点：7:45 可以说成 \"It's a quarter ______ eight.\"，横线上填什么词？",
     "accepted_answers": [
       "to",
       "To"
@@ -39135,18 +39135,19 @@
     "prompt": "根据答语开头的频度信号词，在横线上填入恰当的特殊疑问词组（两个英文单词，首字母大写）：\n\"— ______ do you eat fast food?\n— Hardly ever. My parents cook healthy meals at home.\"",
     "accepted_answers": [
       "How often",
-      "how often"
+      "How frequently"
     ],
+    "case_sensitive": true,
     "placeholder": "请填写两个单词组成的 How 疑问词组",
     "misconception_hint": "把 Hardly ever 换成“Once a week.”，想想问句会不会变。",
     "solving_tip": "先想想 Hardly ever 是说总共几次，还是说平时常不常做。",
-    "explanation": "①Hardly ever 是“几乎从不”，说的是平时很少做。\n②问平时多久一次，用 How often。\n③How many times 问一共几次，答句可以是“Twice.”，和这里不同。所以填 How often。",
+    "explanation": "①Hardly ever 是“几乎从不”，说的是平时很少做。\n②问平时多久一次，用 How often。\n③How many times 问一共几次，答句可以是“Twice.”，和这里不同。所以填 How often，也可填 How frequently。",
     "pitfall_summary": "“几乎从不”没有说具体次数，但也能回答“多久一次”。",
     "core_understanding": "问频率，也就是一件事做得多不多、多久做一次，用 How often。",
     "extension_tip": "只回答“Only twice.”，要问一共吃过几次榴莲，怎么问？（答：How many times have you tried durian?）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "频度短语 Hardly ever（几乎从不）回答习惯发生频率，唯一对应特殊疑问词组 How often"
+      "rule_note": "频度短语 Hardly ever（几乎从不）回答习惯发生频率，可用 How often 或 How frequently 提问"
     },
     "verify": {
       "status": "confirmed",
@@ -39395,19 +39396,21 @@
     "prompt": "对括号内表示频率的短语提问，补全特殊疑问词组（填入两个英文单词）：My cousin goes swimming at the sports center (three times a week). → ______ ______ does your cousin go swimming at the sports center?",
     "accepted_answers": [
       "How often",
-      "how often"
+      "how often",
+      "How frequently",
+      "how frequently"
     ],
     "case_sensitive": false,
     "placeholder": "输入两个英文单词，如 How long",
     "misconception_hint": "“一周三次”和“三次”说的是同一回事吗？",
     "solving_tip": "看看括号里有没有把 a week 也括进去。",
-    "explanation": "①three times a week 是“每周三次”，说的是游泳的频率。\n②只问几次才用 How many times，问游多久才用 How long。这里问多久一次，用 How often。\n③句首的 How 要大写，后面已有 does your cousin go。\n④问“多久去游一次泳”，答“每周三次”，所以填 How often。",
+    "explanation": "①three times a week 是“每周三次”，说的是游泳的频率。\n②只问几次才用 How many times，问游多久才用 How long。这里问多久一次，用 How often。\n③句首的 How 要大写，后面已有 does your cousin go。\n④问“多久去游一次泳”，答“每周三次”，所以填 How often，也可填 How frequently。",
     "pitfall_summary": "只看 three times 容易填 How many times，别漏看 a week。",
     "core_understanding": "问多久一次用 How often，问一共几次用 How many times。",
     "extension_tip": "只问 three times，把 a week 留在问句里呢？（答：How many times does your cousin go swimming a week?）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "questioning frequency phrase \"three times a week\" (count + period) uniquely requires \"How often\" (not How many times / How long)"
+      "rule_note": "questioning frequency phrase \"three times a week\" (count + period) allows \"How often\" or \"How frequently\" (not How many times / How long)"
     },
     "verify": {
       "status": "confirmed",
@@ -39749,7 +39752,7 @@
     "topic_id": "eng.verb-patterns-starter",
     "role": "primary",
     "question_type": "choice",
-    "prompt": "单项选择：— Would you like ______ fresh orange juice? And would you like ______ table tennis with us later?\n— Yes, please. And I’d love ______!",
+    "prompt": "主人热情地请客人喝果汁，希望对方接受。选出最合适的一项：— Would you like ______ fresh orange juice? And would you like ______ table tennis with us later?\n— Yes, please. And I’d love ______!",
     "options": [
       {
         "key": "A",
@@ -40166,7 +40169,7 @@
       {
         "key": "C",
         "label": "something unusual; look",
-        "misconception": "把普通询问当成邀请用了 something，又把 Everything 当成复数写了 look。"
+        "misconception": "怀疑有异常时可以问 something unusual，但 Everything 后要用 looks。"
       },
       {
         "key": "D",
@@ -40688,7 +40691,7 @@
     "topic_id": "eng.adj-adv-comparative",
     "role": "practice",
     "question_type": "choice",
-    "prompt": "选择正确的一项：The Yangtze River is one of ______ in the world, and millions of people live along it.",
+    "prompt": "要表达“世界上最长的河流之一”，应选哪一项？The Yangtze River is one of ______ in the world, and millions of people live along it.",
     "options": [
       {
         "key": "A",
@@ -43751,8 +43754,8 @@
     "options": [
       {
         "key": "A",
-        "label": "has gone; went",
-        "misconception": "has gone to 表示“去了还没回来”，不能表示“去过三次”的经历；去过（已回来）用 has been to。"
+        "label": "has went; went",
+        "misconception": "has 后要用过去分词，went 是过去式。"
       },
       {
         "key": "B",
@@ -43770,7 +43773,7 @@
       }
     ],
     "correct_option": "B",
-    "explanation": "①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。",
+    "explanation": "①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 went 是过去式，不能放在 has 后面，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。",
     "core_understanding": "说去过某地又回来了，用 have 或 has been to。说去了还没回来，用 have 或 has gone to。",
     "math_check": {
       "kind": "rule_verified",
@@ -43904,7 +43907,7 @@
     "topic_id": "eng.present-perfect",
     "role": "practice",
     "question_type": "fill_blank",
-    "prompt": "同义句转换（填一个单词）：I borrowed this book from the library a week ago. = I have ______ this book for a week.",
+    "prompt": "同义句转换（填一个单词）：I borrowed this book from the library a week ago and still have it. = I have ______ this library book for a week.",
     "accepted_answers": [
       "kept",
       "had"
@@ -43912,7 +43915,7 @@
     "case_sensitive": false,
     "placeholder": "输入一个单词",
     "misconception_hint": "borrow 一下就借完了，这个动作能持续一周吗？",
-    "explanation": "①原句说我一周前借了书，改写后要说书在我手里已经一周了。\n②borrow 说的是借到书那一下，不能用 borrowed 来表示这一周一直拿着书。\n③keep 表示“留着”，过去分词是 kept，不是 keeped。前面已经有 have，填 kept。\n④连起来是 I have kept this book for a week. 填 had 也能表示书在我这里已经一周了。",
+    "explanation": "①原句说我一周前借了书，现在还没还。改写后要说书在我手里已经一周了。\n②borrow 说的是借到书那一下，不能用 borrowed 来表示这一周一直拿着书。\n③keep 表示“留着”，过去分词是 kept，不是 keeped。前面已经有 have，填 kept。\n④连起来是 I have kept this library book for a week. 填 had 也能表示书在我这里已经一周了。",
     "core_understanding": "说什么时候借到书用 borrow，说借来放了多久用 keep。",
     "math_check": {
       "kind": "rule_verified",
@@ -44683,8 +44686,7 @@
     "question_type": "fill_blank",
     "prompt": "把问句 “What did your sister buy?” 放进句子 I don’t know ______. 中，写出空格处的完整内容（不含句号）：",
     "accepted_answers": [
-      "what your sister bought",
-      "what your sister bought."
+      "what your sister bought"
     ],
     "case_sensitive": false,
     "placeholder": "输入空格处的内容",
@@ -44961,7 +44963,7 @@
       {
         "key": "B",
         "label": "moved",
-        "misconception": "虽然主句 told 是过去时，但“地球绕着太阳转”是客观真理，仍用一般现在时。"
+        "misconception": "主句 told 是过去时，但“地球绕着太阳转”是自然规律，从句通常仍用一般现在时。"
       },
       {
         "key": "C",
@@ -44975,8 +44977,8 @@
       }
     ],
     "correct_option": "A",
-    "explanation": "①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。",
-    "core_understanding": "转述自然规律时，即使主句说的是过去，从句也用一般现在时。",
+    "explanation": "①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，从句通常仍用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。",
+    "core_understanding": "转述自然规律时，即使主句说的是过去，从句也常用一般现在时。",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "scientific truth stays present simple: the earth moves"
@@ -44988,7 +44990,7 @@
     },
     "solving_tip": "想想地球绕太阳转，是只在老师讲课那天才发生的吗？",
     "pitfall_summary": "看到 told 就把后面的动词也改成过去式。先看看老师说的是过去的一件事，还是一直如此的自然规律。",
-    "extension_tip": "Grandma told me that the sun ___ in the west. 填 set 还是 sets？（答：sets，太阳从西边落下是自然规律。）"
+    "extension_tip": "Grandma told me that the sun ___ in the west. 用一般现在时，填 set 还是 sets？（答：sets，太阳从西边落下是自然规律。）"
   },
   {
     "id": "q.eng.object-clause.3",
@@ -45215,8 +45217,8 @@
       },
       {
         "key": "C",
-        "label": "My grandpa told me that the sun rose in the east every morning.",
-        "misconception": "一看见 told 就把 rise 改成了过去式，没注意这里说的是自然规律。"
+        "label": "My grandpa told me that the sun rise in the east every morning.",
+        "misconception": "用一般现在时说自然规律时，忘了 the sun 是单数，rise 要加 s。"
       },
       {
         "key": "D",
@@ -45234,7 +45236,7 @@
     ],
     "misconception_hint": "找一找，哪句说的是自然规律？哪句的疑问词自己就作主语？",
     "solving_tip": "先读每个从句的开头，看看主语在哪儿，再检查时间和意思。",
-    "explanation": "①A 问当时愿不愿意加入机器人社团，whether I would join 的顺序和时态都对。B 照搬了问句，要改成 where Mom put the spare keys。\n②C 的 told 说的是爷爷以前讲过。太阳从东方升起是自然规律，这里用 rises，不跟着改成 rose。\n③D 里 who 就是作报告的人，后面接 will give 没问题。E 在介词 about 后表示“是否”，要用 whether，不用 if。选 A、D。",
+    "explanation": "①A 问当时愿不愿意加入机器人社团，whether I would join 的顺序和时态都对。B 照搬了问句，要改成 where Mom put the spare keys。\n②C 说太阳从东方升起，常用一般现在时。the sun 是单数，要把 rise 改成 rises。\n③D 里 who 就是作报告的人，后面接 will give 没问题。E 在介词 about 后表示“是否”，要用 whether，不用 if。选 A、D。",
     "pitfall_summary": "见到 who will 就以为是问句的顺序。试着把 who 换成 Tom，就能看出 who 本来就是主语。",
     "core_understanding": "判断宾语从句，先看开头的词能不能接在这里，再看谁做事、什么时候做。",
     "extension_tip": "B 为什么改成 Mom put 而不是 Mom puts？（答：原问句用 did，问的是过去的事。put 的过去式还是 put。）",
@@ -46607,7 +46609,7 @@
     "topic_id": "eng.subject-verb-agreement",
     "role": "practice",
     "question_type": "fill_blank",
-    "prompt": "用 be 动词的一般现在时正确形式填空（限填一词）：\n—Excuse me, ______ there a post office and two bookstores on Green Street?\n—Yes, walk straight for five minutes and you will see them.",
+    "prompt": "按就近原则，用 be 动词的一般现在时正确形式填空（限填一词）：\n—Excuse me, ______ there a post office and two bookstores on Green Street?\n—Yes, walk straight for five minutes and you will see them.",
     "accepted_answers": [
       "is"
     ],
@@ -47670,7 +47672,7 @@
     "steps": [
       {
         "id": "step1",
-        "label": "第一步（分析第①空主语与语境）：第①句 used 前面有系动词 is，主语 This medical robot 是无生命的医疗设备，句意为“这台医疗机器人被用来在病房送药”。"
+        "label": "第一步（分析第①空主语与语境）：第①句 used 前面有助动词 is，主语 This medical robot 是无生命的医疗设备，句意为“这台医疗机器人被用来在病房送药”。"
       },
       {
         "id": "step2",
@@ -47698,7 +47700,7 @@
       },
       {
         "key": "C",
-        "label": "表达“机器人被用来送药”不能保留系动词 is，必须把原句改成 used to deliver medicine。",
+        "label": "表达“机器人被用来送药”不能保留助动词 is，必须把原句改成 used to deliver medicine。",
         "misconception": "去掉 is 就变成机器人过去常送药。原句说的是现在的用途，所以要保留 is。"
       },
       {
@@ -49138,7 +49140,7 @@
     "solving_tip": "经过 $4\\text{ s}$ 才收到回声。超声波从船底传到海底，又从海底传回来，所以求水深要把往返路程除以 $2$。",
     "explanation": "①已知海水中声速 $v = 1500\\text{ m/s}$，往返总时间 $t = 4\\text{ s}$，由路程公式得 $s_{\\text{总}} = vt = 1500\\text{ m/s} \\times 4\\text{ s} = 6000\\text{ m}$。\n②超声波从船底到海底，再反射回船底，往返路程是水深的两倍。所以海水深度为 $h = \\frac{s_{\\text{总}}}{2} = \\frac{6000\\text{ m}}{2} = 3000\\text{ m}$。\n③往返用了四秒，声速不变，所以单程用时 $t_{\\text{单}} = 2\\text{ s}$。算出水深 $h = 1500\\text{ m/s} \\times 2\\text{ s} = 3000\\text{ m}$，和前面相同，填 $3000$。",
     "pitfall_summary": "忘了除以 $2$，就会把往返路程 $1500 \\times 4 = 6000\\text{ m}$ 当成水深。用回声、声呐、雷达或激光测距时，若给的是往返时间，就要用 $\\div 2$。",
-    "core_understanding": "汽车对山崖鸣笛、声呐测海深、激光测地月距离，都要等信号返回。单程距离 $s = \\frac{1}{2}vt$。真空不能传声，所以测地月距离可以用激光，不能用超声波。",
+    "core_understanding": "发射点和接收点重合，反射面静止，信号往返速度相同时，单程距离 $s = \\frac{1}{2}vt$。汽车驶向山崖时鸣笛，声音去、回的路程不同，不能直接平分。真空不能传声，所以测地月距离可以用激光，不能用超声波。",
     "extension_tip": "人站在山崖前拍一下手，经过 $2\\text{ s}$ 听到回声（空气中声速约 $340\\text{ m/s}$），人离山崖有多远？（答：$340 \\times 2 \\div 2 = 340\\text{ m}$。）",
     "math_check": {
       "kind": "rational_eval",
@@ -49763,7 +49765,7 @@
       },
       {
         "key": "D",
-        "label": "$36.8\\,^\\circ\\text{C}$ 和 $38.5\\,^\\circ\\text{C}$",
+        "label": "$36.8\\,^\\circ\\text{C}$ 和 $36.8\\,^\\circ\\text{C}$",
         "misconception": "把体温计“未甩只升不降”的单向膨胀机制完全记反了"
       }
     ],
@@ -52194,7 +52196,7 @@
     "unit": "N",
     "input_hint": "只填数字",
     "correct_value": "6",
-    "explanation": "①因为 $1\\text{ kg} = 1000\\text{ g}$，所以篮球质量 $m = 600\\text{ g} = \\frac{600}{1000}\\text{ kg} = 0.6\\text{ kg}$。\n②代入重力公式，得到 $G = mg = 0.6\\text{ kg} \\times 10\\text{ N/kg} = 6\\text{ N}$。篮球飞在空中时仍受地球吸引，重力还是 $6\\text{ N}$。\n③两个鸡蛋约重 $1\\text{ N}$，一瓶 $500\\text{ mL}$ 矿泉水重 $5\\text{ N}$。篮球比这瓶水略重，算得 $6\\text{ N}$ 很合理。如果算成 $6000\\text{ N}$，就相当于半吨重的小汽车了。填 $6$。",
+    "explanation": "①因为 $1\\text{ kg} = 1000\\text{ g}$，所以篮球质量 $m = 600\\text{ g} = \\frac{600}{1000}\\text{ kg} = 0.6\\text{ kg}$。\n②代入重力公式，得到 $G = mg = 0.6\\text{ kg} \\times 10\\text{ N/kg} = 6\\text{ N}$。篮球飞在空中时仍受地球吸引，重力还是 $6\\text{ N}$。\n③两个鸡蛋约重 $1\\text{ N}$，一瓶 $500\\text{ mL}$ 矿泉水重 $5\\text{ N}$。篮球比这瓶水略重，算得 $6\\text{ N}$ 很合理。如果算成 $6000\\text{ N}$，就相当于质量为 $600\\text{ kg}$ 的小汽车所受的重力了。填 $6$。",
     "core_understanding": "在 $G = mg$ 中，$g = 10\\text{ N/kg}$ 的单位表示每 $1\\text{ kg}$ 质量受到 $10\\text{ N}$ 重力。把质量换成 $\\text{kg}$，才能约去 $\\text{kg}$，得到牛顿（$\\text{N}$）。",
     "math_check": {
       "kind": "rational_eval",
@@ -52258,7 +52260,7 @@
     "topic_id": "phy.force-gravity-friction",
     "role": "practice",
     "question_type": "multi_choice",
-    "prompt": "用弹簧测力计水平拉着木块在水平桌面上匀速滑动。下列做法中，能使木块受到的滑动摩擦力大小发生改变的有哪些？（多选）",
+    "prompt": "用弹簧测力计水平拉着木块在水平桌面上匀速滑动。木块各面一样粗糙，毛巾比桌面粗糙。分别尝试下列做法，其中能使木块受到的滑动摩擦力大小发生改变的有哪些？（多选）",
     "options": [
       {
         "key": "A",
@@ -55359,14 +55361,14 @@
     "topic_id": "phy.lever-pulley-efficiency",
     "role": "practice",
     "question_type": "true_false",
-    "prompt": "【概念辨析判断】某轻巧滑轮组的机械效率为 $\\eta_1 = 85\\%$、人拉绳的功率为 $P_1 = 60\\text{ W}$；工地上某大型燃油起重机的机械效率为 $\\eta_2 = 65\\%$、输出功率为 $P_2 = 6000\\text{ W}$。小芳分析说：“虽然大型起重机的功率远大于滑轮组（做功快得多），但滑轮组的机械效率更高，说明滑轮组所做的有用功占总功的比例更大。”小芳的分析正确吗？",
+    "prompt": "【概念辨析判断】某轻巧滑轮组的机械效率为 $\\eta_1 = 85\\%$、人拉绳的功率为 $P_1 = 60\\text{ W}$；工地上某大型燃油起重机的机械效率为 $\\eta_2 = 65\\%$、输入功率为 $P_2 = 6000\\text{ W}$。小芳分析说：“虽然大型起重机的功率远大于滑轮组（做功快得多），但滑轮组的机械效率更高，说明滑轮组所做的有用功占总功的比例更大。”小芳的分析正确吗？",
     "correct_boolean": true,
     "misconception_hint": "分别核对小芳说的两句话：① 6000 W > 60 W 是不是代表做功更快？② 85% > 65% 是不是代表有用功占总功的比例更大？",
     "solving_tip": "先用功率（$P = W_{\\text{总}}/t$）比较做功快慢，再用机械效率（$\\eta = W_{\\text{有}}/W_{\\text{总}}$）比较有用功占总功的比例。",
     "explanation": "①小芳说得对。做功快慢和有用功占多少是两回事。\n②因为 $P_2 = 6000\\text{ W} > P_1 = 60\\text{ W}$，起重机每秒做功比滑轮组多，所以做功更快。\n③因为 $\\eta_1 = 85\\% > \\eta_2 = 65\\%$，滑轮组每做 $100\\text{ J}$ 总功，就有 $85\\text{ J}$ 是有用功。这个比例比起重机的 $65\\%$ 高。\n④所以起重机功率大，滑轮组机械效率高，原说法正确。",
     "pitfall_summary": "起重机做功快，不代表它的机械效率一定高。小滑轮组做的功虽然少，有用功占总功的比例却可能更大。",
     "core_understanding": "功率有单位（$\\text{W}$），比的是每秒做多少功。机械效率没有单位，通常用百分数表示，比的是有用功占总功的比例。",
-    "extension_tip": "这台功率 $6000\\text{ W}$、机械效率 $65\\%$ 的起重机工作 $10\\text{ s}$，做的总功和有用功各是多少？（答：总功 $W_{\\text{总}} = Pt = 6000\\text{ W} \\times 10\\text{ s} = 60000\\text{ J}$，有用功 $W_{\\text{有}} = \\eta W_{\\text{总}} = 65\\% \\times 60000\\text{ J} = 39000\\text{ J}$。）",
+    "extension_tip": "这台输入功率 $6000\\text{ W}$、机械效率 $65\\%$ 的起重机工作 $10\\text{ s}$，做的总功和有用功各是多少？（答：总功 $W_{\\text{总}} = Pt = 6000\\text{ W} \\times 10\\text{ s} = 60000\\text{ J}$，有用功 $W_{\\text{有}} = \\eta W_{\\text{总}} = 65\\% \\times 60000\\text{ J} = 39000\\text{ J}$。）",
     "math_check": {
       "kind": "order_compare",
       "left": "85 / 100",
@@ -56769,7 +56771,7 @@
     "explanation": "①用毛皮摩擦橡胶棒，橡胶棒得到电子，带负电。第一步对。\n②橡胶棒接触原本不带电的金属球后，一部分电子从金属球沿金属杆移到金属箔。第二步对。\n③电流方向按正电荷定向移动的方向来定。自由电子带负电，沿着“金属球 $\\rightarrow$ 金属箔”的方向移动。电流方向正好相反，从金属箔流向金属球。第三步最早出错。\n④两片金属箔都带负电，互相排斥而张开。第四步对。所以应改第三步（`step3`），选 B。",
     "pitfall_summary": "做验电器接触瞬间的电流方向题时，切忌跳过“先找电子跑向、再把箭头反转”的中间步骤；若用丝绸摩擦的玻璃棒（正电）接触不带电金属球，电子从金属箔流向金属球，电流才是从金属球流向金属箔！",
     "core_understanding": "金属中的正离子只能在原来的位置附近振动，不能沿金属杆移动。沿金属杆移动的是带负电的自由电子，电流方向跟它们定向移动的方向相反。",
-    "extension_tip": "若验电器原本已经带正电，再用带等量负电的橡胶棒接触金属球，金属箔张角会怎样？（答：正负电荷发生中和，两片金属箔失去净电荷，张角减小直至完全闭合。）",
+    "extension_tip": "用绝缘柄拿着带负电的金属球，接触带等量正电的验电器。若周围没有其他带电体，达到静电平衡后，金属箔张角怎样变化？（答：等量异种电荷中和，张角减小到零。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "step1、step2、step4均正确；step3把负电子移动方向直接当成电流方向，应反转订正为从金属箔流向金属球"
@@ -56945,7 +56947,7 @@
       },
       {
         "key": "B",
-        "label": "马路两旁同时亮、同时灭的路灯"
+        "label": "马路两旁同时亮、同时灭的路灯，其中一盏断路后，其余路灯仍正常发光"
       },
       {
         "key": "C",
@@ -56954,7 +56956,7 @@
       },
       {
         "key": "D",
-        "label": "教室里由一个开关同时控制的两盏日光灯"
+        "label": "教室里由一个开关同时控制的两盏日光灯，其中一盏断路后，另一盏仍正常发光"
       },
       {
         "key": "E",
@@ -57203,7 +57205,7 @@
       {
         "key": "C",
         "label": "$I_1 < I_2$",
-        "misconception": "以为电流流过灯泡后会被“消耗”变小。用电器消耗的是电能，电流不会被消耗。"
+        "misconception": "把串联当成并联，以为电阻较大的 $L_1$ 通过的电流较小。其实两灯串联，电流相等。"
       },
       {
         "key": "D",
@@ -57224,7 +57226,7 @@
       "date": "2026-12-05"
     },
     "solving_tip": "先看两灯怎么接，再比电流。$L_1$ 很亮、$L_2$ 较暗，能改变它们串联的接法吗？",
-    "pitfall_summary": "B 把更亮当成了电流更大。C、D 以为灯泡会消耗一部分电流。灯泡消耗的是电能，电荷不会在灯丝里消失或堆积。",
+    "pitfall_summary": "B 把更亮当成了电流更大。C 把串联当成并联，D 以为先经过的灯泡会消耗一部分电流。灯泡消耗的是电能，电荷不会在灯丝里消失或堆积。",
     "extension_tip": "如果把这道题里串联的 $L_1$ 和 $L_2$ 互相交换一下左右安装位置，闭合开关后，原本很亮的 $L_1$ 会变暗吗？两灯电流还相等吗？（答：$L_1$ 依然一样亮，两灯电流依然相等，与前后顺序无关。）"
   },
   {
@@ -59041,7 +59043,7 @@
       {
         "key": "D",
         "label": "低温保温档，发热功率为 $110\\text{ W}$",
-        "misconception": "看 P=I²R 就以为串联时电阻大，是高温档，却忘了电流也会变。S1 闭合时只有一根电热丝工作，不能用串联总电阻 440 Ω。"
+        "misconception": "把 S1 闭合看成了断开，误选了串联时的低温档和功率 220²÷440=110 W。闭合时 R2 被短路，实际为高温档，功率是 440 W。"
       }
     ],
     "correct_option": "B",
@@ -59484,7 +59486,7 @@
     "explanation": "①电路允许的最大总功率是 $P_{\\max} = U I_{\\max} = 220\\text{ V} \\times 15\\text{ A} = 3300\\text{ W}$。\n②用电器并联，把正在工作的电器功率相加，得 $P_{\\text{已用}} = 1500\\text{ W} + 800\\text{ W} + 340\\text{ W} = 2640\\text{ W}$。\n③还剩 $P_{\\text{剩余}} = P_{\\max} - P_{\\text{已用}} = 3300\\text{ W} - 2640\\text{ W} = 660\\text{ W}$。在 $220\\text{ V}$ 下，每盏灯的功率为 $60\\text{ W}$，所以最多还能接 $n = \\frac{660\\text{ W}}{60\\text{ W}} = 11$ 盏。",
     "pitfall_summary": "先统一功率单位，把 $\\text{kW}$ 乘 $1000$ 换成 $\\text{W}$。如果算出 $11.6$ 盏，只能取整数部分。向上凑整就可能超过允许的功率。",
     "core_understanding": "并联时，各用电器的功率可以相加，$P_{\\text{总}} = P_1 + P_2 + \\cdots + P_n$。再用 $I_{\\text{总}} = \\frac{P_{\\text{总}}}{U}$ 算出干路电流，就能判断是否过载。",
-    "extension_tip": "如果没接入这 $11$ 盏灯，而是想再开一台 $1000\\text{ W}$ 的电水壶烧水，空气开关会跳闸吗？（答：会跳闸，因为 $2640\\text{ W} + 1000\\text{ W} = 3640\\text{ W} > 3300\\text{ W}$，总电流会超过 $15\\text{ A}$。）",
+    "extension_tip": "如果没接入这 $11$ 盏灯，而是想再开一台 $1000\\text{ W}$ 的电水壶烧水，干路电流会超过最大安全电流吗？（答：会。总功率为 $2640\\text{ W} + 1000\\text{ W} = 3640\\text{ W} > 3300\\text{ W}$，总电流约为 16.55 A，超过 $15\\text{ A}$。不能这样同时使用，也不能指望开关立即跳闸。）",
     "math_check": {
       "kind": "rational_eval",
       "expression": "(220 * 15 - (1500 + 800 + 340)) / 60",
@@ -60294,7 +60296,7 @@
       {
         "key": "C",
         "label": "核电站运行过程中不排放温室气体二氧化碳，因此核能属于可再生能源，核电站输出的电能属于一次能源",
-        "misconception": "以为核能用来发电，就和电能属于同一类。铀矿储量有限，核能是不可再生的一次能源。发出的电能是二次能源。"
+        "misconception": "运行时排碳少，不等于资源可再生。铀矿储量有限，核能是不可再生的一次能源。核电站输出的电能经过转化，是二次能源。"
       },
       {
         "key": "D",
@@ -60370,18 +60372,18 @@
     "topic_id": "phy.em-waves-nuclear-energy",
     "role": "practice",
     "question_type": "fill_blank",
-    "prompt": "目前世界各地商业运行的核电站，都是利用核反应堆中较重的铀原子核发生可控的________（选填“核裂变”或“核聚变”）释放核能来发电的；如果对这种链式反应不加控制，极短时间内释放巨能就会制成原子弹。",
+    "prompt": "目前商用核电站利用铀等重原子核发生可控的________（选填“核裂变”或“核聚变”）释放核能来发电。",
     "accepted_answers": [
       "核裂变",
       "裂变"
     ],
     "placeholder": "请选填“核裂变”或“核聚变”",
     "misconception_hint": "铀原子核比较重。它分成较轻的原子核，这个过程叫什么？",
-    "solving_tip": "先找“较重的铀原子核”。核电站里的反应和原子弹中的反应，一个受控制，一个不受控制，但原子核都是分开还是结合？",
+    "solving_tip": "看“铀等重原子核”这个条件。发电时，重核是分开还是结合？",
     "explanation": "①铀-$235$ 的原子核受到中子撞击后，能分成两个中等质量的核，释放大量能量和 $2\\sim 3$ 个新中子。这叫核裂变。新中子又能让别的铀核裂变，这样接连发生就叫链式反应。\n②核电站让裂变稳定地释放能量，加热水产生蒸汽，推动汽轮机发电。原子弹中的裂变不受控制，能量会在极短时间内释放。\n③太阳内部和氢弹中发生的核聚变，是轻核在高温下结合成较重的核。可控核聚变发电还在研究，现有商用核电站用的不是它。填“核裂变”。",
     "pitfall_summary": "“裂”就是分开，不要写成“列”。新闻中的“人造太阳”研究的是核聚变，现有商用核电站 $100\\%$ 用的是核裂变。",
     "core_understanding": "核电站要让裂变平稳持续。平均每次裂变产生的中子中，有 $1$ 个继续引发下一次裂变，反应就能稳定进行。",
-    "extension_tip": "核电站为了防止核泄漏和核辐射危害，除了核反应堆芯的控制棒外，在结构安全上采用了哪几道屏障？（答：核燃料芯块与锆合金包壳、坚固的压力容器以及最外层厚达一米以上的钢筋混凝土安全壳，多重屏障严密阻隔放射性物质外泄。）",
+    "extension_tip": "核电站运行中为什么要重视辐射防护？（答：防止放射性物质泄漏，保护人员健康和环境。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "核电站核反应堆利用较重铀核发生可控“核裂变”（链式反应）发电，不加控制的核裂变用于原子弹，标准答案为核裂变/裂变"
@@ -64855,7 +64857,7 @@
     "solving_tip": "抓住化学变化的过程：分子先分成原子，原子再重新组合成新分子。",
     "explanation": "①开始时，水是由水分子构成的。②通电后，水分子分成了氢原子和氧原子。③这些原子重新组合：两个氢原子组成一个氢分子，两个氧原子组成一个氧分子。④许多氢分子聚在一起就是氢气，许多氧分子聚在一起就是氧气。⑤整个过程中，原子的种类和个数都没变，所以反应前后总质量不变。",
     "pitfall_summary": "容易以为水里本来就有氢气和氧气。其实水中只有水分子，氢气和氧气是反应中新生成的。",
-    "core_understanding": "化学反应的实质是分子分成原子，原子重新组合成新分子。原子不变，所以质量守恒。",
+    "core_understanding": "化学反应的实质是原子的重新组合。电解水时，水分子中的氢、氧原子重新组合成氢分子和氧分子，原子的种类和数目不变。",
     "extension_tip": "追问：电解水时，生成的氢分子和氧分子个数之比是多少？（答：2∶1，所以氢气和氧气的体积比约为2∶1。）",
     "math_check": {
       "kind": "rule_verified",
@@ -65284,37 +65286,37 @@
     "topic_id": "chem.carbon-oxides-co2-prep",
     "role": "practice",
     "question_type": "choice",
-    "prompt": "进入久未开启的菜窖或深井之前，要先把燃着的蜡烛放进去，做“灯火试验”。这样做的主要目的是（  ）",
+    "prompt": "课堂演示中，老师向装有燃着的蜡烛的烧杯里缓慢倒入二氧化碳，蜡烛熄灭了。这主要说明（  ）",
     "options": [
       {
         "key": "A",
-        "label": "用火焰杀灭菜窖里的细菌",
-        "misconception": "把灯火试验当成了消毒，没想到一支蜡烛根本起不到消毒作用。"
+        "label": "二氧化碳能使蜡烛的着火点升高",
+        "misconception": "把蜡烛周围气体的变化误当成了蜡烛着火点的变化。"
       },
       {
         "key": "B",
-        "label": "把菜窖里的一氧化碳点燃除去",
-        "misconception": "把菜窖里积聚的气体误认为一氧化碳，其实主要是蔬菜呼吸产生的二氧化碳。"
+        "label": "二氧化碳能和氧气反应，把氧气耗尽",
+        "misconception": "把二氧化碳排开空气误当成它与氧气发生反应。"
       },
       {
         "key": "C",
-        "label": "检验菜窖里二氧化碳的含量是否过高"
+        "label": "二氧化碳通常不支持燃烧"
       },
       {
         "key": "D",
-        "label": "提高菜窖里的温度，让人进去更暖和",
-        "misconception": "只看到蜡烛会放热，没理解试验要观察的是蜡烛能不能继续燃烧。"
+        "label": "二氧化碳能把蜡烛的温度降到室温",
+        "misconception": "只看到火焰熄灭，实验中并没有测量蜡烛的温度。"
       }
     ],
     "correct_option": "C",
-    "solving_tip": "想一想：菜窖里的蔬菜一直在呼吸，会积聚什么气体？这种气体对燃烧和呼吸有什么影响？",
-    "explanation": "①菜窖里的蔬菜会进行呼吸作用，放出二氧化碳。二氧化碳密度比空气大，容易积聚在低处。②二氧化碳本身没有毒性，但它不能供给呼吸，含量过高会使人窒息。③二氧化碳也不支持燃烧。如果蜡烛熄灭或燃烧变弱，说明二氧化碳太多，人不能贸然进入。④所以灯火试验是为了检验二氧化碳含量，选C。",
-    "pitfall_summary": "有人以为二氧化碳有毒才危险。其实它无毒，危险在于含量高时人吸不到足够的氧气。",
-    "core_understanding": "二氧化碳不燃烧、不支持燃烧、不能供给呼吸，密度比空气大，所以会在低洼、密闭的地方积聚。",
-    "extension_tip": "追问：如果蜡烛熄灭了，应该怎么办？（答：先通风换气，让二氧化碳散出去，再做一次灯火试验，确认安全后再进入。）",
+    "solving_tip": "想一想：蜡烛周围的空气被二氧化碳排开后，还能继续燃烧吗？",
+    "explanation": "①二氧化碳排开了蜡烛周围的空气，蜡烛得不到足够的氧气。②蜡烛在二氧化碳中熄灭，说明二氧化碳通常不支持燃烧，选C。③蜡烛熄灭不能证明二氧化碳过量，也不能用明火判断菜窖或深井是否安全。",
+    "pitfall_summary": "蜡烛没熄灭不代表人能安全进入。高浓度二氧化碳本身也会危害人体，明火还可能引燃可燃气体。",
+    "core_understanding": "二氧化碳通常既不能燃烧，也不支持燃烧。",
+    "extension_tip": "追问：能用蜡烛判断久未开启的菜窖是否安全吗？（答：不能。不要自行进入，应由专业人员通风并用仪器检测。）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "九上第六单元课题2二氧化碳：本身无毒但不能供给呼吸，含量过高使人窒息；进入久未开启的菜窖、深井前应做灯火试验"
+      "rule_note": "九上第六单元课题2二氧化碳：二氧化碳通常不支持燃烧"
     },
     "verify": {
       "status": "confirmed",
@@ -67042,7 +67044,7 @@
       {
         "key": "C",
         "label": "硝酸铵（$\\text{NH}_4\\text{NO}_3$）固体溶于水时放出大量热量使温度显著升高，氯化钠（$\\text{NaCl}$）溶于水时则使温度显著降低",
-        "misconception": "把硝酸铵和氯化钠溶于水时的温度变化记反了。"
+        "misconception": "把氢氧化钠溶解时的明显升温记到了硝酸铵上，又把硝酸铵溶解时的降温记到了氯化钠上。"
       },
       {
         "key": "D",
@@ -67052,7 +67054,7 @@
     ],
     "correct_option": "B",
     "solving_tip": "先用溶液的三个特点筛选：均一、稳定、是混合物。再回想三种固体溶于水时，水温是升高、降低还是基本不变。",
-    "explanation": "①溶液是均一、稳定的混合物。蒸馏水也均一稳定，但它是纯净物，不是溶液。溶液也不一定无色，硫酸铜溶液就是蓝色的。所以A错。②碘酒是把碘溶解在酒精里得到的。被溶解的碘是溶质，起溶解作用的酒精是溶剂。氢氧化钠溶于水会放热，水温明显升高。所以B对。③硝酸铵溶于水吸热，水温降低；氯化钠溶于水，水温基本不变。C把两者说反了。④水是最常用的溶剂，但汽油、酒精也能作溶剂，所以D错。答案选B。",
+    "explanation": "①溶液是均一、稳定的混合物。蒸馏水也均一稳定，但它是纯净物，不是溶液。溶液也不一定无色，硫酸铜溶液就是蓝色的。所以A错。②碘酒是把碘溶解在酒精里得到的。被溶解的碘是溶质，起溶解作用的酒精是溶剂。氢氧化钠溶于水会放热，水温明显升高。所以B对。③硝酸铵溶于水吸热，水温降低；氯化钠溶于水，水温基本不变。C中两种温度变化都不对。④水是最常用的溶剂，但汽油、酒精也能作溶剂，所以D错。答案选B。",
     "pitfall_summary": "别把“均一、稳定”的液体都当成溶液，还要看是不是混合物。另外，氢氧化钠溶于水放热，硝酸铵溶于水吸热，不要记反。",
     "core_understanding": "溶液是溶质的分子或离子均匀分散到溶剂里形成的。溶解时有的放热、有的吸热，所以水温会有不同变化。",
     "extension_tip": "追问：往水里加一种固体后，粘在烧杯底部的石蜡熔化了。这种固体可能是氢氧化钠、氯化钠还是硝酸铵？（答：氢氧化钠，它溶于水放热。）",
@@ -67268,7 +67270,7 @@
     "explanation": "①第一步计算（s2）：先算出需要多少克氯化钠、多少毫升水。②第二步称量和量取（s4）：用托盘天平称氯化钠，用量筒和胶头滴管量水，都倒进烧杯。③第三步溶解（s1）：用玻璃棒搅拌，直到氯化钠全部溶解。注意不能在量筒里溶解。④第四步装瓶贴标签（s3）：倒进细口瓶，贴上写有名称和浓度的标签。顺序是 s2、s4、s1、s3。",
     "pitfall_summary": "不能没算就先称。也不能图省事把固体倒进量筒里溶解，量筒只用来量体积。",
     "core_understanding": "配制一定浓度的溶液，课本上的四步是：计算、称量（量取）、溶解、装瓶贴标签。",
-    "extension_tip": "追问：如果用浓溶液加水配稀溶液，还需要托盘天平吗？（答：不需要，两种都是液体，用量筒量取就行。）",
+    "extension_tip": "追问：已根据密度算出浓溶液和水各需多少毫升，还要用天平吗？（答：不用，可分别用量筒量取。若只知道所需质量，不知道密度，可用天平称量。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "依据人教版实验活动“一定溶质质量分数的氯化钠溶液的配制”标准四步流程核验"
@@ -67597,7 +67599,7 @@
     ],
     "correct_option": "C",
     "solving_tip": "先回想酚酞和石蕊在酸性、中性、碱性溶液里分别是什么颜色，再想加水稀释会让pH怎样变。",
-    "explanation": "①酚酞在酸性和中性溶液里都是无色的。不变色只能说明溶液不是碱性，可能是中性，A错。②酸溶液加水后酸性变弱，pH变大，但它始终小于7，不会变成碱性，B错。③pH试纸先用水润湿，相当于把氢氧化钠溶液冲稀了，碱性变弱，测出的pH会偏小，C对。④变色的是石蕊溶液，不是稀盐酸。应说“稀盐酸使紫色石蕊溶液变红”，D错。答案选C。",
+    "explanation": "①酚酞无色不能断定溶液显酸性，中性或碱性很弱的溶液也可能使酚酞保持无色，A错。②酸溶液加水后酸性变弱，pH变大，但它始终小于7，不会变成碱性，B错。③pH试纸先用水润湿，相当于把氢氧化钠溶液冲稀了，碱性变弱，测出的pH可能偏小，C对。④变色的是石蕊溶液，不是稀盐酸。应说“稀盐酸使紫色石蕊溶液变红”，D错。答案选C。",
     "pitfall_summary": "记住两点：酚酞不变色不等于酸性；酸溶液再怎么加水稀释，pH也不会超过7。",
     "core_understanding": "pH小于7显酸性，等于7显中性，大于7显碱性。溶液越稀，pH就越接近7。",
     "extension_tip": "追问：用润湿的pH试纸测氯化钠溶液，结果会偏大还是偏小？（答：不变，氯化钠溶液是中性的，加水后pH仍是7。）",
@@ -69175,7 +69177,7 @@
       {
         "key": "A",
         "label": "珊瑚虫留下的石灰质骨骼能逐年堆高，因此这些骨骼属于生物",
-        "misconception": "觉得珊瑚虫是活的，它留下的骨骼也一定是活的。"
+        "misconception": "把珊瑚虫留下的石灰质骨骼逐年堆积，误当成了骨骼自身的生长。"
       },
       {
         "key": "B",
@@ -72388,7 +72390,7 @@
     "explanation": "①大多数种子萌发不需要光。2号皿温度适宜、有适量的水和充足的空气，种子能萌发，所以A错。②4号皿的种子被水完全淹没，缺少空气。它和2号皿只差“空气”这一个条件，能说明空气对萌发的影响，B对。③1号皿缺水，3号皿温度低，两组之间有两个条件不同，不能组成对照，C错。④种子萌发时用的是自身子叶里储存的营养，和土壤肥不肥关系不大，D错。答案选B。",
     "pitfall_summary": "最容易把两组“都没萌发”的皿直接拿来比。对照实验每次只能有一个条件不同，否则说不清是哪个条件起了作用。",
     "core_understanding": "种子萌发需要适宜的温度、一定的水分和充足的空气，还需要种子的胚是完整的、活的，并且度过了休眠期。",
-    "extension_tip": "追问：2号皿里有2粒绿豆始终没有萌发，可能是什么原因？（答：可能是胚已经死了、胚被虫咬坏了，或者还没度过休眠期。）",
+    "extension_tip": "追问：2号皿里有2粒绿豆始终没有萌发，可能是什么原因？（答：可能是胚已经死了，或者胚被虫咬坏了。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "依据人教版七下P3-5探究种子萌发环境条件4组培养皿单一变量对照实验原理核验"
@@ -72893,7 +72895,7 @@
     "correct_option": "C",
     "solving_tip": "分别想清楚三件事：红墨水染红的是哪种管道？气孔由什么细胞围成？移栽时为什么要剪叶、选阴天？",
     "explanation": "①茎里被红墨水染红的是木质部中的导管。导管由死细胞构成，自下而上运输水和无机盐。筛管在韧皮部，运输有机物，A错。②叶片表皮细胞无色透明，一般不含叶绿体。只有成对的保卫细胞含叶绿体，它们围成气孔，B错。③剪去部分枝叶、选阴天或傍晚移栽，都能减弱蒸腾作用，减少水分散失，C对。④蒸腾作用能拉动水和无机盐往上运输，还能降低叶片温度，对植物很有用，不是浪费，D错。答案选C。",
-    "pitfall_summary": "容易把导管和筛管弄混。可以这样记：导管导水往上走，筛管运有机物往下走。",
+    "pitfall_summary": "导管主要向上运输根吸收的水和无机盐。筛管把有机物运到需要或储存它们的部位，可向上也可向下。",
     "core_understanding": "气孔是植物蒸腾失水的“门户”，也是气体进出的“窗口”，由一对保卫细胞控制开闭。",
     "extension_tip": "追问：大多数陆生植物叶片的上表皮和下表皮，哪一面气孔更多？（答：下表皮气孔更多，这样可以减少阳光直射造成的水分散失。）",
     "math_check": {
@@ -73144,7 +73146,7 @@
     "right_options": [
       {
         "id": "r1",
-        "label": "由活细胞构成，自上而下将叶片合成的有机物运输到根、茎、果实和种子"
+        "label": "由活细胞构成，将叶片合成的有机物运输到根、茎、果实和种子"
       },
       {
         "id": "r2",
@@ -73181,9 +73183,9 @@
         "right_id": "r4"
       }
     ],
-    "misconception_hint": "导管死细胞“自下而上输水盐”，筛管活细胞“自上而下输有机物”；光合“造有机物储能量”，呼吸“分有机物放能量”。",
-    "solving_tip": "先配两种管道：导管运水往上，筛管运有机物往下。再配两个过程：光合作用造有机物，呼吸作用分解有机物。",
-    "explanation": "①导管在木质部，由死细胞构成，中间是空的，自下而上运输水和无机盐（l1配r2）。②筛管在韧皮部，由活细胞构成，自上而下运输叶片制造的有机物（l2配r1）。③光合作用在叶绿体中进行，利用光能把二氧化碳和水变成有机物，释放氧气，储存能量（l3配r3）。④呼吸作用在活细胞中时刻进行，消耗氧气，分解有机物，释放能量（l4配r4）。⑤r5的说法完全错误，是干扰项。",
+    "misconception_hint": "导管死细胞“自下而上输水盐”，筛管活细胞“输有机物”；光合“造有机物储能量”，呼吸“分有机物放能量”。",
+    "solving_tip": "先配两种管道：导管运水往上，筛管把有机物运到需要或储存它们的部位。再配两个过程：光合作用造有机物，呼吸作用分解有机物。",
+    "explanation": "①导管在木质部，由死细胞构成，中间是空的，自下而上运输水和无机盐（l1配r2）。②筛管在韧皮部，由活细胞构成，把叶片制造的有机物运到需要或储存它们的部位（l2配r1）。③光合作用在叶绿体中进行，利用光能把二氧化碳和水变成有机物，释放氧气，储存能量（l3配r3）。④呼吸作用在活细胞中时刻进行，消耗氧气，分解有机物，释放能量（l4配r4）。⑤r5的说法完全错误，是干扰项。",
     "pitfall_summary": "容易把光合作用和呼吸作用的原料、产物记反。光合作用吸二氧化碳放氧气，呼吸作用吸氧气放二氧化碳。",
     "core_understanding": "光合作用储存能量，呼吸作用释放能量，两者相互依存，共同维持植物的生命活动。",
     "extension_tip": "追问：一棵树的树皮被环剥一整圈，为什么时间长了会死？（答：树皮里的筛管被切断了，叶片制造的有机物运不到根，根会因缺少营养而死亡。）",
@@ -73471,7 +73473,7 @@
       {
         "key": "A",
         "label": "滴加碘液后，①号试管变蓝、②号试管不变蓝，证明唾液能将麦芽糖合成淀粉",
-        "misconception": "以为碘液能检出麦芽糖，消化得越充分颜色越蓝。"
+        "misconception": "知道淀粉遇碘会变蓝，却把唾液淀粉酶的作用方向记反了，以为加唾液会生成淀粉。"
       },
       {
         "key": "B",
@@ -75019,7 +75021,7 @@
       },
       {
         "key": "C",
-        "label": "晶状体是折射光线的主要结构，视网膜是视觉感受器，最终在大脑皮层特定区域形成视觉"
+        "label": "晶状体能通过改变曲度调节眼球的折光能力，视网膜上的感光细胞感受光刺激，最终在大脑皮层特定区域形成视觉"
       },
       {
         "key": "D",
@@ -75229,7 +75231,7 @@
       },
       {
         "id": "s4",
-        "label": "经过晶状体（主要折射结构）和玻璃体对光线进行折射会聚"
+        "label": "光线再通过晶状体和玻璃体，晶状体可通过改变曲度帮助光线会聚在视网膜上"
       }
     ],
     "correct_order": [
@@ -76659,7 +76661,7 @@
     ],
     "correct_option": "D",
     "solving_tip": "逐项核对：扦插切口怎么切？嫁接后果实像谁？青蛙在哪里受精？鸡卵的胚盘有什么用？",
-    "explanation": "①扦插时上方切口应水平，减少水分散失；下方切口应斜着，增大吸水面积。A把上下说反了。②嫁接后，砧木只提供水和无机盐，果实和接穗一样，是水蜜桃，B错。③青蛙抱对后，把卵和精子排在水中，完成体外受精。蛙卵没有卵壳，蝌蚪用鳃在水中呼吸，青蛙的生殖发育离不开水，C错。④鸡卵卵壳上有气孔，钝端有气室，能为胚胎提供氧气；胚盘里有细胞核，受精后发育成雏鸟，D对。答案选D。",
+    "explanation": "①扦插时上方切口应水平，减少水分散失；下方切口应斜着，增大吸水面积。A把上下说反了。②嫁接后，接穗保留原品种的遗传特性，结的是水蜜桃，B错。③青蛙抱对后，把卵和精子排在水中，完成体外受精。蛙卵没有卵壳，蝌蚪用鳃在水中呼吸，青蛙的生殖发育离不开水，C错。④鸡卵卵壳上有气孔，钝端有气室，能为胚胎提供氧气；胚盘里有细胞核，受精后发育成雏鸟，D对。答案选D。",
     "pitfall_summary": "扦插切口记成“上平下斜”：上面平，伤口小、少失水；下面斜，吸水多、好生根。",
     "core_understanding": "不同生物的生殖方式与它们的生活环境相适应：青蛙离不开水，鸟卵有卵壳可以在陆地上发育。",
     "extension_tip": "追问：蝌蚪发育成青蛙时，四肢先长哪一对？呼吸器官怎样变化？（答：先长后肢，再长前肢；从用鳃呼吸变成用肺呼吸，皮肤辅助呼吸。）",
@@ -76727,7 +76729,7 @@
       "C",
       "D"
     ],
-    "misconception_hint": "注意排查A项：嫁接不发生接穗与砧木之间的基因融合，砧木只提供水和无机盐，结出的果肉颜色与风味完全与接穗（红肉蜜柚）一致！",
+    "misconception_hint": "注意排查A项：嫁接不发生接穗与砧木之间的基因融合，接穗保留红肉蜜柚的遗传特性！",
     "solving_tip": "每个选项都想：这是哪种生殖方式？后代和谁一样？鸟卵哪些结构帮助它在陆地上发育？",
     "explanation": "①嫁接后果实和接穗一样，红肉蜜柚接穗结出的仍是红肉蜜柚，不会变成杂交口味，A错。②扦插时上方平切并去掉大部分叶片，能减少水分散失；下方斜切能增大吸水面积，B对。③水螅和酵母菌的出芽生殖、马铃薯块茎长出新植株，都没有精子和卵细胞结合，属于无性生殖，C对。④鸟卵有卵壳和卵壳膜保护，卵白含有大量水分，使鸟类的生殖发育摆脱了对水的依赖，D对。所以选B、C、D。",
     "pitfall_summary": "容易以为嫁接会让两种植物的性状混在一起。嫁接是无性生殖，不会出现“杂交”。",
@@ -77297,7 +77299,7 @@
     "topic_id": "bio.genes-inheritance-mendel",
     "role": "practice",
     "question_type": "numeric_or_fraction",
-    "prompt": "人的双眼皮和单眼皮是一对相对性状（受一对基因$A$、$a$控制）。一对夫妇都是双眼皮，第一胎却生了一个单眼皮的孩子。若这对夫妇再生育一个孩子，该孩子表现为**双眼皮**的概率是多少？（请填写最简分数，如`1/2`）",
+    "prompt": "本题只作简化练习，假设双眼皮和单眼皮由一对常染色体基因$A$、$a$控制，杂合时表现为显性性状。结果不能用来预测真实家庭的情况。一对夫妇都是双眼皮，第一胎却生了一个单眼皮的孩子。若这对夫妇再生育一个孩子，该孩子表现为**双眼皮**的概率是多少？（请填写最简分数，如`1/2`）",
     "correct_value": "3/4",
     "require_simplified": true,
     "input_hint": "请输入最简真分数（如 1/2）",
@@ -77831,15 +77833,15 @@
     "topic_id": "bio.origin-evolution-selection",
     "role": "practice",
     "question_type": "numeric_or_fraction",
-    "prompt": "在“模拟保护色的形成过程”探究实验中，某小组在黄色大彩纸上均匀撒下 $100$ 张四色小纸片，“捕食者”快速随机抓取后彩纸上剩下 $25$ 张“幸存者”，其中与背景颜色一致的黄色小纸片有 $11$ 张。按教材实验规则，每个“幸存者”都产生 $3$ 个体色与自己相同的后代（保留幸存者本身并将新产生的后代放入充分混合），则第二轮抓取开始前，彩纸上黄色小纸片共有多少张？",
+    "prompt": "在“模拟保护色的形成过程”探究实验中，某小组将黄、绿、红、蓝四种纸片各 $25$ 张混匀，撒在黄色大彩纸上。“捕食者”快速抓取最先看到的纸片。抓取后，彩纸上剩下 $25$ 张“幸存者”，其中与背景颜色一致的黄色小纸片有 $11$ 张。按教材实验规则，每个“幸存者”都产生 $3$ 个体色与自己相同的后代（保留幸存者本身并将新产生的后代放入充分混合），则第二轮抓取开始前，彩纸上黄色小纸片共有多少张？",
     "correct_value": "44",
     "unit": "张",
     "input_hint": "请输入纯整数（不含单位）",
     "solving_tip": "黄色幸存者每张变成“自己＋3个后代”，也就是变成4张。",
-    "explanation": "①第一轮后，黄色纸片剩下11张。②按规则，每张幸存者产生3个同色后代，并保留自己，所以每张变成 $1 + 3 = 4$ 张。③黄色纸片共有 $11 \\times 4 = 44$ 张。④25张幸存者全部这样繁殖后，总数又回到 $25 \\times 4 = 100$ 张，但黄色的比例明显提高了。所以填44。",
+    "explanation": "①第一轮后，黄色纸片剩下11张。②按规则，每张幸存者产生3个同色后代，并保留自己，所以每张变成 $1 + 3 = 4$ 张。③黄色纸片共有 $11 \\times 4 = 44$ 张。④25张幸存者全部这样繁殖后，总数又回到 $25 \\times 4 = 100$ 张，黄色的比例从25%提高到44%。所以填44。",
     "pitfall_summary": "别只算新产生的后代 $11 \\times 3 = 33$ 张，还要加上原来的11张幸存者。",
     "core_understanding": "与环境颜色相近的个体不容易被发现，存活下来繁殖后代，这种体色在种群中的比例就会越来越高，形成保护色。",
-    "extension_tip": "追问：如果把黄色彩纸换成绿色彩纸，重复几轮后，哪种颜色的纸片会最多？（答：绿色纸片，说明环境决定了选择的方向。）",
+    "extension_tip": "追问：换成绿色背景后，哪种纸片通常更容易幸存？（答：绿色纸片，因为它和背景颜色相同，不容易被发现。）",
     "math_check": {
       "kind": "rational_eval",
       "expression": "11 + 11 * 3",
@@ -78747,7 +78749,7 @@
     "misconception_hint": "从0°经线沿赤道向东走，走到东经多少度才跨过半球分界线？",
     "solving_tip": "先把170°E读作东经170°，再找东经一侧的半球分界线。",
     "explanation": "①从0°经线沿赤道向东走，起初在东半球。走到东经160°，就到了东西半球的分界线。②再向东走170°－160°＝10°，就到了观测点所在的经线。③这里已经越过分界线，进入西半球，所以填“西”。",
-    "pitfall_summary": "东经的“东”说的是从哪里起算经度，判断半球还要与东经160°比较。",
+    "pitfall_summary": "东经的“东”表示从0°经线向东量度，不表示一定在东半球。判断半球还要与东经160°比较。",
     "core_understanding": "从东经160°向东到180°经线之间，虽然用东经表示位置，却在西半球。",
     "extension_tip": "沿赤道从东经150°向东走到东经170°，跨过哪条半球分界线？（答：东经160°。）",
     "math_check": {
@@ -80339,7 +80341,6 @@
     "prompt": "哪条人工运河是亚洲和非洲的分界线，又沟通了红海与地中海？请写出五字全名。",
     "accepted_answers": [
       "苏伊士运河",
-      "苏伊士",
       "蘇伊士運河"
     ],
     "placeholder": "请输入五字运河名称",
@@ -80883,7 +80884,6 @@
     "prompt": "北纬35°附近大陆西岸的一座城市，夏季炎热干燥，冬季温和多雨。当地7月平均气温26℃，月降水量10毫米；1月平均气温9℃，月降水量92毫米。这是什么气候？请写全名。",
     "accepted_answers": [
       "地中海气候",
-      "地中海",
       "地中海式气候",
       "地中海型气候",
       "地中海氣候",
@@ -82468,7 +82468,7 @@
     "topic_id": "geog.neighbors-jp-sea-in-ru",
     "role": "confirm",
     "question_type": "fill_blank",
-    "prompt": "东南亚位于亚洲与大洋洲、太平洋与印度洋之间，是重要的“十字路口”。马来半岛和苏门答腊岛之间的______海峡，是欧洲、非洲到东南亚、东亚各港口的最短航线必经之地，被日本称为“海上生命线”。",
+    "prompt": "东南亚位于亚洲与大洋洲、太平洋与印度洋之间，是重要的“十字路口”。马来半岛和苏门答腊岛之间的______海峡，是欧洲、非洲经印度洋前往东亚许多港口的重要通道，被日本称为“海上生命线”。",
     "accepted_answers": [
       "马六甲",
       "马六甲海峡",
@@ -82990,10 +82990,10 @@
     "placeholder": "请填写气候类型名称（如：温带海洋性）",
     "misconception_hint": "不要填“地中海气候”。地中海气候夏季炎热干燥，只分布在欧洲南部的地中海沿岸。",
     "solving_tip": "抓住“全年温和湿润”这几个字，想想哪种气候冬天不太冷、夏天不太热、一年都有雨。",
-    "explanation": "①欧洲西部在亚欧大陆西岸，西边就是大西洋。②这里中部是大平原，山脉大多在南北两边，大西洋吹来的湿润空气能一直吹到内陆。③所以这里冬天不太冷，夏天不太热，一年四季都有雨，这就是温带海洋性气候。④阴雨天多不利于粮食成熟，却很适合牧草生长，所以畜牧业很发达。",
+    "explanation": "①欧洲西部在亚欧大陆西岸，西边就是大西洋。②这里中部是大平原，山脉大多在南北两边，大西洋吹来的湿润空气能一直吹到内陆。③所以这里冬天不太冷，夏天不太热，一年四季都有雨，这就是温带海洋性气候。④温和湿润的气候很适合牧草生长，所以畜牧业很发达。",
     "pitfall_summary": "欧洲南部的地中海气候夏季干热，和欧洲西部的温带海洋性气候不一样，不要混淆。",
     "core_understanding": "欧洲西部受大西洋湿润空气影响，形成温带海洋性气候，牧草长得好，所以牛羊多、奶制品多。",
-    "extension_tip": "追问：为什么欧洲西部阴雨天多，却不适合大面积种小麦？（答：日照少，粮食不容易成熟。）",
+    "extension_tip": "追问：为什么欧洲西部一些沿海地区适合发展乳畜业？（答：当地全年温和湿润，适合多汁牧草生长。城市人口多，乳制品市场广阔。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "依据人教版（2024）七下第九章第二节《欧洲西部》：全年温和湿润且适宜多汁牧草生长的典型气候为温带海洋性气候"
@@ -83380,16 +83380,16 @@
     "topic_id": "geog.east-hemisphere-regions",
     "role": "practice",
     "question_type": "true_false",
-    "prompt": "判断正误：西亚的大多数居民是阿拉伯人，信仰伊斯兰教。",
+    "prompt": "判断正误：西亚多数国家是阿拉伯国家，西亚大多数居民信仰伊斯兰教。",
     "correct_boolean": true,
-    "solving_tip": "回忆课本里西亚的居民和宗教。注意题目说的是“大多数”，不是“全部”。",
-    "explanation": "①西亚的大多数居民是阿拉伯人，通用阿拉伯语。②大多数居民信仰伊斯兰教，清真寺在这里很常见。③西亚也有不是阿拉伯人的居民，比如伊朗人、土耳其人和犹太人。④题目说的是“大多数”，所以这句话是正确的。",
-    "pitfall_summary": "“大多数”和“全部”意思不同。西亚也有其他民族，但阿拉伯人占多数。",
-    "core_understanding": "西亚居民以阿拉伯人为主，多数信仰伊斯兰教；耶路撒冷是犹太教、基督教和伊斯兰教的圣城。",
+    "solving_tip": "分开看：前半句说的是国家，后半句说的是居民的宗教信仰。",
+    "explanation": "①西亚多数国家是阿拉伯国家，如沙特阿拉伯、伊拉克等。伊朗和土耳其不是阿拉伯国家。②西亚大多数居民信仰伊斯兰教。伊朗和土耳其虽然不是阿拉伯国家，但两国大多数居民也信仰伊斯兰教。③两部分都符合事实，所以这句话正确。",
+    "pitfall_summary": "阿拉伯国家占多数，不等于阿拉伯人占西亚总人口的一半以上。",
+    "core_understanding": "西亚多数国家是阿拉伯国家，大多数居民信仰伊斯兰教；耶路撒冷是犹太教、基督教和伊斯兰教的圣城。",
     "extension_tip": "追问：西亚哪座城市是三种宗教共同的圣城？（答：耶路撒冷。）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "人教版（2024）七下第九章第一节《西亚》：西亚居民大多数是阿拉伯人，多信仰伊斯兰教，耶路撒冷为三大宗教圣城"
+      "rule_note": "人教版（2024）七下第九章第一节《西亚》：西亚多数国家是阿拉伯国家，大多数居民信仰伊斯兰教，耶路撒冷为三大宗教圣城"
     },
     "verify": {
       "status": "confirmed",
@@ -84551,7 +84551,7 @@
       {
         "key": "D",
         "label": "天山山脉呈南北走向，其东侧是准噶尔盆地，西侧是青藏高原",
-        "misconception": "以为两大盆地在天山东西两侧，所以把山脉画成了南北走向。"
+        "misconception": "把天山的东西走向记成了南北走向，还把塔里木盆地换成了青藏高原。天山以北是准噶尔盆地，以南是塔里木盆地。"
       }
     ],
     "correct_option": "A",
@@ -86101,7 +86101,7 @@
       },
       {
         "key": "B",
-        "label": "以北年降水量多在 $800\\text{ mm}$ 以下，属半湿润区、暖温带；以南年降水量在 $800\\text{ mm}$ 以上，属湿润区、亚热带"
+        "label": "该线大致与我国东部 $800\\text{ mm}$ 年等降水量线重合，也是暖温带与亚热带、半湿润区与湿润区的分界线"
       },
       {
         "key": "C",
@@ -86444,7 +86444,7 @@
       },
       {
         "id": "s4",
-        "label": "北京在推进现代化建设的同时，重视保护长城、故宫、四合院等世界文化遗产与历史名城风貌。"
+        "label": "北京在推进现代化建设的同时，重视保护长城、故宫等世界文化遗产，以及胡同、四合院等体现老城风貌的传统街巷和民居。"
       }
     ],
     "error_step_id": "s3",
@@ -87712,8 +87712,8 @@
     ],
     "correct_option": "B",
     "solving_tip": "逐项核对：北京人会什么、半坡在哪条河边、炎黄打败蚩尤是哪一战。",
-    "explanation": "①元谋人、北京人等古人类化石，是研究人类起源的重要证据。长江边的良渚古城和黄河边的陶寺古城说明，中华文明在多个地方起源、最后汇成一体，B正确。②北京人用打制石器，还不会人工取火，A错。③半坡在黄河流域，住半地穴式房屋、种粟，C错。④炎黄打败蚩尤是涿鹿之战，D错。",
-    "pitfall_summary": "半坡和河姆渡最容易混：半坡在黄河边种粟，河姆渡在长江边种水稻。",
+    "explanation": "①元谋人、北京人等古人类化石，是研究人类起源的重要证据。长江下游地区的良渚古城和黄河中游地区的陶寺古城说明，中华文明在多个地方起源、最后汇成一体，B正确。②北京人用打制石器，还不会人工取火，A错。③半坡在黄河流域，住半地穴式房屋、种粟，C错。④炎黄打败蚩尤是涿鹿之战，D错。",
+    "pitfall_summary": "半坡人和河姆渡人最容易混：半坡人在黄河流域种粟，河姆渡人在长江流域种水稻。",
     "core_understanding": "中华文明不是只从一个地方起源的，黄河、长江等地的文明共同汇成了中华文明，这叫“多元一体”。",
     "extension_tip": "追问：我国境内已知最早的古人类是谁？（答：云南的元谋人，距今约170万年。）",
     "math_check": {
@@ -89159,7 +89159,7 @@
     ],
     "correct_option": "C",
     "solving_tip": "抓住“383年”“东晋”“前秦”这几个关键词，想想这一时期的著名战役。",
-    "explanation": "①前秦统一北方后，前秦皇帝苻坚率大军南下，想消灭东晋。②383年，东晋军队在淝水一带以少胜多，打败了前秦军队。③前秦士兵逃跑时，听到风声和鹤叫，看到草木，都以为是追兵，留下了“草木皆兵”“风声鹤唳”的成语。④这就是淝水之战，C正确。官渡之战（200年）、赤壁之战（208年）、牧野之战（周灭商）都不是东晋和前秦之间的战争，A、B、D都不对。",
+    "explanation": "①前秦统一北方后，前秦皇帝苻坚率大军南下，想消灭东晋。②383年，东晋军队在淝水一带以少胜多，打败了前秦军队。③决战前，苻坚登城远望，把八公山上的草木也当成晋兵，这就是“草木皆兵”。战败后，前秦士兵逃跑时听到风声、鹤鸣也以为是追兵，这就是“风声鹤唳”。④这就是淝水之战，C正确。官渡之战（200年）、赤壁之战（208年）、牧野之战（周灭商）都不是东晋和前秦之间的战争，A、B、D都不对。",
     "pitfall_summary": "三国两晋南北朝有三大以少胜多的战役：官渡之战、赤壁之战、淝水之战，要记清年份和双方。",
     "core_understanding": "淝水之战后，前秦瓦解，北方重新分裂；东晋得以保住南方，江南继续得到开发。",
     "extension_tip": "追问：“草木皆兵”今天用来形容什么？（答：形容人极度惊慌，疑神疑鬼。）",
@@ -90851,7 +90851,7 @@
     ],
     "correct_option": "B",
     "solving_tip": "抓住“开工厂”这个关键词，在选项里找直接说到办工厂的那一条。",
-    "explanation": "①以前列强主要是把商品运到中国来卖，叫“商品输出”。②《马关条约》允许日本在中国通商口岸开工厂，列强开始把钱投到中国办厂，叫“资本输出”，B正确。③外国工厂就在中国生产，和中国人办的工厂直接竞争，民族工业更难发展。④A是《南京条约》的内容，C是割地，D是《辛丑条约》的内容。",
+    "explanation": "①以前列强主要是把商品运到中国来卖，叫“商品输出”。②《马关条约》允许日本在中国通商口岸开工厂，列强借条约特权扩大在华投资设厂，资本输出进一步加强，B正确。③外国工厂就在中国生产，和中国人办的工厂直接竞争，民族工业更难发展。④A是《南京条约》的内容，C是割地，D是《辛丑条约》的内容。",
     "pitfall_summary": "割地对中国危害最大，但题目问的是“经济侵略方式的变化”，要按题目要求选。",
     "core_understanding": "《马关条约》允许日本在华设厂，标志着列强对华经济侵略进入资本输出阶段，大大加深了中国的半殖民地化。",
     "extension_tip": "追问：《马关条约》签订后，为什么会掀起列强瓜分中国的狂潮？（答：列强看到清政府软弱无能，纷纷想抢占地盘。）",
@@ -90877,7 +90877,7 @@
     ],
     "placeholder": "请填写两个字的核心口号",
     "misconception_hint": "前期口号是“自强”，后期口号是“求富”，不要填“变法”或“科学”。",
-    "solving_tip": "前期叫“自强”，后期办的都是赚钱的民用企业。想一想“让国家富起来”可以用哪两个字表达。",
+    "solving_tip": "前期以“自强”为口号，后来又增办民用企业以增加收入。想一想“让国家富起来”可以用哪两个字表达。",
     "explanation": "①19世纪60—90年代，洋务派开展洋务运动，学习西方的先进技术。②前期以“自强”为口号，主要办军事工业，比如江南制造总局、福州船政局。③办军事工业需要很多钱，所以从70年代起又提出“求富”的口号。④他们开办了轮船招商局、开平煤矿、汉阳铁厂等民用企业。答案是“求富”。",
     "pitfall_summary": "“自强”和“求富”的先后不要记反：先“自强”办军事工业，后“求富”办民用企业。",
     "core_understanding": "洋务运动是中国早期现代化的初步探索，前期“自强”办军工，后期“求富”办民用企业。",
@@ -91424,7 +91424,7 @@
     "explanation": "①1915年，陈独秀在上海创办《青年杂志》，新文化运动由此开始。②从第二卷起，《青年杂志》改名为《新青年》。③它提倡民主和科学，反对旧礼教和迷信。④《新青年》和蔡元培主持的北京大学，是新文化运动最重要的阵地。答案是《新青年》。",
     "pitfall_summary": "新文化运动的两面大旗是“民主”和“科学”，人们叫它们“德先生”和“赛先生”。",
     "core_understanding": "新文化运动是一场思想解放运动，为马克思主义在中国的传播创造了条件。",
-    "extension_tip": "追问：新文化运动中，谁写了我国第一篇白话小说《狂人日记》？（答：鲁迅。）",
+    "extension_tip": "追问：新文化运动中，谁写了中国现代文学史上第一篇白话短篇小说《狂人日记》？（答：鲁迅。）",
     "math_check": {
       "kind": "rule_verified",
       "rule_note": "统编八年级历史上册第10/12课：1915年陈独秀创办《青年杂志》，第二卷改名《新青年》，与北京大学同为新文化运动主阵地"
@@ -93137,7 +93137,7 @@
     "topic_id": "hist.prc-founding-socialist-system",
     "role": "practice",
     "question_type": "step_order",
-    "prompt": "请把下面新中国成立后的大事按时间先后排列。",
+    "prompt": "请把下面新中国成立前后的大事按时间先后排列。",
     "items": [
       {
         "id": "s3",
@@ -96731,7 +96731,7 @@
     "input_hint": "请直接输入正整数年份差",
     "solving_tip": "两个年份都在公元后，用1789减去1689。",
     "explanation": "①1689年，英国议会通过《权利法案》，限制国王的权力。②1789年，巴黎民众攻占巴士底狱，法国大革命开始。③两个年份都在公元后，直接相减：$1789 - 1689 = 100$（年）。④正好相隔一百年。",
-    "pitfall_summary": "两个年份后三位都是“89”，相差正好100年，很好记。",
+    "pitfall_summary": "两个年份后两位都是“89”，相差正好100年，很好记。",
     "core_understanding": "英国、法国的资产阶级革命先后发生，资本主义制度在欧洲逐步确立。",
     "extension_tip": "追问：法国《人权宣言》是哪一年通过的？（答：1789年。）",
     "math_check": {

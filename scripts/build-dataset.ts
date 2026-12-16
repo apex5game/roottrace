@@ -45,9 +45,11 @@ import { TOPIC_PACK as MATH_QUAD9_PACK } from './seed/math-quad9-pack.ts';
 import { TOPIC_PACK as MATH_GEO9_PACK } from './seed/math-geo9-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_OPS_PACK } from './seed/math-prim-ops-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_ALG_NUM_PACK } from './seed/math-prim-alg-num-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_SPACE_PACK } from './seed/math-prim-space-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_GEO1_PACK } from './seed/math-prim-geo1-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_GEO2_PACK } from './seed/math-prim-geo2-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_MODEL_STAT_PACK } from './seed/math-prim-model-stat-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_STAT_PROB_PACK } from './seed/math-prim-stat-prob-pack.ts';
 import { TOPIC_PACK as MATH_MID7_REAL_INEQ_PACK } from './seed/math-mid7-real-ineq-pack.ts';
 import { TOPIC_PACK as MATH_MID78_GEO_PACK } from './seed/math-mid78-geo-pack.ts';
 import { TOPIC_PACK as MATH_MID8_ALG_PACK } from './seed/math-mid8-alg-pack.ts';
@@ -77,6 +79,7 @@ import { TOPIC_PACK as PHY_HEAT9_ENGINE_PACK } from './seed/physics-heat9-engine
 import { TOPIC_PACK as PHY_ELEC9_CHARGE_EXP_PACK } from './seed/physics-elec9-charge-exp-pack.ts';
 import { TOPIC_PACK as PHY_MAG9_MODERN_PACK } from './seed/physics-mag9-modern-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G12_BASE_PACK } from './seed/math-prim-g12-base-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_G24_BRIDGE_PACK } from './seed/math-prim-g24-bridge-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G34_MULTIDIGIT_PACK } from './seed/math-prim-g34-multidigit-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G3_UNITS_FRAC_PACK } from './seed/math-prim-g3-units-frac-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_G56_MOTION_POS_PACK } from './seed/math-prim-g56-motion-pos-pack.ts';
@@ -133,15 +136,18 @@ const checkOnly = process.argv.includes('--check');
 const allPacks: SeedTopicPack[] = [
   // Mathematics packs (22)
   MATH_PRIM_G12_BASE_PACK,
+  MATH_PRIM_G24_BRIDGE_PACK,
   MATH_PRIM_G34_MULTIDIGIT_PACK,
   MATH_PRIM_G3_UNITS_FRAC_PACK,
   MATH_PRIM_OPS_PACK,
   MATH_PRIM_ALG_NUM_PACK,
+  MATH_PRIM_SPACE_PACK,
   MATH_PRIM_GEO1_PACK,
   MATH_PRIM_GEO2_PACK,
   MATH_PRIM_G56_MOTION_POS_PACK,
   MATH_PRIM_G6_NEG_PROP_PACK,
   MATH_PRIM_MODEL_STAT_PACK,
+  MATH_PRIM_STAT_PROB_PACK,
   MATH_MID7_REAL_INEQ_PACK,
   MATH_MID78_GEO_PACK,
   MATH_MID78_STAT_FUNC_PACK,

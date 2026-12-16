@@ -207,8 +207,8 @@ export const App: React.FC = () => {
       </div>
 
       {/* Main Navigation Header */}
-      <header className="sticky top-0 z-30 border-b border-stone-200/90 bg-[#faf8f4]/95 backdrop-blur-xs">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <header className="z-30 border-b sm:sticky sm:top-0 border-stone-200/90 bg-[#faf8f4]/95 backdrop-blur-xs">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2.5 sm:py-3 sm:px-6">
           <button
             type="button"
             onClick={() => setRoute('home')}
@@ -221,17 +221,18 @@ export const App: React.FC = () => {
               <div className="text-base leading-none font-extrabold tracking-tight text-slate-900">
                 RootTrace <span className="font-bold text-teal-800">中小学查漏补缺</span>
               </div>
-              <div className="mt-0.5 text-[11px] text-slate-500">
+              <div className="mt-0.5 hidden text-[11px] text-slate-500 sm:block">
                 {VISIBLE_SUBJECT_IDS.map((s) => SUBJECT_META[s].name).join(' · ')}｜顺着知识链找到最早的卡点
               </div>
             </div>
           </button>
 
-          <nav className="flex flex-wrap items-center gap-1 sm:gap-1.5">
+          {/* Phones: one swipeable row instead of two wrapped rows, so the question stays in view. */}
+          <nav className="-mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:w-auto sm:flex-wrap sm:gap-1.5 sm:overflow-visible sm:px-0">
             <button
               type="button"
               onClick={() => setRoute(activeSession && route === 'quiz' ? 'quiz' : 'home')}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition ${
                 route === 'home' || route === 'quiz'
                   ? 'bg-teal-900 text-white'
                   : 'text-slate-700 hover:bg-stone-200/70'
@@ -247,7 +248,7 @@ export const App: React.FC = () => {
                 setStudyFocusTopicId(null);
                 setRoute('study');
               }}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition ${
                 route === 'study'
                   ? 'bg-teal-900 text-white'
                   : 'text-slate-700 hover:bg-stone-200/70'
@@ -262,7 +263,7 @@ export const App: React.FC = () => {
               disabled={!currentReport}
               onClick={() => currentReport && setRoute('report')}
               title={currentReport ? '查看诊断结论与补学顺序' : '完成一次测试后会自动生成报告卡'}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition disabled:cursor-not-allowed disabled:opacity-40 ${
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition disabled:cursor-not-allowed disabled:opacity-40 ${
                 route === 'report'
                   ? 'bg-teal-900 text-white'
                   : 'text-slate-700 hover:bg-stone-200/70'
@@ -278,7 +279,7 @@ export const App: React.FC = () => {
                 setExplorerColorMode('verify');
                 setRoute('explorer');
               }}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition ${
                 route === 'explorer'
                   ? 'bg-teal-900 text-white'
                   : 'text-slate-700 hover:bg-stone-200/70'
@@ -291,7 +292,7 @@ export const App: React.FC = () => {
             <button
               type="button"
               onClick={() => setRoute('workbench')}
-              className={`inline-flex items-center gap-1 rounded-xl border border-stone-300 px-2.5 py-1.5 text-xs font-medium transition ${
+              className={`inline-flex shrink-0 items-center gap-1 rounded-xl border border-stone-300 px-2.5 whitespace-nowrap py-1.5 text-xs font-medium transition ${
                 route === 'workbench'
                   ? 'border-teal-900 bg-teal-900 text-white'
                   : 'bg-white text-slate-600 hover:bg-stone-50'

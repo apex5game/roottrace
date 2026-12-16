@@ -329,7 +329,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-100 pt-3">
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex max-w-full flex-wrap items-center gap-2">
             <div className="relative">
               <Search className="pointer-events-none absolute top-2.5 left-2.5 h-3.5 w-3.5 text-slate-400" />
               <input
@@ -344,7 +344,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
             <select
               value={moduleFilter}
               onChange={(e) => setModuleFilter(e.target.value as ChainModule | 'all')}
-              className="rounded-lg border border-stone-300 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700"
+              className="max-w-full rounded-lg border border-stone-300 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700"
             >
               <option value="all">当前学科全部章节</option>
               {SUBJECT_META[subject].modules.map((m) => (

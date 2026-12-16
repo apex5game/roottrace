@@ -57,6 +57,8 @@ export const QuizView: React.FC<QuizViewProps> = ({
   const [flagReason, setFlagReason] = useState('');
 
   const questionShownAtRef = useRef<number>(performance.now());
+  const questionCardRef = useRef<HTMLDivElement>(null);
+  const lastQuestionIdRef = useRef<string | null>(null);
 
   useEffect(() => {
     setPendingReview(null);
@@ -64,6 +66,14 @@ export const QuizView: React.FC<QuizViewProps> = ({
     setShowFlagModal(false);
     setFlagReason('');
     questionShownAtRef.current = performance.now();
+    // After a long explanation (typical on phones) the next question would start above the
+    // viewport: bring its card back into view.
+    const card = questionCardRef.current;
+    const isNextQuestion = lastQuestionIdRef.current !== null;
+    lastQuestionIdRef.current = question?.id ?? null;
+    if (isNextQuestion && card && card.getBoundingClientRect().top < 0) {
+      card.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
   }, [question?.id]);
 
   if (!question || !topic) {
@@ -157,8 +167,9 @@ export const QuizView: React.FC<QuizViewProps> = ({
 
       {/* Main Question Card */}
       <div
+        ref={questionCardRef}
         data-question-id={question.id}
-        className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8"
+        className="scroll-mt-3 sm:scroll-mt-24 rounded-2xl border border-stone-200 bg-white p-5 shadow-xs sm:p-8"
       >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-4">
           <div className="flex flex-wrap items-center gap-2">

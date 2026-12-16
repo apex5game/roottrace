@@ -1,5 +1,341 @@
 [
   {
+    "id": "q.geo.shapes-intro.1",
+    "topic_id": "geo.shapes-intro",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "一个易拉罐两头是一样大的圆面，中间一样粗，横放能滚。整个罐子最像哪种立体图形？",
+    "options": [
+      {
+        "key": "A",
+        "label": "球",
+        "misconception": "球也能滚，但没有平平的圆面。"
+      },
+      {
+        "key": "B",
+        "label": "圆柱"
+      },
+      {
+        "key": "C",
+        "label": "正方体",
+        "misconception": "正方体的六个面都是正方形，没有弯的侧面。"
+      },
+      {
+        "key": "D",
+        "label": "长方体",
+        "misconception": "长方体各个面都是平的，两头不是圆面。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "想想罐子站着和躺着时，贴着桌子的地方各是什么样的。",
+    "explanation": "①把罐子立在桌上，贴着桌子的是平平的圆面。倒过来，另一头也有一个一样大的圆面。\n②把罐子横放，弯弯的侧面贴着桌子，轻轻一推就能滚动。\n③两头是圆面，中间一样粗，整个罐子最像圆柱。",
+    "pitfall_summary": "只看能不能滚，容易把横放的圆柱当成球。",
+    "core_understanding": "认圆柱要把两头的圆面和中间弯弯的侧面连起来看。",
+    "extension_tip": "找一个圆柱形的茶叶罐，试试哪种放法容易滚，哪种放法站得稳。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "两个等大的圆形底面，侧面弯曲，罐身粗细一致，符合圆柱的特征。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.2",
+    "topic_id": "geo.shapes-intro",
+    "role": "confirm",
+    "question_type": "fill_blank",
+    "prompt": "把正方体魔方平放在纸上，沿着底面外边描一圈。纸上画出的是______。（填平面图形的名称，越具体越好）",
+    "accepted_answers": [
+      "正方形"
+    ],
+    "placeholder": "填三个字",
+    "misconception_hint": "想想贴在纸上的那个面有几条边，这些边一样长吗？",
+    "solving_tip": "只看魔方贴住纸的那一个面，不看上面的小格线。",
+    "explanation": "①魔方是一个正方体。把它平放在纸上，只有最下面的一个面贴着纸。\n②沿这个面的外边走一圈，能数出四条一样长的直边，四个角都像书角。\n③拿开魔方，纸上留下的是一个正方形，不是整个正方体。",
+    "pitfall_summary": "题目问的是纸上的图形，不能直接填手里物体的名称。",
+    "core_understanding": "正方体的每个面都是正方形，描一个面就得到一个平面图形。",
+    "extension_tip": "把魔方翻到另一个面再描一圈，比较两次画出的图形能不能完全重合。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "正方体的每个面都是正方形，描底面外边得到正方形。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.3",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "一个皮球摸起来到处都是弯的，找不到平平的面，往不同方向推都能滚。整个皮球像什么？",
+    "options": [
+      {
+        "key": "A",
+        "label": "圆柱",
+        "misconception": "圆柱能滚，但两头各有一个平面。"
+      },
+      {
+        "key": "B",
+        "label": "长方体",
+        "misconception": "长方体有六个平面，皮球没有平面。"
+      },
+      {
+        "key": "C",
+        "label": "圆",
+        "misconception": "圆是纸上画的平面图形，不是整个皮球。"
+      },
+      {
+        "key": "D",
+        "label": "球"
+      }
+    ],
+    "correct_option": "D",
+    "solving_tip": "除了试试往哪边能滚，还要摸摸有没有平平的面。",
+    "explanation": "①用手顺着皮球摸一圈，摸到的地方都是弯的。换个方向摸，还是找不到平面。\n②圆柱虽然也能滚，两头却各有一个平平的面。长方体也有平面。\n③纸上画的圆拿不起来滚动。整个皮球的形状是球。",
+    "pitfall_summary": "看到皮球圆圆的就选圆，忘了问的是整个物体。",
+    "core_understanding": "球没有平平的面，放在桌上能向不同的方向滚动。",
+    "extension_tip": "把乒乓球和圆柱形积木放在一起，找一找哪个能用平平的面站稳。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "球面处处弯曲，球可向不同方向滚动，没有平面。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.geo.shapes-intro.4",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "把圆柱形积木立在纸上，沿贴着纸的底面描一圈。纸上的图形是______。",
+    "accepted_answers": [
+      "圆",
+      "圆形"
+    ],
+    "placeholder": "填平面图形的名称",
+    "misconception_hint": "沿底面描一圈，看看笔尖有没有遇到角。",
+    "solving_tip": "想一想积木立起来时，哪一个面稳稳地贴在纸上。",
+    "explanation": "①积木是立着放的，贴在纸上的是圆柱下面那个平平的面，不是旁边弯的部分。\n②笔尖紧贴底面的边走一圈，一直在拐弯，没有碰到一个尖角。\n③拿走积木，纸上留下的是圆。圆柱是这块积木的形状。",
+    "pitfall_summary": "沿着底面描一圈，不是把圆柱的侧面展开来画。",
+    "core_understanding": "圆柱有两个一样大的圆面，任选一个来描都能得到圆。",
+    "extension_tip": "换一根更粗的圆柱形积木立起来描一描，看看圆的大小有什么不同。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "圆柱立放时底面是圆，沿其边界描出圆。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.geo.shapes-intro.5",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "纸上画了一个大正方形。过正中间画一横一竖，两条线都从一边直直地画到对边，分出四个小正方形。图上一共有几个正方形？",
+    "correct_value": "5",
+    "input_hint": "填一个数",
+    "solving_tip": "先挨个数小格，再用手指沿整幅图的最外边走一圈。",
+    "explanation": "①先看小正方形。上面一行两个，下面一行也有两个，一共四个小正方形。\n②把里面的一横一竖暂时遮住，最外边还围着一个大正方形。\n③相邻两小格拼起来一边长一边短，不是正方形。所以共有四加一，也就是五个。",
+    "pitfall_summary": "只数里面分开的小格，容易漏掉最外面的大正方形。",
+    "core_understanding": "数图中的正方形时，几个小格合起来围成的正方形也要数。",
+    "extension_tip": "在大正方形里只画正中间的一竖，再看看还能找到几个正方形。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2 + 2 + 1",
+      "expected": "5"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.6",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "小雨把一张正方形纸从一个角沿直线剪到对面的角。她说：“剪出的两片都是三角形，叠在一起能完全重合。”她说得对吗？",
+    "correct_boolean": true,
+    "misconception_hint": "沿剪开的线折回去，想想另外两个角能不能碰到一起。",
+    "solving_tip": "每片都有一条新剪出的边，再找找原来留下了几条边。",
+    "explanation": "①从一个角剪到对面的角，每片都留下了正方形原来的两条边。\n②加上新剪出的一条边，每片都有三条直边，围成的都是三角形。\n③沿剪开的那条线把一片翻到另一片上，两片的边和角都能对齐。小雨说得对。",
+    "pitfall_summary": "把从角剪到对角和从一条边的中间剪到对边弄混了。",
+    "core_understanding": "正方形沿相对的两个角之间的直线剪开，得到两个一样的三角形。",
+    "extension_tip": "先把正方形纸的两个相对的角对齐折好，打开看看折痕经过哪两个角。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "正方形的一条对角线将它分为两个全等的直角三角形。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.7",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "桌上有一个长方体鞋盒和一个正方体木块。鞋盒的长、宽、高都不一样。哪些说法对？",
+    "options": [
+      {
+        "key": "A",
+        "label": "鞋盒有六个平平的面。"
+      },
+      {
+        "key": "B",
+        "label": "木块的六个面都是一样大的正方形。"
+      },
+      {
+        "key": "C",
+        "label": "鞋盒有一个面是正方形。",
+        "misconception": "鞋盒的长、宽、高都不同，每个面都有长边和短边。"
+      },
+      {
+        "key": "D",
+        "label": "木块有一个面是圆。",
+        "misconception": "正方体的每个面都有四条直边，不是圆。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "misconception_hint": "把上下、前后、左右的面两两找出来，再比相邻两条边的长短。",
+    "solving_tip": "先把六个面找全，再想想每个面是不是四条边一样长。",
+    "explanation": "①鞋盒上下一对面，前后一对面，左右还有一对面，一共六个面，摸起来都是平的。\n②鞋盒的长、宽、高都不一样，随便选一个面，都能找到长边和短边。\n③正方体木块的六个面全是一样大的正方形，没有圆面。所以鞋盒有六个平面，木块有六个一样大的正方形面。",
+    "pitfall_summary": "都有六个面，不等于两个物体的每个面都是正方形。",
+    "core_understanding": "比较长方体和正方体时，既要数面，还要看每个面是什么形状。",
+    "extension_tip": "找个鞋盒，把盒底和一个侧面分别描在纸上，比一比哪几条边一样长。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "三边长互异的长方体没有正方形面，正方体的六个面为等大的正方形。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.8",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "把每张纸片和最合适的图形名称连起来。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "三条直边围成的纸片"
+      },
+      {
+        "id": "L2",
+        "label": "四个角都像书角，有两条长边和两条短边的纸片"
+      },
+      {
+        "id": "L3",
+        "label": "两组对边都平行，四个角都不像书角的纸片"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "平行四边形"
+      },
+      {
+        "id": "R2",
+        "label": "正方形"
+      },
+      {
+        "id": "R3",
+        "label": "三角形"
+      },
+      {
+        "id": "R4",
+        "label": "长方形"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R4"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      }
+    ],
+    "misconception_hint": "书角是方方正正的角。先找三条边的，再看四条边的纸片有没有这样的角。",
+    "solving_tip": "先数直边，再把纸片的角和书本的角放在一起比一比。",
+    "explanation": "①第一张纸片只有三条直边，三条边围成的是三角形。\n②第二张纸片的四个角都像书角，边有长有短，最合适的名称是长方形。\n③第三张纸片两组对边都平行，可是角都不像书角，应当连到平行四边形。",
+    "pitfall_summary": "只数出四条边还不够，还要比较角的样子和边的长短。",
+    "core_understanding": "两组对边都平行的四边形是平行四边形，它的角不一定像书角。",
+    "extension_tip": "把一张长方形纸片斜着摆，再用书角去比一比，看看角的形状变了没有。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "按边数和角区分三角形、非正方形的长方形及没有直角的平行四边形。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.shapes-intro.9",
+    "topic_id": "geo.shapes-intro",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "一张正方形纸沿两个相对的角之间的直线剪成两个三角形。把新剪出的边完全对齐，两片平放在这条边的两边。拼出的图形是什么？",
+    "options": [
+      {
+        "key": "A",
+        "label": "三角形",
+        "misconception": "每片是三角形，拼好后外面有四条边。"
+      },
+      {
+        "key": "B",
+        "label": "圆",
+        "misconception": "拼出的外边都是直的，围不成圆。"
+      },
+      {
+        "key": "C",
+        "label": "正方形"
+      },
+      {
+        "key": "D",
+        "label": "有长边和短边的长方形",
+        "misconception": "外边是原来的四条边，长短都一样。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "想想哪条边藏在图形中间，哪几条边还留在最外面。",
+    "explanation": "①剪开以后，每个三角形有两条原来的边，还有一条新剪出的边。\n②把两条新剪出的边贴在一起，它们就在图形中间，不算外边。\n③沿最外面走一圈，正好走过原来的四条边，四个角也和原来一样。拼回的是正方形。",
+    "pitfall_summary": "拼图时把中间的接缝也算成外边，就会数错边数。",
+    "core_understanding": "这两个三角形能拼回正方形，关键是把新剪出的两条边对齐。",
+    "extension_tip": "剪之前给正方形的四条边涂上颜色，拼好后看看有颜色的边都在哪里。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "沿原正方形的对角线拼合两半，外边恢复为原正方形。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
     "id": "q.num.add-sub-within-100.1",
     "topic_id": "num.add-sub-within-100",
     "role": "primary",
@@ -811,6 +1147,377 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.1",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "列竖式算一算，$503-267$ 等于多少？",
+    "correct_value": "236",
+    "input_hint": "填写算出的差",
+    "solving_tip": "个位不够减，十位又是零。先想想能从哪里换来十个十。",
+    "explanation": "①个位的 $3$ 不够减 $7$。从百位退一，百位剩 $4$，十位有了 $10$ 个十。\n②拿出一个十给个位，十位还剩 $9$ 个十。个位算 $13-7=6$。\n③十位算 $9-6=3$，百位算 $4-2=2$。合起来是 $236$，验算得 $236+267=503$。",
+    "pitfall_summary": "十位给了个位一个十，不能还拿十个十去减。",
+    "core_understanding": "一个百换成十个十，再把一个十换成十个一，总数没有变。",
+    "extension_tip": "如果只减去 $260$，个位还要退位吗？不用，$503-260=243$。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "503 - 267",
+      "expected": "236"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.2",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "confirm",
+    "question_type": "choice",
+    "prompt": "两班分别收集了 $368$ 张和 $457$ 张邮票。一共收集了多少张？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$715$ 张",
+        "math_value": "715",
+        "misconception": "个位和十位都满了十，两次进位都没有加上。"
+      },
+      {
+        "key": "B",
+        "label": "$815$ 张",
+        "math_value": "815",
+        "misconception": "十位只算了六加五，漏加了个位进来的一个十。"
+      },
+      {
+        "key": "C",
+        "label": "$825$ 张",
+        "math_value": "825"
+      },
+      {
+        "key": "D",
+        "label": "$725$ 张",
+        "math_value": "725",
+        "misconception": "百位只算了三加四，漏加了十位进来的一个百。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "求一共多少张用加法。每算完一位都看一看有没有满十。",
+    "explanation": "①把两班的张数相加，列式为 $368+457$。个位算 $8+7=15$，写 $5$ 进 $1$。\n②十位连同进来的一个十，共有 $6+5+1=12$ 个十。写 $2$，向百位进 $1$。\n③百位算 $3+4+1=8$。两班一共收集了 $825$ 张邮票。",
+    "pitfall_summary": "只加个位进来的一个十，忘了十位还要向百位进一，结果会少一百。",
+    "core_understanding": "十个一合成一个十，十个十又能合成一个百，所以可以连续进位。",
+    "extension_tip": "从总数中减去第二班的张数试试。$825-457=368$，正好是第一班的张数。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "368 + 457",
+      "expected": "825"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.3",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "仓库有 $704$ 盒彩笔，送走 $386$ 盒。还剩多少盒？",
+    "correct_value": "318",
+    "input_hint": "只填盒数",
+    "solving_tip": "用原来的盒数减去送走的盒数，先弄清十位怎样帮个位退位。",
+    "explanation": "①求剩下的盒数，算 $704-386$。十位是 $0$，先把一个百换成十个十，百位剩 $6$。\n②再把一个十换给个位，个位算 $14-6=8$。十位只剩九个十，算 $9-8=1$。\n③百位算 $6-3=3$。还剩 $318$ 盒，加回送走的 $386$ 盒正好是 $704$ 盒。",
+    "pitfall_summary": "百位已经换走一个百，再用七减三就会多算一百盒。",
+    "core_understanding": "隔着零退位时，百位少一，十位留下九个十，个位多了十个一。",
+    "extension_tip": "把送走的盒数改成 $389$ 盒，比原来多送三盒，剩下的就少三盒，是 $315$ 盒。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "704 - 386",
+      "expected": "318"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.num.within-10000-add-sub.4",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "果园里有 $296$ 棵苹果树和 $539$ 棵梨树。这两种树一共有______棵。",
+    "accepted_answers": [
+      "835"
+    ],
+    "placeholder": "填写数字",
+    "misconception_hint": "个位凑出一个十，十位凑出一个百。检查这两次进位有没有都加上。",
+    "solving_tip": "在竖式上把每次进的一记在左边一位旁边，算到那里就加上。",
+    "explanation": "①把苹果树和梨树的棵数相加。个位算 $6+9=15$，写 $5$，向十位进 $1$。\n②十位算 $9+3+1=13$，写 $3$，向百位进 $1$。这次进的是一个百。\n③百位算 $2+5+1=8$。所以 $296+539=835$，一共有 $835$ 棵树。",
+    "pitfall_summary": "两次进位都写一，但不能把两个一都加在同一个数位上。",
+    "core_understanding": "哪一位满十，凑出的一就送到它左边紧挨着的那一位。",
+    "extension_tip": "梨树再多一棵就是 $540$ 棵。这时个位不进位，十位还要进位，总数是 $836$ 棵。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "296 + 539",
+      "expected": "835"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.num.within-10000-add-sub.5",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "下面哪些说法是对的？选出所有正确的说法。",
+    "options": [
+      {
+        "key": "A",
+        "label": "$3050$ 读作三千零五十。"
+      },
+      {
+        "key": "B",
+        "label": "三千零五写作 $305$。",
+        "misconception": "三千要把三写在千位上，百位和十位都要写零。"
+      },
+      {
+        "key": "C",
+        "label": "$3500$ 比 $3050$ 大。"
+      },
+      {
+        "key": "D",
+        "label": "$3005$ 中的 $5$ 表示五个十。",
+        "misconception": "从右边数第一位是个位，这里的五表示五个一。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "misconception_hint": "先在纸上写出千、百、十、个四个数位，再把每个数字放到相应的位置。",
+    "solving_tip": "看清五在什么位置，再看中间的零和末尾的零该怎么读。",
+    "explanation": "①在 $3050$ 中，百位的零要读，个位的零不读，所以读三千零五十。\n②三千零五有三个千和五个一，写作 $3005$。这里的五在个位上，不在十位上。\n③比较 $3500$ 和 $3050$，千位相同，百位上 $5>0$，所以 $3500$ 更大。",
+    "pitfall_summary": "读的时候只听见一个零，写的时候却可能要写两个零。",
+    "core_understanding": "数字的位置决定它表示几个一、几个十、几个百还是几个千。",
+    "extension_tip": "把 $3050$ 中的五向左移一位，空位补零，得到 $3500$，读作三千五百。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "3050 是三个千和五个十；3005 是三个千和五个一；3500 大于 3050。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.6",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "小宁说：“把 $398$ 和 $207$ 分别看成最接近的整百数，估计它们的和大约是 $600$。”她说得对吗？",
+    "correct_boolean": true,
+    "misconception_hint": "这里问的是大约有多少，不是要算出准确的和。",
+    "solving_tip": "分别找离这两个数最近的整百数，再把两个整百数加起来。",
+    "explanation": "①从 $398$ 往前数两个数就是 $400$，它离 $400$ 比离 $300$ 近。\n②从 $207$ 减去 $7$ 就是 $200$，它离 $200$ 比离 $300$ 近。\n③用这两个整百数算，$400+200=600$。小宁说的是大约有多少，所以她说得对。",
+    "pitfall_summary": "算出准确的和是六百零五，不能就说估计六百是错的。",
+    "core_understanding": "估算只需要知道大约是多少，用接近的整百数算起来更方便。",
+    "extension_tip": "再找一找，离 $3980$ 最近的整千数是多少？再添 $20$ 就到 $4000$ 了。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "400 + 200",
+      "expected": "600"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.7",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "用竖式算 $476+258$，再用减法验算。请把下面的步骤按先后顺序排好。",
+    "items": [
+      {
+        "id": "s1",
+        "label": "十位算 $7+5+1=13$，写 $3$ 进 $1$。"
+      },
+      {
+        "id": "s2",
+        "label": "用 $734-258=476$ 验算。"
+      },
+      {
+        "id": "s3",
+        "label": "个位算 $6+8=14$，写 $4$ 进 $1$。"
+      },
+      {
+        "id": "s4",
+        "label": "百位算 $4+2+1=7$，得到和 $734$。"
+      }
+    ],
+    "correct_order": [
+      "s3",
+      "s1",
+      "s4",
+      "s2"
+    ],
+    "misconception_hint": "算十位要用到个位进来的一，验算要等完整的和算出来。",
+    "solving_tip": "找出最先能算的那一位，看看每次进的一要送到哪一位。",
+    "explanation": "①先算个位，六加八得十四，写四进一。十位要等个位算完，才知道要加上一个十。\n②再算十位，七加五再加一得十三，写三进一。百位算四加二再加一得七。\n③得到和 $734$ 后，减去 $258$ 得到另一个加数 $476$，验算通过。",
+    "pitfall_summary": "从百位开始算，就还不知道十位会不会向百位进一。",
+    "core_understanding": "从个位向左算才能依次加上进位。加法算完可以倒过来用减法检查。",
+    "extension_tip": "如果验算时先减去另一个加数，也能检查。试算 $734-476$，应该得到 $258$。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "476 + 258",
+      "expected": "734"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.8",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "把每个数和它的读法连起来。右边多一个读法。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "$6080$"
+      },
+      {
+        "id": "L2",
+        "label": "$6800$"
+      },
+      {
+        "id": "L3",
+        "label": "$6008$"
+      },
+      {
+        "id": "L4",
+        "label": "$10000$"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "六千零八"
+      },
+      {
+        "id": "R2",
+        "label": "一万"
+      },
+      {
+        "id": "R3",
+        "label": "六千八百"
+      },
+      {
+        "id": "R4",
+        "label": "六百零八"
+      },
+      {
+        "id": "R5",
+        "label": "六千零八十"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R5"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R2"
+      }
+    ],
+    "misconception_hint": "先看六在哪一位，再从右往左数一数，八在第几位。",
+    "solving_tip": "先读最高位，再看八表示八个百、八个十还是八个一。",
+    "explanation": "①前三个数的六都在千位上，都要读六千。$6080$ 的八在十位上，读六千零八十。\n②$6800$ 的八在百位上，读六千八百。$6008$ 的八在个位上，中间两个零只读一个零，读六千零八。\n③$10000$ 的一在万位上，末尾四个零都不读，读一万。",
+    "pitfall_summary": "不能看见两个零就读两次零，也不能把千位上的六读成六百。",
+    "core_understanding": "末尾的零虽然不读，却占着数位，能帮我们知道前面的数字表示多少。",
+    "extension_tip": "多出来的“六百零八”写作 $608$。它比“六千零八”少了哪个数位？少了千位。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "6080、6800、6008 中的八分别表示八十、八百、八；10000 是一万。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.within-10000-add-sub.9",
+    "topic_id": "num.within-10000-add-sub",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "小文计算 $632-275$。从哪一步开始出错了？选出正确的改法。",
+    "steps": [
+      {
+        "id": "step1",
+        "label": "个位不够减，从十位退一，算 $12-5=7$。"
+      },
+      {
+        "id": "step2",
+        "label": "十位不够减，从百位退一，算 $13-7=6$。"
+      },
+      {
+        "id": "step3",
+        "label": "百位算 $5-2=3$，差是 $367$。"
+      }
+    ],
+    "error_step_id": "step2",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "十位应算 $12-7=5$，差是 $357$。",
+        "math_value": "357"
+      },
+      {
+        "key": "B",
+        "label": "个位应算 $5-2=3$，差是 $363$。",
+        "math_value": "363",
+        "misconception": "个位不够减要退位，不能把上下两个数换过来减。"
+      },
+      {
+        "key": "C",
+        "label": "百位应算 $6-2=4$，差是 $467$。",
+        "math_value": "467",
+        "misconception": "百位已经退给十位一个百，只剩五个百了。"
+      }
+    ],
+    "correct_option": "A",
+    "misconception_hint": "个位取走了一个十，十位原来的三个十还剩几个？",
+    "solving_tip": "每次退位后都在原来的数上做个记号，提醒自己这里少了一。",
+    "explanation": "①个位从十位拿来一个十，算 $12-5=7$，这一步没有错。十位还剩两个十。\n②从百位退一后，十位有十二个十，不是十三个十。第二步应算 $12-7=5$。\n③百位还剩五个百，算 $5-2=3$。差是 $357$，加回 $275$ 正好得 $632$。",
+    "pitfall_summary": "十位先给出去一个十，后来又换来十个十，不能只记后一次。",
+    "core_understanding": "连续退位时，每一位都要用退位以后实际剩下的数来算。",
+    "extension_tip": "如果改算 $638-275$，个位不用退位，十位就能算 $13-7=6$，差是 $363$。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "632 - 275",
+      "expected": "357"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
     }
   },
   {
@@ -2475,6 +3182,360 @@
     }
   },
   {
+    "id": "q.stat.classify-tables.1",
+    "topic_id": "stat.classify-tables",
+    "role": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "三年级借书统计表（单位：本）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{班级} & \\text{故事书} & \\text{科技书} \\\\ \\hline \\text{一班} & 12 & 8 \\\\ \\hline \\text{二班} & 9 & 15 \\\\ \\hline\\end{array}$$\n\n两个班一共借了多少本科技书？",
+    "correct_value": "23",
+    "unit": "本",
+    "input_hint": "填写本数",
+    "solving_tip": "找到“科技书”这一列，顺着往下读两个班的本数。",
+    "explanation": "①问题问两个班的科技书，只看科技书这一列，故事书的本数不用算。\n②一班借了 8 本科技书，二班借了 15 本科技书。\n③把两个班的本数相加，$8+15=23$（本）。所以一共借了 23 本科技书。",
+    "pitfall_summary": "把一班的两个数相加，算出的是一班借的所有书。",
+    "core_understanding": "比较或合并不同班的同一种书，要沿着同一列读数。",
+    "extension_tip": "二班比一班多借了几本科技书？用 15 减去 8，得到 7 本。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "8 + 15",
+      "expected": "23"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.2",
+    "topic_id": "stat.classify-tables",
+    "role": "confirm",
+    "question_type": "choice",
+    "prompt": "桌上有红圆片、蓝圆片、红方片各一张。把它们分成两组，哪种分法能让每张纸片恰好分到一组？",
+    "options": [
+      {
+        "key": "A",
+        "label": "红色一组，圆形一组",
+        "misconception": "红圆片同时符合两组的要求，会被数两次。"
+      },
+      {
+        "key": "B",
+        "label": "蓝色一组，方形一组",
+        "misconception": "红圆片既不是蓝色也不是方形，没分到组。"
+      },
+      {
+        "key": "C",
+        "label": "圆形一组，方形一组"
+      },
+      {
+        "key": "D",
+        "label": "红圆片一组，蓝圆片一组",
+        "misconception": "红方片不属于这两组，会被漏掉。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "拿每张纸片试一试，看它能不能放进去，又会不会放进两组。",
+    "explanation": "①按形状分，红圆片和蓝圆片放在圆形组，红方片放在方形组。\n②圆形组有两张，方形组有一张，三张纸片各有一个去处。\n③红色和圆形两组都会收红圆片。另外两种错误分法都漏了一张，所以选圆形和方形。",
+    "pitfall_summary": "把颜色和形状混在一起分，同一张纸片可能两组都能进。",
+    "core_understanding": "选定一个分类标准后，每张纸片都要有且只有一个去处。",
+    "extension_tip": "改成按颜色分，红色组有红圆片和红方片，蓝色组只有蓝圆片。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "按形状分为两圆一方，三张各归一组。其余分法有重复或遗漏。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.3",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "运动会报名统计表（单位：人，每人只报一项）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{班级} & \\text{跳绳} & \\text{跳远} \\\\ \\hline \\text{三班} & 14 & 6 \\\\ \\hline \\text{四班} & 11 & 8 \\\\ \\hline\\end{array}$$\n\n两个班一共有多少人报了跳绳？",
+    "correct_value": "25",
+    "unit": "人",
+    "input_hint": "填写人数",
+    "solving_tip": "先找到跳绳这一列，看看三班和四班各有多少人。",
+    "explanation": "①要算的是两个班报跳绳的总人数，表里跳远这一列的数不用加。\n②顺着跳绳这一列看，三班有 14 人，四班有 11 人。\n③这两组同学来自不同的班，把人数合起来，$14+11=25$（人）。",
+    "pitfall_summary": "看到同一行里的两个数就相加，会把跳远的人也算进去。",
+    "core_understanding": "求某个项目的总人数，就把各班这一项目的人数相加。",
+    "extension_tip": "要是问四班共报了多少人，就沿着四班这一行相加，得到 19 人。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "14 + 11",
+      "expected": "25"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.stat.classify-tables.4",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "有大黄球、小黄球、小白球各一个。哪两个组名能让每个球恰好分到一组？",
+    "options": [
+      {
+        "key": "A",
+        "label": "大球组、小球组"
+      },
+      {
+        "key": "B",
+        "label": "黄球组、小球组",
+        "misconception": "小黄球既是黄球又是小球，会被重复记录。"
+      },
+      {
+        "key": "C",
+        "label": "大球组、白球组",
+        "misconception": "小黄球不大也不是白色，会被漏掉。"
+      },
+      {
+        "key": "D",
+        "label": "大黄球组、小黄球组",
+        "misconception": "两组都只收黄球，小白球无处可放。"
+      }
+    ],
+    "correct_option": "A",
+    "solving_tip": "想想按大小分时，每个球是不是都能找到唯一的组。",
+    "explanation": "①按大小分，大黄球进大球组，小黄球和小白球进小球组。\n②这样一个大球、两个小球，三个球都放好了，没有一个需要放两次。\n③黄球组和小球组会重复收小黄球，其余两种错误分法都会漏球，所以选大球组和小球组。",
+    "pitfall_summary": "分组时只看大黄球能放在哪儿，还不能保证其他球也分得对。",
+    "core_understanding": "检查分组时，既要看有没有剩下的球，也要看有没有重复的球。",
+    "extension_tip": "重新按颜色分，黄球有两个，白球有一个，总数还是三个。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "大球组收大黄球，小球组收小黄球和小白球，正好分完。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.stat.classify-tables.5",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "每来一位参观者，小华就画一笔。他画了三个完整的“正”字，又画了两笔。一共来了______位参观者。",
+    "accepted_answers": [
+      "17",
+      "十七"
+    ],
+    "placeholder": "填写人数",
+    "misconception_hint": "一个完整的“正”字有五笔，最后两笔也要算进去。",
+    "solving_tip": "先五个五个地数完整的“正”字，再一个一个数剩下的笔画。",
+    "explanation": "①一个“正”字写完要画五笔，每一笔都记了一位参观者。\n②数三个完整的“正”字，依次是 5 位、10 位、15 位。\n③最后两笔虽然还没有凑成一个“正”字，也记了两位。合起来是 $15+2=17$（位）。",
+    "pitfall_summary": "只数写完的“正”字，会把最后到的两位参观者漏掉。",
+    "core_understanding": "画“正”字计数时，一笔记一个，写满五笔就记了五个。",
+    "extension_tip": "再来几位就能写完第四个“正”字？还缺三笔，所以再来三位就行。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "3 * 5 + 2",
+      "expected": "17"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.6",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "图书角藏书统计表（单位：本）\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{种类} & \\text{童话} & \\text{科普} & \\text{诗歌} \\\\ \\hline \\text{本数} & 18 & 12 & 9 \\\\ \\hline\\end{array}$$\n\n只看这张表，能回答哪些问题？",
+    "options": [
+      {
+        "key": "A",
+        "label": "童话比科普多几本？"
+      },
+      {
+        "key": "B",
+        "label": "哪种书昨天借出得最多？",
+        "misconception": "表里没有昨天各类书的借出本数。"
+      },
+      {
+        "key": "C",
+        "label": "三种书一共有几本？"
+      },
+      {
+        "key": "D",
+        "label": "哪本诗集的页数最多？",
+        "misconception": "表里有诗歌书的本数，没有每本书的页数。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "misconception_hint": "题目给的是藏书的本数，不是借书记录，也没有页数。",
+    "solving_tip": "每读一个问题，就找一找回答它需要的数在不在表里。",
+    "explanation": "①表中有童话 18 本、科普 12 本，相减得到童话比科普多 6 本。\n②再看诗歌有 9 本，三种书一共 $18+12+9=39$（本）。\n③表里没记昨天借了几本，也没记每本有几页。只能回答相差几本和一共几本。",
+    "pitfall_summary": "图书角哪种书多，不能说明昨天哪种书借得最多。",
+    "core_understanding": "统计表能回答哪些问题，要看表里记了什么和能算出什么。",
+    "extension_tip": "再提一个能回答的问题：科普比诗歌多几本？用 12 减 9，得到 3 本。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "18-12=6，18+12+9=39；借阅量和页数均未记录。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.7",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "用画“正”字的方法统计一叠选票，每张只选一种水果。请把从拿到选票到检查统计表的步骤排好。",
+    "items": [
+      {
+        "id": "s1",
+        "label": "根据各栏的笔画数，在表里填入每种水果的票数"
+      },
+      {
+        "id": "s2",
+        "label": "把填好的票数相加，和原来的选票总张数比较"
+      },
+      {
+        "id": "s3",
+        "label": "数清选票总张数，按水果名称画好空白记录栏"
+      },
+      {
+        "id": "s4",
+        "label": "逐张读票，在相应的记录栏画一笔，把读过的票另放一堆"
+      }
+    ],
+    "correct_order": [
+      "s3",
+      "s4",
+      "s1",
+      "s2"
+    ],
+    "misconception_hint": "先有记录栏才能画笔画，画完才知道各栏有几票。",
+    "solving_tip": "想想什么时候用到空白记录栏，什么时候才有填好的票数。",
+    "explanation": "①先数清手里的选票，按水果名称画好记录栏，每一笔才知道画在哪儿。\n②每读一张票画一笔，放到另一堆。等票都读完了，再数各栏的笔画，填上票数。\n③最后把表中的票数相加，和一开始数的总张数比一比。",
+    "pitfall_summary": "选票还没有全部读完就填最后的票数，会漏记后面的票。",
+    "core_understanding": "先分栏记录，再数笔画填表，最后用原来的总数检查。",
+    "extension_tip": "总票数相同就一定没错吗？不一定，把苹果票记到梨那一栏，总数也不变。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "先建栏，后逐票画笔画，再根据笔画填表，最后核对合计。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.8",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "手工小组作品统计表（单位：件）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{组别} & \\text{纸花} & \\text{纸船} \\\\ \\hline \\text{甲组} & 8 & 5 \\\\ \\hline \\text{乙组} & 6 & 9 \\\\ \\hline\\end{array}$$\n\n请把每个问题和正确的件数连起来。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "甲组一共做了几件？"
+      },
+      {
+        "id": "L2",
+        "label": "两组一共做了几件纸花？"
+      },
+      {
+        "id": "L3",
+        "label": "乙组比甲组多做了几件纸船？"
+      },
+      {
+        "id": "L4",
+        "label": "乙组一共做了几件？"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "4 件"
+      },
+      {
+        "id": "R2",
+        "label": "15 件"
+      },
+      {
+        "id": "R3",
+        "label": "13 件"
+      },
+      {
+        "id": "R4",
+        "label": "14 件"
+      },
+      {
+        "id": "R5",
+        "label": "2 件"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R4"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R2"
+      }
+    ],
+    "misconception_hint": "一组的作品看一行，一种作品看一列，比多少用减法。",
+    "solving_tip": "先圈出问的是哪个组或哪种作品，再看是求总数还是相差数。",
+    "explanation": "①甲组有 8 件纸花和 5 件纸船，共 13 件。乙组有 6 件纸花和 9 件纸船，共 15 件。\n②两组的纸花要看同一列，$8+6=14$（件）。\n③比纸船的件数要看纸船这一列，乙组比甲组多 $9-5=4$（件）。",
+    "pitfall_summary": "两组的纸花相差两件，不能拿这个数回答纸船的问题。",
+    "core_understanding": "同一张表可以按组读，也可以按作品种类读，读法由问题决定。",
+    "extension_tip": "两组的纸船一共有 14 件。加上 14 件纸花，共有 28 件作品。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "甲组8+5=13，纸花8+6=14，纸船9-5=4，乙组6+9=15。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.classify-tables.9",
+    "topic_id": "stat.classify-tables",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "课后活动统计表（单位：人，每人只选一项）\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{班级} & \\text{绘画} & \\text{唱歌} & \\text{合计} \\\\ \\hline \\text{一班} & 16 & \\text{？} & 30 \\\\ \\hline \\text{二班} & 12 & 17 & 29 \\\\ \\hline\\end{array}$$\n\n一班选唱歌的有多少人？",
+    "correct_value": "14",
+    "unit": "人",
+    "input_hint": "填写问号处的人数",
+    "solving_tip": "只看一班这一行，从合计人数里去掉已经知道的一组。",
+    "explanation": "①问号在一班这一行、唱歌这一列，所以只用一班的数来算。\n②一班选绘画和唱歌的共有 30 人，选绘画的有 16 人。每人只选一项，剩下的人都选唱歌。\n③用 $30-16=14$（人）。把 14 和 16 加起来正好是 30。",
+    "pitfall_summary": "合计里已经包括绘画的人数，不能再把绘画的人数加一次。",
+    "core_understanding": "知道两组的合计和其中一组的人数，可以用减法求另一组。",
+    "extension_tip": "补好表再比一比，二班选唱歌的比一班多 3 人，因为 17 减 14 得 3。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "30 - 16",
+      "expected": "14"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
     "id": "q.num.large-numbers-mul-2digit.1",
     "topic_id": "num.large-numbers-mul-2digit",
     "role": "primary",
@@ -3657,6 +4718,693 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.1",
+    "topic_id": "num.div-2digit",
+    "role": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "用竖式计算 $184\\div23$，商是多少？",
+    "correct_value": "8",
+    "input_hint": "填写最后确定的商",
+    "solving_tip": "把二十三看成二十试商，再用二十三乘试的商，看够不够分。",
+    "explanation": "①前两位组成的 $18$ 小于 $23$，商是一位数。把 $23$ 看成 $20$，$184$ 里有 $9$ 个整二十。\n②试商 $9$，用原来的除数检查，$23\\times9=207$。积超过了 $184$，说明商大了。\n③把商调小到 $8$，$23\\times8=184$，正好除尽，所以商是 $8$。",
+    "pitfall_summary": "试商时把每份看小了，直接写九份，实际要分的东西就不够了。",
+    "core_understanding": "四舍法把除数看小了，试的商可能偏大，要用原来的除数检查。",
+    "extension_tip": "如果再添 $23$，就能多分一份。$207\\div23=9$，这时商九正合适。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "184 / 23",
+      "expected": "8"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.2",
+    "topic_id": "num.div-2digit",
+    "role": "confirm",
+    "question_type": "choice",
+    "prompt": "$196$ 名同学每 $28$ 人分成一组，正好分完。把 $28$ 看成 $30$，先试商 $6$。实际能分成几组？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$5$ 组",
+        "math_value": "5",
+        "misconception": "试商六时还剩下一整组，商要调大而不是调小。"
+      },
+      {
+        "key": "B",
+        "label": "$6$ 组",
+        "math_value": "6",
+        "misconception": "分完六组还剩二十八人，正好可以再分一组。"
+      },
+      {
+        "key": "C",
+        "label": "$7$ 组",
+        "math_value": "7"
+      },
+      {
+        "key": "D",
+        "label": "$8$ 组",
+        "math_value": "8",
+        "misconception": "八组需要二百二十四人，超过了全体同学的人数。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "先按每组二十八人算出六组的人数，再看剩下的人还能不能分一组。",
+    "explanation": "①用五入法把 $28$ 看成 $30$，先试着分成 $6$ 组。每组实际只有 $28$ 人。\n②六组共有 $28\\times6=168$ 人，还剩 $196-168=28$ 人。剩下的人正好又能分成一组。\n③把商从 $6$ 调到 $7$。验算得 $28\\times7=196$，所以能分成 $7$ 组。",
+    "pitfall_summary": "如果一直按每组三十人算，就会以为剩下的人不够再分一组。",
+    "core_understanding": "五入法把除数看大了，试的商可能偏小。余数等于除数也要调商。",
+    "extension_tip": "如果只有 $195$ 人，分六组后还剩 $27$ 人，少一人就不够再分一组了。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "196 / 28",
+      "expected": "7"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.3",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "把 $168$ 本练习本平均分给 $24$ 名同学，每人分到几本？",
+    "correct_value": "7",
+    "input_hint": "只填每人的本数",
+    "solving_tip": "先估计平均分给二十人每人能拿几本，再看分给二十四人够不够。",
+    "explanation": "①列式为 $168\\div24$。把 $24$ 看成 $20$，因为 $20\\times8=160$，所以先试商 $8$。\n②每人拿 $8$ 本，实际需要 $24\\times8=192$ 本，比现有的 $168$ 本多，试的商太大。\n③改成每人拿 $7$ 本，$24\\times7=168$，不多不少，商就是 $7$。",
+    "pitfall_summary": "按二十人分时够用的本数，改分给二十四人就不一定够了。",
+    "core_understanding": "总数不变，分给的人越多，每人能分到的就越少。试商后要乘回去检查。",
+    "extension_tip": "如果有 $170$ 本，每人仍能分到 $7$ 本，还剩 $2$ 本，不够每人再分一本。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "168 / 24",
+      "expected": "7"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.num.div-2digit.4",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "算 $162\\div27$，把 $27$ 看成 $30$，先试商 $5$。调商后，正确的商是______。",
+    "accepted_answers": [
+      "6",
+      "六"
+    ],
+    "placeholder": "填写调商后的数",
+    "misconception_hint": "先从一百六十二里减去五个二十七，看看剩下的数够不够再减一次。",
+    "solving_tip": "用原来的除数乘五，再比较余下的数和原来的除数。",
+    "explanation": "①把 $27$ 看成 $30$ 后，$30\\times5=150$，所以可以从商 $5$ 试起。\n②用原来的除数算，$27\\times5=135$。还剩 $162-135=27$，正好和除数一样大。\n③再分一份，把商调大到 $6$。用乘法检查，$27\\times6=162$，正好分完。",
+    "pitfall_summary": "用三十乘五去求剩下的数，会误以为只剩十二，不用调商了。",
+    "core_understanding": "试商时用整十数只是为了方便，求余数时必须用原来的除数。",
+    "extension_tip": "如果被除数改成 $163$，商还是 $6$，余数变成 $1$。用 $27\\times6+1$ 验算。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "162 / 27",
+      "expected": "6"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.num.div-2digit.5",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "不必算出准确的商，选出所有商是两位数的算式。",
+    "options": [
+      {
+        "key": "A",
+        "label": "$357\\div36$",
+        "misconception": "前两位组成的三十五比三十六小，商只能从个位写起。"
+      },
+      {
+        "key": "B",
+        "label": "$360\\div36$"
+      },
+      {
+        "key": "C",
+        "label": "$482\\div24$"
+      },
+      {
+        "key": "D",
+        "label": "$599\\div60$",
+        "misconception": "五十九比六十小，五百九十九还不够分成十份，每份六十。"
+      }
+    ],
+    "correct_options": [
+      "B",
+      "C"
+    ],
+    "misconception_hint": "先判断被除数中有没有十个除数。刚好有十个时，商也有两位。",
+    "solving_tip": "遮住被除数的个位，把前两位组成的数和除数比大小。",
+    "explanation": "①看 $357\\div36$ 和 $599\\div60$。因为 $35<36$，$59<60$，都不够在十位上商一。\n②看 $360\\div36$，前两位组成的数正好是 $36$，十位可以商一，商是 $10$。\n③看 $482\\div24$，$48$ 里有两个 $24$，十位可以商二。因此第二个和第三个算式的商是两位数。",
+    "pitfall_summary": "前两位组成的数等于除数时也够除，不能只选大于除数的。",
+    "core_understanding": "三位数的前两位表示有多少个十，够除就能在商的十位上写数。",
+    "extension_tip": "除数是 $60$ 时，商是两位数的最小被除数是多少？十个六十正好是 $600$。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "357 除以 36 商 9，360 除以 36 商 10，482 除以 24 商 20，599 除以 60 商 9。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.6",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "把 $240\\div60$ 的被除数除以 $10$，除数除以 $2$，得到 $24\\div30$。小林说商不变，对吗？",
+    "correct_boolean": false,
+    "misconception_hint": "两个数虽然都变小了，但要看它们是不是除以同一个数。",
+    "solving_tip": "分别写出被除数和除数各除以几，看看这两个数是否相同。",
+    "explanation": "①原来的算式是 $240\\div60$，里面有四个六十，商是 $4$。\n②变成 $24\\div30$ 后，连一个三十都不够，商不可能还是 $4$。这是因为一个数除以了 $10$，另一个只除以了 $2$。\n③要让商不变，可以两个数都除以 $10$，得到 $24\\div6=4$。所以小林说得不对。",
+    "pitfall_summary": "只看两个数都变小了，却没看它们各除以几，就容易误判。",
+    "core_understanding": "被除数和除数同时乘或除以同一个不为零的数，商才有不变的保证。",
+    "extension_tip": "把原来的两个数都除以 $2$，得到 $120\\div30$。再口算一次，商仍然是 $4$。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "240 / 60",
+      "expected": "4"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.7",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "用竖式算 $728\\div35$，再验算。请把计算步骤按先后排好。",
+    "items": [
+      {
+        "id": "s1",
+        "label": "把个位的 $8$ 移下来，和余下的两个十合成 $28$。"
+      },
+      {
+        "id": "s2",
+        "label": "验算，$35\\times20+28=728$。"
+      },
+      {
+        "id": "s3",
+        "label": "先看 $72$ 个十，十位商 $2$，还剩 $72-70=2$ 个十。"
+      },
+      {
+        "id": "s4",
+        "label": "$28<35$，个位商 $0$，得到商 $20$，余数 $28$。"
+      }
+    ],
+    "correct_order": [
+      "s3",
+      "s1",
+      "s4",
+      "s2"
+    ],
+    "misconception_hint": "十位除完还有两个十，先和个位合起来，再判断商的个位写几。",
+    "solving_tip": "先判断商的第一位写在哪里，再看移下个位后够不够继续分。",
+    "explanation": "①前两位组成的 $72$ 大于 $35$。两个 $35$ 是 $70$，所以十位商 $2$，余下两个十。\n②移下个位的 $8$ 得到 $28$。因为 $28$ 不够再分一份，个位写 $0$，商是 $20$，余数是 $28$。\n③最后验算，$35\\times20+28=700+28=728$，并且余数比除数小。",
+    "pitfall_summary": "个位不够除就停笔，容易把十位上的二当成整个商，漏写个位的零。",
+    "core_understanding": "商的十位写二表示二十，个位没有整份也要写零来占位。",
+    "extension_tip": "如果再添 $7$，余下的 $28$ 就凑成 $35$。这时 $735\\div35=21$。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "35 * 20 + 28",
+      "expected": "728"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.8",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "口算下面各题，把算式与它的商连起来。右边多一个数。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "$80\\div20$"
+      },
+      {
+        "id": "L2",
+        "label": "$150\\div50$"
+      },
+      {
+        "id": "L3",
+        "label": "$210\\div30$"
+      },
+      {
+        "id": "L4",
+        "label": "$360\\div60$"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "$3$"
+      },
+      {
+        "id": "R2",
+        "label": "$6$"
+      },
+      {
+        "id": "R3",
+        "label": "$40$"
+      },
+      {
+        "id": "R4",
+        "label": "$4$"
+      },
+      {
+        "id": "R5",
+        "label": "$7$"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R4"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R5"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R2"
+      }
+    ],
+    "misconception_hint": "把被除数和除数都改成几个十，再用乘法口诀求商。",
+    "solving_tip": "把每十个看成一捆，先数总共有几捆，再看每份有几捆。",
+    "explanation": "①$80$ 是八个十，$20$ 是两个十。八捆每两捆分一份，能分 $8\\div2=4$ 份。\n②同样，$150\\div50$ 可以想成 $15\\div5=3$。两边都按捆来数，份数没有变。\n③另外两题也都同时除以十，得到 $21\\div3=7$ 和 $36\\div6=6$。",
+    "pitfall_summary": "如果只去掉除数末尾的零，就会把八十除以二十错算成四十。",
+    "core_understanding": "总数和每份的个数都改用十来数，能分成的份数还是一样多。",
+    "extension_tip": "换成 $420\\div70$，可以用哪句口诀？想“六七四十二”，所以商是 $6$。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "80÷20=4，150÷50=3，210÷30=7，360÷60=6。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.num.div-2digit.9",
+    "topic_id": "num.div-2digit",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "$215$ 个橘子，每袋装 $26$ 个。小禾想算出最多能装满几袋。找出最早出错的一步，再选出正确的改法。",
+    "steps": [
+      {
+        "id": "step1",
+        "label": "把 $26$ 看成 $30$，先试商 $7$。"
+      },
+      {
+        "id": "step2",
+        "label": "算出 $26\\times7=182$，还剩 $215-182=33$ 个。"
+      },
+      {
+        "id": "step3",
+        "label": "因为 $182+33=215$，所以不用调商，最多装满 $7$ 袋。"
+      }
+    ],
+    "error_step_id": "step3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "改用 $30$ 乘 $7$，装满 $7$ 袋，剩 $5$ 个。",
+        "math_value": "7",
+        "misconception": "每袋实际装二十六个，不是三十个。"
+      },
+      {
+        "key": "B",
+        "label": "把商调小到 $6$，装满 $6$ 袋，剩 $59$ 个。",
+        "math_value": "6",
+        "misconception": "余数已经大于除数，少装一袋会剩下更多。"
+      },
+      {
+        "key": "C",
+        "label": "把商调大到 $8$，装满 $8$ 袋，剩 $7$ 个。",
+        "math_value": "8"
+      }
+    ],
+    "correct_option": "C",
+    "misconception_hint": "除了检查总数能不能对上，还要看剩下的橘子够不够再装满一袋。",
+    "solving_tip": "试商和求出剩下的个数后，还要把余数同每袋的个数比一比。",
+    "explanation": "①把 $26$ 看成 $30$ 试商 $7$ 是可以的。七袋装了 $182$ 个，剩 $33$ 个，前两步都对。\n②第三步只检查了总数。因为 $33>26$，还可以再装满一袋，所以商应该调大。\n③八袋装了 $26\\times8=208$ 个，还剩 $7$ 个。$7<26$，并且 $208+7=215$，这才算分完。",
+    "pitfall_summary": "只看乘回去再加余数能得到原数，不看余数大小，可能会少算一袋。",
+    "core_understanding": "有余数的除法要同时满足两点，乘回去加余数得到原数，余数还要比除数小。",
+    "extension_tip": "还差多少个橘子能再装满一袋？每袋装 $26$ 个，已经有 $7$ 个，还差 $19$ 个。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(215 - 7) / 26",
+      "expected": "8"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.1",
+    "topic_id": "geo.observe-views",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "用同样大的小正方体搭了前后两排，每排三摞，前后对齐。面对前排，从左到右，前排各有 1、1、1 块，后排各有 2、1、1 块。从正前面看到什么？",
+    "options": [
+      {
+        "key": "A",
+        "label": "只有一层，横排三格",
+        "misconception": "后排左边比前面高一块，能露出来。"
+      },
+      {
+        "key": "B",
+        "label": "下层三格，上层只有最右边一格",
+        "misconception": "站在前面看，最高的那摞在左边。"
+      },
+      {
+        "key": "C",
+        "label": "下层三格，上层只有最左边一格"
+      },
+      {
+        "key": "D",
+        "label": "上下两层，每层三格",
+        "misconception": "前后两排不等于上下两层，中间和右边都只有一块高。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "从左到右一列一列看，找出后面比前面高的地方。",
+    "explanation": "①正对前排看，前排三块贴着桌面横着排开，所以下层有三格。\n②左边后面有两块，底下那块被挡住，上面那块能露出来。中间和右边的后排都被挡住了。\n③这样上层只在最左边多一格，下层仍是横排三格。",
+    "pitfall_summary": "只画最前面的一排，容易漏掉后排露出来的部分。",
+    "core_understanding": "从前面看，前后对齐的两摞能看到几格高，要看较高的那摞。",
+    "extension_tip": "把后排左边最上面的一块移到后排中间，再说说上层哪一格会变。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "前后各列取最高值，依次为 2、1、1，仅最左列有第二层。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.2",
+    "topic_id": "geo.observe-views",
+    "role": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "用同样大的小正方体在方格纸上对齐搭积木，每摞中间不留空。从上面看是前后两排，每排左右两格，四格都占满。从前面看，左列两格高，右列一格高。最少用了几块？",
+    "correct_value": "5",
+    "input_hint": "填最少的块数",
+    "solving_tip": "先给每个占着的位置放一块，再想哪一列还要加高。",
+    "explanation": "①从上面看有四格，每格都得有积木。先在桌上摆好四块，前后各两块。\n②从前面看，右列一格高，已经够了。左列要两格高，至少还得加一块。\n③把这一块放在左前方那块上面，两边看都合适。所以最少用四加一，共五块。",
+    "pitfall_summary": "左列要两格高，不用把左边前后两摞都加到两块。",
+    "core_understanding": "求最少块数时，先保住每个位置，再让每列有一摞达到要求的高度。",
+    "extension_tip": "把新加的那块从左前方移到左后方，再检查从上面和前面看有没有变化。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2 * 2 + 1",
+      "expected": "5"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.3",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "一样大的小正方体搭成前后对齐的两排，每排三摞。面对前排，从左到右，前排各有 1、2、1 块，后排各有 1、1、2 块。从正前面看到什么？",
+    "options": [
+      {
+        "key": "A",
+        "label": "下层三格，上层是中间和右边两格"
+      },
+      {
+        "key": "B",
+        "label": "下层三格，上层只有中间一格",
+        "misconception": "后排右边高出的那一块也看得见。"
+      },
+      {
+        "key": "C",
+        "label": "下层三格，上层只有右边一格",
+        "misconception": "前排中间那摞也有两块高。"
+      },
+      {
+        "key": "D",
+        "label": "下层三格，上层是左边和中间两格",
+        "misconception": "后排高出的那块在右边，不在左边。"
+      }
+    ],
+    "correct_option": "A",
+    "solving_tip": "从前面看时不要转动积木，分别比较每一列前后的高度。",
+    "explanation": "①左边前后都只有一块高，后面那块正好被挡住，左列只看见一格。\n②中间前排有两块高。右边虽然前排只有一块，后面却有两块，上面一块露了出来。\n③三列从左到右是一格、两格、两格高，所以上层在中间和右边。",
+    "pitfall_summary": "只挑一整排来画，会漏掉另一排高出来的积木。",
+    "core_understanding": "不同列里最高的积木可能在不同排，需要一列一列地比较。",
+    "extension_tip": "把中间前后两摞交换位置，再从正前面看，试着解释为什么形状不变。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "逐列比较前后两摞，三个高度为 1、2、2，上层占中、右两格。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.geo.observe-views.4",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "把同样大的小正方体在方格纸上对齐搭好，每摞中间不留空。从上面看是前后两排，每排三格，六格都占满。从前面看，从左到右分别是 1、3、2 格高。最少需要几块？",
+    "correct_value": "9",
+    "input_hint": "填最少的块数",
+    "solving_tip": "每个位置先摆一块，接着算中间和右边各缺几层。",
+    "explanation": "①前后两排，每排三格，底层至少要摆六块。摆好后，每列都已有一格高。\n②中间一列要三格高，至少再放两块。右列要两格高，至少再放一块。左列不用添。\n③把要添的都放在前排对应的位置，后排不动就行。最少是六加二加一，共九块。",
+    "pitfall_summary": "底层已经摆好，再加高时别把每摞最底下的一块重复算进去。",
+    "core_understanding": "从前面看有几格高，表示这一列最高的一摞要有几块。",
+    "extension_tip": "把中间添的两块分给前后两摞各一块，看看还能不能从前面看到三格高。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2 * 3 + (3 - 1) + (2 - 1)",
+      "expected": "9"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.geo.observe-views.5",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "在方格纸上用一样大的小正方体对齐搭积木。从上面看正好是两排两列，四格都占满。从前面看，左列三格高，右列两格高。最多能用几块？",
+    "correct_value": "10",
+    "input_hint": "填最多的块数",
+    "solving_tip": "同一列的前后两摞都搭到允许的高度，再从前面检查。",
+    "explanation": "①从上面看到四格，左列有前后两摞，右列也有前后两摞。\n②左列从前面看三格高，前后每摞最多放三块，共六块。右列每摞最多放两块，共四块。\n③四摞都这样搭，从前面看仍是左三右二。从上面看仍是四格，最多共十块。",
+    "pitfall_summary": "求最多时，不能忘了看不见的后排也可以搭到和前排一样高。",
+    "core_understanding": "同一列中任何一摞再高出一块，都会改变从前面看到的高度。",
+    "extension_tip": "试着从后排的两摞上各拿掉最上面的一块，再说说从哪个方向能看出变化。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2 * 3 + 2 * 2",
+      "expected": "10"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.6",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "一个长方体纸盒平放在桌上，正面朝你。左右长 6 厘米，前后宽 4 厘米，上下高 3 厘米。把观察方向和正对着看到的长方形连起来。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "从前面看"
+      },
+      {
+        "id": "L2",
+        "label": "从上面看"
+      },
+      {
+        "id": "L3",
+        "label": "从左面看"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "横着 4 厘米，竖着 3 厘米"
+      },
+      {
+        "id": "R2",
+        "label": "横着 6 厘米，竖着 3 厘米"
+      },
+      {
+        "id": "R3",
+        "label": "左右 6 厘米，前后 4 厘米"
+      },
+      {
+        "id": "R4",
+        "label": "横着 5 厘米，竖着 3 厘米"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R2"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      }
+    ],
+    "misconception_hint": "从前面和左面看，高都不变。从上面看，能看到盒盖的两条邻边。",
+    "solving_tip": "用手指沿着正对自己的那个面的两条相邻的边走一走。",
+    "explanation": "①正对纸盒前面，横着的一边是左右的长，竖着的一边是高，分别是 6 和 3 厘米。\n②从上面看盒盖，左右长 6 厘米，前后宽 4 厘米。\n③走到左边看，纸盒前后的宽成了眼前横着的边，是 4 厘米。高仍是 3 厘米。",
+    "pitfall_summary": "人走到盒子左边，盒子没有翻倒，上下的高度不会变。",
+    "core_understanding": "同一个长方体从不同方向看，看到的是不同的面，要找对每个面的两条邻边。",
+    "extension_tip": "在纸盒的上面、前面和左面贴上不同颜色的纸，换个方向说说正对哪种颜色。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "长方体前面为长和高，上面为长和宽，左面为宽和高，分别对应 6×3、6×4、4×3。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.7",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "用一样大的小正方体搭积木。从正前面看，要求下层左右各一格，上层只有左边一格。下面哪些搭法符合要求？各排从左到右报块数，有两排时前后对齐。",
+    "options": [
+      {
+        "key": "A",
+        "label": "只搭一排，分别放 2、1 块。"
+      },
+      {
+        "key": "B",
+        "label": "只搭一排，分别放 1、2 块。",
+        "misconception": "这样上层的一格会在右边。"
+      },
+      {
+        "key": "C",
+        "label": "前排放 1、1 块，后排放 2、1 块。"
+      },
+      {
+        "key": "D",
+        "label": "前排放 2、1 块，后排放 1、2 块。",
+        "misconception": "右后方的一摞有两块，上层右边会多出一格。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "misconception_hint": "左边最高要两块，右边最高只能有一块。后排也要一起检查。",
+    "solving_tip": "先把上下两层的方格换成左右两列的高度，再试每种摆法。",
+    "explanation": "①上层只有左边一格，说明左列要两格高，右列只要一格高。\n②只搭一排，左二右一正合适。反过来放，上层就跑到右边去了。\n③搭两排时，前排各一块，后排左二右一也行。要是右后方搭了两块，上层右边就会多一格。",
+    "pitfall_summary": "从前面只看到两列，不代表桌上只能摆一排积木。",
+    "core_understanding": "只给出一个方向看到的形状，积木的排数和总块数都可能不同。",
+    "extension_tip": "把符合要求的两种搭法各摆一次，从上面看，画出它们有什么不同。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "四种搭法左右两列最高值依次是 (2,1)、(1,2)、(2,1)、(2,2)，仅第一和第三种符合。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.8",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "把同样大的小正方体在桌上左右排成一行，紧挨着搭成三摞，从左到右分别有 2、3、1 块。小林说：“从正上面能看到六个正方形。”他说得对吗？",
+    "correct_boolean": false,
+    "misconception_hint": "从正上面看，每摞有几块能露出顶面？",
+    "solving_tip": "把每摞最上面的一块想成戴了帽子，数数能看到几顶帽子。",
+    "explanation": "①左边两块上下摞好，从正上面只能看见上面那块的顶面，下面那块被挡住了。\n②中间三块也只露出一个顶面。右边只有一块，也露出一个顶面。\n③一共看到横排三个正方形。六是用了多少块积木，不是从上面看到的格数。",
+    "pitfall_summary": "把每摞的块数都加起来，算出的是总块数，不是顶面的个数。",
+    "core_understanding": "从正上面看到几个正方形，取决于桌面上有几个位置放了积木。",
+    "extension_tip": "拿走中间一摞最上面的两块，分别从前面和上面看，哪边的形状变了？",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "三摞共有六块，但从上面只能见到三个顶面，原说法错误。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.geo.observe-views.9",
+    "topic_id": "geo.observe-views",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "一样大的小正方体搭成前后对齐的两排，每排左右两摞。前排左边 1 块、右边 3 块，后排左边 2 块、右边 1 块。从正左面看，前排和后排中，看到较高的是______排。（填“前”或“后”）",
+    "accepted_answers": [
+      "前",
+      "前排"
+    ],
+    "placeholder": "填“前”或“后”",
+    "misconception_hint": "从左面看，同一排中右边高出左边的部分仍然能看到。",
+    "solving_tip": "站到左边，先比较前排左右两摞，再比较后排左右两摞。",
+    "explanation": "①从左面看前排，左边只有一块，右边有三块。右边最上面的两块露出来，前排能看到三格高。\n②再看后排，左边有两块，右边的一块被挡住了，所以后排只看到两格高。\n③三格比两格高，因此看到较高的是前排。",
+    "pitfall_summary": "从左面看不等于只看左边两摞，还要找右边露出来的部分。",
+    "core_understanding": "从左面看，左右对齐的积木会互相遮挡，每排能看到的高度由最高的一摞决定。",
+    "extension_tip": "把前排右边最上面的一块移到后排左边，从左面看，现在哪一排更高？",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "前排左右最高为 3，后排左右最高为 2，故从左面看前排更高。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
     }
   },
   {
@@ -5651,6 +7399,373 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.stat.possibility.1",
+    "topic_id": "stat.possibility",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "袋里只有 7 个红球和 2 个黄球，除颜色外都一样。摇匀后闭眼摸一个，下面哪句话说得对？",
+    "options": [
+      {
+        "key": "A",
+        "label": "一定摸到红球",
+        "misconception": "袋里还有两个黄球，也可能摸到黄球。"
+      },
+      {
+        "key": "B",
+        "label": "摸到红球的可能性更大，但也可能摸到黄球"
+      },
+      {
+        "key": "C",
+        "label": "摸到两种颜色的机会一样大",
+        "misconception": "每个球的机会一样，但红球比黄球多。"
+      },
+      {
+        "key": "D",
+        "label": "摸到黄球的可能性更大",
+        "misconception": "黄球只有两个，比红球少，摸到的可能性较小。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先看看两种颜色是不是都有，再比一比哪种球多。",
+    "explanation": "①袋里既有红球又有黄球，所以两种颜色都可能摸到。\n②球除颜色外都一样，摇匀后闭眼摸，每个球被摸到的机会相同。\n③红球有 7 个，黄球只有 2 个。红球更多，摸到红球的可能性更大，但不是一定摸到红球。",
+    "pitfall_summary": "球的个数多只是更容易摸到，不能把“更容易”说成“一定”。",
+    "core_understanding": "每个球机会相同时，同一袋里哪种球多，就更容易摸到哪种球。",
+    "extension_tip": "如果把两个黄球都拿出来，袋里只剩红球，这时摸一个一定是红球。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "红球7个多于黄球2个，两种球都存在，红球更可能但不一定摸到。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.2",
+    "topic_id": "stat.possibility",
+    "role": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "盒里只有 9 个白球和 5 个黑球，除颜色外都一样。摇匀后闭眼摸一个，白球小东赢，黑球小西赢。只添黑球，要添几个才能让两人赢的机会一样大？",
+    "correct_value": "4",
+    "unit": "个",
+    "input_hint": "填写要添的个数",
+    "solving_tip": "白球的个数不变，先想黑球最后要有几个，再算少几个。",
+    "explanation": "①摸到白球小东赢，摸到黑球小西赢。要让游戏公平，两种球就得一样多。\n②白球有 9 个，只添黑球，黑球最后也要有 9 个。\n③已经有 5 个黑球，还要添 $9-5=4$（个）。添好后两种球各有 9 个。",
+    "pitfall_summary": "题目问要添几个，不是问添完以后黑球共有几个。",
+    "core_understanding": "每人靠一种颜色赢，每个球的机会一样时，两种球一样多才公平。",
+    "extension_tip": "不添球，改成只拿走白球，要拿走几个？拿走 4 个，两种球就各有 5 个。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "9 - 5",
+      "expected": "4"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.3",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "盒里只有 3 张星星卡和 8 张月亮卡，卡片除图案外都一样。洗匀后闭眼抽一张，下面哪句话说得对？",
+    "options": [
+      {
+        "key": "A",
+        "label": "星星卡和月亮卡一样容易抽到",
+        "misconception": "图案有两种，不代表两种卡片的张数相同。"
+      },
+      {
+        "key": "B",
+        "label": "抽到星星卡的可能性更大",
+        "misconception": "星星卡比月亮卡少，抽到的可能性更小。"
+      },
+      {
+        "key": "C",
+        "label": "不可能抽到星星卡",
+        "misconception": "盒里有三张星星卡，抽到其中一张就行。"
+      },
+      {
+        "key": "D",
+        "label": "抽到月亮卡的可能性更大，但也可能抽到星星卡"
+      }
+    ],
+    "correct_option": "D",
+    "solving_tip": "先数一数每种图案有几张卡片，再想想少的那种能不能抽到。",
+    "explanation": "①洗匀后闭眼抽，每张卡被抽到的机会一样，不能只看有几种图案。\n②月亮卡有 8 张，比 3 张星星卡多，所以抽到月亮卡的可能性更大。\n③盒里确实有星星卡，这次抽到的也可能是其中一张，不能说一定抽到月亮卡。",
+    "pitfall_summary": "星星卡的张数虽然少，却不是一张也没有，仍然能抽到。",
+    "core_understanding": "某种卡片只要还有一张，就有机会抽到。张数越多，机会越大。",
+    "extension_tip": "如果抽走 5 张月亮卡再洗匀，两种卡各剩 3 张，抽到的机会就一样大。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "8张月亮卡比3张星星卡多，星星卡仍有机会抽到。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "primary"
+  },
+  {
+    "id": "q.stat.possibility.4",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "袋里只有 4 个绿球和 10 个蓝球，除颜色外都一样。摇匀后闭眼摸一个，绿球甲赢，蓝球乙赢。只添绿球，要添几个才能让两人赢的机会相同？",
+    "correct_value": "6",
+    "unit": "个",
+    "input_hint": "填写要添的个数",
+    "solving_tip": "先找出哪种球的个数不变，再算绿球和它相差多少个。",
+    "explanation": "①每个绿球都能让甲赢，每个蓝球都能让乙赢。要让两人的机会相同，两种球就要一样多。\n②只添绿球，蓝球还是 10 个，所以绿球也要有 10 个。\n③原来有 4 个绿球，要添 $10-4=6$（个），这样双方各有 10 个球。",
+    "pitfall_summary": "把两种球的个数相加，只能得到原来袋里共有多少个球。",
+    "core_understanding": "只给较少的一方添球时，两边原来相差几个，就要添几个。",
+    "extension_tip": "如果改成从蓝球里拿出 3 个换成绿球，两边就各有 7 个，游戏也公平。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "10 - 4",
+      "expected": "6"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    },
+    "diagnostic_parallel_of": "confirm"
+  },
+  {
+    "id": "q.stat.possibility.5",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "盒里只有 6 张写着偶数的卡片。闭眼抽一张，卡片上的数______是奇数。（填“一定”“可能”或“不可能”）",
+    "accepted_answers": [
+      "不可能"
+    ],
+    "placeholder": "填写表示可能性的词",
+    "misconception_hint": "每张卡上写的都是偶数，没有一张写着奇数。",
+    "solving_tip": "不用猜抽到哪个数，只要看看有没有一张卡片符合要求。",
+    "explanation": "①盒里一共有 6 张卡，每张上面写的都是偶数。我们并不知道会抽到哪张。\n②一个整数是偶数，就不会同时是奇数。所以这 6 张卡片里找不到一张写着奇数的。\n③不管抽到哪一张，上面的数都不会是奇数，应该填“不可能”。",
+    "pitfall_summary": "不知道会抽到哪个数，不等于什么样的数都有机会抽到。",
+    "core_understanding": "想要的结果一个也找不到，就可以用“不可能”来描述。",
+    "extension_tip": "如果把一张偶数卡换成写着 7 的卡，抽到奇数就从“不可能”变成“可能”。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "六张均为偶数卡，没有奇数卡，抽到奇数不可能。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.6",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "袋里只有 8 个黄球和 2 个绿球，除颜色外都一样。每次摇匀后闭眼摸一个，记下颜色再放回，一共摸 100 次。下面哪些说法正确？",
+    "options": [
+      {
+        "key": "A",
+        "label": "预计摸到黄球的次数比绿球多"
+      },
+      {
+        "key": "B",
+        "label": "一定正好摸到 80 次黄球",
+        "misconception": "黄球多，不能保证每次做这个试验都正好摸到 80 次黄球。"
+      },
+      {
+        "key": "C",
+        "label": "前两次都摸到绿球，第三次也可能摸到绿球"
+      },
+      {
+        "key": "D",
+        "label": "摸 100 次就一定能摸到绿球",
+        "misconception": "每次都有可能摸到黄球，不能保证绿球一定出现。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C"
+    ],
+    "misconception_hint": "放回后球的个数没变。预计哪种次数多，不是说一定出现几次。",
+    "solving_tip": "先用球的个数预测哪种次数多，再看看哪些话说得太肯定。",
+    "explanation": "①黄球有 8 个，绿球只有 2 个。摸很多次，通常摸到黄球的次数更多。\n②每次都放回，前两次即使都摸到绿球，第三次袋里仍有两个绿球，还是可能摸到。\n③不能保证黄球正好出现 80 次，也不能保证绿球一定出现。",
+    "pitfall_summary": "摸的次数多了，也不能把预计的结果当成一定发生的结果。",
+    "core_understanding": "放回摇匀后，每次摸球的机会不变，实际次数要靠记录才知道。",
+    "extension_tip": "两组同学照同样的规则各摸 100 次，摸到黄球的次数也可能不一样。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "8大于2，预计黄球次数更多；放回后仍可能连续摸到绿球，也可能全摸到黄球。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.7",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "袋里只有红球和蓝球，各有 5 个，除颜色外都一样。每次摇匀后闭眼摸一个，记下颜色再放回。小安说：“摸 10 次，一定是红球、蓝球各 5 次。”他说得对吗？",
+    "correct_boolean": false,
+    "misconception_hint": "机会相同不等于每次试验记录下来的次数一定相同。",
+    "solving_tip": "想一想，摸到红球再放回，下次有没有可能又摸到红球？",
+    "explanation": "①两种球各有 5 个，所以每次摸到红球和蓝球的机会一样大。\n②摸完放回，刚摸过的球还能再被摸到。比如前 6 次都有可能摸到红球。\n③如果已经摸到 6 次红球，最后就不会是各 5 次了。所以小安说的“一定”不对。",
+    "pitfall_summary": "把袋里两种球各有几个，当成了记录表里各出现几次。",
+    "core_understanding": "机会一样大，摸完后两种颜色出现的次数可能相同，也可能不同。",
+    "extension_tip": "如果改成每次摸完都不放回，摸完这 10 个球，就一定是两种颜色各 5 次。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "放回后前六次都可能摸到红球，因此十次不一定各五次。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.8",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "每袋都只有下面列出的球，球除颜色外都一样。各袋摇匀后闭眼摸一个，请把每个袋子和摸到红球的情况连起来。",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "甲袋：6 个红球"
+      },
+      {
+        "id": "L2",
+        "label": "乙袋：6 个白球"
+      },
+      {
+        "id": "L3",
+        "label": "丙袋：2 个红球、4 个白球"
+      },
+      {
+        "id": "L4",
+        "label": "丁袋：3 个红球、3 个白球"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "可能摸到红球，和摸到白球的机会相同"
+      },
+      {
+        "id": "R2",
+        "label": "一定摸到红球"
+      },
+      {
+        "id": "R3",
+        "label": "可能摸到红球，但比摸到白球的机会小"
+      },
+      {
+        "id": "R4",
+        "label": "不可能摸到红球"
+      },
+      {
+        "id": "R5",
+        "label": "可能摸到红球，也可能摸到白球，红球的机会更大"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R2"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R4"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R1"
+      }
+    ],
+    "misconception_hint": "先找全是红球和没有红球的袋子，再比较另外两袋中红球与白球的个数。",
+    "solving_tip": "先分清每个袋子里有几种颜色，再在同一个袋里比个数。",
+    "explanation": "①甲袋全是红球，一定摸到红球。乙袋全是白球，不可能摸到红球。\n②丙袋有两种球，红球只有 2 个，比 4 个白球少，摸到红球的机会小一些。\n③丁袋中红球和白球各有 3 个，摸到两种颜色的机会相同。",
+    "pitfall_summary": "四个袋子里的球总数一样，不代表各袋摸到红球的机会相同。",
+    "core_understanding": "判断能不能摸到红球要看有没有红球，比机会还要看其他球的个数。",
+    "extension_tip": "把丙袋里的红球和白球的个数对调，红球有 4 个，摸到红球的机会就更大了。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "甲全红，乙无红，丙红少于白，丁红白相等，四项各有唯一对应。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.stat.possibility.9",
+    "topic_id": "stat.possibility",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "袋里只有 4 个红球、2 个蓝球和 2 个黄球，除颜色外都一样。摇匀后闭眼摸一个，红球甲赢，蓝球或黄球乙赢。请找出小乐最早出错的一步，并选出正确的改法。",
+    "steps": [
+      {
+        "id": "s1",
+        "label": "甲赢的颜色是红色，乙赢的颜色是蓝色和黄色。"
+      },
+      {
+        "id": "s2",
+        "label": "甲赢的颜色有一种，乙赢的颜色有两种。"
+      },
+      {
+        "id": "s3",
+        "label": "乙赢的颜色种数多，所以乙赢的机会更大。"
+      },
+      {
+        "id": "s4",
+        "label": "这个游戏对甲不公平。"
+      }
+    ],
+    "error_step_id": "s3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "只比红球和蓝球，红球多，甲赢的机会更大。",
+        "misconception": "黄球也能让乙赢，不能把黄球漏掉。"
+      },
+      {
+        "key": "B",
+        "label": "把蓝球和黄球合起来算，双方各有 4 个球能赢，游戏公平。"
+      },
+      {
+        "key": "C",
+        "label": "有三种颜色，必须每种颜色的球都一样多，游戏才公平。",
+        "misconception": "如果三种颜色的球一样多，乙能赢的球就比甲多了。"
+      },
+      {
+        "key": "D",
+        "label": "乙要同时摸到蓝球和黄球才能赢，所以甲一定赢。",
+        "misconception": "摸出蓝球或黄球中的任何一个，乙就赢了。"
+      }
+    ],
+    "correct_option": "B",
+    "misconception_hint": "每个球被摸到的机会一样，应当数能让各方赢的球，而不是数颜色。",
+    "solving_tip": "前两步只在数颜色。看看从哪一步开始把颜色多当成机会大。",
+    "explanation": "①前两步正确说出了双方获胜的颜色和种数。第三步只看颜色种数就比较机会，最早错在这里。\n②甲摸到红球就赢，有 4 个红球。乙靠蓝球或黄球赢，共有 $2+2=4$ 个球能让乙赢。\n③双方各有 4 个球能赢，机会相同，游戏公平。",
+    "pitfall_summary": "乙虽然有两种颜色能赢，但这两种颜色的球加起来才和红球一样多。",
+    "core_understanding": "比谁赢的机会大，要把能让同一方赢的所有球合在一起数。",
+    "extension_tip": "如果再添一个黄球，乙就有 5 个球能赢，甲仍只有 4 个，乙的机会就更大。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "甲有4个红球，乙有2+2=4个球，第三步以颜色种数比较机会有误。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
     }
   },
   {

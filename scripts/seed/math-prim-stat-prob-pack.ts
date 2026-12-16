@@ -105,7 +105,7 @@ const DEPENDENCIES: Dependency[] = [
 const QUESTIONS: Question[] = [
   {
     id: 'q.stat.classify-tables.1', topic_id: 'stat.classify-tables', role: 'primary', question_type: 'numeric_or_fraction',
-    prompt: '三年级借书统计表（单位：本）\n\n班级｜故事书｜科技书\n\n一班｜12｜8\n\n二班｜9｜15\n\n两个班一共借了多少本科技书？',
+    prompt: '三年级借书统计表（单位：本）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{班级} & \\text{故事书} & \\text{科技书} \\\\ \\hline \\text{一班} & 12 & 8 \\\\ \\hline \\text{二班} & 9 & 15 \\\\ \\hline\\end{array}$$\n\n两个班一共借了多少本科技书？',
     correct_value: '23', unit: '本', input_hint: '填写本数',
     solving_tip: '找到“科技书”这一列，顺着往下读两个班的本数。',
     explanation: '①问题问两个班的科技书，只看科技书这一列，故事书的本数不用算。\n②一班借了 8 本科技书，二班借了 15 本科技书。\n③把两个班的本数相加，$8+15=23$（本）。所以一共借了 23 本科技书。',
@@ -133,7 +133,7 @@ const QUESTIONS: Question[] = [
   },
   {
     id: 'q.stat.classify-tables.3', topic_id: 'stat.classify-tables', role: 'practice', question_type: 'numeric_or_fraction',
-    prompt: '运动会报名统计表（单位：人，每人只报一项）\n\n班级｜跳绳｜跳远\n\n三班｜14｜6\n\n四班｜11｜8\n\n两个班一共有多少人报了跳绳？',
+    prompt: '运动会报名统计表（单位：人，每人只报一项）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{班级} & \\text{跳绳} & \\text{跳远} \\\\ \\hline \\text{三班} & 14 & 6 \\\\ \\hline \\text{四班} & 11 & 8 \\\\ \\hline\\end{array}$$\n\n两个班一共有多少人报了跳绳？',
     correct_value: '25', unit: '人', input_hint: '填写人数',
     solving_tip: '先找到跳绳这一列，看看三班和四班各有多少人。',
     explanation: '①要算的是两个班报跳绳的总人数，表里跳远这一列的数不用加。\n②顺着跳绳这一列看，三班有 14 人，四班有 11 人。\n③这两组同学来自不同的班，把人数合起来，$14+11=25$（人）。',
@@ -172,7 +172,7 @@ const QUESTIONS: Question[] = [
   },
   {
     id: 'q.stat.classify-tables.6', topic_id: 'stat.classify-tables', role: 'practice', question_type: 'multi_choice',
-    prompt: '图书角藏书统计表（单位：本）\n\n种类｜童话｜科普｜诗歌\n\n本数｜18｜12｜9\n\n只看这张表，能回答哪些问题？',
+    prompt: '图书角藏书统计表（单位：本）\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{种类} & \\text{童话} & \\text{科普} & \\text{诗歌} \\\\ \\hline \\text{本数} & 18 & 12 & 9 \\\\ \\hline\\end{array}$$\n\n只看这张表，能回答哪些问题？',
     options: [
       { key: 'A', label: '童话比科普多几本？' },
       { key: 'B', label: '哪种书昨天借出得最多？', misconception: '表里没有昨天各类书的借出本数。' },
@@ -206,7 +206,7 @@ const QUESTIONS: Question[] = [
   },
   {
     id: 'q.stat.classify-tables.8', topic_id: 'stat.classify-tables', role: 'practice', question_type: 'match_pairs',
-    prompt: '手工小组作品统计表（单位：件）\n\n组别｜纸花｜纸船\n\n甲组｜8｜5\n\n乙组｜6｜9\n\n请把每个问题和正确的件数连起来。',
+    prompt: '手工小组作品统计表（单位：件）\n\n$$\\begin{array}{|c|c|c|}\\hline \\text{组别} & \\text{纸花} & \\text{纸船} \\\\ \\hline \\text{甲组} & 8 & 5 \\\\ \\hline \\text{乙组} & 6 & 9 \\\\ \\hline\\end{array}$$\n\n请把每个问题和正确的件数连起来。',
     left_items: [
       { id: 'L1', label: '甲组一共做了几件？' }, { id: 'L2', label: '两组一共做了几件纸花？' },
       { id: 'L3', label: '乙组比甲组多做了几件纸船？' }, { id: 'L4', label: '乙组一共做了几件？' },
@@ -227,7 +227,7 @@ const QUESTIONS: Question[] = [
   },
   {
     id: 'q.stat.classify-tables.9', topic_id: 'stat.classify-tables', role: 'practice', question_type: 'numeric_or_fraction',
-    prompt: '课后活动统计表（单位：人，每人只选一项）\n\n班级｜绘画｜唱歌｜合计\n\n一班｜16｜？｜30\n\n二班｜12｜17｜29\n\n一班选唱歌的有多少人？',
+    prompt: '课后活动统计表（单位：人，每人只选一项）\n\n$$\\begin{array}{|c|c|c|c|}\\hline \\text{班级} & \\text{绘画} & \\text{唱歌} & \\text{合计} \\\\ \\hline \\text{一班} & 16 & \\text{？} & 30 \\\\ \\hline \\text{二班} & 12 & 17 & 29 \\\\ \\hline\\end{array}$$\n\n一班选唱歌的有多少人？',
     correct_value: '14', unit: '人', input_hint: '填写问号处的人数',
     solving_tip: '只看一班这一行，从合计人数里去掉已经知道的一组。',
     explanation: '①问号在一班这一行、唱歌这一列，所以只用一班的数来算。\n②一班选绘画和唱歌的共有 30 人，选绘画的有 16 人。每人只选一项，剩下的人都选唱歌。\n③用 $30-16=14$（人）。把 14 和 16 加起来正好是 30。',

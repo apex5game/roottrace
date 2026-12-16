@@ -1168,6 +1168,86 @@
   },
   {
     "from": "num.add-sub-within-100",
+    "to": "num.within-10000-add-sub",
+    "strength": "hard",
+    "reason": "三位数加减法要把两位数加减法中的进位和退位方法用到百位上。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.within-10000-add-sub",
+    "to": "num.multidigit-mul-div-1digit",
+    "strength": "hard",
+    "reason": "多位数乘法要按数位加上进来的数，笔算除法要逐次做减法求余数。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.within-10000-add-sub",
+    "to": "num.large-numbers-mul-2digit",
+    "strength": "hard",
+    "reason": "读写更大的数要先熟悉个、十、百、千、万的顺序和零的读写方法。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.within-10000-add-sub",
+    "to": "num.units-length-mass-time",
+    "strength": "soft",
+    "reason": "认识一千和整百数，有助于理解千米和米、千克和克之间的换算。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.multidigit-mul-div-1digit",
+    "to": "num.div-2digit",
+    "strength": "hard",
+    "reason": "除数变成两位数后，仍要从高位除起，求出余数再移下下一位。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.large-numbers-mul-2digit",
+    "to": "num.div-2digit",
+    "strength": "hard",
+    "reason": "商和除数都是两位数时，验算要用两位数乘两位数。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.div-2digit",
+    "to": "num.decimals-meaning-ops",
+    "strength": "hard",
+    "reason": "除数是小数时，要用商不变的规律把除数变成整数，再按整数除法试商。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.div-2digit",
+    "to": "num.int-ops-laws",
+    "strength": "soft",
+    "reason": "熟悉整十数除法和商不变的规律，有助于简便计算含除法的混合算式。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "num.add-sub-within-100",
     "to": "num.multidigit-mul-div-1digit",
     "strength": "hard",
     "reason": "多位数乘一位数连续进位累加以及除数是一位数除法竖式中每一步求余数的减法，均依赖 100 以内进退位加减运算",
@@ -1417,6 +1497,56 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "geo.shapes-intro",
+    "to": "geo.rect-perim-area",
+    "strength": "hard",
+    "reason": "计算长方形和正方形的周长与面积，先要认出图形并找到它们的边。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "geo.shapes-intro",
+    "to": "geo.solids-cuboid-cylinder",
+    "strength": "soft",
+    "reason": "摸过长方体和圆柱的面，有助于理解它们的表面是怎样组成的。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "geo.shapes-intro",
+    "to": "geo.observe-views",
+    "strength": "hard",
+    "reason": "从不同方向观察积木，先要分清小正方体和看到的正方形。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "geo.observe-views",
+    "to": "geo.projection-three-views",
+    "strength": "hard",
+    "reason": "画三视图要会从前面、上面和左面判断物体的形状及遮挡关系。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "geo.observe-views",
+    "to": "geo.solids-cuboid-cylinder",
+    "strength": "soft",
+    "reason": "换方向看物体，有助于找出长方体的长、宽、高和圆柱的底面与高。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
     }
   },
   {
@@ -1714,6 +1844,56 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "from": "num.add-sub-within-100",
+    "to": "stat.classify-tables",
+    "strength": "soft",
+    "reason": "读表后常用加法算合计，用减法比较两组相差多少。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "stat.classify-tables",
+    "to": "stat.avg-bar-line-pie",
+    "strength": "hard",
+    "reason": "画统计图和求平均数之前，需要先把数据整理好，读懂各项数量。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "stat.classify-tables",
+    "to": "stat.survey-histogram",
+    "strength": "soft",
+    "reason": "按同一标准分类和画“正”字计数，能帮助整理调查结果，数清每组有多少个数据。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "stat.classify-tables",
+    "to": "stat.possibility",
+    "strength": "soft",
+    "reason": "按颜色分类计数，便于比较各色球的数量和多次摸球的结果。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "stat.possibility",
+    "to": "stat.probability",
+    "strength": "hard",
+    "reason": "计算概率前，要先知道哪些结果可能出现，理解每种结果的机会是否一样。",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
     }
   },
   {

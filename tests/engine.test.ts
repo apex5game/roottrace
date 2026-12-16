@@ -734,9 +734,9 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 217 topics, 2165 total incl. 5 draft extras) with full 5-dimension deep explanations', () => {
-    expect(dataset.topics).toHaveLength(217);
-    expect(dataset.questions).toHaveLength(2165);
+  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 223 topics, 2219 total incl. 5 draft extras) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(223);
+    expect(dataset.questions).toHaveLength(2219);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {

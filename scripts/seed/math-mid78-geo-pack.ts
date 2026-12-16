@@ -503,6 +503,28 @@ const QUESTIONS: Question[] = [
     },
     verify: V,
   },
+  {
+    id: 'q.geo.segments-angle-bisector.10',
+    topic_id: 'geo.segments-angle-bisector',
+    role: 'practice',
+    question_type: 'numeric_or_fraction',
+    prompt: '从点 $O$ 看，灯塔 $A$ 在北偏东 $35^\\circ$ 方向，小岛 $B$ 在南偏东 $25^\\circ$ 方向。$\\angle AOB$ 是多少度？',
+    correct_value: '120',
+    unit: '°',
+    input_hint: '直接填写数字，不用写度的符号',
+    solving_tip: '先画出南北方向线。北偏东 $35^\\circ$ 从正北向东转，南偏东 $25^\\circ$ 从正南向东转。',
+    explanation:
+      '①正北方向和正南方向组成一个平角，是 $180^\\circ$。\n②$OA$ 从正北向东偏了 $35^\\circ$，$OB$ 从正南向东偏了 $25^\\circ$，两条射线都在东边。\n③所以 $\\angle AOB = 180^\\circ - 35^\\circ - 25^\\circ = 120^\\circ$。',
+    pitfall_summary: '把南偏东 $25^\\circ$ 当成从正东量起，或者直接把两个角相加写成 $60^\\circ$。方位角都从正北或正南量起。',
+    core_understanding: '方位角用北偏东、南偏西这样的说法表示，度数从正北或正南方向量起。画出十字方向线，再用平角和直角求角。',
+    extension_tip: '如果小岛 $B$ 改在北偏西 $40^\\circ$ 方向，$\\angle AOB$ 是多少度？（答：两条射线在正北两侧，$35^\\circ + 40^\\circ = 75^\\circ$）',
+    math_check: {
+      kind: 'rational_eval',
+      expression: '180 - 35 - 25',
+      expected: '120',
+    },
+    verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+  },
 
   // ==================== Topic 2: geo.symmetry-perp-bisector (9 questions, 8 types) ====================
   {

@@ -1167,6 +1167,29 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       math_check: { kind: 'rational_eval', expression: '42 + (116 - 42) / 2', expected: '79' },
       verify: V,
     },
+    {
+      id: 'q.geo.triangle-angles.10',
+      topic_id: 'geo.triangle-angles',
+      role: 'practice',
+      question_type: 'numeric_or_fraction',
+      prompt:
+        '在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$BE$ 是 $\\triangle ABD$ 中 $AD$ 边上的中线。如果 $\\triangle ABC$ 的面积是 $24\\text{ cm}^2$，那么 $\\triangle ABE$ 的面积是多少平方厘米？',
+      correct_value: '6',
+      unit: 'cm²',
+      input_hint: '直接填写数字，不用写单位',
+      solving_tip: '中线把三角形分成两个面积相等的小三角形，因为它们底相等、高相同。这里要分两次。',
+      explanation:
+        '①$AD$ 是 $BC$ 边上的中线，所以 $BD = DC$。$\\triangle ABD$ 和 $\\triangle ACD$ 底相等，高都是点 $A$ 到 $BC$ 的距离，面积相等。\n②所以 $\\triangle ABD$ 的面积是 $24 \\div 2 = 12\\text{ cm}^2$。\n③$BE$ 是 $\\triangle ABD$ 中 $AD$ 边上的中线，所以 $AE = ED$。同样的道理，$\\triangle ABE$ 的面积是 $12 \\div 2 = 6\\text{ cm}^2$。',
+      pitfall_summary: '只平分了一次就写 $12$；或者把中线和角平分线、高线弄混。每条中线只平分它所在的那个三角形。',
+      core_understanding: '三角形的中线、高线和角平分线都是线段。中线连接顶点和对边的中点，能把面积平分。三条中线交于一点，这个点叫重心。',
+      extension_tip: '再连接 $CE$，$\\triangle BCE$ 的面积是多少？（答：$\\triangle BDE$ 和 $\\triangle CDE$ 的面积都是 $6$，合起来是 $12\\text{ cm}^2$）',
+      math_check: {
+        kind: 'rational_eval',
+        expression: '24 / 2 / 2',
+        expected: '6',
+      },
+      verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+    },
 
     // ==================== 6. geo.congruent-triangles (.6, .7, .8, .9) ====================
     {

@@ -445,6 +445,27 @@ const QUESTIONS: Question[] = [
     },
     verify: V,
   },
+  {
+    id: 'q.eng.prepositions-time-place.10',
+    topic_id: 'eng.prepositions-time-place',
+    role: 'practice',
+    question_type: 'fill_blank',
+    prompt: '用英语说钟点：7:45 可以说成 "It\'s a quarter ______ eight."，横线上填什么词？',
+    accepted_answers: ['to', 'To'],
+    placeholder: '请填写一个英语单词',
+    misconception_hint: '7:45 离 8 点还差几分钟？',
+    solving_tip: '过了半小时，常说“差几分钟到下一个整点”。a quarter 是 15 分钟。',
+    explanation:
+      '①7:45 离 8:00 还差 15 分钟。\n②15 分钟是一刻钟，英语说 a quarter。\n③“差多少分钟到几点”用 to，所以说 It\'s a quarter to eight，填 to。',
+    pitfall_summary: '容易填 past。past 表示“过了几点多少分”，a quarter past eight 是 8:15，不是 7:45。',
+    core_understanding: '30 分钟以内用 past，说“过了几点”；超过 30 分钟用 to，说“差几分钟到下一点”。也可以直接读 seven forty-five。',
+    extension_tip: '8:30 用 past 怎么说？（答：It\'s half past eight，half 表示半小时）',
+    math_check: {
+      kind: 'rule_verified',
+      rule_note: '超过半点用 to 表示差几分到下一整点：7:45 = a quarter to eight',
+    },
+    verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+  },
 
   // ==================== Topic 2: eng.wh-family-questions (9 questions) ====================
   {

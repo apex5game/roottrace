@@ -14198,6 +14198,48 @@
     }
   },
   {
+    "id": "q.eq.alg-expr-combine.10",
+    "topic_id": "eq.alg-expr-combine",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "关于单项式 $-\\frac{2}{3}x^2y^3$，下列说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "label": "系数是 $-\\frac{2}{3}$，次数是 $5$"
+      },
+      {
+        "key": "B",
+        "label": "系数是 $\\frac{2}{3}$，次数是 $5$",
+        "misconception": "漏掉了负号。系数要连同前面的符号一起写。"
+      },
+      {
+        "key": "C",
+        "label": "系数是 $-\\frac{2}{3}$，次数是 $3$",
+        "misconception": "只看了最大的指数 3。单项式的次数是所有字母指数的和。"
+      },
+      {
+        "key": "D",
+        "label": "系数是 $-\\frac{2}{3}$，次数是 $6$",
+        "misconception": "把两个指数相乘了。次数要把指数相加。"
+      }
+    ],
+    "correct_option": "A",
+    "solving_tip": "系数是单项式里的数字因数，要带上前面的符号；次数是所有字母的指数加起来。",
+    "explanation": "①单项式里的数字因数叫系数。$-\\frac{2}{3}x^2y^3$ 的数字因数是 $-\\frac{2}{3}$，负号也要算进去。\n②单项式里所有字母的指数的和叫次数。$x$ 的指数是 $2$，$y$ 的指数是 $3$，$2 + 3 = 5$。\n③所以系数是 $-\\frac{2}{3}$，次数是 $5$，选 A。",
+    "pitfall_summary": "常见错误有三种：漏写负号；只看最大的指数，说次数是 $3$；把指数相乘，得到 $6$。",
+    "core_understanding": "单项式的次数看所有字母指数的和。多项式的次数看次数最高的那一项，比如 $3x^2y - x + 1$ 是三次三项式。",
+    "extension_tip": "多项式 $x^3 - 2x^2y^2 + 5$ 是几次几项式？（答：$-2x^2y^2$ 的次数是 $4$，最高，所以是四次三项式）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "单项式系数含符号为 -2/3，次数为字母指数和 2 + 3 = 5"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断"
+    }
+  },
+  {
     "id": "q.eq.transpose-solve.1",
     "topic_id": "eq.transpose-solve",
     "role": "primary",
@@ -16002,6 +16044,30 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.geo.segments-angle-bisector.10",
+    "topic_id": "geo.segments-angle-bisector",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "从点 $O$ 看，灯塔 $A$ 在北偏东 $35^\\circ$ 方向，小岛 $B$ 在南偏东 $25^\\circ$ 方向。$\\angle AOB$ 是多少度？",
+    "correct_value": "120",
+    "unit": "°",
+    "input_hint": "直接填写数字，不用写度的符号",
+    "solving_tip": "先画出南北方向线。北偏东 $35^\\circ$ 从正北向东转，南偏东 $25^\\circ$ 从正南向东转。",
+    "explanation": "①正北方向和正南方向组成一个平角，是 $180^\\circ$。\n②$OA$ 从正北向东偏了 $35^\\circ$，$OB$ 从正南向东偏了 $25^\\circ$，两条射线都在东边。\n③所以 $\\angle AOB = 180^\\circ - 35^\\circ - 25^\\circ = 120^\\circ$。",
+    "pitfall_summary": "把南偏东 $25^\\circ$ 当成从正东量起，或者直接把两个角相加写成 $60^\\circ$。方位角都从正北或正南量起。",
+    "core_understanding": "方位角用北偏东、南偏西这样的说法表示，度数从正北或正南方向量起。画出十字方向线，再用平角和直角求角。",
+    "extension_tip": "如果小岛 $B$ 改在北偏西 $40^\\circ$ 方向，$\\angle AOB$ 是多少度？（答：两条射线在正北两侧，$35^\\circ + 40^\\circ = 75^\\circ$）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "180 - 35 - 25",
+      "expected": "120"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断"
     }
   },
   {
@@ -19364,6 +19430,30 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 教研扩充组（双人核验）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.geo.triangle-angles.10",
+    "topic_id": "geo.triangle-angles",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "在 $\\triangle ABC$ 中，$AD$ 是 $BC$ 边上的中线，$BE$ 是 $\\triangle ABD$ 中 $AD$ 边上的中线。如果 $\\triangle ABC$ 的面积是 $24\\text{ cm}^2$，那么 $\\triangle ABE$ 的面积是多少平方厘米？",
+    "correct_value": "6",
+    "unit": "cm²",
+    "input_hint": "直接填写数字，不用写单位",
+    "solving_tip": "中线把三角形分成两个面积相等的小三角形，因为它们底相等、高相同。这里要分两次。",
+    "explanation": "①$AD$ 是 $BC$ 边上的中线，所以 $BD = DC$。$\\triangle ABD$ 和 $\\triangle ACD$ 底相等，高都是点 $A$ 到 $BC$ 的距离，面积相等。\n②所以 $\\triangle ABD$ 的面积是 $24 \\div 2 = 12\\text{ cm}^2$。\n③$BE$ 是 $\\triangle ABD$ 中 $AD$ 边上的中线，所以 $AE = ED$。同样的道理，$\\triangle ABE$ 的面积是 $12 \\div 2 = 6\\text{ cm}^2$。",
+    "pitfall_summary": "只平分了一次就写 $12$；或者把中线和角平分线、高线弄混。每条中线只平分它所在的那个三角形。",
+    "core_understanding": "三角形的中线、高线和角平分线都是线段。中线连接顶点和对边的中点，能把面积平分。三条中线交于一点，这个点叫重心。",
+    "extension_tip": "再连接 $CE$，$\\triangle BCE$ 的面积是多少？（答：$\\triangle BDE$ 和 $\\triangle CDE$ 的面积都是 $6$，合起来是 $12\\text{ cm}^2$）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "24 / 2 / 2",
+      "expected": "6"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断"
     }
   },
   {
@@ -28815,6 +28905,51 @@
     }
   },
   {
+    "id": "q.geo.similar-triangles.10",
+    "topic_id": "geo.similar-triangles",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "在平面直角坐标系中，以原点 $O$ 为位似中心，把 $\\triangle ABC$ 放大成原来的 $2$ 倍，得到 $\\triangle A'B'C'$。已知点 $A$ 的坐标是 $(2, 3)$，它的对应点 $A'$ 的坐标可能是哪些？（多选）",
+    "options": [
+      {
+        "key": "A",
+        "label": "$(4, 6)$"
+      },
+      {
+        "key": "B",
+        "label": "$(-4, -6)$"
+      },
+      {
+        "key": "C",
+        "label": "$(1, 1.5)$",
+        "misconception": "把放大当成了缩小，坐标除以 2 得到的是缩小一半的图形。"
+      },
+      {
+        "key": "D",
+        "label": "$(4, -6)$",
+        "misconception": "只给纵坐标变了号。这个点不在直线 OA 上，不可能是位似的对应点。"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "B"
+    ],
+    "misconception_hint": "位似中心是原点时，对应点的坐标是原坐标乘 $k$，或者乘 $-k$。",
+    "solving_tip": "以原点为位似中心、相似比为 $k$ 时，对应点是 $(kx, ky)$ 或 $(-kx, -ky)$，两种位置都要想到。",
+    "explanation": "①位似图形的对应点和位似中心在同一条直线上。对应点到位似中心的距离之比等于相似比。\n②放大后的三角形和原三角形在原点同侧时，把 $A$ 的横、纵坐标都乘 $2$，得到 $A'(4, 6)$。\n③两个三角形在原点两侧时，横、纵坐标都乘 $-2$，得到 $A'(-4, -6)$。\n④$(1, 1.5)$ 是缩小一半的结果。$(4, -6)$ 不在直线 $OA$ 上。所以选 A、B。",
+    "pitfall_summary": "只想到同侧一种情况，漏选 B；或者只给纵坐标变号，写成 $(4, -6)$。",
+    "core_understanding": "位似是特殊的相似。两个图形相似，而且对应点的连线都经过同一个点，这个点就是位似中心。",
+    "extension_tip": "以原点为位似中心，把图形缩小为原来的 $\\frac{1}{2}$，点 $(6, -4)$ 的对应点是什么？（答：$(3, -2)$ 或 $(-3, 2)$）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "以原点为位似中心、相似比为 2：对应点为 (2x, 2y) 或 (-2x, -2y)"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断"
+    }
+  },
+  {
     "id": "q.geo.trig-right-triangle.1",
     "topic_id": "geo.trig-right-triangle",
     "role": "primary",
@@ -34692,6 +34827,32 @@
       "status": "blind_solved",
       "reviewer": "RootTrace 课程扩充教研组（双人核验）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.eng.prepositions-time-place.10",
+    "topic_id": "eng.prepositions-time-place",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "用英语说钟点：7:45 可以说成 \"It's a quarter ______ eight.\"，横线上填什么词？",
+    "accepted_answers": [
+      "to",
+      "To"
+    ],
+    "placeholder": "请填写一个英语单词",
+    "misconception_hint": "7:45 离 8 点还差几分钟？",
+    "solving_tip": "过了半小时，常说“差几分钟到下一个整点”。a quarter 是 15 分钟。",
+    "explanation": "①7:45 离 8:00 还差 15 分钟。\n②15 分钟是一刻钟，英语说 a quarter。\n③“差多少分钟到几点”用 to，所以说 It's a quarter to eight，填 to。",
+    "pitfall_summary": "容易填 past。past 表示“过了几点多少分”，a quarter past eight 是 8:15，不是 7:45。",
+    "core_understanding": "30 分钟以内用 past，说“过了几点”；超过 30 分钟用 to，说“差几分钟到下一点”。也可以直接读 seven forty-five。",
+    "extension_tip": "8:30 用 past 怎么说？（答：It's half past eight，half 表示半小时）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "超过半点用 to 表示差几分到下一整点：7:45 = a quarter to eight"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断"
     }
   },
   {

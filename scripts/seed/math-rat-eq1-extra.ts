@@ -1539,6 +1539,31 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       },
       verify: V_EXTRA,
     },
+    {
+      id: 'q.eq.alg-expr-combine.10',
+      topic_id: 'eq.alg-expr-combine',
+      role: 'practice',
+      question_type: 'choice',
+      prompt: '关于单项式 $-\\frac{2}{3}x^2y^3$，下列说法正确的是？',
+      options: [
+        { key: 'A', label: '系数是 $-\\frac{2}{3}$，次数是 $5$' },
+        { key: 'B', label: '系数是 $\\frac{2}{3}$，次数是 $5$', misconception: '漏掉了负号。系数要连同前面的符号一起写。' },
+        { key: 'C', label: '系数是 $-\\frac{2}{3}$，次数是 $3$', misconception: '只看了最大的指数 3。单项式的次数是所有字母指数的和。' },
+        { key: 'D', label: '系数是 $-\\frac{2}{3}$，次数是 $6$', misconception: '把两个指数相乘了。次数要把指数相加。' },
+      ],
+      correct_option: 'A',
+      solving_tip: '系数是单项式里的数字因数，要带上前面的符号；次数是所有字母的指数加起来。',
+      explanation:
+        '①单项式里的数字因数叫系数。$-\\frac{2}{3}x^2y^3$ 的数字因数是 $-\\frac{2}{3}$，负号也要算进去。\n②单项式里所有字母的指数的和叫次数。$x$ 的指数是 $2$，$y$ 的指数是 $3$，$2 + 3 = 5$。\n③所以系数是 $-\\frac{2}{3}$，次数是 $5$，选 A。',
+      pitfall_summary: '常见错误有三种：漏写负号；只看最大的指数，说次数是 $3$；把指数相乘，得到 $6$。',
+      core_understanding: '单项式的次数看所有字母指数的和。多项式的次数看次数最高的那一项，比如 $3x^2y - x + 1$ 是三次三项式。',
+      extension_tip: '多项式 $x^3 - 2x^2y^2 + 5$ 是几次几项式？（答：$-2x^2y^2$ 的次数是 $4$，最高，所以是四次三项式）',
+      math_check: {
+        kind: 'rule_verified',
+        rule_note: '单项式系数含符号为 -2/3，次数为字母指数和 2 + 3 = 5',
+      },
+      verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+    },
 
     // ==================== 7. eq.transpose-solve (.6, .7, .8, .9) ====================
     {

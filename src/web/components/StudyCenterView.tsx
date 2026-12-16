@@ -194,11 +194,11 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
             })}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex max-w-full flex-wrap items-center gap-2">
             <select
               value={moduleFilter}
               onChange={(e) => setModuleFilter(e.target.value as ChainModule | 'all')}
-              className="rounded-lg border border-stone-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700"
+              className="max-w-full rounded-lg border border-stone-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700"
             >
               <option value="all">当前学科全部章节</option>
               {SUBJECT_META[subject].modules.map((m) => (

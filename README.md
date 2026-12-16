@@ -132,7 +132,7 @@ pnpm preview
 | `pnpm run verify:data` | 运行图谱 Schema、唯一 ID、DAG 无环、必填先修理由、精确有理数答案自动验算，并统计答案分布（防止“总选 B”之类的规律猜题） |
 | `pnpm run typecheck` | 执行 `tsconfig.engine.json`（强制引擎零 DOM 依赖）与全仓严格 TypeScript 类型检查 |
 | `pnpm test` | 运行 Vitest 校验器单测、七学科模拟学生答题轨迹回归测试与可读性审计规则测试（3 个测试文件 · 40 个用例） |
-| `pnpm run test:e2e` | 浏览器端到端测试（Playwright + Chromium，对生产构建运行）：首页选一节 → 答错诊断 → 报告卡 → 验收题答错、换同类题再答对 → 补学进度刷新后仍在 → 全部过关后复测，确认换了新题且出现「和上次相比」；另验证“每题都点这题不会”后再测同一节也会出现对比，并检查自学中心七科讲义都能打开。首次运行前执行 `pnpm exec playwright install chromium` |
+| `pnpm run test:e2e` | 浏览器端到端测试（Playwright，对生产构建运行，桌面 Chrome、安卓 Chrome、iPhone Safari 三种尺寸各跑一遍）：首页选一节 → 答错诊断 → 报告卡 → 验收题答错、换同类题再答对 → 补学进度刷新后仍在 → 全部过关后复测，确认换了新题且出现「和上次相比」；另验证“每题都点这题不会”后再测同一节也会出现对比，检查自学中心七科讲义都能打开，以及各页面在手机上不会左右晃动（不超出屏幕宽度）。首次运行前执行 `pnpm exec playwright install chromium webkit` |
 | `pnpm run audit:readability [-- --details 学科或ID前缀]` | 讲义与解析的“大白话”可读性审计：扫描 `data/*.json` 中全部讲义、五维解析与错因文字，按学科统计行话步骤标签、[`writing-style.md`](./docs/curriculum/writing-style.md) 禁用词与超长句（英文按词计长度）；`-- --check` 对照 `scripts/readability-baseline.json` 只许下降不许上升，`-- --update-baseline` 在改写后下调基线 |
 | `pnpm run build` | 类型检查通过后打包生成纯静态 `dist/` 目录（代码与 KaTeX 字体自动分块；题库与讲义按学科拆成 7 个按需加载的分块） |
 | `pnpm run check:prose-only -- <git引用>` | 大白话改写守卫：对比指定版本的 `data/*.json`，只允许讲解文字变化，答案、选项、题干、验算断言与先修边必须完全一致，并列出公式有变化的解析供人工复核 |
@@ -271,7 +271,7 @@ roottrace/
 │  ├─ audit-readability.ts     # 讲义与解析“大白话”可读性审计（readability-baseline.json 为只降不升的基线）
 │  └─ vite-question-bank-plugin.ts # 构建时把题目与讲义（study_guide）拆成按学科的虚拟模块 + 图谱骨架 + 题量索引（data/ 仍是单文件）
 ├─ tests/                      # Vitest 数据校验器单测与跨学科模拟学生轨迹回归测试
-├─ e2e/                        # Playwright 浏览器端到端测试（主流程：诊断 → 报告卡 → 补学验收 → 复测）
+├─ e2e/                        # Playwright 浏览器端到端测试（主流程：诊断 → 报告卡 → 补学验收 → 复测；手机端页面宽度）
 ├─ docs/                       # 数据规范 · 原创出题版权三道关 · 教师审核指南
 │  └─ curriculum/              # 七学科教材大纲、对齐与缺口清单、内容审计记录、写作风格（大白话）规范
 ├─ .github/                    # GitHub Actions (ci.yml / deploy-pages.yml) 与 Issue / PR 模板
@@ -310,7 +310,7 @@ roottrace/
 | 内容审核层级 | ⚠️ 全部为 `blind_solved` | 2,133 题与 214 讲均为“课程扩充教研组双人盲解”层级，**尚无 `teacher_signed`（一线教师实名签字）条目**；知识关系地图与审题工作台会标注每讲审核层级，欢迎教师通过「老师审题入口」参与把关 |
 | 补学闭环 | ✅ 已打通 | 报告卡验收题可作答判分并记录进度；全部过关后一键复测，复测自动换用未见过的同类题（判断题不参与轮换），新报告对比上次病根是否已补上 |
 | 讲解可读性 | ✅ 七科完成 | 七门学科的讲义与解析均已按[写作规范](./docs/curriculum/writing-style.md)改成大白话：化学、生物、地理、历史（v0.0.6），英语（[改写记录](./docs/curriculum/content-audit-2026-12-15-english.md)）、物理（[改写记录](./docs/curriculum/content-audit-2026-12-16-physics.md)）与数学（[改写记录](./docs/curriculum/content-audit-2026-12-16-math.md)）（v0.0.7）。`pnpm run audit:readability -- --check` 在 CI 中保证步骤标签与术语腔只降不升；改写只动讲解文字，由 `pnpm run check:prose-only` 保证答案、选项与题干不变 |
-| 测试覆盖 | ✅ 引擎 + 主流程 | 40 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比、题库与讲义按学科拆分、可读性审计规则与“只改讲解文字”守卫；CI 另跑 Playwright 浏览器测试，覆盖“测一节 → 报告卡 → 补学验收 → 复测”主流程与七科讲义页 |
+| 测试覆盖 | ✅ 引擎 + 主流程 | 40 个用例覆盖 8 题型判分、七学科回溯轨迹、防秒选剪枝、复测换题、报告对比、题库与讲义按学科拆分、可读性审计规则与“只改讲解文字”守卫；CI 另跑 Playwright 浏览器测试（桌面、安卓、iPhone 三种尺寸），覆盖“测一节 → 报告卡 → 补学验收 → 复测”主流程、七科讲义页与手机端页面宽度 |
 | 首屏体积 | ✅ 题库与讲义按需加载 | 首屏只下载代码与图谱骨架（gzip 约 0.53 MB，最初约 2.5 MB）；占 `topics.json` 近八成的七步讲义（`study_guide`）与题目一起拆进 7 个学科分块（gzip 129–645 KB），进入答题/讲义/报告/知识地图时才加载对应学科，空闲时预取当前学科。图谱数据分块 gzip 由 416 KB 降至 108 KB |
 
 ### 2. 后续改进方向

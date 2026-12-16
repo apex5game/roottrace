@@ -53,10 +53,10 @@ jobs:
       - name: Build static site bundle
         run: pnpm run build
 
-      - name: Install Playwright Chromium
-        run: pnpm exec playwright install --with-deps --only-shell chromium
+      - name: Install Playwright browsers (Chromium + WebKit for iPhone Safari)
+        run: pnpm exec playwright install --with-deps --only-shell chromium webkit
 
-      - name: Browser end-to-end tests (diagnose → report card → retest)
+      - name: Browser end-to-end tests (desktop, Android and iPhone sizes)
         run: pnpm run test:e2e
 
       - name: Upload Playwright report on failure

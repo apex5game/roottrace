@@ -109,6 +109,8 @@ export async function runDiagnosis(
     } else {
       await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
     }
+    // Every topic has a lesson; it arrives with the subject's lazily loaded chunk.
+    await expect(card.getByRole('button', { name: /一分钟讲义/ })).toBeVisible();
     await card.getByRole('button', { name: '看懂了，下一题' }).click();
     // The card re-renders in place; wait until it shows the next question or the report opens.
     await expect

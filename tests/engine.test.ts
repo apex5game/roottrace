@@ -17,11 +17,14 @@ import {
   SUBJECT_META,
   VISIBLE_SUBJECT_IDS,
   subjectsForDiagnosis,
+  DATASET,
 } from '../src/web/dataset.ts';
-import { QUESTION_INDEX } from '../src/web/questionBank.ts';
+import { QUESTION_INDEX, ensureSubjectsLoaded } from '../src/web/questionBank.ts';
 import {
   buildQuestionIndex,
   splitQuestionsBySubject,
+  stripStudyGuides,
+  studyGuidesForSubject,
 } from '../scripts/vite-question-bank-plugin.ts';
 import {
   buildDiagnosticReport,
@@ -486,6 +489,39 @@ describe('Per-subject lazy question bank', () => {
         Object.keys(full.nodeStates).sort(),
       );
     }
+  });
+});
+
+describe('Per-subject lazy lessons (study_guide)', () => {
+  const dataset = loadRealDataset();
+
+  it('splits the lessons out of topics without losing or duplicating any', () => {
+    const skeleton = stripStudyGuides(dataset.topics);
+    expect(skeleton).toHaveLength(dataset.topics.length);
+    for (const [i, t] of skeleton.entries()) {
+      expect('study_guide' in t, t.id).toBe(false);
+      const { study_guide: _omit, ...rest } = dataset.topics[i];
+      expect(t).toEqual(rest);
+    }
+    const merged = Object.assign(
+      {},
+      ...VISIBLE_SUBJECT_IDS.map((s) => studyGuidesForSubject(dataset.topics, s)),
+    );
+    const withGuide = dataset.topics.filter((t) => t.study_guide);
+    expect(Object.keys(merged).sort()).toEqual(withGuide.map((t) => t.id).sort());
+    for (const t of withGuide) expect(merged[t.id]).toEqual(t.study_guide);
+  });
+
+  it('fills topic.study_guide on the web dataset once the subject chunk has loaded', async () => {
+    const original = new Map(dataset.topics.map((t) => [t.id, t.study_guide]));
+    const english = DATASET.topics.filter((t) => t.subject === 'english');
+    // Subjects load once per process, so only assert "missing" for one nobody loaded yet.
+    const history = DATASET.topics.filter((t) => t.subject === 'history');
+    expect(history.every((t) => t.study_guide === undefined)).toBe(true);
+
+    await ensureSubjectsLoaded(['english']);
+    for (const t of english) expect(t.study_guide, t.id).toEqual(original.get(t.id));
+    expect(history.every((t) => t.study_guide === undefined)).toBe(true);
   });
 });
 

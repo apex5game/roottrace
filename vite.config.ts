@@ -4,8 +4,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import {
-  QUESTIONS_MODULE_PREFIX,
   questionBankPlugin,
+  subjectOfVirtualModule,
 } from './scripts/vite-question-bank-plugin.ts';
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
@@ -26,10 +26,12 @@ export default defineConfig({
           if (/[\\/]node_modules[\\/](cytoscape|cytoscape-dagre|dagre)[\\/]/.test(id)) {
             return 'vendor-graph';
           }
-          if (/[\\/]data[\\/](manifest|topics|dependencies)\.json$/.test(id)) return 'dataset-graph';
-          // One lazily loaded chunk per subject: questions-math, questions-english, ...
-          const subjectChunk = id.split(QUESTIONS_MODULE_PREFIX)[1];
-          if (subjectChunk) return `questions-${subjectChunk}`;
+          if (/[\\/]data[\\/](manifest|dependencies)\.json$/.test(id) || id.endsWith('virtual:rt-topics')) {
+            return 'dataset-graph';
+          }
+          // One lazily loaded chunk per subject (questions + lessons): subject-math, subject-english, ...
+          const subject = subjectOfVirtualModule(id);
+          if (subject) return `subject-${subject}`;
           return undefined;
         },
       },

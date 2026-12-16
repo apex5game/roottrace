@@ -1,5 +1,5 @@
 import rawManifest from '../../data/manifest.json';
-import rawTopics from '../../data/topics.json';
+import rawTopics from 'virtual:rt-topics';
 import rawDependencies from '../../data/dependencies.json';
 import {
   ALL_SUBJECT_IDS,
@@ -12,15 +12,29 @@ import {
   type Topic,
   type VerifyStatus,
 } from '../schema/index.ts';
-import { getLoadedQuestions } from './questionBank.ts';
+import { getLoadedQuestions, getStudyGuide } from './questionBank.ts';
 
 /**
- * Graph data is bundled statically; `questions` only holds the subjects loaded so far
- * (see questionBank.ts). Load the needed subjects before handing DATASET to the engine.
+ * Topics arrive without their lessons; `study_guide` reads through to the lazily loaded chunk of
+ * the topic's subject, so it is undefined until that subject has been loaded (see questionBank.ts).
+ * Topic objects stay the same references, so memoized lookups keep working after a load.
+ */
+const TOPICS: Topic[] = rawTopics.map((t) =>
+  Object.defineProperty(t, 'study_guide', {
+    get: () => getStudyGuide(t.id),
+    enumerable: true,
+    configurable: true,
+  }),
+);
+
+/**
+ * Graph data is bundled statically; `questions` and each topic's `study_guide` only hold the
+ * subjects loaded so far (see questionBank.ts). Load the needed subjects before handing DATASET
+ * to the engine.
  */
 export const DATASET: RootTraceDataset = {
   manifest: rawManifest as Manifest,
-  topics: rawTopics as Topic[],
+  topics: TOPICS,
   dependencies: rawDependencies as Dependency[],
   get questions() {
     return getLoadedQuestions();

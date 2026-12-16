@@ -345,7 +345,10 @@ export const StudyCenterView: React.FC<StudyCenterViewProps> = ({
               </div>
             )}
 
-            {/* Embedded Micro-Lesson */}
+            {/* Embedded Micro-Lesson (downloaded with the subject's question chunk) */}
+            {!bank.ready && !bank.error && (
+              <div className="mt-5 text-sm text-slate-500">正在加载本节讲义…</div>
+            )}
             {activeTopic.study_guide && (
               <div className="mt-5">
                 <StudyGuideBox

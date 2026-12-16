@@ -4,7 +4,7 @@ import type { SubjectId } from '../../schema/index.ts';
 import { SUBJECT_META } from '../dataset.ts';
 import { useQuestionBank, type QuestionBankState } from '../questionBank.ts';
 
-/** Loading / retry notice shown while a subject's question chunk is downloading. */
+/** Loading / retry notice shown while a subject's chunk (questions + lessons) is downloading. */
 export const QuestionBankStatus: React.FC<{
   subjects: readonly SubjectId[];
   state: QuestionBankState;
@@ -19,7 +19,7 @@ export const QuestionBankStatus: React.FC<{
     >
       {state.error ? (
         <>
-          <span>{names}题库加载失败，请检查网络后重试。</span>
+          <span>{names}讲义与题库加载失败，请检查网络后重试。</span>
           <button
             type="button"
             onClick={state.retry}
@@ -32,7 +32,7 @@ export const QuestionBankStatus: React.FC<{
       ) : (
         <>
           <Loader2 className="h-4 w-4 animate-spin text-teal-700" />
-          正在加载{names}题库…
+          正在加载{names}讲义与题库…
         </>
       )}
     </div>

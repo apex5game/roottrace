@@ -22,8 +22,8 @@
 ```json
 {
   "dataset_id": "roottrace-k12-multi-subject",
-  "data_version": "0.0.7-beta",
-  "updated_at": "2026-12-13",
+  "data_version": "0.1.0-beta",
+  "updated_at": "2026-12-17",
   "license": "CC-BY-4.0",
   "chain_name": "中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）",
   "description": "数据集说明（由 scripts/build-dataset.ts 自动写入知识点与题目数量）"

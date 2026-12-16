@@ -328,21 +328,32 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
     const simHistCn = runSimulatedStudent(dataset, 'hist.reform-opening-socialism-road', [
       'hist.reform-opening-socialism-road',
       'hist.prc-founding-socialist-system',
+      'hist.socialist-construction-exploration',
     ]);
     expect(simHistCn.session.status).toBe('completed');
     expect(simHistCn.report.subject).toBe('history');
     expect(simHistCn.report.rootWeakTopicIds).toContain('hist.reform-opening-socialism-road');
-    expect(simHistCn.session.nodeStates['hist.prc-founding-socialist-system']?.status).toBe('weak');
+    // Its soft prerequisites (unit 1 and unit 2 of 八下) are probed, never pruned as mastered.
+    const cnProbed = ['hist.prc-founding-socialist-system', 'hist.socialist-construction-exploration'].map(
+      (id) => simHistCn.session.nodeStates[id]?.status,
+    );
+    expect(cnProbed).toContain('weak');
+    expect(cnProbed).not.toContain('inferred_mastered');
 
-    // 4b. World History: failing Cold War localizes cleanly and probes World Wars via soft edge without pruning Ancient World
+    // 4b. World History: failing Cold War localizes cleanly and probes the Depression/WWII unit via soft edge without pruning Ancient World
     const simHistWorld = runSimulatedStudent(dataset, 'hist.cold-war-multipolar-modern', [
       'hist.cold-war-multipolar-modern',
       'hist.world-wars-interwar-order',
+      'hist.depression-wwii',
     ]);
     expect(simHistWorld.session.status).toBe('completed');
     expect(simHistWorld.report.subject).toBe('history');
     expect(simHistWorld.report.rootWeakTopicIds).toContain('hist.cold-war-multipolar-modern');
-    expect(simHistWorld.session.nodeStates['hist.world-wars-interwar-order']?.status).toBe('weak');
+    const worldProbed = ['hist.world-wars-interwar-order', 'hist.depression-wwii'].map(
+      (id) => simHistWorld.session.nodeStates[id]?.status,
+    );
+    expect(worldProbed).toContain('weak');
+    expect(worldProbed).not.toContain('inferred_mastered');
   });
 
   it('Rapid guessing (< 2.5s) never triggers ancestor pruning, and pruning never crosses soft edges', () => {
@@ -745,9 +756,9 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 223 topics, 2219 total) with full 5-dimension deep explanations', () => {
-    expect(dataset.topics).toHaveLength(223);
-    expect(dataset.questions).toHaveLength(2219);
+  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 229 topics, 2291 total) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(229);
+    expect(dataset.questions).toHaveLength(2291);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {

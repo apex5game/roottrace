@@ -4951,6 +4951,17 @@
     }
   },
   {
+    "from": "hist.prc-founding-socialist-system",
+    "to": "hist.reform-opening-socialism-road",
+    "strength": "soft",
+    "reason": "理解十一届三中全会实现工作中心向经济建设转移，以及家庭联产承包责任制是在三大改造确立的土地公有制前提下改革经营方式，必须以新中国初期制度建设为前提",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
+      "date": "2026-12-10"
+    }
+  },
+  {
     "from": "hist.opium-wars-early-modernization",
     "to": "hist.prc-founding-socialist-system",
     "strength": "soft",
@@ -4974,20 +4985,53 @@
   },
   {
     "from": "hist.prc-founding-socialist-system",
-    "to": "hist.reform-opening-socialism-road",
+    "to": "hist.socialist-construction-exploration",
     "strength": "soft",
-    "reason": "理解十一届三中全会实现工作中心向经济建设转移，以及家庭联产承包责任制是在三大改造确立的土地公有制前提下改革经营方式，必须以新中国初期制度建设为前提",
+    "reason": "先弄清三大改造后生产资料归谁所有，再看中共八大为什么把发展生产、改变工业落后面貌作为重要任务。",
     "verify": {
       "status": "confirmed",
-      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
-      "date": "2026-12-10"
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.socialist-construction-exploration",
+    "to": "hist.reform-opening-socialism-road",
+    "strength": "soft",
+    "reason": "回顾探索中急于求成的教训和“文化大革命”造成的损失，有助于理解为什么要实事求是，把工作中心转到经济建设上来。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.reform-opening-socialism-road",
+    "to": "hist.socialism-into-21st-century",
+    "strength": "soft",
+    "reason": "从农户和企业有了更多经营自主权入手，更容易理解为什么要进一步发挥市场作用，提出建立社会主义市场经济体制的目标。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.socialism-into-21st-century",
+    "to": "hist.new-era-national-rejuvenation",
+    "strength": "soft",
+    "reason": "先了解全面建设小康社会的目标和改善民生的举措，才能分清提出目标和新时代全面建成小康社会的不同。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
     "from": "hist.prc-founding-socialist-system",
     "to": "hist.new-era-national-rejuvenation",
     "strength": "soft",
-    "reason": "理解新时代民族区域自治制度的巩固、人民军队强军跨越以及中国特色大国外交对和平共处五项原则的传承发展，植根于新中国初期基本政治制度与外交传统",
+    "reason": "先了解新中国成立初期提出的和平共处五项原则，再看新时代中国如何同各国合作应对共同挑战。",
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
@@ -4998,7 +5042,7 @@
     "from": "hist.reform-opening-socialism-road",
     "to": "hist.new-era-national-rejuvenation",
     "strength": "soft",
-    "reason": "理解中共十八大以来进入新时代、全面建成小康社会实现第一个百年奋斗目标以及“一国两制”下港澳繁荣与大湾区发展，直接承接改革开放综合国力积累与中国特色社会主义道路",
+    "reason": "先了解改革开放以来改善人民生活的努力和“一国两制”构想的提出，再理解新时代脱贫攻坚和保持港澳繁荣稳定的举措。",
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
@@ -5017,6 +5061,17 @@
     }
   },
   {
+    "from": "hist.new-era-national-rejuvenation",
+    "to": "hist.modernization-new-journey",
+    "strength": "soft",
+    "reason": "先了解决胜全面建成小康社会时怎样因户施策帮助群众脱贫，再理解第一个百年奋斗目标的实现与新征程的起点。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
     "from": "hist.world-ancient-medieval",
     "to": "hist.renaissance-bourgeois-revolutions",
     "strength": "soft",
@@ -5031,7 +5086,7 @@
     "from": "hist.opium-wars-early-modernization",
     "to": "hist.industrial-rev-capitalism-expansion",
     "strength": "soft",
-    "reason": "将英国完成第一次工业革命后于1840年发动鸦片战争打开中国市场，以及日本明治维新后走上扩张道路发动甲午侵华战争进行中外时空同步对照",
+    "reason": "联系鸦片战争前英国扩大商品销路的需要，可以理解机器大生产怎样推动英国寻找海外市场。",
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
@@ -5042,18 +5097,7 @@
     "from": "hist.renaissance-bourgeois-revolutions",
     "to": "hist.industrial-rev-capitalism-expansion",
     "strength": "soft",
-    "reason": "英国率先开展工业革命的政治前提是君主立宪制资产阶级统治的确立与海外殖民资本积累，而工业革命又直接推动了马克思主义诞生及19世纪中期俄美日资本主义扩展",
-    "verify": {
-      "status": "confirmed",
-      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
-      "date": "2026-12-10"
-    }
-  },
-  {
-    "from": "hist.anti-japanese-liberation-wars",
-    "to": "hist.world-wars-interwar-order",
-    "strength": "soft",
-    "reason": "理解中国抗日战争作为世界反法西斯战争东方主战场与1942年《联合国家宣言》签署后反法西斯同盟协同作战的关系，实现中外二战史时空贯通",
+    "reason": "了解英国君主立宪制的确立和海外市场的扩大，有助于解释为什么工业革命首先在英国发生。",
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
@@ -5062,35 +5106,101 @@
   },
   {
     "from": "hist.industrial-rev-capitalism-expansion",
-    "to": "hist.world-wars-interwar-order",
+    "to": "hist.colonial-resistance-second-industrial",
     "strength": "soft",
-    "reason": "第二次工业革命后帝国主义国家政治经济发展不平衡直接引发第一次世界大战，一战激化俄国矛盾促成十月革命，而凡尔赛—华盛顿体系矛盾与经济大危机又进一步诱发二战",
+    "reason": "先知道蒸汽动力怎样改变生产，再比较电力和内燃机的应用，理解第二次工业革命的新特点。",
     "verify": {
       "status": "confirmed",
-      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
-      "date": "2026-12-10"
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
-    "from": "hist.reform-opening-socialism-road",
-    "to": "hist.cold-war-multipolar-modern",
+    "from": "hist.colonial-resistance-second-industrial",
+    "to": "hist.world-wars-interwar-order",
     "strength": "soft",
-    "reason": "理解2001年中国加入世界贸易组织融入经济全球化浪潮，以及中国综合国力提升成为推动世界多极化格局的重要力量，与我国改革开放进程直接呼应",
+    "reason": "了解第二次工业革命后主要资本主义国家的发展差距怎样变化，有助于理解列强争夺市场和殖民地的矛盾与第一次世界大战的背景。",
     "verify": {
       "status": "confirmed",
-      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
-      "date": "2026-12-10"
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
     "from": "hist.world-wars-interwar-order",
     "to": "hist.cold-war-multipolar-modern",
     "strength": "soft",
-    "reason": "二战后期雅尔塔会议奠定战后两极格局与联合国成立框架，美苏从战时盟友转向冷战对峙，以及苏联模式弊端长期积累导致1991年苏联解体冷战结束，均直接承接二战与苏联建设历史",
+    "reason": "先了解苏联模式怎样集中力量发展重工业，再分析战后苏联改革要解决哪些老问题。",
     "verify": {
       "status": "confirmed",
-      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
-      "date": "2026-12-10"
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.anti-japanese-liberation-wars",
+    "to": "hist.depression-wwii",
+    "strength": "soft",
+    "reason": "从中国全民族抗战入手，理解中国怎样在东方主战场牵制日军、支援其他战场。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.industrial-rev-capitalism-expansion",
+    "to": "hist.world-wars-interwar-order",
+    "strength": "soft",
+    "reason": "先分清巴黎公社建立无产阶级政权的尝试，再比较俄国十月革命建立苏维埃政权的历史意义。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.reform-opening-socialism-road",
+    "to": "hist.peace-development-world",
+    "strength": "soft",
+    "reason": "联系中国扩大对外开放和加入世界贸易组织的经历，理解经济全球化怎样影响一国的发展。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.world-wars-interwar-order",
+    "to": "hist.depression-wwii",
+    "strength": "soft",
+    "reason": "先了解《凡尔赛条约》对德国的限制，再看纳粹党怎样利用民众的不满煽动复仇情绪。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.depression-wwii",
+    "to": "hist.cold-war-multipolar-modern",
+    "strength": "soft",
+    "reason": "回顾美苏在反法西斯战争中的合作，才能看清两国战后从盟友变成对手的变化。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "from": "hist.cold-war-multipolar-modern",
+    "to": "hist.peace-development-world",
+    "strength": "soft",
+    "reason": "先看苏联解体怎样结束两极格局，再理解为什么冷战后有多支力量影响国际事务。",
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   }
 ]

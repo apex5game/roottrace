@@ -2,8 +2,9 @@ import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/sche
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'unverified',
-  notes: '2026-12-16 历史拆细草稿：等待逐题确认',
+  status: 'confirmed',
+  reviewer: 'RootTrace 内容组（逐题确认）',
+  date: '2026-12-16',
 };
 
 const TOPICS: Topic[] = [
@@ -201,6 +202,13 @@ const EXISTING_DEP_VERIFY: VerifyMetadata = {
 
 const DEPENDENCIES: Dependency[] = [
   {
+    from: 'hist.prc-founding-socialist-system',
+    to: 'hist.reform-opening-socialism-road',
+    strength: 'soft',
+    reason: '理解十一届三中全会实现工作中心向经济建设转移，以及家庭联产承包责任制是在三大改造确立的土地公有制前提下改革经营方式，必须以新中国初期制度建设为前提',
+    verify: EXISTING_DEP_VERIFY,
+  },
+  {
     from: 'hist.opium-wars-early-modernization',
     to: 'hist.prc-founding-socialist-system',
     strength: 'soft',
@@ -212,13 +220,6 @@ const DEPENDENCIES: Dependency[] = [
     to: 'hist.prc-founding-socialist-system',
     strength: 'soft',
     reason: '新政治协商会议召开、开国大典建国以及土地改革和抗美援朝巩固新生人民政权，直接建立在人民解放战争推翻国民党反动统治的胜利基础之上',
-    verify: EXISTING_DEP_VERIFY,
-  },
-  {
-    from: 'hist.prc-founding-socialist-system',
-    to: 'hist.reform-opening-socialism-road',
-    strength: 'soft',
-    reason: '理解十一届三中全会实现工作中心向经济建设转移，以及家庭联产承包责任制是在三大改造确立的土地公有制前提下改革经营方式，必须以新中国初期制度建设为前提',
     verify: EXISTING_DEP_VERIFY,
   },
   {

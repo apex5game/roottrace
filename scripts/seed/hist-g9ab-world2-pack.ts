@@ -7,9 +7,10 @@ const V: VerifyMetadata = {
   date: '2026-12-10',
 };
 
-const DRAFT: VerifyMetadata = {
-  status: 'unverified',
-  notes: '2026-12-16 历史拆细草稿：等待逐题确认',
+const SPLIT_V: VerifyMetadata = {
+  status: 'confirmed',
+  reviewer: 'RootTrace 内容组（逐题确认）',
+  date: '2026-12-16',
 };
 
 const TOPICS: Topic[] = [
@@ -73,7 +74,7 @@ const TOPICS: Topic[] = [
     standard: '通过珍妮机、改进的蒸汽机和蒸汽机车了解第一次工业革命的进程与影响，知道马克思、恩格斯的贡献，认识《共产党宣言》发表、第一国际成立和巴黎公社的历史意义。',
     curriculum_ref: '《义务教育历史课程标准（2022年版）》世界近代史；统编人教版（2024审定）九年级上册第七单元《第一次工业革命和马克思主义的诞生》第19课《第一次工业革命》、第20课《马克思主义的诞生》、第21课《第一国际和巴黎公社》',
     mastery: '能按用途区分纺纱机器、动力机器与交通工具，解释现代工厂制度的形成，区分马克思主义诞生的标志、国际工人组织的成立与工人建立政权的尝试。',
-    verify: DRAFT,
+    verify: SPLIT_V,
     study_guide: {
       concept_plain: '英国的纱厂为什么不必总沿河修建？有了新的动力，机器不再只靠河水推动。越来越多的工人集中在工厂里劳动。他们怎样争取缩短工时、提高工资，又怎样把各国工人的力量联合起来呢？',
       core_rules: [
@@ -119,7 +120,7 @@ const TOPICS: Topic[] = [
     standard: '了解拉丁美洲独立运动、印度民族大起义、俄国改革、美国内战与日本明治维新。通过第二次工业革命、工业化国家的社会变化和近代科学文化成就，认识近代社会的变迁。',
     curriculum_ref: '《义务教育历史课程标准（2022年版）》世界近代史；统编人教版（2018版）九年级下册第一单元《殖民地人民的反抗与资本主义制度的扩展》第1课《殖民地人民的反抗斗争》、第2课《俄国的改革》、第3课《美国内战》、第4课《日本明治维新》；第二单元《第二次工业革命和近代科学文化》第5课《第二次工业革命》、第6课《工业化国家的社会变化》、第7课《近代科学与文化》',
     mastery: '能辨认两地反殖民斗争的代表人物，比较俄、美、日三国扫除发展障碍的不同途径，说明电力和内燃机的应用、工业化的社会影响，并把近代科学家、文艺家与代表成就对应起来。',
-    verify: DRAFT,
+    verify: SPLIT_V,
     study_guide: {
       concept_plain: '同在19世纪，有人带领民众反抗殖民统治，有人推动改革，还有人把实验室的发现变成工厂里的机器。读这些故事，可以先问人们要改变什么，再看他们的行动怎样影响普通人的生活。',
       core_rules: [
@@ -186,14 +187,14 @@ const DEPENDENCIES: Dependency[] = [
     to: 'hist.colonial-resistance-second-industrial',
     strength: 'soft',
     reason: '先知道蒸汽动力怎样改变生产，再比较电力和内燃机的应用，理解第二次工业革命的新特点。',
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     from: 'hist.colonial-resistance-second-industrial',
     to: 'hist.world-wars-interwar-order',
     strength: 'soft',
     reason: '了解第二次工业革命后主要资本主义国家的发展差距怎样变化，有助于理解列强争夺市场和殖民地的矛盾与第一次世界大战的背景。',
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 ];
 
@@ -656,7 +657,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2024审定）九年级上册第19课《第一次工业革命》关于1785年瓦特改进蒸汽机与现代工厂制度确立的正文核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.2',
@@ -676,7 +677,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2024审定）九年级上册第20课《马克思主义的诞生》核心结论核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.3',
@@ -700,7 +701,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第19课：瓦特改进的蒸汽机推动了蒸汽动力在工厂的应用。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.4',
@@ -719,7 +720,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第20课：《共产党宣言》是马克思、恩格斯为共产主义者同盟起草的纲领。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.5',
@@ -743,7 +744,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第20课：马克思主义理论包括哲学、政治经济学和科学社会主义三个组成部分。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.6',
@@ -761,7 +762,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第20课：英国宪章运动兴起早于1848年《共产党宣言》发表。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.7',
@@ -785,7 +786,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第19—21课：珍妮机、蒸汽机车试车、宣言发表和第一国际成立依次发生。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.8',
@@ -821,7 +822,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第19课：凯伊、哈格里夫斯、瓦特、斯蒂芬森的贡献依次涉及织布、纺纱、动力和铁路。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.9',
@@ -840,7 +841,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第21课：国际工人协会成立于1864年，史称第一国际。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.10',
@@ -877,7 +878,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '人教版（2024）九上第七单元：1871年巴黎公社是无产阶级建立政权的第一次尝试；第一国际1864年，共产主义者同盟1847年',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.11',
@@ -896,7 +897,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '人教版（2024）九上第七单元第一次工业革命：英国最早完成工业革命，成为“世界工厂”',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.industrial-rev-capitalism-expansion.12',
@@ -920,7 +921,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九上第20、21课：依次为1848年、1864年、1871年3月18日和3月28日。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 
   // hist.colonial-resistance-second-industrial
@@ -961,7 +962,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2018审定）九年级下册第5课《第二次工业革命》P18正文：第二次工业革命的特点是科学研究同工业生产紧密结合。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.2',
@@ -985,7 +986,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第2课：1861年俄国沙皇亚历山大二世颁布废除农奴制的法令。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.3',
@@ -1009,7 +1010,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第5课：电磁感应的研究和发电机的应用反映科学与生产紧密结合。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.4',
@@ -1028,7 +1029,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2018审定）九年级下册第3课《美国内战》P12—13正文关于《宅地法》《解放黑人奴隶宣言》及内战性质意义原文核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.5',
@@ -1066,7 +1067,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2018审定）九年级下册第1、2、4课正文核验A、B、D正确，C项混淆了殖民者。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.6',
@@ -1090,7 +1091,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第2课：亚历山大二世推行废除农奴制改革。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.7',
@@ -1126,7 +1127,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第1—4课：玻利瓦尔、章西女王、林肯和彼得一世分别对应南美、印度、美国和俄国的事件。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.8',
@@ -1178,7 +1179,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2018审定）九年级下册第7课《近代科学与文化》P28—32全部人物、国籍与代表作原文逐一核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.9',
@@ -1237,7 +1238,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据人教版（2018审定）九年级下册第2、3、4、5、6课核验：s1、s2、s4准确无误，s3将爱迪生、本茨与福特的发明成就张冠李戴。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.10',
@@ -1256,7 +1257,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第4课：殖产兴业是明治维新发展近代经济的重要措施。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.11',
@@ -1274,7 +1275,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第6课：工业化加快城市化，也带来环境污染等问题。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.colonial-resistance-second-industrial.12',
@@ -1298,7 +1299,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版九下第1—5课：依次为1857年、1861年、1868年和1903年。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 ];
 

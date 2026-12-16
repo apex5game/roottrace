@@ -2,8 +2,9 @@ import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/sche
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'unverified',
-  notes: '2026-12-16 历史拆细草稿：等待逐题确认',
+  status: 'confirmed',
+  reviewer: 'RootTrace 内容组（逐题确认）',
+  date: '2026-12-16',
 };
 
 const TOPICS: Topic[] = [
@@ -199,6 +200,13 @@ const TOPICS: Topic[] = [
 
 const DEPENDENCIES: Dependency[] = [
   {
+    from: 'hist.world-wars-interwar-order',
+    to: 'hist.cold-war-multipolar-modern',
+    strength: 'soft',
+    reason: '先了解苏联模式怎样集中力量发展重工业，再分析战后苏联改革要解决哪些老问题。',
+    verify: V,
+  },
+  {
     from: 'hist.anti-japanese-liberation-wars',
     to: 'hist.depression-wwii',
     strength: 'soft',
@@ -224,13 +232,6 @@ const DEPENDENCIES: Dependency[] = [
     to: 'hist.depression-wwii',
     strength: 'soft',
     reason: '先了解《凡尔赛条约》对德国的限制，再看纳粹党怎样利用民众的不满煽动复仇情绪。',
-    verify: V,
-  },
-  {
-    from: 'hist.world-wars-interwar-order',
-    to: 'hist.cold-war-multipolar-modern',
-    strength: 'soft',
-    reason: '先了解苏联模式怎样集中力量发展重工业，再分析战后苏联改革要解决哪些老问题。',
     verify: V,
   },
   {
@@ -1334,18 +1335,18 @@ const QUESTIONS: Question[] = [
     topic_id: 'hist.peace-development-world',
     role: 'confirm',
     question_type: 'fill_blank',
-    prompt: '1995年1月1日，________正式成立。它促进全球贸易发展，和联合国一起成为支撑世界政治、经济的两大支柱。',
+    prompt: '1995年1月1日，________正式成立。它负责制定和监督国际贸易规则，处理成员之间的贸易争端。',
     accepted_answers: ['世界贸易组织', '世贸组织', 'WTO', '世界贸易组织(WTO)', '世界贸易组织（WTO）'],
     placeholder: '请填写国际经济组织名称',
     misconception_hint: '1993年成立的是欧盟，1995年成立的是世界贸易组织，不要混。',
-    solving_tip: '从“促进全球贸易”入手，想想哪个组织帮助成员解决贸易争端。',
-    explanation: '①20世纪八九十年代以后，许多国家重视发展经济，国家之间的经济联系越来越紧密。②1995年1月1日，世界贸易组织（WTO）正式成立。③它的主要工作是制定国际贸易规则、组织贸易谈判、解决贸易争端。它和联合国一起，成为支撑世界政治和经济的两大支柱。',
+    solving_tip: '从“国际贸易规则”和“贸易争端”入手，想想哪个组织管这些事。',
+    explanation: '①20世纪八九十年代以后，许多国家重视发展经济，国家之间的经济联系越来越紧密。②1995年1月1日，世界贸易组织（WTO）正式成立。③它的主要工作是制定国际贸易规则、组织贸易谈判、解决贸易争端，所以填世界贸易组织。',
     pitfall_summary: '联合国主要管和平与安全，世界贸易组织主要管国际贸易，两者的职能不同。',
     core_understanding: '世界贸易组织的成立顺应了经济全球化的趋势，促进了全球贸易的发展。',
     extension_tip: '追问：中国是哪一年加入世界贸易组织的？（答：2001年。）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: '统编版九下第20课P94–95：1995年1月1日世界贸易组织正式成立，与联合国成为支撑协调世界政治和经济的两大支柱。',
+      rule_note: '统编版九下第20课：1995年1月1日世界贸易组织正式成立，负责制定和监督国际贸易规则、处理贸易争端。',
     },
     verify: V,
   },

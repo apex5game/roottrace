@@ -7,9 +7,10 @@ const V: VerifyMetadata = {
   date: '2026-12-10',
 };
 
-const DRAFT: VerifyMetadata = {
-  status: 'unverified',
-  notes: '2026-12-16 历史拆细草稿：等待逐题确认',
+const SPLIT_V: VerifyMetadata = {
+  status: 'confirmed',
+  reviewer: 'RootTrace 内容组（逐题确认）',
+  date: '2026-12-16',
 };
 
 const TOPICS: Topic[] = [
@@ -23,7 +24,7 @@ const TOPICS: Topic[] = [
     standard: '了解中共十八大以来中国梦的提出和中共十九大的重要论断，结合脱贫攻坚、维护国家安全、推进祖国统一及国际合作的事例，认识新时代中国的发展与担当。',
     curriculum_ref: '《义务教育历史课程标准（2022年版）》中国现代史；统编人教版（2024审定）八年级下册第六单元《中国特色社会主义进入新时代》第18课《擘画中国梦宏伟蓝图》、第19课《决胜全面建成小康社会》、第20课《维护国家安全和推进祖国统一》、第21课《构建人类命运共同体与中国特色大国外交》',
     mastery: '能说出中国梦的本质和我国社会主要矛盾的变化，用身边的事例解释新发展理念，说明维护国家安全与推进祖国统一的举措，并用共建“一带一路”说明各国如何合作。',
-    verify: DRAFT,
+    verify: SPLIT_V,
     study_guide: {
       concept_plain: '一个山村修路后，果农能把水果运到城里卖。两个国家合建铁路后，两地的商人也能更方便地做生意。读这类材料，可以从一条路出发，看它解决了谁的困难，再想这件事体现了什么发展主张。',
       core_rules: [
@@ -70,7 +71,7 @@ const TOPICS: Topic[] = [
     standard: '知道我国实现第一个百年奋斗目标的历史意义和中共二十大明确的中心任务，理解中国式现代化的中国特色，通过社会调查了解新时代人民生活的变化。',
     curriculum_ref: '《义务教育历史课程标准（2022年版）》中国现代史；统编人教版（2024审定）八年级下册第七单元《全面建设社会主义现代化国家》第22课《实现第一个百年奋斗目标》、第23课《开启全面建设社会主义现代化国家新征程》、第24课《活动课 新时代社会生活的巨大变化》',
     mastery: '能区分两个百年奋斗目标，说明新发展格局和中国式现代化的特点，举出科技进步和民族团结的事例，并用可比较的材料说明生活变化。',
-    verify: DRAFT,
+    verify: SPLIT_V,
     study_guide: {
       concept_plain: '外婆去省城看病，以前坐一天汽车，现在能坐高铁当天往返。这段回忆告诉我们一个家庭的生活变了。要了解更多人的出行变化，还可以找不同时期的车次表、车票和客运记录来比较。',
       core_rules: [
@@ -187,7 +188,7 @@ const DEPENDENCIES: Dependency[] = [
     to: 'hist.modernization-new-journey',
     strength: 'soft',
     reason: '先了解决胜全面建成小康社会时怎样因户施策帮助群众脱贫，再理解第一个百年奋斗目标的实现与新征程的起点。',
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 ];
 
@@ -232,7 +233,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第18、19、23课关于中共十九大与二十大核心论断核验无误。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.2',
@@ -252,7 +253,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第20课《维护国家安全和推进祖国统一》标准术语核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.3',
@@ -291,7 +292,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第20课、第21课新时代强军事业与中国特色大国外交内容核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.4',
@@ -310,7 +311,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第20课港澳回归与海峡两岸关系推进祖国统一史实核验为假。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.5',
@@ -348,7 +349,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第18、19课关于中国梦、新发展理念、脱贫攻坚和生态文明建设的内容。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.6',
@@ -372,7 +373,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第19课：中共十九大指出我国社会主要矛盾发生转化。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.7',
@@ -397,7 +398,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '严格按1992年→1999年→2017年→2020年客观历史编年核验唯一顺序。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.8',
@@ -434,7 +435,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第20、21课关于祖国统一和中国特色大国外交的内容。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.9',
@@ -481,7 +482,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '依据统编2024审定八下第19课关于中共十九大社会主要矛盾转化原文核验。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.10',
@@ -500,7 +501,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第20课：“一国两制”是“一个国家、两种制度”的简称。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.11',
@@ -519,7 +520,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '人教版（2024）八下第20课推进祖国统一：台湾自古以来是中国领土不可分割的一部分，坚持和平统一、一国两制',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.new-era-national-rejuvenation.12',
@@ -557,7 +558,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '人教版（2024）八下第18课：新发展理念包括创新、协调、绿色、开放、共享',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 
   // hist.modernization-new-journey
@@ -583,7 +584,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22课：庆祝建党百年大会宣告我国全面建成小康社会。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.2',
@@ -602,7 +603,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第23课：中共二十大明确以中国式现代化全面推进中华民族伟大复兴。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.3',
@@ -626,7 +627,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22课：第一个百年奋斗目标是全面建成小康社会。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.4',
@@ -645,7 +646,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第23课：人口规模巨大等是中国式现代化的中国特色。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.5',
@@ -669,7 +670,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第23课：依据中国式现代化的中国特色判断四项事例。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.6',
@@ -687,7 +688,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22课：新发展格局强调国内国际双循环相互促进。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.7',
@@ -711,7 +712,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22、23课：依次为1949年、2021年7月、2021年11月、2022年10月。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.8',
@@ -747,7 +748,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22课：空间站、火星车、载人潜水器、大型客机的主要任务各不相同。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.9',
@@ -766,7 +767,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第22课：新时代党的民族工作以铸牢中华民族共同体意识为主线。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.10',
@@ -790,7 +791,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第24课：活动课调查要求比较同一路线两年最快直达列车的用时，只有完整时刻表满足条件。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.11',
@@ -808,7 +809,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第24课：单个家庭一周的手机付款记录不能证明全国所有家庭的现金使用情况。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
   {
     id: 'q.hist.modernization-new-journey.12',
@@ -844,7 +845,7 @@ const QUESTIONS: Question[] = [
       kind: 'rule_verified',
       rule_note: '统编人教版八下第24课：活动课中按研究对象和计算所需数据配对，家庭藏书量不涉及这四项调查。',
     },
-    verify: DRAFT,
+    verify: SPLIT_V,
   },
 
   // =========================================================================

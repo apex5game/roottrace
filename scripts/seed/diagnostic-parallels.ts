@@ -234,7 +234,7 @@ export const DIAGNOSTIC_PARALLELS: Record<string, DiagnosticParallelPick> = {
   'hist.prc-founding-socialist-system': { primary: 'q.hist.prc-founding-socialist-system.12', confirm: 'q.hist.prc-founding-socialist-system.6' },
   'hist.socialist-construction-exploration': { primary: 'q.hist.socialist-construction-exploration.3', confirm: 'q.hist.socialist-construction-exploration.4' },
   'hist.reform-opening-socialism-road': { primary: 'q.hist.reform-opening-socialism-road.10', confirm: 'q.hist.reform-opening-socialism-road.11' },
-  'hist.socialism-into-21st-century': { primary: 'q.hist.socialism-into-21st-century.3', confirm: null },
+  'hist.socialism-into-21st-century': { primary: 'q.hist.socialism-into-21st-century.3', confirm: 'q.hist.socialism-into-21st-century.4' },
   'hist.new-era-national-rejuvenation': { primary: 'q.hist.new-era-national-rejuvenation.6', confirm: 'q.hist.new-era-national-rejuvenation.10' },
   'hist.modernization-new-journey': { primary: 'q.hist.modernization-new-journey.3', confirm: 'q.hist.modernization-new-journey.4' },
   'hist.world-ancient-medieval': { primary: 'q.hist.world-ancient-medieval.3', confirm: 'q.hist.world-ancient-medieval.10' },

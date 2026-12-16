@@ -409,7 +409,7 @@ const QUESTIONS: Question[] = [
     topic_id: 'hist.prc-founding-socialist-system',
     role: 'practice',
     question_type: 'step_order',
-    prompt: '请把下面新中国成立后的大事按时间先后排列。',
+    prompt: '请把下面新中国成立前后的大事按时间先后排列。',
     items: [
       { id: 's3', label: '三大改造基本完成，我国进入社会主义初级阶段' },
       { id: 's1', label: '政协第一届全体会议召开，通过《共同纲领》' },

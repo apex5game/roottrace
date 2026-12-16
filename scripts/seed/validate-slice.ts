@@ -228,7 +228,7 @@ export function validateSliceExpansion(
     for (let i = 6; i <= maxExtraIdx; i++) {
       requiredExtraIds.add(`q.${topicId}.${i}`);
     }
-    for (let i = 6; i <= 9; i++) {
+    for (let i = 6; i <= 12; i++) {
       allowedExtraIds.add(`q.${topicId}.${i}`);
     }
   }
@@ -290,8 +290,10 @@ export function validateSliceExpansion(
     if (q.role !== 'practice') {
       errors.push(`extra[${qId}] role must be "practice" (got "${q.role}")`);
     }
-    if (q.verify.status === 'unverified') {
-      errors.push(`extra[${qId}] verify.status should be "blind_solved" with reviewer & date`);
+    // An unreviewed extra stays out of formal diagnosis (graph.ts drops unverified questions), so
+    // it may sit in a reviewed topic as long as it says why it is still a draft.
+    if (q.verify.status === 'unverified' && !q.verify.notes) {
+      errors.push(`extra[${qId}] is unverified: add verify.notes saying what review is still missing`);
     }
     if (
       options?.requireNine &&
@@ -458,10 +460,15 @@ export function validateTopicPack(
       errors.push(`question[${qId}] expected role "${expectedRole}" (got "${q.role}")`);
     }
     // A whole pack may be an honest unverified draft (docs/teacher-review-guide.md): its topics then
-    // stay out of formal diagnosis. Mixing reviewed topics with unreviewed questions is not allowed.
+    // stay out of formal diagnosis. A reviewed topic may also carry unreviewed practice questions
+    // (graph.ts drops them from diagnosis and retests); its primary/confirm must stay reviewed.
     const topicStatus = pack.topics.find((t) => t.id === q.topic_id)?.verify.status;
     if (q.verify.status === 'unverified' && topicStatus !== 'unverified') {
-      errors.push(`question[${qId}] verify.status should be "blind_solved" (its topic is reviewed)`);
+      if (q.role !== 'practice') {
+        errors.push(`question[${qId}] is a ${q.role} question of a reviewed topic, so it must be reviewed too`);
+      } else if (!q.verify.notes) {
+        errors.push(`question[${qId}] is unverified: add verify.notes saying what review is still missing`);
+      }
     }
 
     const mathErr = verifyQuestionMath(q);

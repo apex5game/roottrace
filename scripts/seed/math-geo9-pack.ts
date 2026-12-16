@@ -1025,6 +1025,33 @@ const QUESTIONS: Question[] = [
     },
     verify: V,
   },
+  {
+    id: 'q.geo.similar-triangles.10',
+    topic_id: 'geo.similar-triangles',
+    role: 'practice',
+    question_type: 'multi_choice',
+    prompt:
+      '在平面直角坐标系中，以原点 $O$ 为位似中心，把 $\\triangle ABC$ 放大成原来的 $2$ 倍，得到 $\\triangle A\'B\'C\'$。已知点 $A$ 的坐标是 $(2, 3)$，它的对应点 $A\'$ 的坐标可能是哪些？（多选）',
+    options: [
+      { key: 'A', label: '$(4, 6)$' },
+      { key: 'B', label: '$(-4, -6)$' },
+      { key: 'C', label: '$(1, 1.5)$', misconception: '把放大当成了缩小，坐标除以 2 得到的是缩小一半的图形。' },
+      { key: 'D', label: '$(4, -6)$', misconception: '只给纵坐标变了号。这个点不在直线 OA 上，不可能是位似的对应点。' },
+    ],
+    correct_options: ['A', 'B'],
+    misconception_hint: '位似中心是原点时，对应点的坐标是原坐标乘 $k$，或者乘 $-k$。',
+    solving_tip: '以原点为位似中心、相似比为 $k$ 时，对应点是 $(kx, ky)$ 或 $(-kx, -ky)$，两种位置都要想到。',
+    explanation:
+      '①位似图形的对应点和位似中心在同一条直线上。对应点到位似中心的距离之比等于相似比。\n②放大后的三角形和原三角形在原点同侧时，把 $A$ 的横、纵坐标都乘 $2$，得到 $A\'(4, 6)$。\n③两个三角形在原点两侧时，横、纵坐标都乘 $-2$，得到 $A\'(-4, -6)$。\n④$(1, 1.5)$ 是缩小一半的结果。$(4, -6)$ 不在直线 $OA$ 上。所以选 A、B。',
+    pitfall_summary: '只想到同侧一种情况，漏选 B；或者只给纵坐标变号，写成 $(4, -6)$。',
+    core_understanding: '位似是特殊的相似。两个图形相似，而且对应点的连线都经过同一个点，这个点就是位似中心。',
+    extension_tip: '以原点为位似中心，把图形缩小为原来的 $\\frac{1}{2}$，点 $(6, -4)$ 的对应点是什么？（答：$(3, -2)$ 或 $(-3, 2)$）',
+    math_check: {
+      kind: 'rule_verified',
+      rule_note: '以原点为位似中心、相似比为 2：对应点为 (2x, 2y) 或 (-2x, -2y)',
+    },
+    verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+  },
 ];
 
 export const TOPIC_PACK: SeedTopicPack = {

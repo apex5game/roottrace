@@ -530,6 +530,21 @@ describe('Unreviewed draft topics', () => {
       expect(d.verify.status, `${d.from} -> ${d.to}`).toBe('unverified');
     }
   });
+
+  it('draft practice questions inside reviewed topics never reach a diagnosis or a retest', () => {
+    const draftExtras = dataset.questions.filter(
+      (q) => q.verify.status === 'unverified' && !drafts.some((t) => t.id === q.topic_id),
+    );
+    expect(draftExtras.length).toBeGreaterThan(0);
+    const graph = buildIndexedGraph(dataset, false);
+    for (const q of draftExtras) {
+      expect(q.role, q.id).toBe('practice');
+      const pair = graph.questionsByTopic.get(q.topic_id);
+      expect(pair, q.topic_id).toBeDefined();
+      const served = [pair!.primary, pair!.confirm, ...pair!.extras].map((x) => x.id);
+      expect(served, q.id).not.toContain(q.id);
+    }
+  });
 });
 
 describe('Per-subject lazy question bank', () => {
@@ -719,15 +734,17 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 217 topics, 2160 total) with full 5-dimension deep explanations', () => {
+  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 217 topics, 2165 total incl. 5 draft extras) with full 5-dimension deep explanations', () => {
     expect(dataset.topics).toHaveLength(217);
-    expect(dataset.questions).toHaveLength(2160);
+    expect(dataset.questions).toHaveLength(2165);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {
       const topicQs = dataset.questions.filter((q) => q.topic_id === topic.id);
       const expected = expanded.has(topic.subject) ? 12 : 9;
-      expect(topicQs.length, `Expected ${expected} questions on ${topic.id}`).toBe(expected);
+      // Draft extras (unverified practice questions in a reviewed topic) come on top of the base set.
+      const base = topicQs.filter((q) => topic.verify.status === 'unverified' || q.verify.status !== 'unverified');
+      expect(base.length, `Expected ${expected} questions on ${topic.id}`).toBe(expected);
     }
 
     for (const q of dataset.questions) {

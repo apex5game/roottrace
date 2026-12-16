@@ -45,6 +45,7 @@ import { TOPIC_PACK as MATH_QUAD9_PACK } from './seed/math-quad9-pack.ts';
 import { TOPIC_PACK as MATH_GEO9_PACK } from './seed/math-geo9-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_OPS_PACK } from './seed/math-prim-ops-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_ALG_NUM_PACK } from './seed/math-prim-alg-num-pack.ts';
+import { TOPIC_PACK as MATH_PRIM_SPACE_PACK } from './seed/math-prim-space-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_GEO1_PACK } from './seed/math-prim-geo1-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_GEO2_PACK } from './seed/math-prim-geo2-pack.ts';
 import { TOPIC_PACK as MATH_PRIM_MODEL_STAT_PACK } from './seed/math-prim-model-stat-pack.ts';
@@ -139,6 +140,7 @@ const allPacks: SeedTopicPack[] = [
   MATH_PRIM_G3_UNITS_FRAC_PACK,
   MATH_PRIM_OPS_PACK,
   MATH_PRIM_ALG_NUM_PACK,
+  MATH_PRIM_SPACE_PACK,
   MATH_PRIM_GEO1_PACK,
   MATH_PRIM_GEO2_PACK,
   MATH_PRIM_G56_MOTION_POS_PACK,

@@ -2410,6 +2410,56 @@
     }
   },
   {
+    "from": "eng.letters-case-sounds",
+    "to": "eng.phonics-vowels-combos",
+    "strength": "hard",
+    "reason": "自然拼读要看字母猜读音，前提是认得 26 个字母、分得清大小写，并知道字母在单词开头的常见读音",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "eng.greetings-be-intro",
+    "to": "eng.be-vs-aux-do",
+    "strength": "hard",
+    "reason": "先会 I am、you are、he is 这些 be 动词搭配，才能分清什么时候用 be、什么时候用 do",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "eng.greetings-be-intro",
+    "to": "eng.pronouns-cases",
+    "strength": "hard",
+    "reason": "先会用 I、you、he、she 作主语、用 my 介绍别人，才能学宾格 me、him、her 和名词性物主代词",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "eng.numbers-1-20-how-many",
+    "to": "eng.numbers-ordinals-possessive",
+    "strength": "hard",
+    "reason": "序数词大多由基数词变来，比如 four 变 fourth，先要会读写 1–20 的基数词",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "from": "eng.numbers-1-20-how-many",
+    "to": "eng.nouns-count-plural",
+    "strength": "soft",
+    "reason": "用 How many 数两个以上的东西时要说复数，这是学可数名词复数变化的起点",
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
     "from": "eng.phonics-vowels-combos",
     "to": "eng.articles-demonstratives",
     "strength": "hard",

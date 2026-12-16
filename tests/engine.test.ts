@@ -43,6 +43,7 @@ import {
   gradeQuestionSubmission,
   getCurrentQuestion,
   getProperHardAncestors,
+  isVerifyEligible,
   selectDiagnosticQuestions,
   selectRetestQuestions,
   submitDiagnosticAnswer,
@@ -509,6 +510,28 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
   });
 });
 
+describe('Unreviewed draft topics', () => {
+  const dataset = loadRealDataset();
+  const drafts = dataset.topics.filter((t) => t.verify.status === 'unverified');
+
+  it('stay out of formal diagnosis: not an entry, not in the graph, no edges used', () => {
+    expect(drafts.length).toBeGreaterThan(0);
+    const graph = buildIndexedGraph(dataset, false);
+    for (const t of drafts) {
+      expect(() => createDiagnosticSession(dataset, t.id), t.id).toThrow(/not eligible/);
+      expect(graph.topics.has(t.id), t.id).toBe(false);
+      expect(graph.questionsByTopic.has(t.id), t.id).toBe(false);
+      for (const q of dataset.questions.filter((x) => x.topic_id === t.id)) {
+        expect(q.verify.status, q.id).toBe('unverified');
+      }
+    }
+    const draftIds = new Set(drafts.map((t) => t.id));
+    for (const d of dataset.dependencies.filter((x) => draftIds.has(x.from) || draftIds.has(x.to))) {
+      expect(d.verify.status, `${d.from} -> ${d.to}`).toBe('unverified');
+    }
+  });
+});
+
 describe('Per-subject lazy question bank', () => {
   const dataset = loadRealDataset();
 
@@ -532,7 +555,7 @@ describe('Per-subject lazy question bank', () => {
   });
 
   it('loads every subject a diagnosis can reach, so the engine graph is never truncated', () => {
-    for (const entry of dataset.topics) {
+    for (const entry of dataset.topics.filter((t) => isVerifyEligible(t.verify.status, false))) {
       const subjects = new Set(subjectsForDiagnosis(entry.id));
       expect(subjects.has(entry.subject)).toBe(true);
       const partial: RootTraceDataset = {
@@ -696,9 +719,9 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 verified questions per topic (12 for chemistry/biology/geography/history; 214 topics, 2133 total) with full 5-dimension deep explanations', () => {
-    expect(dataset.topics).toHaveLength(214);
-    expect(dataset.questions).toHaveLength(2133);
+  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 217 topics, 2160 total) with full 5-dimension deep explanations', () => {
+    expect(dataset.topics).toHaveLength(217);
+    expect(dataset.questions).toHaveLength(2160);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {

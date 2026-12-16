@@ -24,14 +24,24 @@ import { QuestionBankStatus } from './QuestionBankGate.tsx';
  * 错题反馈：browse any lesson with its questions, answers and explanations, and open a pre-filled
  * GitHub issue for the question (or the lesson / prerequisite links) that looks wrong.
  */
+/** Lessons shown at once; a module can hold 25 lessons (about 250 questions), too many for phones. */
+const TOPICS_PER_PAGE = 3;
+
 export const FeedbackView: React.FC = () => {
   const [subject, setSubject] = useState<SubjectId>('math');
   const [batch, setBatch] = useState<ChainModule>(SUBJECT_META.math.modules[0]);
+  const [shownCount, setShownCount] = useState(TOPICS_PER_PAGE);
   const dataVersion = DATASET.manifest.data_version;
 
   const handleSubjectChange = (nextSub: SubjectId) => {
     setSubject(nextSub);
     setBatch(SUBJECT_META[nextSub].modules[0]);
+    setShownCount(TOPICS_PER_PAGE);
+  };
+
+  const handleBatchChange = (nextBatch: ChainModule) => {
+    setBatch(nextBatch);
+    setShownCount(TOPICS_PER_PAGE);
   };
 
   const batchTopics = useMemo(
@@ -90,7 +100,7 @@ export const FeedbackView: React.FC = () => {
               <button
                 key={m}
                 type="button"
-                onClick={() => setBatch(m)}
+                onClick={() => handleBatchChange(m)}
                 className={`rounded-lg border px-3 py-1.5 text-xs font-semibold ${
                   batch === m
                     ? 'border-slate-900 bg-slate-900 text-white'
@@ -108,7 +118,7 @@ export const FeedbackView: React.FC = () => {
 
       <div className="space-y-5">
         {bank.ready &&
-          batchTopics.map((topic) => {
+          batchTopics.slice(0, shownCount).map((topic) => {
             const incoming = DATASET.dependencies.filter((d) => d.to === topic.id);
             const qs = DATASET.questions.filter((q) => q.topic_id === topic.id);
             const vMeta = VERIFY_STATUS_META[topic.verify.status];
@@ -172,6 +182,16 @@ export const FeedbackView: React.FC = () => {
               </section>
             );
           })}
+        {bank.ready && shownCount < batchTopics.length && (
+          <button
+            type="button"
+            onClick={() => setShownCount((n) => n + TOPICS_PER_PAGE)}
+            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm font-semibold text-slate-700 hover:bg-stone-50"
+          >
+            再显示 {Math.min(TOPICS_PER_PAGE, batchTopics.length - shownCount)} 节（本章还有{' '}
+            {batchTopics.length - shownCount} 节）
+          </button>
+        )}
       </div>
     </div>
   );
@@ -238,9 +258,12 @@ const FeedbackQuestion: React.FC<{
 
       <details open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
         <summary className="cursor-pointer text-xs font-semibold text-teal-800">看答案与解析</summary>
-        <div className="pt-2.5">
-          <QuestionSolutionCard question={q} showFeedbackLink={false} />
-        </div>
+        {/* Render the solution only when opened: hundreds of KaTeX-heavy cards stall mobile browsers. */}
+        {open && (
+          <div className="pt-2.5">
+            <QuestionSolutionCard question={q} showFeedbackLink={false} />
+          </div>
+        )}
       </details>
       <a
         href={buildQuestionFeedbackIssueUrl(q.id, dataVersion)}

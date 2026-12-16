@@ -709,11 +709,11 @@ const QUESTIONS: Question[] = [
     explanation:
       '①正北与正东垂直（$90^\\circ$）。在点 $A$ 处北偏东 $60^\\circ$，所以 $\\angle PAB = 90^\\circ - 60^\\circ = 30^\\circ$；在点 $B$ 处北偏东 $30^\\circ$，故正东延长线夹角（$\\triangle PAB$ 的外角）$\\angle PBC = 90^\\circ - 30^\\circ = 60^\\circ$，选项 A 正确。\n②再求 $BP$。由三角形外角性质得 $\\angle APB = \\angle PBC - \\angle PAB = 60^\\circ - 30^\\circ = 30^\\circ = \\angle PAB$，所以 $\\triangle PAB$ 为等腰三角形，$BP = AB = 20\\text{ 海里}$，选项 B 正确。\n③过点 $P$ 作 $PH \\perp AC$ 于点 $H$，则垂线段 $PH$ 为最短距离。在 $\\text{Rt}\\triangle PBH$ 中，$\\angle PBH = 60^\\circ$，斜边 $BP = 20$，所以 $PH = BP \\cdot \\sin 60^\\circ = 20 \\times \\frac{\\sqrt{3}}{2} = 10\\sqrt{3}\\text{ 海里}$（而 $BH = 10\\text{ 海里}$ 是水平距离）。\n④$(10\\sqrt{3})^2 = 300 > 16^2 = 256$，即 $10\\sqrt{3} > 16$，最短距离超过暗礁范围，无触礁危险，所以 C 错、D 正确。所以选 A、B、D。',
     pitfall_summary:
-      '最常见的错法是把“北偏东 $60^\\circ$”直接标在视线与正东航线 $AB$ 之间（标成了 $60^\\circ$），忘记方向角是以正北或正南铅垂线为起始边度量的！',
+      '最常见的错法是把“北偏东 $60^\\circ$”直接标在视线与正东航线 $AB$ 之间（标成了 $60^\\circ$）。“北偏东”要在水平面内从正北方向向东量。',
     core_understanding:
       '看到 $30^\\circ$ 和外角 $60^\\circ$，先用外角的性质找出两个相等的角。这样就能用等腰三角形的性质得到 $BP = AB$，不用再列方程。',
     extension_tip:
-      '变式追问：如果暗礁半径扩大为 $18\\text{ 海里}$（$18^2 = 324 > 300$），科考船从点 $B$ 继续向正东航行多少海里时刚好处在暗礁区边缘？（答案：设边缘点为 $E$，在 $\\text{Rt}\\triangle PHE$ 中 $HE = \\sqrt{18^2 - 300} = 2\\sqrt{6}$，又 $BH = 10$，故在 $B$ 东侧 $(10 - 2\\sqrt{6})\\text{ 海里}$ 处首次进入暗礁区）',
+      '变式追问：如果暗礁半径扩大为 $18\\text{ 海里}$（$18^2 = 324 > 300$），科考船从点 $B$ 继续向正东航行多少海里时首次到达暗礁区边缘？（答案：设边缘点为 $E$，在 $\\text{Rt}\\triangle PHE$ 中 $HE = \\sqrt{18^2 - 300} = 2\\sqrt{6}$，又 $BH = 10$，故在 $B$ 东侧 $(10 - 2\\sqrt{6})\\text{ 海里}$ 处首次进入暗礁区）',
     math_check: {
       kind: 'rule_verified',
       rule_note: '∠PAB=30°,∠PBC=60°=>∠APB=30°=>BP=AB=20=>最短距离PH=20sin60°=10√3，因300>256故安全，A、B、D正确',

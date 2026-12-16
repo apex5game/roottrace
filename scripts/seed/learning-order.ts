@@ -104,6 +104,9 @@ export const LEARNING_SEQUENCE: readonly string[] = [
 
   // ── 英语 ──
   // G4：拼读 → 名词复数 → 祈使句
+  'eng.letters-case-sounds',
+  'eng.greetings-be-intro',
+  'eng.numbers-1-20-how-many',
   'eng.phonics-vowels-combos',
   'eng.nouns-count-plural',
   'eng.imperatives-and-rules',

@@ -457,8 +457,11 @@ export function validateTopicPack(
     if (q.role !== expectedRole) {
       errors.push(`question[${qId}] expected role "${expectedRole}" (got "${q.role}")`);
     }
-    if (q.verify.status === 'unverified') {
-      errors.push(`question[${qId}] verify.status should be "blind_solved"`);
+    // A whole pack may be an honest unverified draft (docs/teacher-review-guide.md): its topics then
+    // stay out of formal diagnosis. Mixing reviewed topics with unreviewed questions is not allowed.
+    const topicStatus = pack.topics.find((t) => t.id === q.topic_id)?.verify.status;
+    if (q.verify.status === 'unverified' && topicStatus !== 'unverified') {
+      errors.push(`question[${qId}] verify.status should be "blind_solved" (its topic is reviewed)`);
     }
 
     const mathErr = verifyQuestionMath(q);

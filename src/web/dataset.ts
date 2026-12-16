@@ -107,7 +107,7 @@ export const SUBJECT_META: Record<
   },
   english: {
     name: '英语',
-    subtitle: '小学四–六年级 → 初中七–九年级',
+    subtitle: '小学三–六年级 → 初中七–九年级',
     heroPainPoint: '初中宾语从句、定语从句、现在完成时、主谓一致总选错？根源往往是小学没分清自然拼读音素、be 动词与助动词 do，或疑问转陈述语序没搞懂。',
     recommendedEntryIds: [
       { id: 'eng.object-clause', label: '语法推荐起点：宾语从句三要素（九年级）' },
@@ -283,7 +283,7 @@ export const MODULE_META: Record<
   eng_foundation: {
     title: '代词、名词单复数、be/助动词、句型骨架与比较等级',
     shortTitle: '词法与句型',
-    stageLabel: '小学四年级 → 初中九年级',
+    stageLabel: '小学三年级 → 初中九年级',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-200',
     subject: 'english',
   },

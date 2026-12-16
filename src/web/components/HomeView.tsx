@@ -16,7 +16,13 @@ import {
 import type { SubjectId, Topic } from '../../schema/index.ts';
 import type { DiagnosticReport, DiagnosticSession } from '../../engine/index.ts';
 import { isVerifyEligible } from '../../engine/index.ts';
-import { DATASET, MODULE_META, SUBJECT_META, VISIBLE_SUBJECT_IDS } from '../dataset.ts';
+import {
+  DATASET,
+  MODULE_META,
+  SUBJECT_META,
+  VERIFY_STATUS_META,
+  VISIBLE_SUBJECT_IDS,
+} from '../dataset.ts';
 import { countPassedSteps, loadRemediationProgress } from '../storage.ts';
 import { QUESTION_INDEX } from '../questionBank.ts';
 
@@ -303,7 +309,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                             学讲义
                           </button>
 
-                          {eligible && (
+                          {eligible ? (
                             <button
                               type="button"
                               onClick={() => onStartDiagnosis(topic.id)}
@@ -311,6 +317,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
                             >
                               测这一节
                             </button>
+                          ) : (
+                            <span
+                              title="这一节的题目还在等老师审核，审核通过后才能用来测试；现在可以先看讲义和题目"
+                              className="rounded-lg border border-slate-300 bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-slate-600"
+                            >
+                              {VERIFY_STATUS_META[topic.verify.status].shortLabel} · 暂不能测
+                            </span>
                           )}
                         </div>
                       </li>

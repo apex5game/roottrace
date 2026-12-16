@@ -4339,6 +4339,174 @@
     }
   },
   {
+    "id": "eng.letters-case-sounds",
+    "subject": "english",
+    "name": "26 个字母：大小写、字母顺序与开头字母的读音",
+    "grade": 3,
+    "stage": "小学",
+    "module": "eng_foundation",
+    "standard": "认读并按顺序书写 26 个字母的大小写，知道字母在四线三格中的位置，能听出常见单词开头字母的读音",
+    "curriculum_ref": "义务教育英语课程标准（2022）一级语音知识 & 人教PEP版（2024）三年级上册字母与语音板块",
+    "mastery": "能把大小写字母一一对上，能按字母表顺序排字母，能说出 apple、dog、cat 这类词开头字母的读音",
+    "study_guide": {
+      "concept_plain": "英语单词都是用 26 个字母拼出来的。每个字母有大写和小写两种样子，比如 A 和 a。字母表有固定的顺序，从 A 排到 Z。很多字母在单词开头时有一个常用的读音，比如 dog 开头的 d。认熟字母，后面学拼读才不费劲。",
+      "core_rules": [
+        "每个字母都有大写和小写。大多数长得像，比如 Cc、Oo；有些不太像，比如 Aa、Gg、Rr，要单独记。",
+        "字母表的顺序是固定的：A B C D E F G，H I J K L M N，O P Q R S T，U V W X Y Z。",
+        "小写字母在四线三格里位置不同。b、d、h、k、l 要往上出头，g、j、p、q、y 要往下出头。",
+        "字母在单词开头常读一个固定的音。比如 bag、bus 开头都读 /b/，cat、kite 开头都读 /k/。"
+      ],
+      "steps": [
+        "先看清题目问的是大小写、字母顺序，还是单词开头的读音。",
+        "比大小写时，把两个字母都写一遍，看是不是同一个字母。",
+        "排顺序时，小声把字母表从 A 唱到要比的字母，看谁先出现。",
+        "听开头读音时，只读单词的第一个音，再和其他单词比。"
+      ],
+      "pitfall": "最容易错的是长得像的小写字母：b 和 d、p 和 q 方向相反。写的时候想一想，b 的圆圈在右边，d 的圆圈在左边。还有字母表里 R、S、T 的顺序，可以多唱几遍字母歌来记。",
+      "parent_tip": "家长随便说一个小写字母，让孩子写出它的大写，再说出字母表里它前后的字母。比如说 k，孩子能写出 K，并说出 j 和 l，就说明认熟了。不会英语的家长可以对照课本最后的字母表来检查。",
+      "worked_example": {
+        "problem": "① 写出 q 的大写字母。② 字母表里排在 M 后面的字母是什么？③ duck 和 dog 开头的读音一样吗？",
+        "walkthrough": [
+          "第一步：q 的大写是 Q。注意别和 p 的大写 P 弄混。",
+          "第二步：从 H 开始唱：H I J K L M N，M 后面是 N。",
+          "第三步：duck 和 dog 都以字母 d 开头，开头都读 /d/，所以一样。"
+        ],
+        "answer": "① Q　② N　③ 一样"
+      },
+      "mistake_contrast": {
+        "wrong": "把 bed 写成 ded，或者把 dog 写成 bog。",
+        "correct": "bed 开头是 b，dog 开头是 d。",
+        "analysis": "b 和 d 长得像，只是圆圈方向相反。可以用左右手比一比：左手竖起拇指像 b，右手竖起拇指像 d。写完再读一遍，看开头的音对不对。"
+      },
+      "quick_checks": [
+        {
+          "question": "G 的小写字母怎么写？",
+          "answer": "写成 g，要往下出头，占中间格和下格。"
+        },
+        {
+          "question": "cat 和 kite 开头的字母不同，读音一样吗？",
+          "answer": "一样，开头都读 /k/。"
+        }
+      ]
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "eng.greetings-be-intro",
+    "subject": "english",
+    "name": "打招呼与介绍：I am / You are / He is / She is / This is",
+    "grade": 3,
+    "stage": "小学",
+    "module": "eng_foundation",
+    "standard": "会用 Hello、Good morning 等打招呼，会用 I am、This is、He is、She is 介绍自己和别人，分清 am、is、are 的搭配",
+    "curriculum_ref": "义务教育英语课程标准（2022）一级语言知识 & 人教PEP版（2024）三年级上册问候与介绍单元",
+    "mastery": "能说出“我是……”“这是我的……”“他/她是……”，知道 I 配 am、you 配 are、he 和 she 配 is，并能看懂 I’m、What’s 等缩写",
+    "study_guide": {
+      "concept_plain": "见面打招呼、介绍自己和朋友，是学英语最先用到的话。介绍时要用 am、is、are 这三个词，它们的意思都相当于中文的“是”。用哪一个，要看前面说的是谁：I 后面用 am，you 后面用 are，he、she 和一个人的名字后面用 is。",
+      "core_rules": [
+        "I 配 am，如 I am Tom.；you 配 are，如 You are my friend.；he、she 配 is，如 She is my mum.",
+        "介绍身边的人用 This is ...，如 This is my brother.",
+        "男的用 he，女的用 she。介绍 Amy、mum、sister 后面用 she，介绍 Tom、dad、brother 后面用 he。",
+        "常见缩写：I’m = I am，you’re = you are，he’s = he is，she’s = she is，what’s = what is。"
+      ],
+      "steps": [
+        "先找出句子在说谁：是自己、对方，还是第三个人。",
+        "再决定用哪个“是”：I 用 am，you 用 are，他、她或一个人的名字用 is。",
+        "如果说的是第三个人，再看是男是女，选 he 或 she。",
+        "最后把整句读一遍，看主语和 am、is、are 有没有配对。"
+      ],
+      "pitfall": "最容易错的是 I is 和 She are。I 只能配 am，she 只能配 is。另一个错是把姐姐、妈妈说成 he。说到女孩、女人时，要用 she。",
+      "parent_tip": "家长指着家里的人，让孩子用英语介绍，比如 This is my dad. He is tall.。孩子能自己选对 he 或 she，并说对 am、is、are，就说明掌握了。家长不会英语也能听：he 和 she 是“黑”和“诗”的音，可以听孩子有没有说对。",
+      "worked_example": {
+        "problem": "用 am、is、are 填空：① I ___ Lily. ② This ___ my sister. ③ You ___ my friend.",
+        "walkthrough": [
+          "第一步：第①句主语是 I，I 配 am，填 am。",
+          "第二步：第②句用 This is 介绍人，填 is。",
+          "第三步：第③句主语是 you，you 配 are，填 are。"
+        ],
+        "answer": "① am　② is　③ are"
+      },
+      "mistake_contrast": {
+        "wrong": "This is my mum. He is a teacher.",
+        "correct": "This is my mum. She is a teacher.",
+        "analysis": "妈妈是女的，要用 she，不能用 he。先想说的是男是女，再选 he 或 she。"
+      },
+      "quick_checks": [
+        {
+          "question": "“我是九岁”英语怎么说？",
+          "answer": "I am nine. 也可以说 I’m nine."
+        },
+        {
+          "question": "What’s your name? 里的 What’s 是哪两个词？",
+          "answer": "What is。"
+        }
+      ]
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "eng.numbers-1-20-how-many",
+    "subject": "english",
+    "name": "数字 1–20 与 How many / How old",
+    "grade": 3,
+    "stage": "小学",
+    "module": "eng_foundation",
+    "standard": "会读写 one 到 twenty 二十个基数词，会用 How many 问数量、用 How old 问年龄，知道两个及以上的东西要用名词复数",
+    "curriculum_ref": "义务教育英语课程标准（2022）一级语言知识 & 人教PEP版（2024）三年级上下册数字与数量单元",
+    "mastery": "能正确拼写 eleven、twelve、fifteen、twenty 等易错数词，会回答 How old are you? 和 How many ...?，数两个以上的东西会加 s",
+    "study_guide": {
+      "concept_plain": "买东西、说年龄、数文具，都要用到英语数字。1 到 12 每个数都有自己的名字，要一个一个记。13 到 19 大多是在后面加 teen，比如 fourteen 是 14。数两个及以上的东西时，名词后面通常要加 s，比如 three pens。",
+      "core_rules": [
+        "1–10：one、two、three、four、five、six、seven、eight、nine、ten。11 和 12 是 eleven、twelve，要单独记。",
+        "13–19 后面都有 teen。其中 thirteen、fifteen、eighteen 拼写有变化，不能写成 threeteen、fiveteen、eightteen。",
+        "20 是 twenty。问年龄用 How old are you?，回答 I’m nine. 这样的句子。",
+        "问数量用 How many 加复数名词，如 How many books?，回答 Five books. 或 Five."
+      ],
+      "steps": [
+        "先看题目要的是数字、年龄还是数量。",
+        "写 13–19 时，先写前面的部分，再加 teen，并检查 thir、fif、eigh 的拼写。",
+        "回答 How old 时说年龄，回答 How many 时说数量。",
+        "数量是 2 以上时，检查名词后面有没有加 s。"
+      ],
+      "pitfall": "最容易错的是 fifteen 写成 fiveteen、twelve 写成 twelf。另一个错是数了好几样东西却忘了加 s，比如说成 five crayon。还有人用 I’m fine. 回答 How old are you?，这是在答“你好吗”。",
+      "parent_tip": "家长拿出几支笔或几块饼干，用中文问“有几个”，让孩子用英语回答，比如 six pencils。再让孩子用英语写出自己的年龄。孩子能说对数字、并记得在后面加 s，就说明掌握了。",
+      "worked_example": {
+        "problem": "— How many apples? 桌上有 15 个苹果，怎么回答？再写出“我十岁”。",
+        "walkthrough": [
+          "第一步：15 是 fifteen，不是 fiveteen。",
+          "第二步：苹果有 15 个，apple 要加 s，变成 apples。",
+          "第三步：“我十岁”说 I’m ten. 回答年龄不用加 years old 也可以。"
+        ],
+        "answer": "Fifteen apples.　I’m ten."
+      },
+      "mistake_contrast": {
+        "wrong": "I have five crayon.",
+        "correct": "I have five crayons.",
+        "analysis": "五支蜡笔不止一支，crayon 要加 s。说出数字以后，马上看看后面的名词要不要加 s。"
+      },
+      "quick_checks": [
+        {
+          "question": "18 的英语怎么拼？",
+          "answer": "eighteen，中间只有一个 t。"
+        },
+        {
+          "question": "有人问 How old are you?，你九岁，怎么回答？",
+          "answer": "I’m nine."
+        }
+      ]
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
     "id": "eng.phonics-vowels-combos",
     "subject": "english",
     "name": "自然拼读：元音与字母组合",

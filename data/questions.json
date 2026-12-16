@@ -29980,6 +29980,1185 @@
     }
   },
   {
+    "id": "q.eng.letters-case-sounds.1",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "下面哪一组大写字母和小写字母是同一个字母？",
+    "options": [
+      {
+        "key": "A",
+        "label": "D — b",
+        "misconception": "把 b 和 d 弄反了。D 的小写是 d，圆圈在左边。"
+      },
+      {
+        "key": "B",
+        "label": "P — q",
+        "misconception": "把 p 和 q 弄反了。P 的小写是 p，圆圈在右边。"
+      },
+      {
+        "key": "C",
+        "label": "G — g"
+      },
+      {
+        "key": "D",
+        "label": "N — m",
+        "misconception": "n 和 m 都有拱形，但 n 只有一个拱，m 有两个拱。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "把每组的小写字母写出来，再和大写字母比一比，看是不是同一个字母。",
+    "explanation": "①A 的 D，小写是 d，不是 b。\n②B 的 P，小写是 p，不是 q。\n③C 的 G，小写就是 g，是同一个字母。\n④D 的 N，小写是 n，m 是 M 的小写。所以选 C。",
+    "pitfall_summary": "b 和 d、p 和 q 长得像，只是方向相反。写的时候想一想圆圈在哪一边。",
+    "core_understanding": "每个字母都有大写和小写两种写法，有些长得像，有些不像，要一对一对记。",
+    "extension_tip": "R 的小写怎么写？（答：写成 r，它和大写 R 长得不太像。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "G/g is a matching case pair; D/b, P/q, N/m are not"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.2",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "confirm",
+    "question_type": "fill_blank",
+    "prompt": "按字母表顺序填空：H, I, J, ___, L（填一个字母）",
+    "accepted_answers": [
+      "K"
+    ],
+    "case_sensitive": false,
+    "placeholder": "填一个字母",
+    "misconception_hint": "小声唱字母歌，从 H 唱到 L，中间漏了谁？",
+    "solving_tip": "从 H 开始按字母表往下数，找出 J 和 L 中间的字母。",
+    "explanation": "①字母表的第二段是 H、I、J、K、L、M、N，一共七个字母。\n②J 后面、L 前面的字母是 K。\n③所以横线上填 K。写小写 k 也算对，这里只看字母顺序。",
+    "pitfall_summary": "有的孩子唱字母歌时把 K 唱得很快，容易漏掉。可以一个一个地数。",
+    "core_understanding": "字母表的顺序是固定的，可以分成几段来记：ABCDEFG、HIJKLMN、OPQRST、UVWXYZ。",
+    "extension_tip": "字母表里 K 后面的第二个字母是什么？（答：M。K 后面是 L，L 后面是 M。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "alphabet order H I J K L -> blank is K"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.3",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "下面哪个单词开头的读音和 dog 开头的读音一样？",
+    "options": [
+      {
+        "key": "A",
+        "label": "boy（男孩）",
+        "misconception": "b 和 d 长得像，就以为读音也一样。boy 开头读 /b/。"
+      },
+      {
+        "key": "B",
+        "label": "duck（鸭子）"
+      },
+      {
+        "key": "C",
+        "label": "pig（猪）",
+        "misconception": "只看了 dog 和 pig 都有 g，没有比开头的音。"
+      },
+      {
+        "key": "D",
+        "label": "tiger（老虎）",
+        "misconception": "t 和 d 的音有点像，但读 t 时喉咙不振动。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先读 dog，只听第一个音，再读每个选项的第一个音来比。",
+    "explanation": "①dog 开头的字母是 d，读 /d/。\n②A 的 boy 开头是 b，读 /b/。\n③B 的 duck 开头也是 d，读 /d/，和 dog 一样。\n④C 的 pig 开头读 /p/，D 的 tiger 开头读 /t/。所以选 B。",
+    "pitfall_summary": "要比的是开头的音，不是单词里有没有同一个字母。pig 和 dog 都有 g，但开头的音不同。",
+    "core_understanding": "同一个字母放在单词开头，通常读同一个音，比如 dog、duck、desk 开头都读 /d/。",
+    "extension_tip": "再说一个开头读 /d/ 的单词。（答：desk、door、dad 都可以。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "dog and duck both begin with /d/; boy /b/, pig /p/, tiger /t/"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.4",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "【多选题】在四线三格里写下面的小写字母时，哪些字母要往上出头、写到第一格？",
+    "options": [
+      {
+        "key": "A",
+        "label": "b"
+      },
+      {
+        "key": "B",
+        "label": "a",
+        "misconception": "a 只写在中间格，上下都不出头。"
+      },
+      {
+        "key": "C",
+        "label": "h"
+      },
+      {
+        "key": "D",
+        "label": "y",
+        "misconception": "y 也出头，但它是往下出头，写到第三格。"
+      },
+      {
+        "key": "E",
+        "label": "l"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C",
+      "E"
+    ],
+    "misconception_hint": "想一想每个字母长长的那一竖，是朝上还是朝下。",
+    "solving_tip": "把每个字母写一遍，看它的竖线是往上伸，还是往下伸，还是不伸出去。",
+    "explanation": "①b、h、l 都有一条往上伸的竖线，要写到第一格。\n②a 只占中间格，上下都不出头。\n③y 的尾巴往下伸，写到第三格，不是第一格。\n④所以选 A、C、E。",
+    "pitfall_summary": "只要看到字母出头就选，忘了分是往上还是往下。y、g、p 是往下出头的。",
+    "core_understanding": "小写字母在四线三格里有三种位置：只占中间格、往上出头、往下出头。",
+    "extension_tip": "g 和 d 都出头，方向一样吗？（答：不一样。d 往上出头，g 往下出头。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "b, h, l have ascenders; a has none; y has a descender"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.5",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "【判断正误】cat（猫）和 kite（风筝）开头的字母不同，但开头的读音一样。",
+    "correct_boolean": true,
+    "misconception_hint": "大声读 cat 和 kite，只听第一个音。",
+    "solving_tip": "不要看字母，只读出两个单词的第一个音来比较。",
+    "explanation": "①cat 开头是字母 c，在这个词里读 /k/。\n②kite 开头是字母 k，也读 /k/。\n③两个词开头的字母不同，读音却相同，所以题目里的这句话是对的。",
+    "pitfall_summary": "有的孩子以为字母不同，读音就一定不同。c 和 k 在这两个词开头都读 /k/。",
+    "core_understanding": "不同的字母有时会读同一个音，所以听读音时要读出来，不能只看字母。",
+    "extension_tip": "car（小汽车）开头读什么音？（答：读 /k/，和 cat 一样。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "cat /kæt/ and kite /kaɪt/ both begin with /k/ -> true"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.6",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "字母表里排在 R 和 T 中间的字母是 ___。（填一个字母）",
+    "accepted_answers": [
+      "S"
+    ],
+    "case_sensitive": false,
+    "placeholder": "填一个字母",
+    "misconception_hint": "唱到 O P Q 以后，接下来是哪几个字母？",
+    "solving_tip": "从 O 开始往下数：O、P、Q、R，看 R 后面是谁。",
+    "explanation": "①字母表的第三段是 O、P、Q、R、S、T，一共六个字母。\n②R 后面、T 前面的字母是 S。\n③所以填 S。写成小写 s 也算对，这道题只看字母顺序。",
+    "pitfall_summary": "有的孩子把 S 和 T 的顺序记反，唱成 R、T、S。可以记住 sit 这个词，s 在 t 前面。",
+    "core_understanding": "记字母顺序可以分段记，O P Q R S T 是第三段，要一个一个地数。",
+    "extension_tip": "字母表里 S 后面紧挨着的是哪个字母？（答：T。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "alphabet order R S T -> blank is S"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.7",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "把下面四张字母卡片按字母表顺序，从前往后排列：",
+    "items": [
+      {
+        "id": "s1",
+        "label": "k"
+      },
+      {
+        "id": "s2",
+        "label": "f"
+      },
+      {
+        "id": "s3",
+        "label": "u"
+      },
+      {
+        "id": "s4",
+        "label": "p"
+      }
+    ],
+    "correct_order": [
+      "s2",
+      "s1",
+      "s4",
+      "s3"
+    ],
+    "misconception_hint": "先找最靠前的字母，它在 ABCDEFG 这一段里。",
+    "solving_tip": "先想每个字母在字母表的哪一段，再从前往后排。",
+    "explanation": "①f 在第一段 ABCDEFG 里，排第一。\n②k 在第二段 HIJKLMN 里，排第二。\n③p 在第三段 OPQRST 里，排第三。\n④u 在最后一段 UVWXYZ 里，排最后。顺序是 f、k、p、u。",
+    "pitfall_summary": "有的孩子按字母长得像不像来排，或者把 p 和 u 的先后弄反。按段来找就不会乱。",
+    "core_understanding": "排字母顺序时，先看在哪一段，再看在这一段里的位置。",
+    "extension_tip": "再加一张 c，它应该排在哪里？（答：排在最前面，在 f 前面。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "alphabet positions f=6, k=11, p=16, u=21 -> [s2, s1, s4, s3]"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.8",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "把左边的单词和它的开头字母配对（右边多一个用不上的字母）：",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "apple（苹果）"
+      },
+      {
+        "id": "L2",
+        "label": "egg（鸡蛋）"
+      },
+      {
+        "id": "L3",
+        "label": "orange（橙子）"
+      },
+      {
+        "id": "L4",
+        "label": "umbrella（雨伞）"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "O o"
+      },
+      {
+        "id": "R2",
+        "label": "I i"
+      },
+      {
+        "id": "R3",
+        "label": "A a"
+      },
+      {
+        "id": "R4",
+        "label": "U u"
+      },
+      {
+        "id": "R5",
+        "label": "E e"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R5"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R4"
+      }
+    ],
+    "misconception_hint": "只看每个单词的第一个字母。",
+    "solving_tip": "看清每个单词的第一个字母，再到右边找它的大小写。",
+    "explanation": "①apple 开头是 a，配 A a。\n②egg 开头是 e，配 E e。\n③orange 开头是 o，配 O o。\n④umbrella 开头是 u，配 U u。I i 用不上。",
+    "pitfall_summary": "有的孩子听到 umbrella 开头的音像“阿”，就配给 A a。要看它的第一个字母是 u。",
+    "core_understanding": "a、e、i、o、u 五个字母叫元音字母，以后学 a 和 an 的用法时会用到它们。",
+    "extension_tip": "用 I i 开头的单词，你能说一个吗？（答：ice-cream、ink 都可以。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "apple->A, egg->E, orange->O, umbrella->U; I is a distractor"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.letters-case-sounds.9",
+    "topic_id": "eng.letters-case-sounds",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "小华分四段默写大写字母表，其中一段写错了顺序。请找出写错的那一段，并选出正确的写法：",
+    "steps": [
+      {
+        "id": "step1",
+        "label": "第一段：A B C D E F G"
+      },
+      {
+        "id": "step2",
+        "label": "第二段：H I J K L M N"
+      },
+      {
+        "id": "step3",
+        "label": "第三段：O P Q R T S"
+      },
+      {
+        "id": "step4",
+        "label": "第四段：U V W X Y Z"
+      }
+    ],
+    "error_step_id": "step3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "第三段改为：O P R Q S T",
+        "misconception": "把 Q 和 R 换了位置，原来这两个是对的。"
+      },
+      {
+        "key": "B",
+        "label": "第三段改为：O Q P R S T",
+        "misconception": "把 P 和 Q 换了位置，原来这两个是对的。"
+      },
+      {
+        "key": "C",
+        "label": "第三段改为：O P Q R S T"
+      },
+      {
+        "key": "D",
+        "label": "第三段改为：O P Q S R T",
+        "misconception": "只挪动了 S，又把 R 放错了位置。"
+      }
+    ],
+    "correct_option": "C",
+    "misconception_hint": "唱字母歌唱到 R，下一个字母是什么？",
+    "solving_tip": "一段一段对照字母歌检查，找出第一段顺序不对的地方。",
+    "explanation": "①第一段和第二段都是对的。\n②第三段写成了 R T S，正确的顺序是 R S T，S 要在 T 前面。\n③A、B 把原来对的字母换了位置，D 又把 R 放到 S 后面了。\n④第四段也是对的。所以错在第三段，选 C。",
+    "pitfall_summary": "只改了一个字母，却把旁边对的字母弄乱了。改完要把整段重新读一遍。",
+    "core_understanding": "默写字母表时，可以分四段来写，每写完一段就对照检查一遍。",
+    "extension_tip": "第三段里，紧挨在 Q 前面的是哪个字母？（答：P。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "step3 has R T S instead of R S T; correct fix is O P Q R S T -> C"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.1",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "选择正确的一项填空：I ___ Tom. She ___ my sister.",
+    "options": [
+      {
+        "key": "A",
+        "label": "is; is",
+        "misconception": "以为 is 什么时候都能用，但 I 后面只能用 am。"
+      },
+      {
+        "key": "B",
+        "label": "am; are",
+        "misconception": "are 是配 you 的，she 后面要用 is。"
+      },
+      {
+        "key": "C",
+        "label": "am; is"
+      },
+      {
+        "key": "D",
+        "label": "are; is",
+        "misconception": "把 I 和 you 弄混了，I 后面要用 am。"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "先看每一句的主语是谁，再给它配上 am、is 或 are。",
+    "explanation": "①第一句主语是 I，I 要配 am。\n②第二句主语是 she，she 要配 is。\n③A 的 I is、B 的 she are、D 的 I are 都配错了。\n④所以选 C：I am Tom. She is my sister.",
+    "pitfall_summary": "最容易错成 I is 或 She are。记住：I 配 am，you 配 are，he 和 she 配 is。",
+    "core_understanding": "am、is、are 都是“是”的意思，用哪个要看前面说的是谁。",
+    "extension_tip": "“你是我的朋友”怎么说？（答：You are my friend.）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "I am / she is -> option C"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.2",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "confirm",
+    "question_type": "fill_blank",
+    "prompt": "补全对话（填一个单词）：— What’s your name? — ___ name is Lily.",
+    "accepted_answers": [
+      "My"
+    ],
+    "case_sensitive": false,
+    "placeholder": "填一个单词",
+    "misconception_hint": "这里要说“我的名字”，“我的”用英语怎么说？",
+    "solving_tip": "先想答句的中文意思是“我的名字是 Lily”，再找“我的”这个词。",
+    "explanation": "①问句 What’s your name? 意思是“你叫什么名字？”\n②回答“我的名字是 Lily”，“我的”是 my。\n③句首字母要大写，所以填 My。",
+    "pitfall_summary": "有的孩子填 I，说成 I name is Lily。I 是“我”，后面接名字要用 my。",
+    "core_understanding": "I 是“我”，my 是“我的”。my 后面要跟一个东西，比如 my name、my book。",
+    "extension_tip": "“我的书包”用英语怎么说？（答：my bag。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "possessive determiner before name: My name is Lily"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.3",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "上午 8 点，你在学校门口遇到 White 老师，应该怎样打招呼？",
+    "options": [
+      {
+        "key": "A",
+        "label": "Good night, Miss White.",
+        "misconception": "Good night 是晚上睡觉前说的“晚安”。"
+      },
+      {
+        "key": "B",
+        "label": "Good morning, Miss White."
+      },
+      {
+        "key": "C",
+        "label": "Good afternoon, Miss White.",
+        "misconception": "Good afternoon 是下午才说的。"
+      },
+      {
+        "key": "D",
+        "label": "Goodbye, Miss White.",
+        "misconception": "Goodbye 是分开时说的“再见”。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先看现在是什么时间，再想见面时该说哪句问候语。",
+    "explanation": "①上午 8 点是早上，见面说 Good morning。\n②A 的 Good night 是晚上说的“晚安”。\n③C 的 Good afternoon 是下午用的。\n④D 的 Goodbye 是道别时说的。所以选 B。",
+    "pitfall_summary": "容易把 Good night 当成“晚上好”。它是睡前说的“晚安”。",
+    "core_understanding": "英语问候要看时间：早上 Good morning，下午 Good afternoon，随时都能说 Hello 或 Hi。",
+    "extension_tip": "下午 3 点放学遇到同学，可以怎么打招呼？（答：Good afternoon! 或 Hello! / Hi!）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "8 a.m. greeting is Good morning -> B"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.4",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "【多选题】下面哪些句子是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "label": "I’m Sarah."
+      },
+      {
+        "key": "B",
+        "label": "She are my mum.",
+        "misconception": "she 要配 is，应该说 She is my mum."
+      },
+      {
+        "key": "C",
+        "label": "You’re my friend."
+      },
+      {
+        "key": "D",
+        "label": "He is my dad."
+      },
+      {
+        "key": "E",
+        "label": "I is Mike.",
+        "misconception": "I 只能配 am，应该说 I am Mike. 或 I’m Mike."
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C",
+      "D"
+    ],
+    "misconception_hint": "把缩写还原，再看主语和 am、is、are 有没有配对。",
+    "solving_tip": "把每句的主语找出来，看它后面的“是”用对了没有。",
+    "explanation": "①A 的 I’m 就是 I am，正确。\n②B 的 she 后面用了 are，错了，要用 is。\n③C 的 You’re 就是 You are，正确。\n④D 的 he 配 is，正确。\n⑤E 的 I 后面用了 is，错了。所以选 A、C、D。",
+    "pitfall_summary": "看到缩写 I’m、You’re 不知道是什么，就不敢选。把它们还原成 I am、You are 再判断。",
+    "core_understanding": "缩写只是把两个词连在一起写，意思不变：I’m = I am，You’re = You are。",
+    "extension_tip": "He is 可以缩写成什么？（答：He’s。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "I am, you are, he is correct; she are, I is wrong -> A, C, D"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.5",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "【判断正误】What’s 是 What is 的缩写，所以 What’s your name? 也可以说成 What is your name?",
+    "correct_boolean": true,
+    "misconception_hint": "’s 在这里代替的是哪个词？",
+    "solving_tip": "把 What’s 拆开，看看它是由哪两个词连起来的。",
+    "explanation": "①What’s 是 What 和 is 连在一起写的缩写。\n②所以 What’s your name? 和 What is your name? 意思完全一样。\n③这句话是对的。",
+    "pitfall_summary": "有的孩子以为 ’s 是“的”的意思。在 What’s 里，’s 代替的是 is。",
+    "core_understanding": "英语口语里常把两个词缩在一起说，写的时候用一撇代替省掉的字母。",
+    "extension_tip": "It’s 是哪两个词的缩写？（答：It is。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "What's = What is -> true"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.6",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "用 am、is 或 are 填空：This ___ my brother Sam.",
+    "accepted_answers": [
+      "is"
+    ],
+    "case_sensitive": false,
+    "placeholder": "填 am、is 或 are",
+    "misconception_hint": "用 This 介绍一个人时，“是”用哪一个？",
+    "solving_tip": "这句话在介绍一个人，主语是 This，想一想 This 配哪个词。",
+    "explanation": "①This is ... 是介绍别人时的固定说法，意思是“这是……”。\n②This 说的是一个人，要配 is。\n③所以填 is：This is my brother Sam.",
+    "pitfall_summary": "有的孩子看到 brother 是一个男孩，就想用 he，结果填成 This he。这里要填的是“是”。",
+    "core_understanding": "介绍身边的人可以说 This is ...，后面接 my mum、my friend 等。",
+    "extension_tip": "“这是我的老师”怎么说？（答：This is my teacher.）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "This is my brother Sam -> is"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.7",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "把下面的单词卡片排成一句正确的话（意思是“这是我的老师”）：",
+    "items": [
+      {
+        "id": "s1",
+        "label": "is"
+      },
+      {
+        "id": "s2",
+        "label": "This"
+      },
+      {
+        "id": "s3",
+        "label": "teacher"
+      },
+      {
+        "id": "s4",
+        "label": "my"
+      }
+    ],
+    "correct_order": [
+      "s2",
+      "s1",
+      "s4",
+      "s3"
+    ],
+    "misconception_hint": "大写字母开头的词通常放在句子最前面。",
+    "solving_tip": "先找句子开头的词，再按“这 → 是 → 我的 → 老师”的顺序排。",
+    "explanation": "①This 首字母大写，放在最前面，意思是“这”。\n②接着放 is，意思是“是”。\n③然后是 my，意思是“我的”。\n④最后是 teacher。整句是 This is my teacher.",
+    "pitfall_summary": "有的孩子排成 This my is teacher，把“是”放错了位置。英语和中文一样，“是”放在“这”的后面。",
+    "core_understanding": "英语句子“这是我的……”的顺序是 This is my ...，和中文的顺序一样。",
+    "extension_tip": "把 teacher 换成 friend，句子怎么写？（答：This is my friend.）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "This is my teacher -> [s2, s1, s4, s3]"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.8",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "给左边的每一句话，配上最合适的回答（右边多一句用不上）：",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "Hello, I’m Wu Binbin."
+      },
+      {
+        "id": "L2",
+        "label": "Nice to meet you."
+      },
+      {
+        "id": "L3",
+        "label": "What’s your name?"
+      },
+      {
+        "id": "L4",
+        "label": "Goodbye!"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "My name’s John."
+      },
+      {
+        "id": "R2",
+        "label": "Bye!"
+      },
+      {
+        "id": "R3",
+        "label": "I’m fine, thank you."
+      },
+      {
+        "id": "R4",
+        "label": "Hi, I’m Sarah."
+      },
+      {
+        "id": "R5",
+        "label": "Nice to meet you, too."
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R4"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R5"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R2"
+      }
+    ],
+    "misconception_hint": "I’m fine, thank you. 是回答哪个问题的？左边有人问这个问题吗？",
+    "solving_tip": "先读懂每句话的意思，再想别人听到这句话会怎么回答。",
+    "explanation": "①别人说 Hello 并介绍自己，可以回答 Hi, I’m Sarah.\n②Nice to meet you. 要回答 Nice to meet you, too.\n③What’s your name? 问名字，回答 My name’s John.\n④Goodbye! 回答 Bye!\n⑤I’m fine, thank you. 是回答 How are you? 的，用不上。",
+    "pitfall_summary": "容易一听到问候就答 I’m fine, thank you.。这句只用来回答 How are you?。",
+    "core_understanding": "英语对话里，回答要和问句对上：问名字就说名字，说再见就回再见。",
+    "extension_tip": "别人问 How are you?，可以怎么回答？（答：I’m fine, thank you. 或 Very well, thanks.）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "L1->R4, L2->R5, L3->R1, L4->R2; R3 answers How are you? and is a distractor"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.greetings-be-intro.9",
+    "topic_id": "eng.greetings-be-intro",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "李明写了四句自我介绍，其中有一句写错了。请找出最早写错的那一句，并选出正确的改法：",
+    "steps": [
+      {
+        "id": "step1",
+        "label": "第一句：Hello! My name is Li Ming."
+      },
+      {
+        "id": "step2",
+        "label": "第二句：I am nine."
+      },
+      {
+        "id": "step3",
+        "label": "第三句：This is my sister. He is ten."
+      },
+      {
+        "id": "step4",
+        "label": "第四句：She is very nice."
+      }
+    ],
+    "error_step_id": "step3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "改为：This is my sister. She are ten.",
+        "misconception": "把 he 改成了 she，却又把 is 改成了 are。"
+      },
+      {
+        "key": "B",
+        "label": "改为：This is my sister. She is ten."
+      },
+      {
+        "key": "C",
+        "label": "改为：This is my sister. He are ten.",
+        "misconception": "问题不在 is，而在 he。姐姐是女孩，要用 she。"
+      },
+      {
+        "key": "D",
+        "label": "改为：This is my sister. I am ten.",
+        "misconception": "改成 I 就变成说自己十岁了，和前面说自己九岁对不上。"
+      }
+    ],
+    "correct_option": "B",
+    "misconception_hint": "sister 是男孩还是女孩？",
+    "solving_tip": "一句一句读，检查主语和 am、is、are 有没有配对，男女有没有用对。",
+    "explanation": "①第一句、第二句都正确。\n②第三句说的是 sister（姐姐或妹妹），是女孩，要用 she，不能用 he。\n③A 和 C 用了 are，配错了；D 改成 I，意思就变了。\n④所以最早错在第三句，选 B。",
+    "pitfall_summary": "只检查 is 有没有用对，没有想到 he 和 she 要分男女。",
+    "core_understanding": "介绍别人时，男的用 he，女的用 she，后面都配 is。",
+    "extension_tip": "介绍弟弟时，应该说 He is ... 还是 She is ...？（答：He is ...）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "sister requires she; She is ten -> B"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.1",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "primary",
+    "question_type": "choice",
+    "prompt": "下面哪个数词的拼写是正确的？",
+    "options": [
+      {
+        "key": "A",
+        "label": "fiveteen",
+        "misconception": "以为 15 就是 five 加 teen，其实要写成 fifteen。"
+      },
+      {
+        "key": "B",
+        "label": "twelve"
+      },
+      {
+        "key": "C",
+        "label": "eightteen",
+        "misconception": "eight 已经以 t 结尾，加 teen 时只留一个 t，写成 eighteen。"
+      },
+      {
+        "key": "D",
+        "label": "ninteen",
+        "misconception": "nine 的 e 不能丢，19 写成 nineteen。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "把每个数词慢慢拼一遍，特别注意 teen 前面那一部分的拼写。",
+    "explanation": "①A 的 15 要写成 fifteen，不是 fiveteen。\n②B 的 twelve 是 12，拼写正确。\n③C 的 18 只有一个 t，要写成 eighteen。\n④D 的 19 要保留 nine 的 e，写成 nineteen。所以选 B。",
+    "pitfall_summary": "以为 13–19 都是在 1–9 后面直接加 teen。thirteen、fifteen、eighteen 的拼写有变化。",
+    "core_understanding": "13–19 都以 teen 结尾，但有几个数前面的部分会变，要单独记。",
+    "extension_tip": "13 怎么拼？（答：thirteen，不是 threeteen。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "twelve is correctly spelled; fiveteen, eightteen, ninteen are misspellings"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.2",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "eleven + seven = ?（用阿拉伯数字作答）",
+    "correct_value": "18",
+    "input_hint": "只填一个整数",
+    "solving_tip": "先把两个英语数词换成阿拉伯数字，再做加法。",
+    "explanation": "①eleven 是 11，要单独记，它不是 one 加 teen。\n②seven 是 7。\n③11 + 7 = 18，所以填 18。用英语说就是 eighteen。",
+    "pitfall_summary": "有的孩子把 eleven 当成 7，或者把 seven 当成 11，因为两个词都有 even。",
+    "core_understanding": "先认准每个数词代表几，再计算。eleven 是 11，seven 是 7。",
+    "extension_tip": "twelve + three 等于多少？用英语怎么说？（答：15，fifteen。）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "11 + 7",
+      "expected": "18"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.3",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "choice",
+    "prompt": "选择正确的回答：— How old are you? — ___",
+    "options": [
+      {
+        "key": "A",
+        "label": "I’m fine.",
+        "misconception": "I’m fine. 是回答 How are you?（你好吗）的。"
+      },
+      {
+        "key": "B",
+        "label": "I’m nine."
+      },
+      {
+        "key": "C",
+        "label": "I’m Amy.",
+        "misconception": "I’m Amy. 是在说名字，回答的是 What’s your name?。"
+      },
+      {
+        "key": "D",
+        "label": "Yes, I am.",
+        "misconception": "How 开头的问句不能用 Yes 或 No 回答。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先弄懂问句的意思：How old are you? 问的是年龄。",
+    "explanation": "①How old are you? 的意思是“你几岁了？”\n②回答要说年龄，B 的 I’m nine. 是“我九岁”。\n③A 回答的是“你好吗”，C 说的是名字。\n④D 用 Yes 回答，但这不是一个问“是不是”的问题。所以选 B。",
+    "pitfall_summary": "看到 How 就想到 How are you?，顺口答 I’m fine.。要听清 How 后面是 old。",
+    "core_understanding": "How old 问年龄，How many 问数量，How are you 问身体好不好。",
+    "extension_tip": "问“你妹妹几岁了”怎么说？（答：How old is your sister?）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "How old are you? -> age answer I’m nine -> B"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.4",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "multi_choice",
+    "prompt": "【多选题】下面哪些数词和阿拉伯数字是对得上的？",
+    "options": [
+      {
+        "key": "A",
+        "label": "thirteen — 13"
+      },
+      {
+        "key": "B",
+        "label": "twenty — 12",
+        "misconception": "twenty 和 twelve 开头一样，但 twenty 是 20，twelve 才是 12。"
+      },
+      {
+        "key": "C",
+        "label": "fifteen — 15"
+      },
+      {
+        "key": "D",
+        "label": "eighteen — 80",
+        "misconception": "teen 结尾的是十几，eighteen 是 18。80 是 eighty，以后会学。"
+      },
+      {
+        "key": "E",
+        "label": "sixteen — 16"
+      }
+    ],
+    "correct_options": [
+      "A",
+      "C",
+      "E"
+    ],
+    "misconception_hint": "以 teen 结尾的数都在 13 到 19 之间。",
+    "solving_tip": "一个一个读数词，想想它是几，再和右边的数字比。",
+    "explanation": "①A 的 thirteen 是 13，对。\n②B 的 twenty 是 20，不是 12。\n③C 的 fifteen 是 15，对。\n④D 的 eighteen 是 18，不是 80。\n⑤E 的 sixteen 是 16，对。所以选 A、C、E。",
+    "pitfall_summary": "容易把 twenty 和 twelve 弄混，也容易把 eighteen 读成八十。",
+    "core_understanding": "数词结尾是 teen 的，表示十几；twenty 是二十。",
+    "extension_tip": "14 和 40 的英语一样吗？（答：不一样。14 是 fourteen，40 是 forty。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "thirteen=13, fifteen=15, sixteen=16 correct; twenty!=12, eighteen!=80"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.5",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "true_false",
+    "prompt": "【判断正误】用英语说“4 支铅笔”，要说 four pencils，pencil 后面要加 s。",
+    "correct_boolean": true,
+    "misconception_hint": "4 支铅笔是一支还是好几支？",
+    "solving_tip": "先看数量是不是比 1 大，再决定名词要不要加 s。",
+    "explanation": "①4 支铅笔不止一支。\n②英语里两个及以上的东西，名词后面一般要加 s，比如 two pens。\n③所以要说 four pencils，题目里的这句话是对的。",
+    "pitfall_summary": "中文里“4 支铅笔”的“铅笔”不变，所以容易忘了在英语里加 s。",
+    "core_understanding": "英语数东西时，一个用原形，两个及以上通常在名词后面加 s，比如 one pen、two pens。",
+    "extension_tip": "“1 本书”和“3 本书”分别怎么说？（答：one book，three books。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "plural count noun after four: four pencils -> true"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.6",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "把数字写成英语单词：20 → ___",
+    "accepted_answers": [
+      "twenty"
+    ],
+    "case_sensitive": false,
+    "placeholder": "填一个英语单词",
+    "misconception_hint": "20 和 12 的英语开头一样，后面不一样。",
+    "solving_tip": "想一想 20 和 12 的英语有什么不同，别写混了。",
+    "explanation": "①20 的英语是 twenty。\n②12 的英语是 twelve，两个词都以 tw 开头，写的时候要分清。\n③所以填 twenty，写成大写或小写都算对。",
+    "pitfall_summary": "有的孩子把 20 写成 twelve，或者写成 twoty。20 要写成 twenty。",
+    "core_understanding": "twenty 是 20，和 twelve（12）开头相同，要一起比着记。",
+    "extension_tip": "“我有二十本书”怎么说？（答：I have twenty books.）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "20 = twenty"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.7",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "step_order",
+    "prompt": "把下面四张数词卡片按从小到大的顺序排列：",
+    "items": [
+      {
+        "id": "s1",
+        "label": "twelve"
+      },
+      {
+        "id": "s2",
+        "label": "two"
+      },
+      {
+        "id": "s3",
+        "label": "twenty"
+      },
+      {
+        "id": "s4",
+        "label": "eleven"
+      }
+    ],
+    "correct_order": [
+      "s2",
+      "s4",
+      "s1",
+      "s3"
+    ],
+    "misconception_hint": "先把每个词换成阿拉伯数字。",
+    "solving_tip": "先写出每个数词代表的阿拉伯数字，再从小到大排。",
+    "explanation": "①two 是 2，eleven 是 11，twelve 是 12，twenty 是 20。\n②从小到大是 2、11、12、20。\n③所以顺序是 two、eleven、twelve、twenty。",
+    "pitfall_summary": "two、twelve、twenty 开头都是 tw，容易看错。一定要先换成数字再排。",
+    "core_understanding": "比较英语数词的大小，先把它们换成阿拉伯数字最稳妥。",
+    "extension_tip": "再加一张 fourteen，它应该排在哪里？（答：排在 twelve 和 twenty 中间。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "two=2, eleven=11, twelve=12, twenty=20 -> [s2, s4, s1, s3]"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.8",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "算一算，把左边的算式和右边的得数配对（右边多一个用不上的得数）：",
+    "left_items": [
+      {
+        "id": "L1",
+        "label": "three + five"
+      },
+      {
+        "id": "L2",
+        "label": "ten − four"
+      },
+      {
+        "id": "L3",
+        "label": "nine + nine"
+      },
+      {
+        "id": "L4",
+        "label": "twenty − seven"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "R1",
+        "label": "eighteen"
+      },
+      {
+        "id": "R2",
+        "label": "fourteen"
+      },
+      {
+        "id": "R3",
+        "label": "six"
+      },
+      {
+        "id": "R4",
+        "label": "thirteen"
+      },
+      {
+        "id": "R5",
+        "label": "eight"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "L1",
+        "right_id": "R5"
+      },
+      {
+        "left_id": "L2",
+        "right_id": "R3"
+      },
+      {
+        "left_id": "L3",
+        "right_id": "R1"
+      },
+      {
+        "left_id": "L4",
+        "right_id": "R4"
+      }
+    ],
+    "misconception_hint": "先把算式里的英语数词换成数字，算完再换回英语。",
+    "solving_tip": "先把每个算式换成阿拉伯数字算出得数，再找对应的英语单词。",
+    "explanation": "①three + five 就是 3 + 5 = 8，配 eight。\n②ten − four 就是 10 − 4 = 6，配 six。\n③nine + nine 就是 9 + 9 = 18，配 eighteen。\n④twenty − seven 就是 20 − 7 = 13，配 thirteen。fourteen 用不上。",
+    "pitfall_summary": "算对了得数，却在英语单词里找错，比如把 13 配给 fourteen。配对前把 thirteen 和 fourteen 都读一遍。",
+    "core_understanding": "会读写数词以后，用英语做简单的加减法，就能检查自己是不是真的认得这些数。",
+    "extension_tip": "six + eight 等于多少？用英语怎么说？（答：14，fourteen。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "3+5=8, 10-4=6, 9+9=18, 20-7=13; fourteen is a distractor"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
+    "id": "q.eng.numbers-1-20-how-many.9",
+    "topic_id": "eng.numbers-1-20-how-many",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "小丽数了数文具盒里的东西，写下四句英语。请找出最早写错的一句，并选出正确的改法：",
+    "steps": [
+      {
+        "id": "step1",
+        "label": "第一句：1 把尺子 → one ruler"
+      },
+      {
+        "id": "step2",
+        "label": "第二句：3 本书 → three books"
+      },
+      {
+        "id": "step3",
+        "label": "第三句：5 支蜡笔 → five crayon"
+      },
+      {
+        "id": "step4",
+        "label": "第四句：12 支钢笔 → twelve pens"
+      }
+    ],
+    "error_step_id": "step3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "改为：fiveteen crayons",
+        "misconception": "5 就是 five，fiveteen 不是一个英语单词。"
+      },
+      {
+        "key": "B",
+        "label": "改为：five crayones",
+        "misconception": "crayon 变复数直接加 s，不加 es。"
+      },
+      {
+        "key": "C",
+        "label": "改为：fifth crayons",
+        "misconception": "fifth 是“第五”，这里要说的是数量“五”。"
+      },
+      {
+        "key": "D",
+        "label": "改为：five crayons"
+      }
+    ],
+    "correct_option": "D",
+    "misconception_hint": "5 支蜡笔是一支还是好几支？",
+    "solving_tip": "一句一句检查：数字有没有写对，名词该不该加 s。",
+    "explanation": "①第一句是 1 把尺子，用原形 ruler，正确。\n②第二句 3 本书加了 s，正确。\n③第三句 5 支蜡笔不止一支，crayon 要加 s，写成 five crayons。\n④A 拼错了数词，B 多加了 e，C 把数量写成了“第五”。所以选 D。",
+    "pitfall_summary": "前面几句都对，写到后面就忘了加 s。每写一个大于 1 的数，都要看一下名词。",
+    "core_understanding": "数量大于 1 时，名词后面一般加 s；只有 1 个时用原形。",
+    "extension_tip": "“7 个苹果”怎么说？（答：seven apples。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "five requires plural crayons; correct fix five crayons -> D"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+    }
+  },
+  {
     "id": "q.eng.phonics-vowels-combos.1",
     "topic_id": "eng.phonics-vowels-combos",
     "role": "primary",

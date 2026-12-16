@@ -280,7 +280,9 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'hist.anti-japanese-liberation-wars',
   // G8 下：新中国成立与社会主义制度建立探索 → 十一届三中全会与改革开放 → 中国特色社会主义新时代与祖国统一
   'hist.prc-founding-socialist-system',
+  'hist.socialist-construction-exploration',
   'hist.reform-opening-socialism-road',
+  'hist.socialism-into-21st-century',
   'hist.new-era-national-rejuvenation',
   // G9 上 & 下：世界古代与中古史 → 文艺复兴新航路与英美法资产阶级革命 → 两次工业革命马克思主义与资本主义扩展 → 两次世界大战十月革命与罗斯福新政 → 冷战亚非拉与现代多极化世界
   'hist.world-ancient-medieval',

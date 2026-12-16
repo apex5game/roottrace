@@ -1,28 +1,49 @@
 /**
- * Lazily loaded question bank, split per subject by scripts/vite-question-bank-plugin.ts.
+ * Lazily loaded question bank and lessons, split per subject by scripts/vite-question-bank-plugin.ts.
  *
- * The full bank is ~6 MB of JSON, but the home page only needs counts (QUESTION_INDEX).
- * Views that show or grade questions call `useQuestionBank([...subjects])` (or are wrapped
- * in <QuestionBankGate>), which downloads just those subjects' chunks once and caches them.
+ * The full bank is ~6 MB of JSON and the lessons (`study_guide`) are ~80% of topics.json, but the
+ * home page only needs counts (QUESTION_INDEX) and the graph skeleton. Views that show questions or
+ * lessons call `useQuestionBank([...subjects])` (or are wrapped in <QuestionBankGate>), which
+ * downloads just those subjects' chunks once and caches them. A subject's questions and lessons
+ * always load together, so "subject loaded" means both are available.
  */
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import questionIndex from 'virtual:rt-question-index';
-import { ALL_SUBJECT_IDS, type Question, type SubjectId } from '../schema/index.ts';
+import { ALL_SUBJECT_IDS, type Question, type StudyGuide, type SubjectId } from '../schema/index.ts';
 
 /** Static counts (total / per subject / per topic) — always available, no download needed. */
 export const QUESTION_INDEX = questionIndex;
 
-const LOADERS: Record<SubjectId, () => Promise<{ default: Question[] }>> = {
-  math: () => import('virtual:rt-questions/math'),
-  english: () => import('virtual:rt-questions/english'),
-  physics: () => import('virtual:rt-questions/physics'),
-  chemistry: () => import('virtual:rt-questions/chemistry'),
-  biology: () => import('virtual:rt-questions/biology'),
-  geography: () => import('virtual:rt-questions/geography'),
-  history: () => import('virtual:rt-questions/history'),
+interface SubjectChunk {
+  questions: Question[];
+  studyGuides: Record<string, StudyGuide>;
+}
+
+const both = (
+  questions: Promise<{ default: Question[] }>,
+  guides: Promise<{ default: Record<string, StudyGuide> }>,
+): Promise<SubjectChunk> =>
+  Promise.all([questions, guides]).then(([q, g]) => ({ questions: q.default, studyGuides: g.default }));
+
+// Literal import paths so Vite can see (and chunk) every module at build time.
+const LOADERS: Record<SubjectId, () => Promise<SubjectChunk>> = {
+  math: () => both(import('virtual:rt-questions/math'), import('virtual:rt-study-guides/math')),
+  english: () =>
+    both(import('virtual:rt-questions/english'), import('virtual:rt-study-guides/english')),
+  physics: () =>
+    both(import('virtual:rt-questions/physics'), import('virtual:rt-study-guides/physics')),
+  chemistry: () =>
+    both(import('virtual:rt-questions/chemistry'), import('virtual:rt-study-guides/chemistry')),
+  biology: () =>
+    both(import('virtual:rt-questions/biology'), import('virtual:rt-study-guides/biology')),
+  geography: () =>
+    both(import('virtual:rt-questions/geography'), import('virtual:rt-study-guides/geography')),
+  history: () =>
+    both(import('virtual:rt-questions/history'), import('virtual:rt-study-guides/history')),
 };
 
 const loaded = new Map<SubjectId, Question[]>();
+const studyGuides = new Map<string, StudyGuide>();
 const pending = new Map<SubjectId, Promise<void>>();
 const listeners = new Set<() => void>();
 /** Concatenation of every loaded subject, in canonical subject order. Replaced (never mutated) on change. */
@@ -30,6 +51,11 @@ let loadedQuestions: Question[] = [];
 
 export function getLoadedQuestions(): Question[] {
   return loadedQuestions;
+}
+
+/** The topic's lesson, or undefined until its subject has been loaded (or if it has none). */
+export function getStudyGuide(topicId: string): StudyGuide | undefined {
+  return studyGuides.get(topicId);
 }
 
 export function isSubjectLoaded(subject: SubjectId): boolean {
@@ -46,8 +72,11 @@ function loadSubject(subject: SubjectId): Promise<void> {
   let promise = pending.get(subject);
   if (!promise) {
     promise = LOADERS[subject]()
-      .then((mod) => {
-        loaded.set(subject, mod.default);
+      .then((chunk) => {
+        for (const [topicId, guide] of Object.entries(chunk.studyGuides)) {
+          studyGuides.set(topicId, guide);
+        }
+        loaded.set(subject, chunk.questions);
         loadedQuestions = ALL_SUBJECT_IDS.flatMap((s) => loaded.get(s) ?? []);
         for (const l of listeners) l();
       })

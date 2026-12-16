@@ -39,6 +39,14 @@ test('diagnose → report card → step retests → retest shows new questions a
   await expect(remediationProgress(page)).toHaveText(`补学进度：已过关 0 / ${totalSteps} 步`);
   const seen = new Set(firstRun);
 
+  // Each step embeds its lesson (copied into the report from the lazily loaded subject chunk).
+  // Step 1's lesson starts expanded; the others are collapsed behind a toggle.
+  await expect(page.getByText('💡 大白话原理：')).toHaveCount(1);
+  const lessonToggles = page.getByRole('button', { name: /展开看「孩子一分钟怎么学懂/ });
+  await expect(lessonToggles).toHaveCount(totalSteps - 1);
+  await lessonToggles.first().click();
+  await expect(page.getByText('💡 大白话原理：')).toHaveCount(2);
+
   // 4. Step 1: answer wrong, switch to a similar question, then answer it correctly.
   const step1 = boxes.nth(0);
   const firstRetestId = (await step1.getAttribute('data-question-id'))!;

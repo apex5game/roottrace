@@ -490,7 +490,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
             </div>
           </div>
 
-          {/* Embedded Micro-Lesson */}
+          {/* Embedded Micro-Lesson (downloaded with the subject's question chunk) */}
+          {!bank.ready && !bank.error && (
+            <div className="text-xs text-slate-500">正在加载本节讲义…</div>
+          )}
           {selectedTopic.study_guide && (
             <StudyGuideBox
               topicName={selectedTopic.name}

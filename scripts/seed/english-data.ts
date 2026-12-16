@@ -606,7 +606,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       concept_plain: 'I know the answer. 里，the answer 是 know 的宾语。换成 I know where he lives，整个 where he lives 都是宾语，叫宾语从句。写宾语从句时，要想清楚前面用什么词来连接、主语和动词怎么排、事情发生在什么时候。',
       core_rules: [
         '宾语从句用陈述语序。比如“我想知道他在哪儿”是 I wonder where he is，不能照搬问句 Where is he?',
-        '主句说现在，从句按实际时间选时态。主句说过去，从句通常也用相应的过去时态，如 will 变 would。自然规律仍用一般现在时。Could you…? 表示客气地请求，不是在说过去。',
+        '主句说现在，从句按实际时间选时态。主句说过去，从句通常也用相应的过去时态，如 will 变 would。自然规律通常仍用一般现在时。Could you…? 表示客气地请求，不是在说过去。',
         '陈述一件事可以用 that，问“是否”用 if 或 whether。紧接 or not、放在介词后或接 to do 时用 whether。问谁、何时、哪里，就分别用 who、when、where。',
       ],
       steps: [
@@ -614,10 +614,10 @@ export const ENGLISH_TOPICS: Topic[] = [
         '再看时间。主句是 He asked 时，从句通常也用过去的时态。主句是 I wonder 时，从句按实际时间选时态。',
         '按意思选引导词。表示“是否”可以用 if 或 whether。留意 whether or not 和 depend on whether 这两种搭配。',
       ],
-      pitfall: '① 混淆 if 的两种意思：在 know / ask / wonder 后面，if 意为“是否”，引导宾语从句，该用将来时就用 will（I don’t know if it will rain tomorrow.）；② 把客观真理（光比声音传播得快、地球绕太阳转）误改成过去时。',
+      pitfall: '① 混淆 if 的两种意思：在 know / ask / wonder 后面，if 意为“是否”，引导宾语从句，该用将来时就用 will（I don’t know if it will rain tomorrow.）；② 看到主句用过去时，就忘了说自然规律时从句仍可用一般现在时。',
       parent_tip: '请孩子把 Where is the bank? 放在 Can you tell me 后面。能说出 Can you tell me where the bank is? 并解释为什么 is 放在 bank 后面，就懂了。',
       worked_example: {
-        problem: '选择正确的一项：Yesterday evening Grandpa asked me ______. A. what did I learn at school  B. what I learn at school  C. what I learned at school  D. that I learned at school',
+        problem: '爷爷昨晚问我当天在学校学了什么。选择正确的一项：Yesterday evening Grandpa asked me ______. A. what did I learn at school  B. what I learn at school  C. what I learned at school  D. that I learned at school',
         walkthrough: [
           'A 的 what did I learn 是直接提问的顺序。放在 asked me 后面，要先说 I，再说学了什么。',
           '爷爷昨晚问的是我当天学了什么。asked 用过去时，从句这里也要用过去时，不能选现在时的 B。',
@@ -629,7 +629,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'Jenny told me yesterday that light traveled faster than sound and asked if or not I agreed.',
         correct: 'Jenny told me yesterday that light travels faster than sound and asked whether or not I agreed.',
-        analysis: '第一处“光比声音传播得快”是科学客观真理，不受主句过去时 told 的限制，必须保持一般现在时 travels；第二处引导词后紧跟 or not，英语不允许写 if or not，只能用 whether or not。',
+        analysis: '错误在 if or not，要改成 whether or not。光比声音传播得快是自然规律，常用 travels。跟着 told 用 traveled 也可以。',
       },
       quick_checks: [
         {
@@ -706,7 +706,7 @@ export const ENGLISH_TOPICS: Topic[] = [
     module: 'eng_clauses',
     standard: '能识别被修饰的先行词（人 vs 物），准确选用关系代词并保持从句谓语与先行词单复数一致',
     curriculum_ref: "人教版初中英语（2024）九年级上册 Unit 7 语法：Relative clauses with that, which and who；英语课标（2022）三级句法",
-    mastery: '先行词指人用 who / that、指物用 which / that、表示所属用 whose，并熟悉只能用 that 的几种情况',
+    mastery: '先行词指人用 who / that、指物用 which / that、表示所属用 whose，并熟悉常用 that 的几种情况',
     study_guide: {
       concept_plain: '中文说“我昨天买的那本书”，先说“我昨天买的”。英语先说 the book，再加 that I bought yesterday，说明是哪本书。后面这一小句叫定语从句，前面的 the book 叫先行词，连接两者的 that 叫关系代词。',
       core_rules: [
@@ -735,7 +735,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'Is there anything which I can do for the nurses who is looking after the patients?',
         correct: 'Is there anything that I can do for the nurses who are looking after the patients?',
-        analysis: '第一处先行词是不定代词 anything，关系代词只能用 that，不能用 which；第二处 who 代替的先行词是复数名词 nurses，从句谓语必须与 nurses 保持一致，用复数 are looking after 而不是 is。',
+        analysis: '错误在 who is。who 指复数名词 nurses，要用 are。anything 后通常用 that，这里它作 do 的宾语，也可以省略。',
       },
       quick_checks: [
         {
@@ -1401,7 +1401,7 @@ export const ENGLISH_QUESTIONS: Question[] = [
     question_type: 'choice',
     prompt: '时态辨析：So far Mr. Green ______ to Beijing three times, and he ______ there again last month.',
     options: [
-      { key: 'A', label: 'has gone; went', misconception: 'has gone to 表示“去了还没回来”，不能表示“去过三次”的经历；去过（已回来）用 has been to。' },
+      { key: 'A', label: 'has went; went', misconception: 'has 后要用过去分词，went 是过去式。' },
       { key: 'B', label: 'has been; went' },
       { key: 'C', label: 'has been; has gone', misconception: '后半句有具体的过去时间 last month（上个月），不能用现在完成时，要用一般过去时 went。' },
       { key: 'D', label: 'went; went', misconception: '前半句有 so far（到目前为止），说的是到现在为止的经历，要用现在完成时 has been to。' },
@@ -1468,12 +1468,12 @@ export const ENGLISH_QUESTIONS: Question[] = [
     topic_id: 'eng.present-perfect',
     role: 'practice',
     question_type: 'fill_blank',
-    prompt: '同义句转换（填一个单词）：I borrowed this book from the library a week ago. = I have ______ this book for a week.',
+    prompt: '同义句转换（填一个单词）：I borrowed this book from the library a week ago and still have it. = I have ______ this library book for a week.',
     accepted_answers: ['kept', 'had'],
     case_sensitive: false,
     placeholder: '输入一个单词',
     misconception_hint: 'borrow 一下就借完了，这个动作能持续一周吗？',
-    explanation: 'borrow（借）是瞬间动作，不能与表示一段时间的 for a week 连用，要换成延续性动词 keep（保存、留着），现在完成时为 have kept：I have kept this book for a week.（用 have had 表示“拥有了一周”在语法上也成立。）',
+    explanation: 'borrow（借）是瞬间动作，不能与表示一段时间的 for a week 连用，要换成延续性动词 keep（保存、留着），现在完成时为 have kept：I have kept this library book for a week.（用 have had 表示“拥有了一周”在语法上也成立。）',
     core_understanding: '瞬间动词遇到 for / since 要换成延续性表达：borrow → keep，buy → have，leave → be away，die → be dead。',
     math_check: { kind: 'rule_verified', rule_note: 'momentary borrow → durative keep with for a week: have kept (have had also acceptable)' },
     verify: V,
@@ -1768,16 +1768,16 @@ export const ENGLISH_QUESTIONS: Question[] = [
     topic_id: 'eng.object-clause',
     role: 'confirm',
     question_type: 'choice',
-    prompt: '时态呼应的特例：When I was young, my geography teacher told us that the earth ______ around the sun.',
+    prompt: '用一般现在时表达自然规律：When I was young, my geography teacher told us that the earth ______ around the sun.',
     options: [
       { key: 'A', label: 'moves' },
-      { key: 'B', label: 'moved', misconception: '虽然主句 told 是过去时，但“地球绕着太阳转”是客观真理，仍用一般现在时。' },
+      { key: 'B', label: 'moved', misconception: 'moved 是过去式，不符合本题用一般现在时的要求。' },
       { key: 'C', label: 'move', misconception: 'the earth 是单数，一般现在时要加三单 -s。' },
       { key: 'D', label: 'will move', misconception: '客观真理用一般现在时，不用将来时。' },
     ],
     correct_option: 'A',
     explanation: '尽管主句 told 是一般过去时，但从句“地球围绕太阳转”是客观真理，不受主句时态影响，用一般现在时；主语 the earth 是三单，所以用 moves。选 A。',
-    core_understanding: '客观真理一律用一般现在时，这是“主过从过”规则的例外。',
+    core_understanding: '转述自然规律时，即使主句用过去时，从句也常用一般现在时。',
     math_check: { kind: 'rule_verified', rule_note: 'scientific truth stays present simple: the earth moves' },
     verify: V,
   },

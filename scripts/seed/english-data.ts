@@ -1768,10 +1768,10 @@ export const ENGLISH_QUESTIONS: Question[] = [
     topic_id: 'eng.object-clause',
     role: 'confirm',
     question_type: 'choice',
-    prompt: '用一般现在时表达自然规律：When I was young, my geography teacher told us that the earth ______ around the sun.',
+    prompt: '时态呼应的特例：When I was young, my geography teacher told us that the earth ______ around the sun.',
     options: [
       { key: 'A', label: 'moves' },
-      { key: 'B', label: 'moved', misconception: 'moved 是过去式，不符合本题用一般现在时的要求。' },
+      { key: 'B', label: 'moved', misconception: '主句 told 是过去时，但“地球绕着太阳转”是自然规律，从句通常仍用一般现在时。' },
       { key: 'C', label: 'move', misconception: 'the earth 是单数，一般现在时要加三单 -s。' },
       { key: 'D', label: 'will move', misconception: '客观真理用一般现在时，不用将来时。' },
     ],

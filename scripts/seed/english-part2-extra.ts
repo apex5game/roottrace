@@ -293,7 +293,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '想想地球绕太阳转，是只在老师讲课那天才发生的吗？',
       explanation:
-        '①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。本题要求用一般现在时说自然规律，排除过去式 moved 和将来时 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。',
+        '①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，从句通常仍用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。',
       pitfall_summary:
         '看到 told 就把后面的动词也改成过去式。先看看老师说的是过去的一件事，还是一直如此的自然规律。',
       core_understanding:

@@ -38,7 +38,7 @@ const TOPICS: Topic[] = [
         "请孩子画一辆公交车，把司机画在车内前排，把自行车画在车外前方。能给司机配上 in the front of，给自行车配上 in front of，并说清区别，就掌握了。",
       worked_example: {
         problem:
-          '用恰当的介词（at / on / in / across / through）填空：① Our school science fair opens ______ 8:30 ______ Friday morning. ② Be careful when you walk ______ the busy street, and never run ______ the dark tunnel. ③ My cousin was born ______ October, ______ a warm autumn afternoon.',
+          '用恰当的介词（at / on / in / across / through）填空：① Our school science fair opens ______ 8:30 ______ Friday morning. ②（横过马路，从隧道里穿过）Be careful when you walk ______ the busy street, and never run ______ the dark tunnel. ③ My cousin was born ______ October, ______ a warm autumn afternoon.',
         walkthrough: [
           '第一步：8:30 是钟点，前面填 at。Friday morning 是星期五那天的早晨，前面填 on。',
           '第二步：过马路是从一边走到另一边，填 across。穿隧道是从里面穿过，填 through。',
@@ -98,7 +98,7 @@ const TOPICS: Topic[] = [
         "家长说“住了三天”“三天后到”“每周三次”，请孩子分别用英语说出问句开头。能依次说出 How long、How soon、How often，并解释三个问题的区别就好。",
       worked_example: {
         problem:
-          '根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ② — ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.',
+          '根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ②（问还要等多久）— ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.',
         walkthrough: [
           '第一步：It’s Leo’s. 说明球拍是利奥的。问谁的球拍，填 Whose。',
           '第二步：In fifteen minutes 表示十五分钟后到。问还要过多久，填 How soon。',
@@ -149,7 +149,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: 'in; on; in',
-        misconception: '以为说时间都用 in，没分清钟点、月份和某天的早晨。',
+        misconception: '钟点和某天的早晨都用了 in，月份却用了 on。',
       },
       {
         key: 'B',
@@ -450,7 +450,7 @@ const QUESTIONS: Question[] = [
     topic_id: 'eng.prepositions-time-place',
     role: 'practice',
     question_type: 'fill_blank',
-    prompt: '用英语说钟点：7:45 可以说成 "It\'s a quarter ______ eight."，横线上填什么词？',
+    prompt: '从 past 和 to 中选词说钟点：7:45 可以说成 "It\'s a quarter ______ eight."，横线上填什么词？',
     accepted_answers: ['to', 'To'],
     placeholder: '请填写一个英语单词',
     misconception_hint: '7:45 离 8 点还差几分钟？',
@@ -642,19 +642,20 @@ const QUESTIONS: Question[] = [
     question_type: 'fill_blank',
     prompt:
       '根据答语开头的频度信号词，在横线上填入恰当的特殊疑问词组（两个英文单词，首字母大写）：\n"— ______ do you eat fast food?\n— Hardly ever. My parents cook healthy meals at home."',
-    accepted_answers: ['How often', 'how often'],
+    accepted_answers: ['How often', 'How frequently'],
+    case_sensitive: true,
     placeholder: '请填写两个单词组成的 How 疑问词组',
     misconception_hint:
       '把 Hardly ever 换成“Once a week.”，想想问句会不会变。',
     solving_tip: '先想想 Hardly ever 是说总共几次，还是说平时常不常做。',
     explanation:
-      '①Hardly ever 是“几乎从不”，说的是平时很少做。\n②问平时多久一次，用 How often。\n③How many times 问一共几次，答句可以是“Twice.”，和这里不同。所以填 How often。',
+      '①Hardly ever 是“几乎从不”，说的是平时很少做。\n②问平时多久一次，用 How often。\n③How many times 问一共几次，答句可以是“Twice.”，和这里不同。所以填 How often，也可填 How frequently。',
     pitfall_summary: '“几乎从不”没有说具体次数，但也能回答“多久一次”。',
     core_understanding: '问频率，也就是一件事做得多不多、多久做一次，用 How often。',
     extension_tip: '只回答“Only twice.”，要问一共吃过几次榴莲，怎么问？（答：How many times have you tried durian?）',
     math_check: {
       kind: 'rule_verified',
-      rule_note: '频度短语 Hardly ever（几乎从不）回答习惯发生频率，唯一对应特殊疑问词组 How often',
+      rule_note: '频度短语 Hardly ever（几乎从不）回答习惯发生频率，可用 How often 或 How frequently 提问',
     },
     verify: V,
   },

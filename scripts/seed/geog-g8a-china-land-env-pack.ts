@@ -574,7 +574,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'D',
         label: '天山山脉呈南北走向，其东侧是准噶尔盆地，西侧是青藏高原',
-        misconception: '以为两大盆地在天山东西两侧，所以把山脉画成了南北走向。',
+        misconception: '把天山的东西走向记成了南北走向，还把塔里木盆地换成了青藏高原。天山以北是准噶尔盆地，以南是塔里木盆地。',
       },
     ],
     correct_option: 'A',

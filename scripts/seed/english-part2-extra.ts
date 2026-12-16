@@ -25,7 +25,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '先看 so far 和 three times 说的是到现在为止的几次，再看 last month 说的是哪一次。',
       explanation:
-        '①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 has gone to 说人还没回来，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。',
+        '①这句话的意思是：“到目前为止，格林先生去过北京三次，上个月他又去了一次。”\n②前半句有 so far（到目前为止），说到现在一共去过三次，用 has been to。A 的 went 是过去式，不能放在 has 后面，D 的 went 和 so far 搭配不上。\n③后半句有 last month（上个月），要用一般过去时 went，不能像 C 那样用 has gone。\n④把两个答案放回原句：Mr. Green has been to Beijing three times, and he went there again last month. 选 B。',
       pitfall_summary:
         '两处都说去北京，容易填成同一种时态。前面数次数，后面只说上个月那一次。',
       core_understanding:
@@ -73,7 +73,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '比较 a week ago 和 for a week，想想这一周里书在谁手上。',
       explanation:
-        '①原句说我一周前借了书，改写后要说书在我手里已经一周了。\n②borrow 说的是借到书那一下，不能用 borrowed 来表示这一周一直拿着书。\n③keep 表示“留着”，过去分词是 kept，不是 keeped。前面已经有 have，填 kept。\n④连起来是 I have kept this book for a week. 填 had 也能表示书在我这里已经一周了。',
+        '①原句说我一周前借了书，现在还没还。改写后要说书在我手里已经一周了。\n②borrow 说的是借到书那一下，不能用 borrowed 来表示这一周一直拿着书。\n③keep 表示“留着”，过去分词是 kept，不是 keeped。前面已经有 have，填 kept。\n④连起来是 I have kept this library book for a week. 填 had 也能表示书在我这里已经一周了。',
       pitfall_summary:
         '看见 borrowed 就想照抄。用 for a week 改写时，要说借来以后书一直在手上。',
       core_understanding:
@@ -293,13 +293,13 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '想想地球绕太阳转，是只在老师讲课那天才发生的吗？',
       explanation:
-        '①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。',
+        '①我小时候，地理老师告诉我们，地球绕着太阳转。\n②told 说的是过去讲过这件事。地球绕太阳转是自然规律，从句通常仍用一般现在时，不跟着 told 选 B 的 moved，也不用 D 的 will move。\n③the earth 是单数，不能用 C 的 move，要用 moves，选 A。',
       pitfall_summary:
         '看到 told 就把后面的动词也改成过去式。先看看老师说的是过去的一件事，还是一直如此的自然规律。',
       core_understanding:
-        '转述自然规律时，即使主句说的是过去，从句也用一般现在时。',
+        '转述自然规律时，即使主句说的是过去，从句也常用一般现在时。',
       extension_tip:
-        'Grandma told me that the sun ___ in the west. 填 set 还是 sets？（答：sets，太阳从西边落下是自然规律。）',
+        'Grandma told me that the sun ___ in the west. 用一般现在时，填 set 还是 sets？（答：sets，太阳从西边落下是自然规律。）',
     },
     'q.eng.object-clause.3': {
       solving_tip:
@@ -1281,8 +1281,8 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         },
         {
           key: 'C',
-          label: 'My grandpa told me that the sun rose in the east every morning.',
-          misconception: '一看见 told 就把 rise 改成了过去式，没注意这里说的是自然规律。',
+          label: 'My grandpa told me that the sun rise in the east every morning.',
+          misconception: '用一般现在时说自然规律时，忘了 the sun 是单数，rise 要加 s。',
         },
         {
           key: 'D',
@@ -1299,7 +1299,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
       solving_tip:
         '先读每个从句的开头，看看主语在哪儿，再检查时间和意思。',
       explanation:
-        '①A 问当时愿不愿意加入机器人社团，whether I would join 的顺序和时态都对。B 照搬了问句，要改成 where Mom put the spare keys。\n②C 的 told 说的是爷爷以前讲过。太阳从东方升起是自然规律，这里用 rises，不跟着改成 rose。\n③D 里 who 就是作报告的人，后面接 will give 没问题。E 在介词 about 后表示“是否”，要用 whether，不用 if。选 A、D。',
+        '①A 问当时愿不愿意加入机器人社团，whether I would join 的顺序和时态都对。B 照搬了问句，要改成 where Mom put the spare keys。\n②C 说太阳从东方升起，常用一般现在时。the sun 是单数，要把 rise 改成 rises。\n③D 里 who 就是作报告的人，后面接 will give 没问题。E 在介词 about 后表示“是否”，要用 whether，不用 if。选 A、D。',
       pitfall_summary:
         '见到 who will 就以为是问句的顺序。试着把 who 换成 Tom，就能看出 who 本来就是主语。',
       core_understanding:

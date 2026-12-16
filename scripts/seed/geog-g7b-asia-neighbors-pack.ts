@@ -608,7 +608,7 @@ const QUESTIONS: Question[] = [
     topic_id: 'geog.neighbors-jp-sea-in-ru',
     role: 'confirm',
     question_type: 'fill_blank',
-    prompt: '东南亚位于亚洲与大洋洲、太平洋与印度洋之间，是重要的“十字路口”。马来半岛和苏门答腊岛之间的______海峡，是欧洲、非洲到东南亚、东亚各港口的最短航线必经之地，被日本称为“海上生命线”。',
+    prompt: '东南亚位于亚洲与大洋洲、太平洋与印度洋之间，是重要的“十字路口”。马来半岛和苏门答腊岛之间的______海峡，是欧洲、非洲经印度洋前往东亚许多港口的重要通道，被日本称为“海上生命线”。',
     accepted_answers: ['马六甲', '马六甲海峡', '馬六甲', '馬六甲海峽', 'Malacca', 'Strait of Malacca', 'Malacca Strait'],
     placeholder: '请填写海峡名称',
     misconception_hint: '别把白令海峡写在这里。白令海峡在亚洲与北美洲之间，不在东南亚。',

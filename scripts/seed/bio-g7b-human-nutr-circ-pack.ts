@@ -220,7 +220,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: '滴加碘液后，①号试管变蓝、②号试管不变蓝，证明唾液能将麦芽糖合成淀粉',
-        misconception: '以为碘液能检出麦芽糖，消化得越充分颜色越蓝。',
+        misconception: '知道淀粉遇碘会变蓝，却把唾液淀粉酶的作用方向记反了，以为加唾液会生成淀粉。',
       },
       {
         key: 'B',

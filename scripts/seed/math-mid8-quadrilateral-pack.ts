@@ -130,7 +130,7 @@ const TOPICS: Topic[] = [
           question:
             '在 $\\text{Rt}\\triangle ABC$ 中，$\\angle C = 90^\\circ$，斜边 $AB = 14\\text{ cm}$，点 $M$ 是斜边 $AB$ 的中点，中线 $CM$ 有多长？如果 $\\angle C = 80^\\circ$，还能用这个结论吗？',
           answer:
-            '当 $\\angle C = 90^\\circ$ 时，由“直角三角形斜边上的中线等于斜边的一半”得 $CM = \\frac{1}{2}AB = 7\\text{ cm}$；如果 $\\angle C = 80^\\circ$ 则不是直角三角形，不能使用该推论。',
+            '当 $\\angle C = 90^\\circ$ 时，由“直角三角形斜边上的中线等于斜边的一半”得 $CM = \\frac{1}{2}AB = 7\\text{ cm}$；如果 $\\angle C = 80^\\circ$，$AB$ 就不是直角所对的边，不能用该定理推出 $CM = \\frac{1}{2}AB$。',
         },
         {
           question:

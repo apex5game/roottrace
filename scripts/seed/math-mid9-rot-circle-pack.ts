@@ -392,7 +392,7 @@ const QUESTIONS: Question[] = [
     pitfall_summary:
       '选项 B 是非常隐蔽的计算陷阱：只有旋转角为 $60^\\circ$ 时才有 $AA\' = OA$；当旋转角为 $90^\\circ$ 时 $AA\' = \\sqrt{2}OA$，当旋转角为 $180^\\circ$ 时 $AA\' = 2OA$。',
     core_understanding:
-      '对应点到旋转中心距离相等（$OA = OA\'$）决定了 $\\triangle OAA\'$ 永远是顶角为旋转角 $\\alpha$ 的等腰三角形，一切对应点距离计算都归结为解这个等腰三角形。',
+      '点 $A$ 不与旋转中心 $O$ 重合时，$OA = OA\'$。若旋转角大于 $0^\\circ$ 且小于 $180^\\circ$，$\\triangle OAA\'$ 是等腰三角形。若旋转 $180^\\circ$，$O$ 就是 $AA\'$ 的中点。',
     extension_tip:
       '变式追问：在选项 B 中，如果将长为 $6\\text{ cm}$ 的线段 $OA$ 绕端点 $O$ 旋转 $120^\\circ$ 得到 $OA\'$，此时对应点之间的距离 $AA\'$ 是多少？（答案：顶角 $120^\\circ$ 的等腰三角形底边为腰长的 $\\sqrt{3}$ 倍，即 $6\\sqrt{3}\\text{ cm}$）',
     math_check: {
@@ -610,7 +610,7 @@ const QUESTIONS: Question[] = [
         key: 'D',
         label: '$17\\text{ cm}$',
         math_value: '17',
-        misconception: '没有利用切线垂直于过切点的半径列勾股定理，误将半径 $5\\text{ cm}$ 与切线长 $12\\text{ cm}$ 直接相加',
+        misconception: '用勾股定理求对了 $PA = 12\\text{ cm}$，却把周长算成了 $OA + PA = 5 + 12 = 17\\text{ cm}$。应算 $PA + PB = 24\\text{ cm}$。',
       },
     ],
     correct_option: 'B',

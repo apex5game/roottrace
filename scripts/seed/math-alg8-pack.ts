@@ -2,8 +2,8 @@ import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/sche
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 数学教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 数学教研扩充组（逐题确认）',
   date: '2026-12-08',
 };
 
@@ -179,7 +179,7 @@ const DEPENDENCIES: Dependency[] = [
     to: 'alg.rational-expr-eq',
     strength: 'soft',
     reason: '分式的基本性质（分子分母同乘除不等于零的整式）与分式约分直接由算术分数基本性质推广而来',
-    verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
+    verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
   },
 ];
 

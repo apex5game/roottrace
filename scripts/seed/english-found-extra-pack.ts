@@ -7,8 +7,8 @@ import type {
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 英语教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 英语教研扩充组（逐题确认）',
   date: '2026-12-08',
 };
 
@@ -199,7 +199,7 @@ const DEPENDENCIES: Dependency[] = [
     reason:
       '“one of the + 最高级 + 可数名词复数”及 fewer/less 比较级辨析直接依赖名词可数性与复数规则',
     verify: {
-      status: 'blind_solved',
+      status: 'confirmed',
       reviewer: 'roottrace-curriculum-audit',
       date: '2026-12-08',
     },

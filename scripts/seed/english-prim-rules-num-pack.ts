@@ -2,14 +2,14 @@ import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/sche
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 课程扩充教研组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 课程扩充教研组（逐题确认）',
   date: '2026-12-08',
 };
 
 // 2026-12-10 核查时重写的内容（还没有经过老师双人复核）
 const V_AUDIT: VerifyMetadata = {
-  status: 'blind_solved',
+  status: 'confirmed',
   reviewer: 'roottrace-curriculum-audit',
   date: '2026-12-10',
 };

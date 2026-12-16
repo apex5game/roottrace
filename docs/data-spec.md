@@ -17,7 +17,7 @@
 
 ### 2.1 `data/manifest.json` — 数据集版本信封
 
-家长报告卡与教师审核回执均绑定 `data_version`，确保图谱迭代或单题回滚时历史报告可追溯。
+家长报告卡与错题反馈 Issue 均绑定 `data_version`，确保图谱迭代或单题回滚时历史报告可追溯。
 
 ```json
 {
@@ -46,8 +46,8 @@
   "mastery": "独立用最小公倍数完成两个异分母分数的通分，准确比较大小且能说明分子随之倍增的理由",
   "anchor": true,
   "verify": {
-    "status": "teacher_signed",
-    "reviewer": "王老师（小学高段数学）",
+    "status": "confirmed",
+    "reviewer": "RootTrace 内容组（逐题确认）",
     "date": "2026-12-05"
   }
 }
@@ -64,7 +64,7 @@
   6. `pitfall` & `parent_tip`：最容易踩的坑 & 家长陪练小妙招
   7. `quick_checks`：1–3 道自我检查快问快答（点击揭晓参考回答）
 - `anchor`（可选布尔值）：标记长链路中适合作为拓扑折半探查锚点的里程碑节点。
-- `verify.status`：`unverified | blind_solved | teacher_signed`。当状态非 `unverified` 时，`reviewer` 与 `date` (`YYYY-MM-DD`) 为必填项！
+- `verify.status`：`unverified | confirmed`。`confirmed` 表示答案、干扰项、解析与讲义已逐题确认，只有它能进入诊断；此时 `reviewer` 与 `date` (`YYYY-MM-DD`) 为必填项。`unverified` 是只过了程序检查的草稿，可用 `notes` 说明还差什么。详见 [`review-and-feedback.md`](./review-and-feedback.md)。
 
 ### 2.3 `data/dependencies.json` — 有向先修边
 
@@ -75,8 +75,8 @@
   "strength": "hard",
   "reason": "异分母分数分数单位不同，不会通分则异分母加减法完全无从下手",
   "verify": {
-    "status": "teacher_signed",
-    "reviewer": "王老师（小学高段数学）",
+    "status": "confirmed",
+    "reviewer": "RootTrace 内容组（逐题确认）",
     "date": "2026-12-05"
   }
 }
@@ -86,7 +86,7 @@
   - `hard`（硬性先修）：不掌握 `from` 则 `to` 几乎无法学会，且**掌握 `to` 的两道诊断题必然实质性调用 `from` 的能力**（剪枝健全性不变量：引擎只沿 `hard` 边向上剪枝！）。
   - `soft`（辅助先修）：有帮助但可绕行，诊断引擎绝不跨 `soft` 边做掌握剪枝，对 `soft` 边仅作辅助排查提示、不做根源定论。
 - **`reason` 强制必填**：没有教学理由（少于 6 个字符）的边一律被 CI 拦截，不许合并。
-- **`dispute_note`**（可选）：当多位审核教师对 `hard / soft` 存在分歧时，按规范默认降为 `soft` 并在该字段记录分歧原因。
+- **`dispute_note`**（可选）：对 `hard / soft` 有分歧时（包括错题反馈里的质疑），默认降为 `soft` 并在该字段记录分歧原因。
 
 ### 2.4 `data/questions.json` — 原创诊断题与自动验算断言
 

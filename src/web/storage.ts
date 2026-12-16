@@ -2,9 +2,10 @@ import type { DiagnosticReport, DiagnosticSession } from '../engine/index.ts';
 
 const ACTIVE_SESSION_KEY = 'roottrace.active_session.v1';
 const SAVED_REPORTS_KEY = 'roottrace.saved_reports.v1';
-const WORKBENCH_STATE_KEY = 'roottrace.workbench_draft.v1';
 const QUESTION_EXPOSURE_KEY = 'roottrace.question_exposure.v1';
 const REMEDIATION_PROGRESS_KEY = 'roottrace.remediation_progress.v1';
+/** Drafts of the old teacher review page (removed); still wiped by "clear all local data". */
+const LEGACY_WORKBENCH_STATE_KEY = 'roottrace.workbench_draft.v1';
 const MAX_SAVED_REPORTS = 20;
 
 export function loadActiveSession(): DiagnosticSession | null {
@@ -154,7 +155,7 @@ export function clearAllLocalData(): void {
   try {
     window.localStorage.removeItem(ACTIVE_SESSION_KEY);
     window.localStorage.removeItem(SAVED_REPORTS_KEY);
-    window.localStorage.removeItem(WORKBENCH_STATE_KEY);
+    window.localStorage.removeItem(LEGACY_WORKBENCH_STATE_KEY);
     window.localStorage.removeItem(QUESTION_EXPOSURE_KEY);
     window.localStorage.removeItem(REMEDIATION_PROGRESS_KEY);
   } catch {
@@ -212,57 +213,4 @@ export function parseImportedReportJson(rawText: string): ImportedReport {
     remediationProgress:
       progress && typeof progress === 'object' ? (progress as RemediationProgress) : undefined,
   };
-}
-
-export interface WorkbenchStorageState {
-  reviewerName: string;
-  reviewerRole: string;
-  solvedAnswers: Record<
-    string,
-    {
-      rawAnswer: string;
-      matchedPreset: boolean;
-      verdict: 'approve' | 'flag';
-      comment: string;
-    }
-  >;
-  edgeReviews: Record<
-    string,
-    {
-      verdict: 'approve' | 'suggest_soft' | 'dispute';
-      comment: string;
-    }
-  >;
-  topicReviews: Record<
-    string,
-    {
-      verdict: 'approve' | 'revise';
-      comment: string;
-    }
-  >;
-}
-
-export function loadWorkbenchState(): WorkbenchStorageState {
-  const empty: WorkbenchStorageState = {
-    reviewerName: '',
-    reviewerRole: '',
-    solvedAnswers: {},
-    edgeReviews: {},
-    topicReviews: {},
-  };
-  try {
-    const raw = window.localStorage.getItem(WORKBENCH_STATE_KEY);
-    if (!raw) return empty;
-    return { ...empty, ...(JSON.parse(raw) as Partial<WorkbenchStorageState>) };
-  } catch {
-    return empty;
-  }
-}
-
-export function saveWorkbenchState(state: WorkbenchStorageState): void {
-  try {
-    window.localStorage.setItem(WORKBENCH_STATE_KEY, JSON.stringify(state));
-  } catch {
-    // Ignore
-  }
 }

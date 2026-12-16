@@ -35,26 +35,45 @@ function splitMathSegments(input: string): Segment[] {
   return segments;
 }
 
+/** `**bold**` markers outside formulas; only honoured when they pair up, else shown as typed. */
+function countBoldMarkers(segments: Segment[]): number {
+  return segments
+    .filter((seg) => seg.kind === 'text')
+    .reduce((n, seg) => n + (seg.value.match(/\*\*/g) ?? []).length, 0);
+}
+
 export const MathText: React.FC<MathTextProps> = ({ text, className }) => {
   const rendered = useMemo(() => {
     const segments = splitMathSegments(text);
-    return segments.map((seg, i) => {
+    const useBold = countBoldMarkers(segments) % 2 === 0;
+    let bold = false;
+    const out: React.ReactNode[] = [];
+    const push = (node: React.ReactNode, key: string) => {
+      out.push(bold ? <strong key={key}>{node}</strong> : <React.Fragment key={key}>{node}</React.Fragment>);
+    };
+    segments.forEach((seg, i) => {
       if (seg.kind === 'text') {
-        return <React.Fragment key={i}>{seg.value}</React.Fragment>;
+        const parts = useBold ? seg.value.split('**') : [seg.value];
+        parts.forEach((part, j) => {
+          if (j > 0) bold = !bold;
+          if (part) push(part, `${i}-${j}`);
+        });
+        return;
       }
       const html = katex.renderToString(seg.value, {
         displayMode: seg.kind === 'block-math',
         throwOnError: false,
         strict: 'ignore',
       });
-      return (
+      push(
         <span
-          key={i}
           className={seg.kind === 'block-math' ? 'my-2 block overflow-x-auto' : 'mx-0.5 inline-block align-middle'}
           dangerouslySetInnerHTML={{ __html: html }}
-        />
+        />,
+        `${i}`,
       );
     });
+    return out;
   }, [text]);
 
   return <span className={className}>{rendered}</span>;

@@ -8,7 +8,7 @@ const PAGES: { name: string; open?: RegExp }[] = [
   { name: 'home' },
   { name: 'study center', open: /学讲义/ },
   { name: 'knowledge map', open: /知识关系地图/ },
-  { name: 'teacher workbench', open: /老师审题入口/ },
+  { name: 'feedback page', open: /错题反馈/ },
 ];
 
 for (const { name, open } of PAGES) {

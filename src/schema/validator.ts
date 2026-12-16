@@ -42,8 +42,7 @@ export interface ValidationIssue {
 
 export interface StatusBreakdown {
   unverified: number;
-  blind_solved: number;
-  teacher_signed: number;
+  confirmed: number;
   total: number;
 }
 
@@ -65,7 +64,7 @@ export interface DatasetValidationResult {
 }
 
 function emptyBreakdown(): StatusBreakdown {
-  return { unverified: 0, blind_solved: 0, teacher_signed: 0, total: 0 };
+  return { unverified: 0, confirmed: 0, total: 0 };
 }
 
 function countStatuses<T extends { verify: { status: VerifyStatus } }>(

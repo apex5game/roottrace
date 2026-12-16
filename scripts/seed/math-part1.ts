@@ -1,8 +1,8 @@
 import type { Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 教研初审组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 教研初审组（逐题确认）',
   date: '2026-12-05',
 };
 

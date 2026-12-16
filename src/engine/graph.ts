@@ -14,7 +14,6 @@ export interface TopicQuestionPair {
 }
 
 export interface IndexedGraph {
-  readonly strictSignedOnly: boolean;
   readonly topics: ReadonlyMap<string, Topic>;
   readonly incomingHard: ReadonlyMap<string, Dependency[]>;
   readonly incomingSoft: ReadonlyMap<string, Dependency[]>;
@@ -23,19 +22,16 @@ export interface IndexedGraph {
   readonly questionsByTopic: ReadonlyMap<string, TopicQuestionPair>;
 }
 
-export function isVerifyEligible(status: VerifyStatus, strictSignedOnly: boolean): boolean {
-  if (status === 'unverified') return false;
-  if (strictSignedOnly) return status === 'teacher_signed';
-  return status === 'teacher_signed' || status === 'blind_solved';
+export function isVerifyEligible(status: VerifyStatus): boolean {
+  return status === 'confirmed';
 }
 
 export function buildIndexedGraph(
   dataset: RootTraceDataset,
-  strictSignedOnly: boolean = false,
 ): IndexedGraph {
   const rawQuestionsByTopic = new Map<string, Question[]>();
   for (const q of dataset.questions) {
-    if (!isVerifyEligible(q.verify.status, strictSignedOnly)) continue;
+    if (!isVerifyEligible(q.verify.status)) continue;
     const list = rawQuestionsByTopic.get(q.topic_id) ?? [];
     list.push(q);
     rawQuestionsByTopic.set(q.topic_id, list);
@@ -45,7 +41,7 @@ export function buildIndexedGraph(
   const questionsByTopic = new Map<string, TopicQuestionPair>();
 
   for (const t of dataset.topics) {
-    if (!isVerifyEligible(t.verify.status, strictSignedOnly)) continue;
+    if (!isVerifyEligible(t.verify.status)) continue;
     const qs = rawQuestionsByTopic.get(t.id) ?? [];
     const primary = qs.find((q) => q.role === 'primary');
     const confirm = qs.find((q) => q.role === 'confirm');
@@ -68,7 +64,7 @@ export function buildIndexedGraph(
   }
 
   for (const dep of dataset.dependencies) {
-    if (!isVerifyEligible(dep.verify.status, strictSignedOnly)) continue;
+    if (!isVerifyEligible(dep.verify.status)) continue;
     if (!topics.has(dep.from) || !topics.has(dep.to)) continue;
     if (dep.strength === 'hard') {
       incomingHard.get(dep.to)!.push(dep);
@@ -92,7 +88,6 @@ export function buildIndexedGraph(
   for (const list of incomingSoft.values()) sortDeps(list);
 
   return {
-    strictSignedOnly,
     topics,
     incomingHard,
     incomingSoft,

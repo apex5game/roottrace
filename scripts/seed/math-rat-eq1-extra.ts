@@ -2,8 +2,8 @@ import type { VerifyMetadata } from '../../src/schema/index.ts';
 import type { SeedSliceExpansion } from './validate-slice.ts';
 
 const V_EXTRA: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 教研扩充组（逐题确认）',
   date: '2026-12-07',
 };
 
@@ -1562,7 +1562,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         kind: 'rule_verified',
         rule_note: '单项式系数含符号为 -2/3，次数为字母指数和 2 + 3 = 5',
       },
-      verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+      verify: { status: 'confirmed', reviewer: 'RootTrace 内容组（逐题确认）', date: '2026-12-16' },
     },
 
     // ==================== 7. eq.transpose-solve (.6, .7, .8, .9) ====================

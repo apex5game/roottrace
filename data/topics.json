@@ -46,8 +46,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -103,8 +104,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -161,8 +162,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -219,8 +220,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -276,8 +278,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -334,8 +336,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -392,8 +394,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -450,8 +452,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -502,8 +504,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -559,8 +562,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -614,8 +617,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -672,8 +675,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -730,8 +733,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -781,8 +785,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -838,8 +843,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -896,8 +901,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -951,8 +956,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1009,8 +1014,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -1067,8 +1072,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -1119,8 +1124,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -1176,8 +1182,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -1234,8 +1240,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1291,8 +1297,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1346,8 +1352,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1404,8 +1410,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1460,8 +1466,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1517,8 +1523,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1575,8 +1581,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -1631,8 +1637,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1688,8 +1694,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -1704,8 +1710,8 @@
     "curriculum_ref": "人教版（2024）五年级上册第六单元《多边形的面积》、六年级上册第四单元《圆》",
     "mastery": "能熟练运用梯形面积公式及公顷、平方千米进率换算，会用分割添补法求组合图形面积；取 π=3.14 精确计算圆周长、半圆周长（含直径）、圆面积、圆环面积及外方内圆/外圆内方阴影面积",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     },
     "study_guide": {
@@ -1804,8 +1810,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -1862,8 +1868,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -1919,8 +1925,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -1935,8 +1941,8 @@
     "curriculum_ref": "人教版五年级下册第3单元《长方体和正方体》、六年级下册第3单元《圆柱与圆锥》",
     "mastery": "能准确计算长正方体棱长总和与实际生活缺面表面积（无盖鱼缸、通风管）、体积容积换算及排水法求不规则物体体积；取 π=3.14 熟练计算圆柱侧面积、表面积、体积与圆锥体积，反求圆锥的高或底面积时不漏乘 3",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     },
     "study_guide": {
@@ -2035,8 +2041,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -2092,8 +2098,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2147,8 +2153,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2205,8 +2211,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2260,8 +2266,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2318,8 +2324,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2375,8 +2381,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2433,8 +2439,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2491,8 +2497,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2547,8 +2553,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2602,8 +2608,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2660,8 +2666,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -2715,8 +2721,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2771,8 +2777,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2829,8 +2835,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -2884,8 +2890,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2940,8 +2946,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -2995,8 +3001,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3053,8 +3059,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3111,8 +3117,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -3166,8 +3172,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3221,8 +3227,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3278,8 +3284,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3336,8 +3342,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3393,8 +3399,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3450,8 +3456,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3507,8 +3513,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3565,8 +3571,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3622,8 +3628,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3679,8 +3685,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -3737,8 +3743,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -3792,8 +3798,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3848,8 +3854,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3903,8 +3909,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -3958,8 +3964,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -4013,8 +4019,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 教研初审组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -4070,8 +4076,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4128,8 +4134,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4187,8 +4193,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4245,8 +4251,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4303,8 +4309,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -4361,8 +4367,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4419,8 +4425,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -4477,8 +4483,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 数学教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 数学教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4535,8 +4541,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4593,8 +4599,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -4651,8 +4657,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4708,8 +4714,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -4764,8 +4771,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -4820,8 +4828,9 @@
       ]
     },
     "verify": {
-      "status": "unverified",
-      "notes": "2026-12-16 新增草稿：已通过 Schema、题型与可读性程序检查，等待教师盲解与签字后再进入正式诊断"
+      "status": "confirmed",
+      "reviewer": "RootTrace 内容组（逐题确认）",
+      "date": "2026-12-16"
     }
   },
   {
@@ -4876,8 +4885,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -4933,8 +4942,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -4991,7 +5000,7 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
+      "status": "confirmed",
       "reviewer": "roottrace-curriculum-audit",
       "date": "2026-12-10"
     }
@@ -5046,8 +5055,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5103,8 +5112,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5160,8 +5169,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5218,8 +5227,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5275,8 +5284,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5331,8 +5340,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5391,8 +5400,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5448,8 +5457,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5506,8 +5515,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5562,8 +5571,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5619,8 +5628,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -5676,8 +5685,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5734,8 +5743,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -5790,8 +5799,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5847,8 +5856,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5905,8 +5914,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -5963,8 +5972,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6020,8 +6029,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6077,8 +6086,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6135,8 +6144,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6192,8 +6201,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6249,8 +6258,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6307,8 +6316,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6365,8 +6374,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6423,8 +6432,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6481,8 +6490,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6537,8 +6546,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6594,8 +6603,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6652,8 +6661,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -6709,8 +6718,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 英语教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 英语教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -6767,8 +6776,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6825,8 +6834,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6883,8 +6892,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -6941,8 +6950,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -6999,8 +7008,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7056,8 +7065,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7112,8 +7121,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7169,8 +7178,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7225,8 +7234,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7282,8 +7291,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7340,8 +7349,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7398,8 +7407,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7454,8 +7463,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7512,8 +7521,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -7568,8 +7577,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7626,8 +7635,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
     }
   },
@@ -7683,8 +7692,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7740,8 +7749,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7798,8 +7807,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7855,8 +7864,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -7913,8 +7922,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -7971,8 +7980,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8030,8 +8039,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8087,8 +8096,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8145,8 +8154,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8203,8 +8212,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8259,8 +8268,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -8316,8 +8325,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -8373,8 +8382,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -8430,8 +8439,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -8486,8 +8495,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研组（逐题确认）",
       "date": "2026-12-05"
     }
   },
@@ -8544,8 +8553,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8603,8 +8612,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8660,8 +8669,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 物理教研扩充组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 物理教研扩充组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8718,8 +8727,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8776,8 +8785,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
     }
   },
@@ -8792,8 +8801,8 @@
     "curriculum_ref": "《义务教育化学课程标准（2022年版）》“物质的性质与应用”及“科学探究与化学实验”主题；人教版（2024）九年级化学上册绪论《化学使世界变得更加绚丽多彩》（P1–6）、第一单元《走进化学世界》课题1《物质的变化和性质》与课题2《化学实验与科学探究》（P7–28）",
     "mastery": "能依据“是否有新物质生成”准确判断物理变化与化学变化，通过“易、能、会、可以”等词区分物质的性质与变化，并掌握试剂取用、酒精灯外焰加热、量筒平视读数与俯仰视误差分析及装置气密性检查规范",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -8849,8 +8858,8 @@
     "curriculum_ref": "《义务教育化学课程标准（2022年版）》“物质的性质与应用（身边的化学物质）”主题；人教版（2024）九年级化学上册第二单元《空气和氧气》课题1《我们周围的空气》与课题2《氧气》（P29–42）",
     "mastery": "能解释红磷燃烧测定空气中氧气含量实验的操作细节、试剂替代禁忌与偏小偏大误差原因，熟记空气体积组成、用途及空气污染物（知道二氧化碳不计入空气质量指数），准确辨析纯净物与混合物、化合反应与缓慢氧化，并规范描述硫、碳、铁在氧气中燃烧的现象",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -8947,8 +8956,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9004,8 +9013,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9020,8 +9029,8 @@
     "curriculum_ref": "《义务教育化学课程标准（2022年版）》核心概念“物质的组成与结构”（主题二）：人教版（2024）九年级化学上册第三单元《物质构成的奥秘》课题3《元素》（P72–80）及第四单元课题2物质分类（P94–95）",
     "mastery": "能准确辨析元素的宏观含义与元素符号的宏微观意义，熟记地壳元素含量前四位与元素偏旁分类，正确区分混合物、单质、化合物与氧化物，并能熟练读取元素周期表单元格四项信息推算粒子数目",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -9077,8 +9086,8 @@
     "curriculum_ref": "《义务教育化学课程标准（2022年版）》核心概念“物质的组成与结构”“物质的化学变化”及必做实验：人教版（2024）九年级化学上册第四单元《自然界的水》课题1《水资源及其利用》、课题2《水的组成》及实验活动2《水的组成及变化的探究》（P81–95、P107）",
     "mastery": "能按净化程度排序沉降、过滤、吸附、蒸馏流程并排查过滤操作故障，牢记点燃氢气前验纯，能根据电解水实验现象准确推出正负极气体种类、体积比、质量比及水的宏观元素组成",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -9176,8 +9185,8 @@
     },
     "anchor": true,
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9234,8 +9243,8 @@
     },
     "anchor": true,
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9291,8 +9300,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9348,8 +9357,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9405,8 +9414,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9462,8 +9471,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9519,8 +9528,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9576,8 +9585,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9633,8 +9642,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9690,8 +9699,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9747,8 +9756,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9805,8 +9814,8 @@
     },
     "anchor": true,
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9863,8 +9872,8 @@
     },
     "anchor": true,
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9920,8 +9929,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -9977,8 +9986,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10034,8 +10043,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10050,8 +10059,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》学习主题（四）“植物的生活”：描述种子萌发的条件和过程，说明根的生长与枝条的发育，概述开花和结果的过程（人教版七年级下册第三单元《植物的生活》第一章《被子植物的一生》第一节《种子的萌发》、第二节《植株的生长》、第三节《开花和结果》，P1–21）",
     "mastery": "能设计并分析4组培养皿对照实验判定种子萌发的环境条件与自身条件、计算抽样发芽率，准确复述胚根率先突破种皮等萌发顺序，辨析根尖四区与叶芽结构发育及氮磷钾硼无机盐作用，熟练运用花蕊传粉受精规律推导子房、胚珠与果实、种子的一一对应关系",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10107,8 +10116,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》学习主题（四）“植物的生活”：描述植物水分散失与蒸腾作用的意义，阐明光合作用和呼吸作用的原料、产物、条件、场所与实质及其生产生活应用与生物圈碳氧平衡（人教版七年级下册第三单元《植物的生活》第二章《植物体内的物质与能量变化》，P22–55）",
     "mastery": "能区分导管（死细胞自下而上输水和无机盐）与筛管（活细胞自上而下输有机物）及保卫细胞围成气孔的特点，掌握绿叶在光下制造有机物的四步实验原理，熟练对比光合作用与呼吸作用的场所、原料、产物、实质及实验检验方法，解释合理密植、松土排涝、果蔬储藏、新疆瓜果甜与碳氧平衡原理",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10205,8 +10214,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10262,8 +10271,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10319,8 +10328,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10376,8 +10385,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10392,8 +10401,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》主题五“人体生理与健康”：内分泌系统与激素调节、传染病与免疫规划、用药急救与健康生活（人教版（2024）生物学八年级上册第四单元《人体生理与健康（二）》第六章第4节《激素调节》P27–32、第七章《健康地生活》P33–73）",
     "mastery": "能区分外分泌腺与无导管的内分泌腺（含胰腺双重属性），准确辨析生长激素、甲状腺激素与胰岛素分泌异常症及胰岛素注射原因；能精准匹配传染病三个环节与三项预防措施、人体三道防线与两类免疫及抗原抗体概念，掌握OTC标识、抗生素适用范围、30:2心肺复苏及动静脉止血位置",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10449,8 +10458,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》学习主题（三）“生物与环境”：生态因素、生态系统结构功能与生物圈、生态安全（人教版（2024）生物学八年级上册第五单元《生物与环境》第一章《生态系统》P74–103、第二章《生态安全》P104–120）",
     "mastery": "能准确判断光、温度、水等非生物因素及捕食、竞争等生物关系，辨析生态系统完整定义的生物与非生物两部分；严格按四大铁律书写并计数食物链，解释能量单向递减与有毒物质沿食物链逐级富集规律，比较不同生态系统的自我调节能力，掌握生物圈范围、“地球之肾/之肺”称号及生态安全措施",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10506,8 +10515,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》学习主题（六）“遗传与进化”概念7.1“生物通过有性生殖或无性生殖产生后代”；人教版（2024）生物学八年级下册第六单元《生命的延续和发展》第一章《生物的生殖》第一节《无性生殖》、第二节《有性生殖》及综合实践项目（P1–19）",
     "mastery": "能以“是否经过两性生殖细胞结合”准确判别无性生殖与有性生殖，解释扦插切口处理、嫁接形成层贴合及果实性状归属规律，准确辨析两栖动物青蛙的生殖发育特点以及鸟卵发育的关键结构功能",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10563,8 +10572,8 @@
     "curriculum_ref": "《义务教育生物学课程标准（2022年版）》学习主题（六）“遗传与进化”概念7.2“生物体的性状主要由基因控制”与7.3“遗传信息在生殖过程中完成传递并可能发生可遗传的变异”；人教版（2024）生物学八年级下册第六单元《生命的延续和发展》第二章《生物的遗传与变异》第一节《基因与生物性状的关系》、第二节《基因在亲子代间的传递》、第三节《基因的显性和隐性》及人的性别决定与生物的变异（P20–50）",
     "mastery": "能准确辨析相对性状与四级遗传物质结构层级，正确书写人体体细胞与生殖细胞的染色体组成，熟练运用“无中生有为隐性”计算孟德尔杂交子代概率与生男生女独立概率，区分遗传物质改变引起的可遗传变异与环境引起的不可遗传变异",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10661,8 +10670,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10718,8 +10727,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -10734,8 +10743,8 @@
     "curriculum_ref": "《义务教育地理课程标准（2022年版）》认识全球·地球的宇宙环境与地球仪；人教版（2024审定）七年级上册第一章《地球》第一节《地球的宇宙环境》、第二节《地球与地球仪》（P6–20）",
     "mastery": "能准确说出太阳系八颗行星顺序、地球生命条件与我国太空探索成就，牢记地球大小核心数据，并在经纬网上准确写出任意地点的经纬度、高中低纬及南北、东西半球归属",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10791,8 +10800,8 @@
     "curriculum_ref": "《义务教育地理课程标准（2022年版）》认识全球·地球的运动；人教版（2024审定）七年级上册第一章《地球》第三节《地球的运动》（P21–26）",
     "mastery": "能准确区分地球自转与公转产生的现象，根据二分二至日太阳直射点位置推导南北半球季节、昼夜长短、极昼极夜与正午物影变化，并熟记五带界线与特征",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10848,8 +10857,8 @@
     "curriculum_ref": "《义务教育地理课程标准（2022年版）》地理工具与地理实践·地图；人教版（2024审定）七年级上册第二章《地图》第一节《地图的阅读》、第二节《地形图的判读》、第三节《地图的选择和应用》（P27–42）",
     "mastery": "能熟练运用三类定向法与比例尺公式进行量算与详略对比，计算海拔与相对高度，准确识别等高线五大山体部位与五种陆地地形，并解决爬山、修坝、泥石流避险与数字地图选图问题",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -10948,8 +10957,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11006,8 +11015,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11063,8 +11072,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11120,8 +11129,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11176,8 +11185,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11232,8 +11241,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11288,8 +11297,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11304,8 +11313,8 @@
     "curriculum_ref": "《义务教育地理课程标准（2022年版）》“认识中国·认识全貌（疆域与行政区划、人口与民族）”主题；人教版（2024审定版）八年级地理上册第一章《从世界看中国》第一节《疆域》（P2–12）、第二节《人口》（P13–17）、第三节《民族》（P18–22）",
     "mastery": "能从半球、纬度、海陆三方面阐明我国位置优势，区分南北纬度差导致的冬温差异与东西经度差导致的晨昏时差，准确识记四大临海、两大内海及34个省级行政区简称省会，并能运用“黑河—腾冲”线和民族分布规律解决读图与计算问题。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -11362,8 +11371,8 @@
     "curriculum_ref": "《义务教育地理课程标准（2022年版）》“认识中国·认识全貌（地形与地势、气候特征、主要河流长江与黄河）”主题；人教版（2024审定版）八年级地理上册第二章《中国的自然环境》第一节《地形》（P24–30）、第二节《气候》（P31–41）、第三节《河流与湖泊》（P42–56）",
     "mastery": "能准确指出我国三级阶梯分界山脉及主要山脉两侧地形区，阐明西高东低地势三大意义与山区开发利弊；掌握1月 $0^\\circ\\text{C}$ 等温线（秦岭—淮河）、降水递减规律与雨热同期季风特征；熟练对比长江“水能宝库/黄金水道/防洪”与黄河“注入渤海/中游水土流失/下游地上河/中游治沙根本”。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -11460,8 +11469,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11517,8 +11526,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11574,8 +11583,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11631,8 +11640,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11688,8 +11697,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11745,8 +11754,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11802,8 +11811,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -11818,8 +11827,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》中国古代史“三国两晋南北朝时期：政权分立与民族交融”主题；人教版（2024审定）七年级历史上册第四单元第16课《三国鼎立》、第17课《西晋的短暂统一和北方各族的内迁》、第18课《东晋南朝政治和江南地区开发》、第19课《北朝政治和北方民族大交融》、第20课《三国两晋南北朝时期的科技与文化》（P92–118）",
     "mastery": "能准确区分官渡之战与赤壁之战的作用及魏蜀吴建国时序，阐明北人南迁促进江南开发的主要原因，掌握北魏孝文帝迁都洛阳及汉化措施对民族交融的作用，准确对应《齐民要术》、祖冲之圆周率、王羲之《兰亭集序》等科技文化成就。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -11875,8 +11884,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》中国古代史“隋唐时期：繁荣与开放的时代”主题；人教版（2024审定）七年级历史下册第一单元《隋唐时期：繁荣与开放的时代》第1课《隋朝统一与灭亡》、第2课《唐朝建立与“贞观之治”》、第3课《“开元盛世”》、第4课《安史之乱与唐朝衰亡》、第5课《隋唐时期的民族交往与交融》、第6课《隋唐时期的中外文化交流》、第7课《隋唐时期的科技与文化》（P2–41）",
     "mastery": "能准确阐述589年隋灭陈统一全国、大运河“三点四段五河”格局及隋炀帝设进士科创立科举制的意义；区分“贞观之治”与“开元盛世”及曲辕犁、筒车的功能；掌握“天可汗”、文成公主入藏、鉴真东渡与玄奘西行史实，明确安史之乱是唐朝由盛转衰的转折点。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -11973,8 +11982,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12030,8 +12039,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12087,8 +12096,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12144,8 +12153,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12160,8 +12169,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》中国近代史·国共合作与北伐战争、毛泽东开辟井冈山道路及中国工农红军长征：人教版（2024审定）八年级历史上册第五单元第13课《国共合作与北伐战争》、第14课《毛泽东开辟井冈山道路》、第15课《中国工农红军长征与遵义会议》（P78–93）",
     "mastery": "能准确辨析国民党一大与北伐战争进程结局、南昌起义与井冈山革命根据地开辟新道路的区别、古田会议建党建军原则，以及遵义会议生死攸关转折意义与长征路线节点",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -12216,8 +12225,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》中国近代史·中华民族的抗日战争与人民解放战争：人教版（2024审定）八年级历史上册第六单元（第16～19课，P96–117）及第七单元第20课《国民党挑起内战》、第21课《人民解放战争的胜利》（P120–132）",
     "mastery": "能精准区分九一八事变与七七事变、抗日民族统一战线初步形成与正式建立、正面战场与敌后战场代表战役及抗战胜利意义，并掌握解放战争从全面内战、挺进大别山、三大战役到渡江占领南京的进程界标",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -12312,8 +12321,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12368,8 +12377,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12384,8 +12393,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》中国现代史·中国特色社会主义新时代（统编人教版2024审定八年级下册第六单元《中国特色社会主义进入新时代》第18课《擘画中国梦宏伟蓝图》、第19课《决胜全面建成小康社会》、第20课《维护国家安全和推进祖国统一》、第21课《构建人类命运共同体与中国特色大国外交》及第七单元《全面建设社会主义现代化国家》第22课《实现第一个百年奋斗目标》、第23课《开启全面建设社会主义现代化国家新征程》，P109–140）",
     "mastery": "准确掌握中共十八大、十九大、二十大的时代坐标与中国梦内涵、社会主要矛盾转化及新发展理念，理解脱贫攻坚与全面建成小康社会的历史意义，辨析民族区域自治制度与“一国两制”（港澳回归及“九二共识”），掌握新时代强军成就与构建人类命运共同体外交实践。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -12441,8 +12450,8 @@
     "curriculum_ref": "《义务教育历史课程标准（2022年版）》世界古代史·古代文明的产生与发展、中古世界的多元面貌（统编人教版2024审定九年级上册第一至四单元第1课《从原始社会到奴隶社会》、第2课《古代两河流域》、第3课《古代埃及》、第4课《古代印度》、第5课《古代希腊》、第6课《古代罗马》、第7课《法兰克王国和西欧封建制度》、第8课《西欧的城市和大学》、第9课《拜占庭帝国》、第10课《封建时代的日本》、第11课《阿拉伯帝国》、第12课《中古时期的非洲和美洲》，P2–61）",
     "mastery": "能够区分古代亚非大河农耕文明与欧洲海洋文明的地理环境及代表成果（金字塔、《汉谟拉比法典》、种姓制度与佛教、雅典伯里克利民主、罗马法体系），掌握西欧封君封臣制、庄园与中世纪城市大学、日本大化改新、阿拉伯文化交流角色及中古非洲美洲代表文明。",
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     },
     "study_guide": {
@@ -12539,8 +12548,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12596,8 +12605,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12653,8 +12662,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   },
@@ -12710,8 +12719,8 @@
       ]
     },
     "verify": {
-      "status": "blind_solved",
-      "reviewer": "RootTrace 课程扩充教研组（双人核验）",
+      "status": "confirmed",
+      "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
     }
   }

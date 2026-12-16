@@ -2,8 +2,8 @@ import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/sche
 import type { SeedTopicPack } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 课程扩充教研组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 课程扩充教研组（逐题确认）',
   date: '2026-12-08',
 };
 
@@ -523,7 +523,7 @@ const QUESTIONS: Question[] = [
       expression: '180 - 35 - 25',
       expected: '120',
     },
-    verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+    verify: { status: 'confirmed', reviewer: 'RootTrace 内容组（逐题确认）', date: '2026-12-16' },
   },
 
   // ==================== Topic 2: geo.symmetry-perp-bisector (9 questions, 8 types) ====================

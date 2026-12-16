@@ -444,44 +444,46 @@ export const VERIFY_STATUS_META: Record<
   VerifyStatus,
   { label: string; shortLabel: string; badgeClass: string; dotColor: string }
 > = {
-  teacher_signed: {
-    label: '一线老师已审定把关',
-    shortLabel: '老师已把关',
+  confirmed: {
+    label: '答案与解析已逐题确认',
+    shortLabel: '已确认',
     badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-300',
     dotColor: '#059669',
   },
-  blind_solved: {
-    label: '答案与解析已双人核验',
-    shortLabel: '已核验题目',
-    badgeClass: 'bg-sky-50 text-sky-800 border-sky-300',
-    dotColor: '#0284c7',
-  },
   unverified: {
-    label: '编写整理中（暂不用于测试）',
+    label: '编写整理中（逐题确认后才用于测试）',
     shortLabel: '整理中',
     badgeClass: 'bg-slate-100 text-slate-600 border-slate-300',
     dotColor: '#94a3b8',
   },
 };
 
-export function buildQuestionFeedbackIssueUrl(questionId: string, dataVersion: string): string {
-  const title = encodeURIComponent(`[题目反馈] ${questionId} (v${dataVersion})`);
-  const body = encodeURIComponent(
-    `### 题目编号\n\`${questionId}\`（版本：\`v${dataVersion}\`）\n\n### 反馈类型\n- [ ] 题干表述不够好懂\n- [ ] 图形或公式显示问题\n- [ ] 答案或解析建议优化\n\n### 具体说明\n（请勿填写任何孩子的姓名、学校等个人信息）\n`,
-  );
-  return `${REPO_GITHUB_URL}/issues/new?title=${title}&body=${body}`;
+const NO_PERSONAL_INFO = '（请不要填写孩子的姓名、学校等个人信息）';
+
+function issueUrl(title: string, body: string): string {
+  return `${REPO_GITHUB_URL}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
-export function buildReviewReceiptIssueUrl(
-  batchTitle: string,
-  reviewerName: string,
-  markdownSummary: string,
-): string {
-  const title = encodeURIComponent(`[教师审题回执] ${batchTitle} — ${reviewerName || '热心老师'}`);
-  const trimmedBody =
-    markdownSummary.length > 1800
-      ? `${markdownSummary.slice(0, 1800)}\n\n...（完整内容请粘贴下方复制的审题记录）`
-      : markdownSummary;
-  const body = encodeURIComponent(trimmedBody);
-  return `${REPO_GITHUB_URL}/issues/new?title=${title}&body=${body}`;
+/** 错题反馈 for one question: opens a pre-filled GitHub issue. */
+export function buildQuestionFeedbackIssueUrl(questionId: string, dataVersion: string): string {
+  return issueUrl(
+    `[错题反馈] ${questionId} (v${dataVersion})`,
+    `### 题目编号\n\`${questionId}\`（版本：\`v${dataVersion}\`）\n\n### 哪里不对\n- [ ] 答案错了\n- [ ] 解析有错或讲不通\n- [ ] 题干有歧义、看不懂\n- [ ] 图形或公式显示有问题\n\n### 具体说明\n${NO_PERSONAL_INFO}\n`,
+  );
+}
+
+/** 错题反馈 for a lesson: its study guide or its prerequisite links. */
+export function buildTopicFeedbackIssueUrl(topicId: string, topicName: string, dataVersion: string): string {
+  return issueUrl(
+    `[讲义反馈] ${topicName}（${topicId}，v${dataVersion}）`,
+    `### 知识点\n${topicName}（\`${topicId}\`，版本：\`v${dataVersion}\`）\n\n### 哪里不对\n- [ ] 讲义内容有错或讲不通\n- [ ] 前置基础连线不合理\n- [ ] 年级或教材出处不对\n\n### 具体说明\n${NO_PERSONAL_INFO}\n`,
+  );
+}
+
+/** Any other problem or suggestion. */
+export function buildGeneralFeedbackIssueUrl(dataVersion: string): string {
+  return issueUrl(
+    `[反馈] (v${dataVersion})`,
+    `### 想反馈什么\n\n### 具体说明\n${NO_PERSONAL_INFO}\n`,
+  );
 }

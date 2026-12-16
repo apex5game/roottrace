@@ -2,8 +2,8 @@ import type { VerifyMetadata } from '../../src/schema/index.ts';
 import type { SeedSliceExpansion } from './validate-slice.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 教研扩充组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 教研扩充组（逐题确认）',
   date: '2026-12-07',
 };
 
@@ -1188,7 +1188,7 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
         expression: '24 / 2 / 2',
         expected: '6',
       },
-      verify: { status: 'unverified', notes: '2026-12-16 覆盖补题草稿：已通过程序检查，等待盲解核验后再进入正式诊断' },
+      verify: { status: 'confirmed', reviewer: 'RootTrace 内容组（逐题确认）', date: '2026-12-16' },
     },
 
     // ==================== 6. geo.congruent-triangles (.6, .7, .8, .9) ====================

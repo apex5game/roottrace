@@ -4,6 +4,7 @@ import {
   AlertTriangle,
   CheckCircle2,
   Compass,
+  ExternalLink,
   HelpCircle,
   Lightbulb,
   ListChecks,
@@ -14,7 +15,7 @@ import {
 import type { Question } from '../../schema/index.ts';
 import { formatCorrectAnswer } from '../../engine/index.ts';
 import { MathText } from './MathText.tsx';
-import { DATASET } from '../dataset.ts';
+import { buildQuestionFeedbackIssueUrl, DATASET } from '../dataset.ts';
 import { ensureSubjectsLoaded, useQuestionBankVersion } from '../questionBank.ts';
 
 interface QuestionSolutionCardProps {
@@ -23,6 +24,8 @@ interface QuestionSolutionCardProps {
   attemptOutcome?: 'correct' | 'wrong' | 'skipped';
   studentAnswerLabel?: string;
   misconception?: string;
+  /** Show the “这道题有错？” feedback link at the bottom (default true). */
+  showFeedbackLink?: boolean;
 }
 
 export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
@@ -30,6 +33,7 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
   attemptOutcome,
   studentAnswerLabel,
   misconception,
+  showFeedbackLink = true,
 }) => {
   // Explanation texts arrive in a separate chunk shortly after the questions (questionBank.ts).
   useQuestionBankVersion();
@@ -192,6 +196,20 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
           <p className="mt-1 whitespace-pre-line">
             <MathText text={question.extension_tip} />
           </p>
+        </div>
+      )}
+
+      {showFeedbackLink && (
+        <div className="text-right text-[11px] text-slate-500">
+          <a
+            href={buildQuestionFeedbackIssueUrl(question.id, DATASET.manifest.data_version)}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1 underline underline-offset-2 hover:text-slate-800"
+          >
+            这道题有错？去反馈
+            <ExternalLink className="h-3 w-3" />
+          </a>
         </div>
       )}
     </div>

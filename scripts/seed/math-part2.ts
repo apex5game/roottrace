@@ -1,8 +1,8 @@
 import type { Dependency, Question, Topic, VerifyMetadata } from '../../src/schema/index.ts';
 
 const V: VerifyMetadata = {
-  status: 'blind_solved',
-  reviewer: 'RootTrace 教研初审组（双人核验）',
+  status: 'confirmed',
+  reviewer: 'RootTrace 教研初审组（逐题确认）',
   date: '2026-12-05',
 };
 
@@ -2380,20 +2380,20 @@ export const MATH_DEPENDENCIES: Dependency[] = [
     to: 'frac.mul-div',
     strength: 'soft',
     reason: '分数四则混合运算括号内加减及工程合修工效相加（$\\frac{1}{a}+\\frac{1}{b}$）直接调用异分母分数加减法',
-    verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
+    verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
   },
   {
     from: 'frac.decimal-convert',
     to: 'frac.mul-div',
     strength: 'soft',
     reason: '分数与小数混合乘除及求小数倒数需先把小数化为最简分数',
-    verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
+    verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
   },
   {
     from: 'frac.factors-lcm',
     to: 'frac.ratio-proportion',
     strength: 'soft',
     reason: '化简分数连比（统一中间量份数）需运用最小公倍数',
-    verify: { status: 'blind_solved', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
+    verify: { status: 'confirmed', reviewer: 'roottrace-curriculum-audit', date: '2026-12-08' },
   },
 ];

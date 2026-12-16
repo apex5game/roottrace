@@ -30,7 +30,7 @@ const sampleTopics = [
     curriculum_ref: '课标第三学段（5-6年级）数与运算',
     mastery: '独立完成异分母通分并比较大小',
     verify: {
-      status: 'blind_solved',
+      status: 'confirmed',
       reviewer: 'Test Reviewer',
       date: '2026-12-05',
     },
@@ -45,7 +45,7 @@ const sampleTopics = [
     curriculum_ref: '课标第三学段（5-6年级）数与运算',
     mastery: '独立完成异分母分数加减并化为最简分数',
     verify: {
-      status: 'teacher_signed',
+      status: 'confirmed',
       reviewer: '张老师（五年级数学）',
       date: '2026-12-05',
     },
@@ -73,7 +73,7 @@ const sampleQuestions = [
       op: '>',
       right: '3/5',
     },
-    verify: { status: 'blind_solved', reviewer: 'Test Reviewer', date: '2026-12-05' },
+    verify: { status: 'confirmed', reviewer: 'Test Reviewer', date: '2026-12-05' },
   },
   {
     id: 'q.frac.common-denominator.2',
@@ -88,7 +88,7 @@ const sampleQuestions = [
       expression: '3 * (12 / 4)',
       expected: '9',
     },
-    verify: { status: 'blind_solved', reviewer: 'Test Reviewer', date: '2026-12-05' },
+    verify: { status: 'confirmed', reviewer: 'Test Reviewer', date: '2026-12-05' },
   },
   {
     id: 'q.frac.add-sub-unlike.1',
@@ -109,7 +109,7 @@ const sampleQuestions = [
       expression: '(1/2) + (1/3)',
       expected: '5/6',
     },
-    verify: { status: 'teacher_signed', reviewer: '张老师（五年级数学）', date: '2026-12-05' },
+    verify: { status: 'confirmed', reviewer: '张老师（五年级数学）', date: '2026-12-05' },
   },
   {
     id: 'q.frac.add-sub-unlike.2',
@@ -124,7 +124,7 @@ const sampleQuestions = [
       expression: '(3/4) - (1/6)',
       expected: '7/12',
     },
-    verify: { status: 'teacher_signed', reviewer: '张老师（五年级数学）', date: '2026-12-05' },
+    verify: { status: 'confirmed', reviewer: '张老师（五年级数学）', date: '2026-12-05' },
   },
 ];
 
@@ -156,7 +156,7 @@ describe('RootTrace Dataset CI Validator', () => {
           to: 'frac.add-sub-unlike',
           strength: 'hard',
           reason: '不会通分则异分母分数加减无从下手',
-          verify: { status: 'teacher_signed', reviewer: '张老师', date: '2026-12-05' },
+          verify: { status: 'confirmed', reviewer: '张老师', date: '2026-12-05' },
         },
       ],
       questions: sampleQuestions,

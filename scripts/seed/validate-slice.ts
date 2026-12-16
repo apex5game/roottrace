@@ -459,13 +459,13 @@ export function validateTopicPack(
     if (q.role !== expectedRole) {
       errors.push(`question[${qId}] expected role "${expectedRole}" (got "${q.role}")`);
     }
-    // A whole pack may be an honest unverified draft (docs/teacher-review-guide.md): its topics then
-    // stay out of formal diagnosis. A reviewed topic may also carry unreviewed practice questions
-    // (graph.ts drops them from diagnosis and retests); its primary/confirm must stay reviewed.
+    // A whole pack may be an honest unverified draft (docs/review-and-feedback.md): its topics then
+    // stay out of formal diagnosis. A confirmed topic may also carry unverified practice questions
+    // (graph.ts drops them from diagnosis and retests); its primary/confirm must stay confirmed.
     const topicStatus = pack.topics.find((t) => t.id === q.topic_id)?.verify.status;
     if (q.verify.status === 'unverified' && topicStatus !== 'unverified') {
       if (q.role !== 'practice') {
-        errors.push(`question[${qId}] is a ${q.role} question of a reviewed topic, so it must be reviewed too`);
+        errors.push(`question[${qId}] is a ${q.role} question of a confirmed topic, so it must be confirmed too`);
       } else if (!q.verify.notes) {
         errors.push(`question[${qId}] is unverified: add verify.notes saying what review is still missing`);
       }

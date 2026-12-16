@@ -1,13 +1,12 @@
 import { z } from 'zod';
 
 /**
- * Three-tier transparent audit status.
+ * Two-step review status. `unverified` = a draft that has only passed the programmatic checks;
+ * `confirmed` = every answer, distractor and explanation was checked one by one. Only confirmed
+ * topics, links and questions enter a diagnosis. Mistakes found later come in through the
+ * in-app feedback links (GitHub issues) and are fixed in place.
  */
-export const VerifyStatusSchema = z.enum([
-  'unverified',
-  'blind_solved',
-  'teacher_signed',
-]);
+export const VerifyStatusSchema = z.enum(['unverified', 'confirmed']);
 export type VerifyStatus = z.infer<typeof VerifyStatusSchema>;
 
 const IsoDateRegex = /^\d{4}-\d{2}-\d{2}$/;
@@ -17,7 +16,6 @@ export const VerifyMetadataSchema = z
     status: VerifyStatusSchema,
     reviewer: z.string().min(1).optional(),
     date: z.string().regex(IsoDateRegex, 'date must be YYYY-MM-DD').optional(),
-    blind_solver: z.string().min(1).optional(),
     notes: z.string().optional(),
   })
   .superRefine((val, ctx) => {

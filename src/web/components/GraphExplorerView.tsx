@@ -294,7 +294,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
     [selectedTopic.id, bank.ready],
   );
 
-  const canDiagnoseSelected = isVerifyEligible(selectedTopic.verify.status, false);
+  const canDiagnoseSelected = isVerifyEligible(selectedTopic.verify.status);
 
   return (
     <div className="space-y-4">

@@ -16,5 +16,5 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "scripts", "tests", "data/*.json"]
+  "include": ["src", "scripts", "tests", "e2e", "playwright.config.ts", "data/*.json"]
 }

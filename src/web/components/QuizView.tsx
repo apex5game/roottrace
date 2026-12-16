@@ -156,7 +156,10 @@ export const QuizView: React.FC<QuizViewProps> = ({
       </div>
 
       {/* Main Question Card */}
-      <div className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8">
+      <div
+        data-question-id={question.id}
+        className="rounded-2xl border border-stone-200 bg-white p-6 shadow-xs sm:p-8"
+      >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-4">
           <div className="flex flex-wrap items-center gap-2">
             <span

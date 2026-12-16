@@ -20,6 +20,7 @@
     "check:prose-only": "tsx scripts/check-prose-only-diff.ts",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:e2e": "playwright test",
     "check": "pnpm run verify:data && pnpm run audit:readability -- --check && pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "dependencies": {
@@ -33,6 +34,7 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4.0.9",
     "@types/cytoscape": "^3.21.9",
     "@types/katex": "^0.16.7",

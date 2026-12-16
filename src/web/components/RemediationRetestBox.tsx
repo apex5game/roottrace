@@ -78,7 +78,11 @@ export const RemediationRetestBox: React.FC<RemediationRetestBoxProps> = ({
   };
 
   return (
-    <div className="mt-3.5 rounded-xl border border-stone-200 bg-stone-50/80 p-3.5 text-xs sm:text-sm">
+    <div
+      data-question-id={question.id}
+      data-retest-topic-id={step.topicId}
+      className="mt-3.5 rounded-xl border border-stone-200 bg-stone-50/80 p-3.5 text-xs sm:text-sm"
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="font-bold text-slate-900">
           ✍️ 学完让孩子在这里做一道验收题（做对就算这一步过关）：

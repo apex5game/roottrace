@@ -431,8 +431,8 @@ const questions: Question[] = [
 
 const manifest: Manifest = {
   dataset_id: 'roottrace-k12-multi-subject',
-  data_version: '0.0.6-beta',
-  updated_at: '2026-12-13',
+  data_version: '0.0.7-beta',
+  updated_at: '2026-12-16',
   license: 'CC-BY-4.0',
   chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）',
   description: `覆盖义务教育七门学科——数学（小学一–六年级至初中七–九年级）、英语（小学四–六年级至初中七–九年级）、物理（初中八–九年级全22章）、化学（初中九年级上下册全11单元：微观构成 · 方程式 · 金属溶液 · 酸碱盐与化学可持续发展）、生物（初中七–八年级全4册6单元：细胞类群 · 植物生活 · 人体生理 · 生态与遗传进化）、地理（初中七–八年级全4册22章：地球地图 · 世界地理 · 中国地理与四大区域）、历史（初中七–九年级全6册：中国古代史 · 中国近现代史 · 世界历史）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,

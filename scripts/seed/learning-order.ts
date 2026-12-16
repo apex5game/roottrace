@@ -19,6 +19,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'num.multidigit-mul-div-1digit',
   'frac.intro-fractions-decimals',
   'geo.rect-perim-area',
+  'stat.classify-tables',
   // G4：四上（大数、角、平行与垂直）→ 四下（运算律）
   'num.large-numbers-mul-2digit',
   'geo.angle-measure',
@@ -29,6 +30,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'geo.area-triangle-quad',
   'geo.motion-sym-trans-rot',
   'num.classic-models-chicken-tree',
+  'stat.possibility',
   'num.factors-primes',
   'frac.meaning',
   'frac.factors-lcm',

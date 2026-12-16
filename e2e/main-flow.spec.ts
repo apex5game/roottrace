@@ -1,0 +1,131 @@
+import { expect, test } from '@playwright/test';
+import {
+  ANSWERABLE_TYPES,
+  TOPICS,
+  fillAnswer,
+  questionById,
+  remediationProgress,
+  runDiagnosis,
+  topicById,
+} from './helpers.ts';
+
+/**
+ * Grade-2 entry whose all-wrong diagnosis is short (4 questions → 2 remediation steps, root
+ * 「100 以内加减法」), so the whole loop stays fast. Question selection is deterministic for a
+ * fresh browser profile.
+ */
+const ENTRY_ID = 'num.mul-table-div-remainder';
+
+test('diagnose → report card → step retests → retest shows new questions and progress', async ({
+  page,
+}) => {
+  const entry = topicById(ENTRY_ID);
+
+  // 1. Home: pick the topic and start the diagnosis.
+  await page.goto('./');
+  const topicRow = page.locator('li').filter({ hasText: entry.name });
+  await topicRow.getByRole('button', { name: '测这一节' }).click();
+
+  // 2. Diagnosis: the child answers every question wrong.
+  const firstRun = await runDiagnosis(page, 'wrong');
+  expect(firstRun.length).toBeGreaterThan(0);
+  expect(firstRun[0]).toMatch(new RegExp(`^q\\.${ENTRY_ID.replace('.', '\\.')}\\.`));
+
+  // 3. Report card: remediation steps with an embedded retest box each.
+  await expect(page.getByRole('heading', { name: /补学行动清单/ })).toBeVisible();
+  const boxes = page.locator('[data-retest-topic-id]');
+  const totalSteps = await boxes.count();
+  expect(totalSteps).toBeGreaterThanOrEqual(2);
+  await expect(remediationProgress(page)).toHaveText(`补学进度：已过关 0 / ${totalSteps} 步`);
+  const seen = new Set(firstRun);
+
+  // 4. Step 1: answer wrong, switch to a similar question, then answer it correctly.
+  const step1 = boxes.nth(0);
+  const firstRetestId = (await step1.getAttribute('data-question-id'))!;
+  seen.add(firstRetestId);
+  const firstRetest = questionById(firstRetestId);
+  expect(firstRetest.question_type).toBe('choice');
+  await fillAnswer(step1, firstRetest, false);
+  await step1.getByRole('button', { name: '提交，看看过没过关' }).click();
+  await expect(step1.getByText('这次还没过关，没关系。')).toBeVisible();
+  await step1.getByRole('button', { name: '换一道同类题再试' }).click();
+  await expect(step1).not.toHaveAttribute('data-question-id', firstRetestId);
+  await passRetestBox(step1);
+  await expect(step1.getByText(/已过关 · \d{4}-\d{2}-\d{2}/)).toBeVisible();
+  await expect(remediationProgress(page)).toHaveText(`补学进度：已过关 1 / ${totalSteps} 步`);
+
+  // Progress is stored locally: it survives a reload.
+  await page.reload();
+  await page.getByRole('button', { name: '补学报告卡' }).click();
+  await expect(remediationProgress(page)).toHaveText(`补学进度：已过关 1 / ${totalSteps} 步`);
+
+  // 5. Pass the remaining steps.
+  for (let i = 1; i < totalSteps; i++) await passRetestBox(boxes.nth(i));
+  await expect(remediationProgress(page)).toHaveText(
+    `补学进度：已过关 ${totalSteps} / ${totalSteps} 步`,
+  );
+  await expect(page.getByText('🎉 所有补学步骤都过关了！')).toBeVisible();
+
+  // 6. Retest the entry topic: rotated questions, answered correctly this time.
+  await page.getByRole('button', { name: `复测「${entry.name}」` }).click();
+  const secondRun = await runDiagnosis(page, 'correct');
+  expect(secondRun.length).toBeGreaterThan(0);
+  for (const id of secondRun) expect(seen, `question ${id} was shown again`).not.toContain(id);
+
+  // 7. The new report compares itself with the previous one.
+  const comparison = page.locator('section').filter({ hasText: `测「${entry.name}」相比` });
+  await expect(comparison).toBeVisible();
+  await expect(comparison.getByText('已经补上：')).toBeVisible();
+
+  /** Answers the current retest question correctly, switching past types the helper can't fill. */
+  async function passRetestBox(box: ReturnType<typeof page.locator>) {
+    for (let tries = 0; tries < 6; tries++) {
+      const id = (await box.getAttribute('data-question-id'))!;
+      seen.add(id);
+      const q = questionById(id);
+      if (ANSWERABLE_TYPES.has(q.question_type)) {
+        await fillAnswer(box, q);
+        await box.getByRole('button', { name: '提交，看看过没过关' }).click();
+        await expect(box.getByText('做对了！这一步过关，可以接着补下一步。')).toBeVisible();
+        return;
+      }
+      await box.getByRole('button', { name: '还不会，先看解析' }).click();
+      await box.getByRole('button', { name: '换一道同类题再试' }).click();
+      await expect(box).not.toHaveAttribute('data-question-id', id);
+    }
+    throw new Error('no answerable retest question found');
+  }
+});
+
+const SUBJECT_NAMES: Record<string, string> = {
+  math: '数学',
+  english: '英语',
+  physics: '物理',
+  chemistry: '化学',
+  biology: '生物',
+  geography: '地理',
+  history: '历史',
+};
+
+test('study center shows a plain-language lesson for every subject', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: '学讲义 · 看题库详解' }).click();
+
+  const subjects = [...new Set(TOPICS.map((t) => t.subject))];
+  for (const subject of subjects) {
+    const name = SUBJECT_NAMES[subject];
+    await page.getByRole('button', { name: new RegExp(`^${name}（\\d+ 讲`) }).click();
+
+    const heading = page.locator('main h2').first();
+    await expect(heading).toBeVisible();
+    const headingText = (await heading.textContent())?.trim();
+    const topic = TOPICS.find((t) => t.subject === subject && t.name === headingText);
+    expect(topic, `lesson heading for ${subject}`).toBeTruthy();
+
+    const concept = page.getByText('💡 大白话原理：').first().locator('..');
+    await expect(concept).toBeVisible();
+    // Compare against the leading plain-text part of the lesson (before any formula).
+    const plainPrefix = (topic!.study_guide?.concept_plain ?? '').split('$')[0].slice(0, 12);
+    if (plainPrefix.trim()) await expect(concept).toContainText(plainPrefix);
+  }
+});

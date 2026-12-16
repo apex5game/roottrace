@@ -19,12 +19,21 @@ import {
   subjectsForDiagnosis,
   DATASET,
 } from '../src/web/dataset.ts';
-import { QUESTION_INDEX, ensureSubjectsLoaded } from '../src/web/questionBank.ts';
+import {
+  QUESTION_INDEX,
+  ensureQuestionsLoaded,
+  ensureSubjectsLoaded,
+  isSubjectLoaded,
+  isSubjectQuestionsLoaded,
+} from '../src/web/questionBank.ts';
 import {
   buildQuestionIndex,
   splitQuestionsBySubject,
   stripStudyGuides,
   studyGuidesForSubject,
+  QUESTION_TEXT_FIELDS,
+  questionTexts,
+  stripQuestionTexts,
 } from '../scripts/vite-question-bank-plugin.ts';
 import {
   buildDiagnosticReport,
@@ -544,6 +553,40 @@ describe('Per-subject lazy lessons (study_guide)', () => {
     await ensureSubjectsLoaded(['english']);
     for (const t of english) expect(t.study_guide, t.id).toEqual(original.get(t.id));
     expect(history.every((t) => t.study_guide === undefined)).toBe(true);
+  });
+});
+
+describe('Per-subject lazy explanation texts', () => {
+  const dataset = loadRealDataset();
+  const withoutMathCheck = (q: Question) => {
+    const { math_check: _omit, ...rest } = q;
+    return rest;
+  };
+
+  it('splits explanation texts out of questions without losing anything but math_check', () => {
+    const core = stripQuestionTexts(dataset.questions);
+    const texts = questionTexts(dataset.questions);
+    expect(Object.keys(texts)).toHaveLength(dataset.questions.length);
+    for (const [i, q] of core.entries()) {
+      const original = dataset.questions[i];
+      for (const field of [...QUESTION_TEXT_FIELDS, 'math_check'] as const) {
+        expect(field in q, `${q.id}.${field}`).toBe(false);
+      }
+      expect({ ...q, ...texts[q.id] }).toEqual(withoutMathCheck(original));
+    }
+  });
+
+  it('starts a diagnosis on questions only, then merges the texts into the same question objects', async () => {
+    await ensureQuestionsLoaded(['geography']);
+    expect(isSubjectQuestionsLoaded('geography')).toBe(true);
+    const geoTopics = new Set(dataset.topics.filter((t) => t.subject === 'geography').map((t) => t.id));
+    const geo = DATASET.questions.filter((q) => geoTopics.has(q.topic_id));
+    expect(geo.length).toBe(QUESTION_INDEX.bySubject.geography);
+
+    await ensureSubjectsLoaded(['geography']);
+    expect(isSubjectLoaded('geography')).toBe(true);
+    const original = new Map(dataset.questions.map((q) => [q.id, q]));
+    for (const q of geo) expect(q, q.id).toEqual(withoutMathCheck(original.get(q.id)!));
   });
 });
 

@@ -4,7 +4,7 @@ import type { SubjectId } from '../../schema/index.ts';
 import { SUBJECT_META } from '../dataset.ts';
 import { useQuestionBank, type QuestionBankState } from '../questionBank.ts';
 
-/** Loading / retry notice shown while a subject's chunk (questions + lessons) is downloading. */
+/** Loading / retry notice shown while a subject's chunks are downloading. */
 export const QuestionBankStatus: React.FC<{
   subjects: readonly SubjectId[];
   state: QuestionBankState;
@@ -39,11 +39,15 @@ export const QuestionBankStatus: React.FC<{
   );
 };
 
-/** Renders `children` only once the given subjects' questions are loaded. */
+/**
+ * Renders `children` only once the given subjects are loaded — fully, or with `questionsOnly` just
+ * questions + lessons (explanation texts keep arriving in the background; see questionBank.ts).
+ */
 export const QuestionBankGate: React.FC<{
   subjects: readonly SubjectId[];
+  questionsOnly?: boolean;
   children: React.ReactNode;
-}> = ({ subjects, children }) => {
-  const state = useQuestionBank(subjects);
+}> = ({ subjects, questionsOnly = false, children }) => {
+  const state = useQuestionBank(subjects, { questionsOnly });
   return state.ready ? <>{children}</> : <QuestionBankStatus subjects={subjects} state={state} />;
 };

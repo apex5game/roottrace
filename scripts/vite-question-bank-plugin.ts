@@ -2,8 +2,12 @@
  * Vite plugin that splits the heavy parts of the dataset into lazily loaded per-subject chunks.
  *
  * The public data layer (data/*.json, CC BY 4.0) stays as single files; only the web bundle is split:
- *   - `virtual:rt-questions/<subject>`    → that subject's questions (loaded with dynamic import())
+ *   - `virtual:rt-questions/<subject>`    → that subject's questions without the explanation texts
+ *                                           (QUESTION_TEXT_FIELDS) and without `math_check`
  *   - `virtual:rt-study-guides/<subject>` → that subject's lessons (`study_guide`), keyed by topic id
+ *   - `virtual:rt-explanations/<subject>` → that subject's explanation texts, keyed by question id;
+ *                                           about half the bank, fetched in the background after the
+ *                                           questions so a diagnosis can start sooner
  *   - `virtual:rt-topics`                 → topics without `study_guide` (the static graph skeleton)
  *   - `virtual:rt-question-index`         → tiny static index (total, per-subject and per-topic counts)
  * so the home page can show the graph and counts without downloading questions or lessons.
@@ -11,13 +15,35 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { Plugin } from 'vite';
-import type { Question, StudyGuide, SubjectId, Topic } from '../src/schema/index.ts';
+import type {
+  Question,
+  QuestionDeepExplanation,
+  StudyGuide,
+  SubjectId,
+  Topic,
+} from '../src/schema/index.ts';
 
 export const QUESTIONS_MODULE_PREFIX = 'virtual:rt-questions/';
 export const STUDY_GUIDES_MODULE_PREFIX = 'virtual:rt-study-guides/';
+export const EXPLANATIONS_MODULE_PREFIX = 'virtual:rt-explanations/';
 export const TOPICS_MODULE = 'virtual:rt-topics';
 export const QUESTION_INDEX_MODULE = 'virtual:rt-question-index';
-const SUBJECT_MODULE_PREFIXES = [QUESTIONS_MODULE_PREFIX, STUDY_GUIDES_MODULE_PREFIX];
+const SUBJECT_MODULE_PREFIXES = [
+  QUESTIONS_MODULE_PREFIX,
+  STUDY_GUIDES_MODULE_PREFIX,
+  EXPLANATIONS_MODULE_PREFIX,
+];
+
+/** Explanation texts shown only after a question is answered (or in lessons/reports). */
+export const QUESTION_TEXT_FIELDS = [
+  'solving_tip',
+  'explanation',
+  'pitfall_summary',
+  'core_understanding',
+  'extension_tip',
+] as const satisfies readonly (keyof QuestionDeepExplanation)[];
+
+export type QuestionText = Partial<QuestionDeepExplanation>;
 
 /** Subject of a per-subject virtual module id (resolved or not), e.g. `math`; undefined otherwise. */
 export function subjectOfVirtualModule(id: string): SubjectId | undefined {
@@ -78,6 +104,27 @@ export function studyGuidesForSubject(
   return out;
 }
 
+/** Questions without explanation texts and without `math_check` (only the data checks use it). */
+export function stripQuestionTexts(questions: readonly Question[]): Question[] {
+  return questions.map((q) => {
+    const rest: Record<string, unknown> = { ...q };
+    for (const field of QUESTION_TEXT_FIELDS) delete rest[field];
+    delete rest.math_check;
+    return rest as unknown as Question;
+  });
+}
+
+/** Explanation texts of the given questions, keyed by question id (absent fields are left out). */
+export function questionTexts(questions: readonly Question[]): Record<string, QuestionText> {
+  const out: Record<string, QuestionText> = {};
+  for (const q of questions) {
+    const text: QuestionText = {};
+    for (const field of QUESTION_TEXT_FIELDS) if (q[field] !== undefined) text[field] = q[field];
+    out[q.id] = text;
+  }
+  return out;
+}
+
 /** JSON.parse of a string literal parses faster than an equivalent JS object literal. */
 const asJsonModule = (value: unknown) =>
   `export default JSON.parse(${JSON.stringify(JSON.stringify(value))});`;
@@ -113,7 +160,11 @@ export function questionBankPlugin(dataDir: string): Plugin {
       if (bare.startsWith(STUDY_GUIDES_MODULE_PREFIX)) {
         return asJsonModule(studyGuidesForSubject(topics, subject!));
       }
-      return asJsonModule(splitQuestionsBySubject(questions, topics).get(subject!) ?? []);
+      const subjectQuestions = splitQuestionsBySubject(questions, topics).get(subject!) ?? [];
+      if (bare.startsWith(EXPLANATIONS_MODULE_PREFIX)) {
+        return asJsonModule(questionTexts(subjectQuestions));
+      }
+      return asJsonModule(stripQuestionTexts(subjectQuestions));
     },
   };
 }

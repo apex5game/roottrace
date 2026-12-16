@@ -134,7 +134,7 @@ const QUESTIONS: Question[] = [
       {
         key: 'A',
         label: '珊瑚虫留下的石灰质骨骼能逐年堆高，因此这些骨骼属于生物',
-        misconception: '觉得珊瑚虫是活的，它留下的骨骼也一定是活的。',
+        misconception: '把珊瑚虫留下的石灰质骨骼逐年堆积，误当成了骨骼自身的生长。',
       },
       {
         key: 'B',

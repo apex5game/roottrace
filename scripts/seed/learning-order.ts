@@ -282,10 +282,12 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'hist.prc-founding-socialist-system',
   'hist.reform-opening-socialism-road',
   'hist.new-era-national-rejuvenation',
+  'hist.modernization-new-journey',
   // G9 上 & 下：世界古代与中古史 → 文艺复兴新航路与英美法资产阶级革命 → 两次工业革命马克思主义与资本主义扩展 → 两次世界大战十月革命与罗斯福新政 → 冷战亚非拉与现代多极化世界
   'hist.world-ancient-medieval',
   'hist.renaissance-bourgeois-revolutions',
   'hist.industrial-rev-capitalism-expansion',
+  'hist.colonial-resistance-second-industrial',
   'hist.world-wars-interwar-order',
   'hist.cold-war-multipolar-modern',
 ];

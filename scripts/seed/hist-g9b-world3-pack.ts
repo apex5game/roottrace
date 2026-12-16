@@ -123,8 +123,7 @@ const DEPENDENCIES: Dependency[] = [
     from: 'hist.industrial-rev-capitalism-expansion',
     to: 'hist.world-wars-interwar-order',
     strength: 'soft',
-    reason:
-      '第二次工业革命后帝国主义国家政治经济发展不平衡直接引发第一次世界大战，一战激化俄国矛盾促成十月革命，而凡尔赛—华盛顿体系矛盾与经济大危机又进一步诱发二战',
+    reason: '先分清巴黎公社建立无产阶级政权的尝试，再比较俄国十月革命建立苏维埃政权的历史意义。',
     verify: V,
   },
   {

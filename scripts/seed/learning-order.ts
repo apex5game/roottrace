@@ -289,5 +289,7 @@ export const LEARNING_SEQUENCE: readonly string[] = [
   'hist.renaissance-bourgeois-revolutions',
   'hist.industrial-rev-capitalism-expansion',
   'hist.world-wars-interwar-order',
+  'hist.depression-wwii',
   'hist.cold-war-multipolar-modern',
+  'hist.peace-development-world',
 ];

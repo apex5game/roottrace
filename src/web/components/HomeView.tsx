@@ -23,7 +23,7 @@ import {
   VERIFY_STATUS_META,
   VISIBLE_SUBJECT_IDS,
 } from '../dataset.ts';
-import { countPassedSteps, loadRemediationProgress } from '../storage.ts';
+import { countPassedSteps, loadRemediationProgress, localReportDate } from '../storage.ts';
 import { QUESTION_INDEX } from '../questionBank.ts';
 
 interface HomeViewProps {
@@ -92,10 +92,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
 
         <h1 className="mt-3.5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-          孩子新课总出错，先别急着罚抄、重刷整章——花 8 分钟找到“最早卡壳的那一步”。
+          孩子新课总出错，先看看从哪一步补起。
         </h1>
         <p className="mt-2.5 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
-          很多初中题做不对，根源其实在一两年前的某个小基础上（比如一次函数学不好，可能是五年级的通分没练熟；从句总错，可能是小学没分清 be 动词和助动词 do）。我们顺着知识链一层层往下查，帮孩子找到真正的薄弱点，再配上<strong>一分钟大白话讲义 + 每题分步详解</strong>，缺哪补哪，不走弯路。
+          一次函数学起来吃力，可能是通分没练熟。从句总错，也可能是没分清 be 动词和助动词 do。选一节最近犯难的课，顺着前置知识逐步检查。报告会列出哪些题没答对、哪些基础还需要确认，并配上<strong>一分钟讲义和每题分步详解</strong>。
         </p>
 
         {/* Subject Switcher Pills */}
@@ -404,7 +404,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         {savedReports.length === 0 ? (
           <div className="mt-4 rounded-xl border border-dashed border-stone-200 py-6 text-center text-xs text-slate-400">
-            还没有测过哦。在上方选一节，点「测这一节」，大约 8 分钟就能拿到报告。
+            还没有测过哦。在上方选一节，点「测这一节」，完成后就能看到报告。
           </div>
         ) : (
           <ul className="mt-4 divide-y divide-stone-100">
@@ -421,7 +421,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   <div className="mt-0.5 text-xs text-slate-500">
                     学科：{SUBJECT_META[rep.subject ?? 'math']?.name ?? '数学'} · 起点：
                     {rep.entryTopicName} · 作答 {rep.stats.questionsAnswered} 题 ·{' '}
-                    {rep.generatedAtIso.slice(0, 16).replace('T', ' ')}
+                    {localReportDate(rep.generatedAtIso, true)}
                   </div>
                   {rep.remediationSteps.length > 0 && (
                     <div className="mt-1 text-xs font-semibold text-emerald-800">

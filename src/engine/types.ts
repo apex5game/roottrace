@@ -57,6 +57,7 @@ export interface AnswerRecord {
 
 export type NodeEvaluationStatus =
   | 'untested'
+  | 'skipped'
   | 'testing'
   | 'mastered'
   | 'inferred_mastered'
@@ -79,6 +80,14 @@ export type TerminationReason =
   | 'time_limit_reached';
 
 export interface DiagnosticSession {
+  /** A short check of a previously flagged topic, kept separate from step practice. */
+  targetedRetest?: {
+    reportId: string;
+    generatedAtIso: string;
+    dataVersion?: string;
+    pending?: { topicId: string; topicName: string }[];
+    seenIds?: string[];
+  };
   sessionId: string;
   subject: SubjectId;
   dataVersion: string;
@@ -121,6 +130,7 @@ export interface TraceGraphEdge {
   to: string;
   strength: EdgeStrength;
   reason: string;
+  probe_only?: boolean;
   verify: VerifyMetadata;
 }
 
@@ -176,6 +186,11 @@ export interface RemediationStep {
 }
 
 export interface DiagnosticReport {
+  /** Missing in older reports, which cannot establish independent retest evidence. */
+  verifiedPairTopicIds?: string[];
+  /** Previously shown questions relevant to this report, for offline transfer. */
+  previouslySeenIds?: string[];
+  comparison?: import('./report.ts').RootProgressComparison;
   reportId: string;
   subject: SubjectId;
   dataVersion: string;
@@ -192,6 +207,8 @@ export interface DiagnosticReport {
   softHintTopicIds: string[];
   masteredTopicIds: string[];
   inferredMasteredTopicIds: string[];
+  /** Skipped for brevity, with no inference of mastery across a probe-only dependency. */
+  skippedTopicIds?: string[];
   traceNodes: TraceGraphNode[];
   traceEdges: TraceGraphEdge[];
   evidenceItems: EvidenceItem[];

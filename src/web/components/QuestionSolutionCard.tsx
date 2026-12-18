@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { recordQuestionExposure } from '../storage.ts';
 import {
   AlertCircle,
   AlertTriangle,
@@ -19,6 +20,8 @@ import { buildQuestionFeedbackIssueUrl, DATASET } from '../dataset.ts';
 import { ensureSubjectsLoaded, useQuestionBankVersion } from '../questionBank.ts';
 
 interface QuestionSolutionCardProps {
+  /** Record immediately in browsing views and before leaving an instant review. */
+  recordReveal?: boolean;
   question: Question;
   /** Optional status when shown immediately after a child's attempt */
   attemptOutcome?: 'correct' | 'wrong' | 'skipped';
@@ -30,6 +33,7 @@ interface QuestionSolutionCardProps {
 
 export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
   question,
+  recordReveal = false,
   attemptOutcome,
   studentAnswerLabel,
   misconception,
@@ -37,6 +41,13 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
 }) => {
   // Explanation texts arrive in a separate chunk shortly after the questions (questionBank.ts).
   useQuestionBankVersion();
+  const recorded = useRef<string | null>(null);
+  useEffect(() => {
+    if (recordReveal && recorded.current !== question.id) {
+      recordQuestionExposure([question.id]);
+      recorded.current = question.id;
+    }
+  }, [recordReveal, question.id]);
   const correctLabel = formatCorrectAnswer(question);
 
   const optionBreakdowns =

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q.num.add-sub-within-100.10",
+    "sha256": "fffcd6973ae4ea675247d45fca1c5ff20c88f361eb04ce28251206cb63807fbd",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.mul-table-div-remainder.10",
+    "sha256": "f9cac80a1475419a61c24e56a249ba90fc0e2197d8a934657b31e7baabefd801",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.mul-table-div-remainder.11",
+    "sha256": "22c916dcbf738dcecc691158e8e27a889a987707f43f59f4be598d9a0a149e4b",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.multidigit-mul-div-1digit.10",
+    "sha256": "8063da0d370b6dae51a0d1c117b8bd5fb2c1c9cb8892b244c9a5571f9b5c621e",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.multidigit-mul-div-1digit.11",
+    "sha256": "2584cab94f2797853a44a425e4de1ab7017da6d0c3efcc9430e7aa98b08241ed",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.intro-fractions-decimals.10",
+    "sha256": "d70a9e5bfd6c3285ef3052d33122cf830b45f948f0f6100b1a4826bf2583b210",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.intro-fractions-decimals.11",
+    "sha256": "ba4ae324f5f0f80a32d3280b0ee2fd59585e433256b248d2641e3e52cecb38e1",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.large-numbers-mul-2digit.10",
+    "sha256": "9d1a85b5fa1ddc6b212a1a343a07d3b5c9aef8ddf632be35d73861dd3882cafb",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.geo.angle-measure.10",
+    "sha256": "e631a6cd1328276ba744a635ac4ba9f772be52d50ed83fb424b51c93095f0f5f",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.int-ops-laws.10",
+    "sha256": "ad826d48d99beddbdde251a62c2f0477d8c25da58809fd07285a0bb0ed10652b",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.decimals-meaning-ops.10",
+    "sha256": "5c88cf1614ff12b4992db2941e533c17ac48b33cd6d1900133535339ef696483",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.decimals-meaning-ops.11",
+    "sha256": "0049bca4bff58a32841d3719b8cd7c1b5df056328bd5e13aaa7beec5e02df224",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.meaning.10",
+    "sha256": "dba2177021fce0a751223decc637738249ba08e08939a12bf53322addb8e9b0d",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.factors-lcm.10",
+    "sha256": "4d640894d87db621f4bdd1c66c202d6e0caaeae34350066610919ea3115b4c2f",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.basic-property-simplify.10",
+    "sha256": "1a4b27f6ff3b34633294446fb61afc7e13b92093025e0174aea2398403e8aa66",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.common-denominator.10",
+    "sha256": "3a7e47c6791bf43f34af8e493b7e4ce37e2e5ac21b9be9e43bec6c6a2a061c0f",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.add-sub-unlike.10",
+    "sha256": "8a281ea54a86398b4b62ccc6722dedbdde88e899b29adf5bb3797b796c181613",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.geo.ordered-pairs-direction.10",
+    "sha256": "71e153cd12e6fb3a6a8ae61c23199882c686ca7aaca8bde01d6949009b774c75",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.geo.ordered-pairs-direction.11",
+    "sha256": "cb9578ff885bb85806c4a54d1e7d93d218125bf071ccba1820cce9f738d705e6",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.mul-div.10",
+    "sha256": "e9cf98e8a74708515b02a4da8fbb3e936b9bdbd5970e12ee5581d6252de46069",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.frac.mul-div.11",
+    "sha256": "f52c19870db77890327f2e6edfb0332afcc02a6e80bfc11f043cece4a2ca38ed",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.num.negative-numbers-intro.10",
+    "sha256": "424603a984b52063c9a246458349407ab4bc97fe8408e7cfad653bafadfae68d",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.rat.number-line-sign.10",
+    "sha256": "20a087d1c664c384a542426b07a9fd060aad71f81b803f1dfd634df22769cac8",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.rat.number-line-sign.11",
+    "sha256": "6a357800d571313234fc5750f4ddb0edbd3385eeb5fad16320288d2973884e10",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.rat.mixed-ops.10",
+    "sha256": "3c71d389171f997bc68e122f559b614c1c729cb16b14cf70ad9b050408a14336",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.eq.alg-expr-combine.11",
+    "sha256": "445accaf087e35760f4faf51824dbf46f5dbe37c6b9d6ffc2fe8517a0923eda4",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.eq.system-2var.10",
+    "sha256": "71a7cd1cf2600e0a82a190266fbce800970b19b5ce55fb77d1cfd0d3d7b2b252",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.eq.system-2var.11",
+    "sha256": "29d54225c8d1b19cc9e08fbd5957bbaf7d4526702deedd4067e30e8fc367d344",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.func.general-concept-graph.10",
+    "sha256": "7f1bea42a201ab6ab37a06d07c513fa67e5befa2a911e0575b4d36f985ace21f",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.func.general-concept-graph.11",
+    "sha256": "b6bd1f36ca8bf7146720c5ec691281d0d343cb5360af0385c9d9da65a8fcd377",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.func.graph-properties.10",
+    "sha256": "12aa6c0112c38be2090eec7845f7529f3b7c7d5af2307fb969eeeffb7092a690",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "q.func.find-formula.10",
+    "sha256": "a8e5bddaef29d5d2bfe9e82bc85a500dd09ef96c3362f7c91b13bc8d3479c295",
+    "reviewer": "Codex（AI 逐题复核）",
+    "date": "2026-12-17"
+  }
+]

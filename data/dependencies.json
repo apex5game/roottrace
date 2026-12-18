@@ -228,7 +228,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
-    }
+    },
+    "dispute_note": "括号内的分数可以先通分，也可以用分配律或小数来算。需要另测通分。",
+    "probe_only": true
   },
   {
     "from": "frac.decimal-convert",
@@ -481,7 +483,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
-    }
+    },
+    "dispute_note": "代入两点可以列方程组，也可以直接用纵坐标之差除以横坐标之差求斜率。",
+    "probe_only": true
   },
   {
     "from": "eq.clear-denominator",
@@ -503,7 +507,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研初审组（逐题确认）",
       "date": "2026-12-05"
-    }
+    },
+    "dispute_note": "自己建立收费模型时要先求出函数式。这两题已给出函数式，只需比较费用或求交点。",
+    "probe_only": true
   },
   {
     "from": "eq.linear-inequality",
@@ -1230,7 +1236,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 内容组（逐题确认）",
       "date": "2026-12-16"
-    }
+    },
+    "dispute_note": "商是两位数时可以用两位数乘法验算。这两题试商只用到一位数乘法。",
+    "probe_only": true
   },
   {
     "from": "num.div-2digit",
@@ -1241,7 +1249,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 内容组（逐题确认）",
       "date": "2026-12-16"
-    }
+    },
+    "dispute_note": "小数除法可能要用两位数试商。这两题只考小数减法和乘法。",
+    "probe_only": true
   },
   {
     "from": "num.div-2digit",
@@ -1263,7 +1273,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
-    }
+    },
+    "dispute_note": "多位数笔算有时要进位或求余数。这两题只用到简单加减，不能判断两位数退位减法是否熟练。",
+    "probe_only": true
   },
   {
     "from": "num.mul-table-div-remainder",
@@ -1417,7 +1429,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
-    }
+    },
+    "dispute_note": "小数混合运算要遵循运算顺序。这两题都只有一步，不能检查混合运算。",
+    "probe_only": true
   },
   {
     "from": "num.decimals-meaning-ops",
@@ -1725,7 +1739,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
-    }
+    },
+    "dispute_note": "坐标和数对都讲究先后顺序。读对坐标，仍不能说明会判断方向角和地图距离。",
+    "probe_only": true
   },
   {
     "from": "num.decimals-meaning-ops",
@@ -1736,7 +1752,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
-    }
+    },
+    "dispute_note": "遇到负小数时需要理解小数的大小。这两道温差和偏差题只用了整数。",
+    "probe_only": true
   },
   {
     "from": "frac.meaning",
@@ -2033,7 +2051,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
-    }
+    },
+    "dispute_note": "读图需要坐标，但判断唯一对应和求取值范围也可以只看式子。",
+    "probe_only": true
   },
   {
     "from": "alg.quad-radicals-pure",
@@ -2066,7 +2086,9 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
-    }
+    },
+    "dispute_note": "代入求值要分清输入和输出，但不一定需要判断唯一对应或求取值范围。",
+    "probe_only": true
   },
   {
     "from": "eq.alg-expr-combine",

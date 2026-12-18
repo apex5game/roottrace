@@ -10,7 +10,10 @@ import {
 import type { SubjectId } from '../schema/index.ts';
 import {
   buildDiagnosticReport,
+  compareWithPreviousReport,
+  pendingChecks,
   createDiagnosticSession,
+  resumeDiagnosticSession,
   submitDiagnosticAnswer,
   type AnswerSubmission,
   type DiagnosticReport,
@@ -37,6 +40,9 @@ import {
   loadSavedReports,
   parseImportedReportJson,
   recordQuestionExposure,
+  reportQuestionIds,
+  restoreQuestionExposure,
+  loadRemediationProgress,
   saveActiveSession,
   saveRemediationProgress,
   saveReportToHistory,
@@ -60,6 +66,13 @@ const topicCountBySubject: Record<SubjectId, number> = {
   history: 0,
 };
 for (const t of DATASET.topics) topicCountBySubject[t.subject] += 1;
+
+function latestEarlierReport(history: DiagnosticReport[], current: DiagnosticReport) {
+  return history.filter((r) =>
+    r.reportId !== current.reportId && r.entryTopicId === current.entryTopicId &&
+    r.dataVersion === current.dataVersion && Date.parse(r.generatedAtIso) < Date.parse(current.generatedAtIso),
+  ).sort((a, b) => Date.parse(b.generatedAtIso) - Date.parse(a.generatedAtIso))[0] ?? null;
+}
 
 export const App: React.FC = () => {
   const [route, setRoute] = useState<ActiveRoute>('home');
@@ -119,7 +132,7 @@ export const App: React.FC = () => {
     return () => clearTimeout(timer);
   }, [selectedSubject]);
 
-  const handleStartDiagnosis = async (entryTopicId: string) => {
+  const handleStartDiagnosis = async (entryTopicId: string, target?: DiagnosticReport) => {
     const topicObj = DATASET.topics.find((t) => t.id === entryTopicId);
     if (topicObj) setSelectedSubject(topicObj.subject);
 
@@ -134,17 +147,40 @@ export const App: React.FC = () => {
     setLoadNotice(null);
 
     // Questions the child has already seen are rotated out, so a retest is not a memory test.
+    const exposure = loadQuestionExposure();
+    const seenIds = target ? reportQuestionIds(target, loadRemediationProgress(target.reportId)) : [];
+    for (const id of seenIds) exposure[id] ??= 1;
     const session = createDiagnosticSession(
       DATASET,
       entryTopicId,
-      {},
+      target ? { maxQuestions: 2 } : {},
       undefined,
-      loadQuestionExposure(),
+      exposure,
     );
+    if (target) {
+      session.targetedRetest = {
+        reportId: target.reportId, generatedAtIso: target.generatedAtIso,
+        dataVersion: target.dataVersion, pending: pendingChecks(target.comparison), seenIds,
+      };
+    }
     setActiveSession(session);
     saveActiveSession(session);
     setRoute('quiz');
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleResume = async () => {
+    if (!activeSession) return;
+    try {
+      await ensureQuestionsLoaded(subjectsForDiagnosis(activeSession.entryTopicId));
+      const resumed = resumeDiagnosticSession(DATASET, activeSession, loadQuestionExposure());
+      setActiveSession(resumed);
+      saveActiveSession(resumed);
+      setLoadNotice(null);
+      setRoute('quiz');
+    } catch {
+      setLoadNotice('未能恢复进度，请检查网络后重试，或重新选择起点。');
+    }
   };
 
   const handleOpenTopicStudy = (topicId: string) => {
@@ -155,9 +191,12 @@ export const App: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleAnswerSubmit = async (submission: AnswerSubmission) => {
+  const handleAnswerSubmit = async (submission: AnswerSubmission, answerRevealed = false) => {
     if (!activeSession) return;
     const nextSession = submitDiagnosticAnswer(DATASET, activeSession, submission);
+    if (!answerRevealed && activeSession.currentQuestionId) {
+      recordQuestionExposure([activeSession.currentQuestionId]);
+    }
 
     if (nextSession.status === 'completed') {
       // The report embeds every explanation (it is saved and exported as a self-contained file), so
@@ -174,8 +213,11 @@ export const App: React.FC = () => {
         }
         setLoadNotice(null);
       }
-      if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
       const report = buildDiagnosticReport(DATASET, nextSession);
+      const prior = latestEarlierReport(savedReports, report);
+      if (prior && !report.comparison) {
+        report.comparison = compareWithPreviousReport(prior, report) ?? undefined;
+      }
       const updatedHistory = saveReportToHistory(report);
       saveActiveSession(null);
       setActiveSession(null);
@@ -184,7 +226,6 @@ export const App: React.FC = () => {
       setRoute('report');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
-      if (activeSession.currentQuestionId) recordQuestionExposure([activeSession.currentQuestionId]);
       setActiveSession(nextSession);
       saveActiveSession(nextSession);
     }
@@ -192,6 +233,7 @@ export const App: React.FC = () => {
 
   const handleImportReport = (rawJson: string) => {
     const { report: imported, remediationProgress } = parseImportedReportJson(rawJson);
+    restoreQuestionExposure(imported, remediationProgress);
     const updatedHistory = saveReportToHistory(imported);
     if (remediationProgress) saveRemediationProgress(imported.reportId, remediationProgress);
     setSavedReports(updatedHistory);
@@ -199,15 +241,7 @@ export const App: React.FC = () => {
     setRoute('report');
   };
 
-  // Latest earlier report from the same entry topic: lets the report card show which old roots are now fixed.
-  const previousReport = currentReport
-    ? (savedReports.find(
-        (r) =>
-          r.reportId !== currentReport.reportId &&
-          r.entryTopicId === currentReport.entryTopicId &&
-          r.generatedAtIso < currentReport.generatedAtIso,
-      ) ?? null)
-    : null;
+  const previousReport = currentReport ? latestEarlierReport(savedReports, currentReport) : null;
 
   const handleClearAll = () => {
     clearAllLocalData();
@@ -351,7 +385,7 @@ export const App: React.FC = () => {
             onSelectSubject={setSelectedSubject}
             onStartDiagnosis={handleStartDiagnosis}
             onOpenTopicStudy={handleOpenTopicStudy}
-            onResumeSession={() => setRoute('quiz')}
+            onResumeSession={handleResume}
             onDiscardSession={() => {
               saveActiveSession(null);
               setActiveSession(null);
@@ -391,6 +425,7 @@ export const App: React.FC = () => {
               previousReport={previousReport}
               onStartNew={() => setRoute('home')}
               onRetestTopic={handleStartDiagnosis}
+              onTargetedRetest={(id) => handleStartDiagnosis(id, currentReport)}
               onOpenStudyTopic={handleOpenTopicStudy}
               onOpenExplorerWithReport={() => {
                 if (currentReport.subject) setSelectedSubject(currentReport.subject);

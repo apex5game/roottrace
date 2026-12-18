@@ -38,7 +38,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别把“正在写”写成 I writing，过去进行时还要有 was。也别把到达那一刻说成一段时间，用 When I arrived 更合适。',
       parent_tip:
-        "用一句话问孩子：“昨晚停电时，我正在写作业。”哪个动作持续的时间长（正在写作业：was doing homework），哪个是突然发生的（停电：the lights went out）？能分清长短动作，就知道 while 后面通常接持续的动作，when 后面可以接突然发生的动作。",
+        "问“昨晚停电时，你正在做什么？”比如 “I was doing my homework when the lights went out.” 用手比划一段时间表示写作业，再点一下，表示灯突然灭了。",
       worked_example: {
         problem:
           '用括号内动词的适当形式或连词 when / while 填空：① — What ______ you ______ (do) at 7:30 yesterday evening? — I ______ (practice) the violin. ② My brother was riding his bike home ______ it suddenly ______ (begin) to rain heavily. ③ ______ Grandpa was watering the flowers, Grandma ______ (make) tea in the kitchen.',
@@ -106,7 +106,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别看到 exciting 读音以元音开头就加 an。先看 news 能不能数。也不要把 although 和 but 一起用来连接同一对分句。',
       parent_tip:
-        "问孩子两个小问题：把 What a nice day! 里的 day 换成 weather 怎么说？（What nice weather!，weather 不可数，要去掉 a）“虽然雨很大，但比赛继续进行”能同时用 although 和 but 吗？（不能，只能用其中一个）",
+        "看到晴天，一起说 “What a nice day!” 把 day 换成 weather，变成 “What nice weather!” weather 在这里不可数，去掉 a。再试说“虽然下雨，比赛仍在继续”，用 although 引出前半句，后面直接说比赛继续。",
       worked_example: {
         problem:
           '按要求填入恰当的感叹词或连词（不填词处写“/”）：① ______ exciting news our coach brought us! ② ______ carefully the nurse looked after the sick child! ③ ______ the mountain road was steep, ______ all the hikers reached the top before noon.',

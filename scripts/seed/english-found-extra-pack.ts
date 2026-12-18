@@ -63,7 +63,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别数桌上一共有几样。先说 a pen 就用 There is，先说 two books 就用 There are。名词前要用 a lot of，别漏掉 of。',
       parent_tip:
-        "拿餐桌上的水果问孩子两句：“盘子里有一个苹果和两根香蕉”“盘子里有两根香蕉和一个苹果”分别怎么说？看孩子能否说出 There is an apple and two bananas… 和 There are two bananas and an apple…——be 动词和离它最近的名词保持一致。",
+        "在纸上画一个苹果、两根香蕉。先从苹果说起 “There is an apple and two bananas.” 再从香蕉说起 “There are two bananas and an apple.” 看看紧跟在 is 或 are 后面的是什么。",
       quick_checks: [
         {
           question:
@@ -131,7 +131,7 @@ const TOPICS: Topic[] = [
       pitfall:
         'cheaper 已经表示更便宜，不要再加 more。说“便宜得多”可以用 much cheaper。',
       parent_tip:
-        "请孩子用英语说三个短语：“好得多”（much better，不能说 very better 或 more better）、“瘦一点”（a little thinner，要双写 n）、“最繁忙的机场之一”（one of the busiest airports，airport 要加 s）。",
+        "请孩子当小翻译。“好得多”是 much better，“瘦一点”是 a little thinner。再说“最繁忙的机场之一”，one of the busiest airports。问“为什么最后要加 s？”因为是从多个机场中选一个。",
       quick_checks: [
         {
           question:

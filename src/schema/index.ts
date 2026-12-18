@@ -184,6 +184,8 @@ export const DependencySchema = z.object({
     .trim()
     .min(6, 'Every prerequisite edge must state a clear pedagogical reason (>= 6 chars)'),
   dispute_note: z.string().optional(),
+  /** May guide a follow-up probe, but passing the child cannot establish this prerequisite. */
+  probe_only: z.boolean().optional(),
   verify: VerifyMetadataSchema,
 });
 export type Dependency = z.infer<typeof DependencySchema>;

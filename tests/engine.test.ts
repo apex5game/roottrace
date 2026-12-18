@@ -3,12 +3,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
+import { LINEAR_PARALLELS } from '../scripts/seed/math-linear-parallels.ts';
+import approvals from '../scripts/seed/math-linear-approvals.json';
+import { approvalList, approvedQuestions, reviewIndex } from '../scripts/linear-review.ts';
+import { auditQuestionKatexAndOptions } from '../scripts/seed/validate-slice.ts';
+import { auditDataset } from '../scripts/audit-readability.ts';
 import {
   ALL_SUBJECT_IDS,
   ManifestSchema,
   TopicSchema,
   DependencySchema,
   QuestionSchema,
+  verifyQuestionMath,
   type Question,
   type RootTraceDataset,
 } from '../src/schema/index.ts';
@@ -390,6 +396,92 @@ describe('RootTrace Multi-Subject & 8-Question-Type Diagnostic Engine', () => {
   });
 });
 
+describe('Evidence required for localization', () => {
+  const dataset = loadRealDataset();
+  const graph = buildIndexedGraph(dataset);
+
+  it('keeps all uncertain prerequisites visible instead of declaring the entry the root', () => {
+    let cases = 0;
+    for (const id of graph.topics.keys()) {
+      const ancestors = [...getProperHardAncestors(graph, id)];
+      if (ancestors.length !== 1) continue;
+      cases++;
+      const [parent] = ancestors;
+      let session = createDiagnosticSession(dataset, id);
+      while (session.status === 'active') {
+        const q = getCurrentQuestion(dataset, session)!;
+        const wrong = q.topic_id === id || (q.topic_id === parent && q.role === 'confirm');
+        session = submitDiagnosticAnswer(dataset, session, wrong ? makeWrongAnswer(q) : makeCorrectAnswer(q));
+      }
+      const report = buildDiagnosticReport(dataset, session);
+      expect(report.weakTopicIds, id).toContain(id);
+      expect(report.unstableTopicIds, id).toContain(parent);
+      expect(report.isCompleteLocalization, id).toBe(false);
+      expect(report.rootWeakTopicIds, id).toEqual([]);
+      expect(report.traceNodes.some((n) => n.isRootWeakness), id).toBe(false);
+      expect(report.remediationSteps[0].topicId, id).toBe(parent);
+      expect(report.summaryDetail, id).toContain(graph.topics.get(parent)!.name);
+    }
+    expect(cases).toBe(27);
+  });
+
+  it.each([
+    [{ maxQuestions: 2 }, 'question_limit_reached', '题量'],
+    [{ maxDurationSec: 9 }, 'time_limit_reached', '时间'],
+  ] as const)('does not claim a root at the limit %j', (config, reason, label) => {
+    let s = createDiagnosticSession(dataset, 'func.intersection-application', config);
+    while (s.status === 'active') s = submitDiagnosticAnswer(dataset, s, makeWrongAnswer(getCurrentQuestion(dataset, s)!));
+    const report = buildDiagnosticReport(dataset, s);
+    expect(report.terminationReason).toBe(reason);
+    expect(report.isCompleteLocalization).toBe(false);
+    expect(report.rootWeakTopicIds).toEqual([]);
+    expect(report.headline).toContain(label);
+  });
+
+  it('does not turn two rapid wrong answers or a skip into a known weakness', () => {
+    for (const skip of [true, false]) {
+      let s = createDiagnosticSession(dataset, 'num.add-sub-within-100');
+      while (s.status === 'active') {
+        s = submitDiagnosticAnswer(dataset, s, skip
+          ? { kind: 'skip', responseMs: 5000 } : makeWrongAnswer(getCurrentQuestion(dataset, s)!, 300));
+      }
+      const report = buildDiagnosticReport(dataset, s);
+      expect(report.unstableTopicIds).toContain(s.entryTopicId);
+      expect(report.rootWeakTopicIds).toEqual([]);
+      expect(report.isCompleteLocalization).toBe(false);
+    }
+  });
+
+  it('keeps independent failures on both branches of the function graph', () => {
+    const roots = ['frac.common-denominator', 'geo.ordered-pairs-direction'];
+    const { report } = runSimulatedStudent(dataset, 'func.intersection-application', roots);
+    expect(report.rootWeakTopicIds.sort()).toEqual(roots);
+  });
+
+  it('recovers each single root in the 0.1.0-beta hard graph under ideal answers', () => {
+    let cases = 0;
+    for (const subject of ALL_SUBJECT_IDS) {
+      const topics = dataset.topics.filter((t) => t.subject === subject);
+      const ids = new Set(topics.map((t) => t.id));
+      const slice = {
+        ...dataset, topics,
+        questions: dataset.questions.filter((q) => ids.has(q.topic_id)),
+        dependencies: dataset.dependencies.filter((d) => ids.has(d.to)),
+      };
+      for (const { id } of topics) {
+        for (const root of [id, ...getProperHardAncestors(graph, id)]) {
+          const { report } = runSimulatedStudent(slice, id, [root]);
+          expect(report.rootWeakTopicIds, id + ' → ' + root).toEqual([root]);
+          expect(report.isCompleteLocalization, id + ' → ' + root).toBe(true);
+          expect(report.stats.questionsAnswered).toBeLessThanOrEqual(24);
+          cases++;
+        }
+      }
+    }
+    expect(cases).toBe(1495);
+  }, 90_000);
+});
+
 describe('Re-diagnosis question rotation & remediation loop', () => {
   const dataset = loadRealDataset();
   const graph = buildIndexedGraph(dataset);
@@ -481,7 +573,12 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
 
     const fixed = runSimulatedStudent(dataset, 'func.intersection-application', [], exposureOf(seen));
     const fixedCmp = compareWithPreviousReport(before, fixed.report)!;
-    expect(fixedCmp.resolved.map((r) => r.topicId)).toEqual(['frac.common-denominator']);
+    expect(fixedCmp.resolved).toEqual([]);
+    expect(fixedCmp.unchecked.map((r) => r.topicId)).toEqual(['frac.common-denominator']);
+    expect(fixed.report.inferredMasteredTopicIds).toEqual([]);
+    expect(fixed.report.skippedTopicIds).toHaveLength(30);
+    expect(fixed.report.stats.nodesPrunedByMastery).toBe(0);
+    expect(fixed.report.summaryDetail).toContain('未直接测');
     expect(fixedCmp.remaining).toHaveLength(0);
 
     const stillBroken = runSimulatedStudent(
@@ -498,6 +595,20 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
     expect(compareWithPreviousReport(before, otherEntry)).toBeNull();
   });
 
+  it('keeps disputed paths available to probe but does not infer across them', () => {
+    const limits = dataset.dependencies.filter((d) => d.probe_only);
+    expect(limits).toHaveLength(11);
+    for (const { from, to } of limits) {
+      expect(getProperHardAncestors(graph, to).has(from)).toBe(true);
+      const { report } = runSimulatedStudent(dataset, to, []);
+      if (getProperHardAncestors(graph, to, 'infer').has(from)) continue; // alternative supported path
+      expect(report.skippedTopicIds, from).toContain(from);
+      expect(report.inferredMasteredTopicIds).not.toContain(from);
+    }
+    expect(getProperHardAncestors(graph, 'rat.mixed-ops', 'infer').has('frac.common-denominator')).toBe(false);
+    expect(getProperHardAncestors(graph, 'num.negative-numbers-intro', 'infer').size).toBe(0);
+  });
+
   it('compares against the remediation steps when the previous run skipped everything (no confirmed root)', () => {
     const entry = 'num.mul-table-div-remainder';
     let session = createDiagnosticSession(dataset, entry, {}, undefined, {});
@@ -512,12 +623,147 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
     expect(stepIds.length).toBeGreaterThan(0);
 
     const seen = skipped.allQuestionReviews.map((r) => r.question.id);
+    seen.push(...graph.questionsByTopic.get(entry)!.extras.filter((q) => q.diagnostic_parallel_of).map((q) => q.id));
     const fixed = runSimulatedStudent(dataset, entry, [], exposureOf(seen)).report;
     const cmp = compareWithPreviousReport(skipped, fixed)!;
     expect(cmp).not.toBeNull();
     expect(cmp.remaining).toHaveLength(0);
-    expect([...cmp.resolved, ...cmp.unchecked].map((r) => r.topicId).sort()).toEqual([...stepIds].sort());
-    expect(cmp.resolved.length).toBeGreaterThan(0);
+    expect([...cmp.limited, ...cmp.inferred].map((r) => r.topicId).sort()).toEqual([...stepIds].sort());
+    expect(cmp.resolved).toEqual([]);
+  });
+
+  it('requires two fresh slots for direct confirmation and preserves older reports', () => {
+    const id = 'func.intersection-application';
+    const before = runSimulatedStudent(dataset, id, [id]).report;
+    const seen = exposureOf(before.allQuestionReviews.map((r) => r.question.id));
+    const { report } = runSimulatedStudent(dataset, id, [], seen);
+    expect(report.allQuestionReviews.map((r) => r.question.id)).toEqual(['q.' + id + '.3', 'q.' + id + '.7']);
+    expect(compareWithPreviousReport(before, report)!.resolved[0].topicId).toBe(id);
+    const legacy = { ...report, verifiedPairTopicIds: undefined };
+    expect(compareWithPreviousReport(before, legacy)!.limited[0].topicId).toBe(id);
+    const repeated = runSimulatedStudent(dataset, id, []).report;
+    expect(compareWithPreviousReport(before, repeated)!.resolved).toEqual([]);
+    const pair = graph.questionsByTopic.get(id)!;
+    const partial = selectDiagnosticQuestions(pair, exposureOf([pair.primary.id]));
+    expect(partial.map((q) => q.id)).toEqual(['q.' + id + '.3', pair.confirm.id]);
+  });
+
+  it('keeps unanswered roots through an entry pass and a targeted check of just one branch', () => {
+    const entry = 'func.intersection-application';
+    const roots = ['frac.common-denominator', 'geo.ordered-pairs-direction'];
+    const first = runSimulatedStudent(dataset, entry, roots).report;
+    const second = runSimulatedStudent(dataset, entry, []).report;
+    second.comparison = compareWithPreviousReport(first, second)!;
+    const third = runSimulatedStudent(dataset, entry, []).report;
+    expect(compareWithPreviousReport(second, third)!.unchecked.map((r) => r.topicId).sort()).toEqual(roots);
+    let session = createDiagnosticSession(dataset, roots[0], { maxQuestions: 2 });
+    session.targetedRetest = {
+      reportId: second.reportId, generatedAtIso: second.generatedAtIso, dataVersion: second.dataVersion,
+      pending: second.comparison.unchecked, seenIds: first.allQuestionReviews.map((r) => r.question.id),
+    };
+    while (session.status === 'active') {
+      session = submitDiagnosticAnswer(dataset, session, makeCorrectAnswer(getCurrentQuestion(dataset, session)!));
+    }
+    const result = buildDiagnosticReport(dataset, session);
+    expect(result.comparison!.limited.map((r) => r.topicId)).toEqual([roots[0]]);
+    expect(result.comparison!.unchecked.map((r) => r.topicId)).toEqual([roots[1]]);
+    expect(result.comparison!.resolved).toEqual([]);
+    session.targetedRetest!.dataVersion = '0.0.1-beta';
+    expect(buildDiagnosticReport(dataset, session).comparison).toBeUndefined();
+    expect(compareWithPreviousReport({ ...first, dataVersion: '0.0.1-beta' }, second)).toBeNull();
+    expect(compareWithPreviousReport({ ...first, generatedAtIso: '2099-12-31T00:00:00Z' }, second)).toBeNull();
+  });
+
+  it.each(['fresh', 'repeated', 'rapid', 'wrong', 'skipped'] as const)('targeted check: %s', (mode) => {
+    const id = 'func.intersection-application';
+    const all = dataset.questions.filter((q) => q.topic_id === id);
+    const exposure = exposureOf(all.filter((q) => mode === 'repeated' || q.role !== 'practice').map((q) => q.id));
+    let s = createDiagnosticSession(dataset, id, { maxQuestions: 2 }, undefined, exposure);
+    s.targetedRetest = { reportId: 'prior', generatedAtIso: '2026-12-01T00:00:00Z' };
+    while (s.status === 'active') {
+      const q = getCurrentQuestion(dataset, s)!;
+      expect(q.topic_id).toBe(id);
+      s = submitDiagnosticAnswer(dataset, s, mode === 'skipped' ? { kind: 'skip', responseMs: 5000 } :
+        mode === 'wrong' ? makeWrongAnswer(q) : makeCorrectAnswer(q, mode === 'rapid' ? 350 : 5000));
+    }
+    const result = buildDiagnosticReport(dataset, s);
+    expect(result.stats.questionsAnswered).toBeLessThanOrEqual(2);
+    expect(result.comparison!.resolved).toHaveLength(mode === 'fresh' ? 1 : 0);
+    expect(result.comparison!.limited).toHaveLength(mode === 'repeated' ? 1 : 0);
+    expect(result.comparison!.previousReportId).toBe('prior');
+  });
+});
+
+describe('Linear function pilot', () => {
+  const live = loadRealDataset();
+  const approved = approvedQuestions(reviewIndex(live.questions, LINEAR_PARALLELS), approvalList.parse(approvals));
+  const pending = LINEAR_PARALLELS.filter((q) => !approved.some((item) => item.id === q.id));
+  const staged = { ...live, questions: [...live.questions, ...pending] };
+
+  it('checks the candidate bank before any human review is recorded', () => {
+    expect(LINEAR_PARALLELS).toHaveLength(32);
+    for (const item of approved) expect(live.questions.find((q) => q.id === item.id)).toEqual(QuestionSchema.parse(item));
+    expect(new Set(staged.questions.map((q) => q.id)).size).toBe(staged.questions.length);
+    const errors: string[] = [];
+    for (const candidate of LINEAR_PARALLELS) {
+      const q = QuestionSchema.parse(candidate);
+      expect(verifyQuestionMath(q), q.id).toBeNull();
+      auditQuestionKatexAndOptions(q.id, q, errors);
+      expect(q.explanation.length, q.id).toBeGreaterThanOrEqual(75);
+      expect(q.extension_tip?.length, q.id).toBeGreaterThanOrEqual(22);
+      for (const field of [q.core_understanding, q.pitfall_summary, q.solving_tip]) {
+        expect(field?.length, q.id).toBeGreaterThanOrEqual(18);
+      }
+      const original = live.questions.find((item) =>
+        item.topic_id === q.topic_id && item.role === q.diagnostic_parallel_of)!;
+      expect(original.id, q.id).toBeDefined();
+      expect(q.prompt, q.id).not.toBe(original.prompt);
+      expect(q.question_type).toBe(original.question_type === 'true_false' ? 'numeric_or_fraction' : original.question_type);
+      if (q.question_type === 'choice') {
+        for (const opt of q.options) {
+          if (opt.key !== q.correct_option) expect(opt.misconception?.length, q.id).toBeGreaterThanOrEqual(8);
+        }
+      }
+      if (q.question_type === 'numeric_or_fraction' && original.question_type === 'numeric_or_fraction') {
+        expect(gradeQuestionSubmission(q, makeCorrectAnswer(original), 2500).isCorrect, q.id).toBe(false);
+      }
+      expect(gradeQuestionSubmission(q, makeCorrectAnswer(q), 2500).isCorrect, q.id).toBe(true);
+      expect(gradeQuestionSubmission(q, makeWrongAnswer(q), 2500).isCorrect, q.id).toBe(false);
+    }
+    expect(errors).toEqual([]);
+    expect(auditDataset([], LINEAR_PARALLELS).findings).toEqual([]);
+  });
+
+  it('excludes pending items from public data, diagnosis and step verification', () => {
+    const graph = buildIndexedGraph(staged);
+    for (const q of pending) {
+      expect(live.questions.some((item) => item.id === q.id)).toBe(false);
+      const pair = graph.questionsByTopic.get(q.topic_id)!;
+      expect(pair.extras.some((item) => item.id === q.id)).toBe(false);
+    }
+  });
+
+  it('simulates rotation after approval of both slots on every pilot topic', () => {
+    // The approval below is confined to this in-memory fixture.
+    const preview: RootTraceDataset = { ...live, questions: [...live.questions,
+      ...pending.map((q) => ({ ...q, verify: { status: 'confirmed' as const, reviewer: 'test fixture', date: '2026-12-17' } })),
+    ] };
+    const graph = buildIndexedGraph(preview);
+    const entry = 'func.intersection-application';
+    const ids = [entry, ...getProperHardAncestors(graph, entry)];
+    expect(ids).toHaveLength(31);
+    for (const id of ids) {
+      const pair = graph.questionsByTopic.get(id)!;
+      const extras = pair.extras.filter((q) => q.diagnostic_parallel_of);
+      expect(extras, id).toHaveLength(2);
+      expect([pair.primary, pair.confirm, ...pair.extras].filter((q) => q.question_type === 'choice').length, id).toBeLessThanOrEqual(4);
+      const exposure = { [pair.primary.id]: 1, [pair.confirm.id]: 1 };
+      const { retest } = selectRetestQuestions(pair, new Set(Object.keys(exposure)), exposure);
+      expect(retest.diagnostic_parallel_of, id).toBeUndefined();
+      const { report } = runSimulatedStudent(preview, id, [], { ...exposure, [retest.id]: 1 });
+      expect(report.allQuestionReviews.map((r) => r.question.diagnostic_parallel_of), id).toEqual(['primary', 'confirm']);
+      expect(report.verifiedPairTopicIds, id).toEqual([id]);
+    }
   });
 });
 
@@ -756,9 +1002,9 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides 9 questions per topic (12 for chemistry/biology/geography/history; 229 topics, 2291 total) with full 5-dimension deep explanations', () => {
+  it('provides the base bank plus individually reviewed pilot questions with full explanations', () => {
     expect(dataset.topics).toHaveLength(229);
-    expect(dataset.questions).toHaveLength(2291);
+    expect(dataset.questions).toHaveLength(2291 + approvals.length);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {

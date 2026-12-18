@@ -90,6 +90,7 @@ export function recordQuestionExposure(questionIds: Iterable<string>): void {
 // ---------------------------------------------------------------------------
 
 export interface RemediationStepProgress {
+  attemptedQuestionIds?: string[];
   /** Number of graded retest attempts on this step (any question). */
   attempts: number;
   /** Question currently shown for this step (after "换一道同类题"). */
@@ -102,6 +103,24 @@ export interface RemediationStepProgress {
 
 /** topicId → progress of that remediation step. */
 export type RemediationProgress = Record<string, RemediationStepProgress>;
+
+export function reportQuestionIds(report: DiagnosticReport, progress: RemediationProgress = {}): string[] {
+  return [...new Set([
+    ...(report.previouslySeenIds ?? []),
+    ...(report.allQuestionReviews ?? []).map((r) => r.question.id),
+    ...Object.values(progress).flatMap((step) => [
+      ...(step.attemptedQuestionIds ?? []),
+      ...(step.currentQuestionId && step.lastOutcome ? [step.currentQuestionId] : []),
+    ]),
+  ])];
+}
+
+/** Merge an imported history once, even if the same backup is restored repeatedly. */
+export function restoreQuestionExposure(report: DiagnosticReport, progress?: RemediationProgress) {
+  const seen = loadQuestionExposure();
+  const missing = reportQuestionIds(report, progress).filter((id) => !seen[id]);
+  if (missing.length) recordQuestionExposure(missing);
+}
 
 function loadAllRemediationProgress(): Record<string, RemediationProgress> {
   try {
@@ -163,7 +182,15 @@ export function clearAllLocalData(): void {
   }
 }
 
-export function downloadReportAsJson(report: DiagnosticReport): void {
+export function localReportDate(iso: string, includeTime = false) {
+  const date = new Date(iso);
+  if (!Number.isFinite(date.getTime())) return '日期未知';
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const day = [date.getFullYear(), pad(date.getMonth() + 1), pad(date.getDate())].join('-');
+  return includeTime ? day + ' ' + pad(date.getHours()) + ':' + pad(date.getMinutes()) : day;
+}
+
+export function downloadReportAsJson(report: DiagnosticReport) {
   const payload = {
     schema: 'roottrace-diagnostic-report-v1',
     exportedAt: new Date().toISOString(),
@@ -176,7 +203,7 @@ export function downloadReportAsJson(report: DiagnosticReport): void {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `roottrace-report-${report.entryTopicId}-${report.generatedAtIso.slice(0, 10)}.json`;
+  a.download = `roottrace-report-${report.entryTopicId}-${localReportDate(report.generatedAtIso)}.json`;
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
@@ -202,12 +229,30 @@ export function parseImportedReportJson(rawText: string): ImportedReport {
     typeof candidate.reportId !== 'string' ||
     typeof candidate.entryTopicId !== 'string' ||
     typeof candidate.headline !== 'string' ||
+    !Number.isFinite(Date.parse(candidate.generatedAtIso)) ||
+    (candidate.previouslySeenIds !== undefined && (!Array.isArray(candidate.previouslySeenIds) ||
+      !candidate.previouslySeenIds.every((id) => typeof id === 'string' && id.startsWith('q.')))) ||
     !Array.isArray(candidate.traceNodes) ||
     !Array.isArray(candidate.remediationSteps)
   ) {
     throw new Error('JSON 文件格式不符合 RootTrace 报告卡规范');
   }
   const progress = parsed.report ? parsed.remediationProgress : undefined;
+  if (candidate.comparison) {
+    const { previousGeneratedAtIso, resolved, inferred, limited, remaining, unchecked } = candidate.comparison;
+    if (!(Date.parse(previousGeneratedAtIso) <= Date.parse(candidate.generatedAtIso)) ||
+        [resolved, inferred, limited, remaining, unchecked].some((group) =>
+          !Array.isArray(group) || group.some((item) =>
+            typeof item?.topicId !== 'string' || typeof item?.topicName !== 'string'))) {
+      throw new Error('备份中的复测记录不完整或时间顺序有误');
+    }
+  }
+  if (progress && Object.values(progress).some((step) =>
+    !step || typeof step !== 'object' || (step.attemptedQuestionIds !== undefined &&
+      (!Array.isArray(step.attemptedQuestionIds) ||
+       step.attemptedQuestionIds.some((id: unknown) => typeof id !== 'string' || !id.startsWith('q.')))))) {
+    throw new Error('备份中的验收题记录不完整');
+  }
   return {
     report: candidate,
     remediationProgress:

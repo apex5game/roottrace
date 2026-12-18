@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '把“太小”改成“不够大”要换形容词，还要说 old enough，不说 enough old。改写时别把介词和 it 一起删掉，如椅子太小不能坐，仍要用 sit on。',
       parent_tip:
-        "请孩子把“这箱子太重，我提不动”换成“这箱子不够轻，我提不动”。能说出 too heavy for me to lift 和 not light enough for me to lift，并解释 lift 后不用再加 it 就好。",
+        "试着用两种说法形容同一个箱子。太重提不动是 too heavy for me to lift，不够轻是 not light enough for me to lift。问“lift 提的是什么？”前面已说的是箱子，末尾就不用再加 it。",
       worked_example: {
         problem:
           '按要求完成填空与同义句转换：① There was ______ (so / such) much noise outside that Leo couldn’t fall asleep. ② Ms. Wang gave us ______ (such / such a) helpful advice that we solved the conflict quickly. ③ The puzzle was so difficult that little Tim couldn’t work it out. → The puzzle was ______ difficult ______ little Tim ______ work out.',
@@ -103,7 +103,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '不要按“人还是物”来选 -ed 和 -ing，一个人也能让人觉得无聊，如 a boring speaker。也别把所有以 -ly 结尾的词都当成副词，friendly 和 lively 都能作形容词。',
       parent_tip:
-        "请孩子用“电影有趣”和“我对电影感兴趣”各说一句。能说出 “The film is interesting.”和“I’m interested in the film.”，并解释谁产生了兴趣，就掌握了。",
+        "看完电影，先说电影怎么样 “The film is interesting.” 再说自己的感受 “I’m interested in the film.” 问“哪一个词说电影吸引人？哪一个词说我感兴趣？”",
       worked_example: {
         problem:
           '用括号内所给单词的适当形式填空：① When Emma heard the ______ (surprise) news, she shouted in an ______ (excite) voice. ② It is ______ (honest) to copy others’ homework, and only hard work can ______ (true) bring progress.',

@@ -33,7 +33,7 @@ const TOPICS: Topic[] = [
         '再找表示时间的词。比如 now 说现在，yesterday 说昨天，据此选择 is、are、was 或 were。',
       ],
       pitfall: '看到 as well as 别像看到 and 那样把人数加起来。遇到 Is there a pen and two rulers...?，先看 there 后的 a pen。也别只看词尾，physics 有 -s，却只是一门课。',
-      parent_tip: "请孩子填空：“The teacher with twenty students ___ here.”和“Not only the teacher but also twenty students ___ here.”能答出 is 和 are，并说出“with 后面的部分不影响谓语；not only…but also 看离谓语最近的主语”，就掌握了主谓一致的主要规则。",
+      parent_tip: "读 “The teacher with twenty students is here.” 遮住 with 后面那一组人，主语仍是老师。再读 “Not only the teacher but also twenty students are here.” 这时离动词最近的是 students，所以用 are。",
       worked_example: {
         problem: '用括号内动词的适当形式填空：① Neither my classmates nor Lin Tao ______ (have) watched this space documentary yet. ② Miss Zhao, together with three student volunteers, ______ (be) tidying up the reading room now. ③ The number of electric buses in our city ______ (grow) rapidly every year.',
         walkthrough: [
@@ -87,7 +87,7 @@ const TOPICS: Topic[] = [
         '看句子是不是在介绍用途。如果是，再看用的是 to 还是 for。to 后用动词原形，for 后用动名词。',
       ],
       pitfall: '别把“过去有”直接翻成 There used to have，要用 There used to be。说爷爷习惯散步，要写 Grandpa is used to taking a walk. 介绍用途时也要看清介词，写 is used for making，不写 is used for make。',
-      parent_tip: "用三句话问孩子：“爸爸过去常常早起”“爸爸现在习惯早起了”“闹钟被用来叫醒我们”。能分别说出 used to get up、is used to getting up、is used to wake us up，说明这三种结构分清了。",
+      parent_tip: "把三张小纸条分别写成“过去常常”“现在习惯”“用来”。请孩子把 Dad used to get up early、Dad is used to getting up early、The alarm is used to wake us up 分别放到对应的纸条旁。",
       worked_example: {
         problem: '用括号内动词的适当形式填空：① Uncle Wang used to ______ (drive) to his office, but now he rides a shared bike. ② Now he has got used to ______ (ride) to work in different seasons. ③ This smart watch can be used to ______ (record) heart rate during running.',
         walkthrough: [

@@ -1,6 +1,6 @@
 {
   "name": "roottrace",
-  "version": "0.1.0-beta",
+  "version": "0.2.0-beta",
   "private": true,
   "description": "RootTrace (溯源诊断) — Auditable, local-first K12 prerequisite diagnostic graph & study platform (Math · English · Physics · Chemistry · Biology · Geography · History)",
   "type": "module",
@@ -16,6 +16,8 @@
     "typecheck": "tsc -p tsconfig.engine.json && tsc --noEmit",
     "build:data": "tsx scripts/build-dataset.ts",
     "verify:data": "tsx scripts/verify-data.ts",
+    "review:math": "tsx scripts/review-linear-math.tsx",
+    "review:import": "tsx scripts/build-dataset.ts --review",
     "audit:readability": "tsx scripts/audit-readability.ts",
     "check:prose-only": "tsx scripts/check-prose-only-diff.ts",
     "test": "vitest run",

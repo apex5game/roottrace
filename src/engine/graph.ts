@@ -137,6 +137,13 @@ export function selectDiagnosticQuestions(
   pair: TopicQuestionPair,
   exposure: QuestionExposure = {},
 ): [Question, Question] {
+  // With partial exposure, keep one fresh question per skill slot when possible.
+  const fresh = (slot: 'primary' | 'confirm') =>
+    [pair[slot], ...pair.extras.filter((q) => q.diagnostic_parallel_of === slot)]
+      .find((q) => !exposure[q.id]);
+  const primary = fresh('primary');
+  const confirm = fresh('confirm');
+  if (primary && confirm) return [primary, confirm];
   const pool = [
     pair.primary,
     pair.confirm,
@@ -145,6 +152,12 @@ export function selectDiagnosticQuestions(
   ];
   const [first, second] = rankByExposure(pool, exposure, false);
   return [first, second];
+}
+
+export function isFreshDiagnosticPair(questions: Question[], exposure: QuestionExposure): boolean {
+  return questions.length === 2 && questions.every((q) => !exposure[q.id]) &&
+    ['primary', 'confirm'].every((slot) =>
+      questions.some((q) => (q.diagnostic_parallel_of ?? q.role) === slot));
 }
 
 /**
@@ -174,18 +187,22 @@ export function selectRetestQuestions(
  * Returns all proper ancestors of `topicId` reachable strictly backwards along `hard` edges.
  * Soundness rule: NEVER traverse `soft` edges when computing ancestor pruning sets.
  */
-export function getProperHardAncestors(graph: IndexedGraph, topicId: string): Set<string> {
+export function getProperHardAncestors(
+  graph: IndexedGraph,
+  topicId: string,
+  purpose: 'probe' | 'infer' = 'probe',
+): Set<string> {
   const result = new Set<string>();
   const queue: string[] = [];
   for (const dep of graph.incomingHard.get(topicId) ?? []) {
-    queue.push(dep.from);
+    if (purpose === 'probe' || !dep.probe_only) queue.push(dep.from);
   }
   while (queue.length > 0) {
     const cur = queue.shift()!;
     if (result.has(cur)) continue;
     result.add(cur);
     for (const dep of graph.incomingHard.get(cur) ?? []) {
-      if (!result.has(dep.from)) {
+      if (!result.has(dep.from) && (purpose === 'probe' || !dep.probe_only)) {
         queue.push(dep.from);
       }
     }

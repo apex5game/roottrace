@@ -20,6 +20,7 @@ import {
 import type { Question } from '../../schema/index.ts';
 import {
   compareWithPreviousReport,
+  pendingChecks,
   type DiagnosticReport,
   type NodeEvaluationStatus,
   type RemediationStep,
@@ -28,6 +29,7 @@ import { DATASET, SUBJECT_META } from '../dataset.ts';
 import {
   countPassedSteps,
   downloadReportAsJson,
+  localReportDate,
   loadRemediationProgress,
   recordQuestionExposure,
   saveRemediationProgress,
@@ -69,6 +71,7 @@ interface ReportCardViewProps {
   previousReport?: DiagnosticReport | null;
   onStartNew: () => void;
   onRetestTopic: (topicId: string) => void;
+  onTargetedRetest: (topicId: string) => void;
   onOpenStudyTopic: (topicId: string) => void;
   onOpenExplorerWithReport: () => void;
 }
@@ -84,7 +87,7 @@ const NODE_STATUS_STYLE: Record<
   },
   inferred_affected: {
     badge: 'bg-rose-100 text-rose-800 border border-rose-300',
-    label: '受底下漏洞牵连',
+    label: '可能受前置基础影响',
     cardBorder: 'border-rose-200 bg-rose-50/30 border-dashed',
   },
   unstable: {
@@ -94,13 +97,13 @@ const NODE_STATUS_STYLE: Record<
   },
   mastered: {
     badge: 'bg-emerald-600 text-white',
-    label: '做题确认扎实',
+    label: '本次两题答对',
     cardBorder: 'border-emerald-300 bg-emerald-50/60',
   },
   inferred_mastered: {
-    badge: 'bg-emerald-100 text-emerald-800 border border-emerald-300',
-    label: '基础稳固（免测）',
-    cardBorder: 'border-emerald-200 bg-emerald-50/30',
+    badge: 'bg-sky-100 text-sky-800 border border-sky-300',
+    label: '间接推断·未直接测',
+    cardBorder: 'border-sky-200 bg-sky-50/30',
   },
   testing: {
     badge: 'bg-slate-200 text-slate-700',
@@ -112,6 +115,11 @@ const NODE_STATUS_STYLE: Record<
     label: '本次未测',
     cardBorder: 'border-stone-200 bg-stone-50',
   },
+  skipped: {
+    badge: 'bg-slate-100 text-slate-700',
+    label: '本次未测·待确认',
+    cardBorder: 'border-stone-200 bg-stone-50',
+  },
 };
 
 export const ReportCardView: React.FC<ReportCardViewProps> = ({
@@ -119,6 +127,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
   previousReport,
   onStartNew,
   onRetestTopic,
+  onTargetedRetest,
   onOpenStudyTopic,
   onOpenExplorerWithReport,
 }) => {
@@ -153,6 +162,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
       ...progress,
       [topicId]: {
         attempts: (prev?.attempts ?? 0) + 1,
+        attemptedQuestionIds: [...new Set([...(prev?.attemptedQuestionIds ?? []), result.questionId])],
         currentQuestionId: result.questionId,
         lastOutcome: result.outcome,
         passedAtIso:
@@ -168,6 +178,9 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
       ...progress,
       [topicId]: {
         attempts: prev?.attempts ?? 0,
+        attemptedQuestionIds: prev?.attemptedQuestionIds ?? (
+          prev?.currentQuestionId && prev.lastOutcome ? [prev.currentQuestionId] : []
+        ),
         passedAtIso: prev?.passedAtIso,
         currentQuestionId: questionId,
         lastOutcome: undefined,
@@ -193,7 +206,10 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
   const totalSteps = report.remediationSteps.length;
   const passedSteps = countPassedSteps(report, progress);
   const allStepsPassed = totalSteps > 0 && passedSteps === totalSteps;
-  const comparison = previousReport ? compareWithPreviousReport(previousReport, report) : null;
+  const comparable = report.dataVersion === DATASET.manifest.data_version &&
+    Date.parse(report.generatedAtIso) <= Date.now();
+  const comparison = comparable ? report.comparison ??
+    (previousReport ? compareWithPreviousReport(previousReport, report) : null) : null;
 
   const topDownTraceNodes = [...report.traceNodes].reverse();
   const subName = SUBJECT_META[report.subject ?? 'math']?.name ?? '数学';
@@ -222,7 +238,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
     if (!pngPreviewUrl) return;
     const a = document.createElement('a');
     a.href = pngPreviewUrl;
-    a.download = `溯源诊断报告卡-${subName}-${report.entryTopicName}-${report.generatedAtIso.slice(0, 10)}.png`;
+    a.download = `溯源诊断报告卡-${subName}-${report.entryTopicName}-${localReportDate(report.generatedAtIso)}.png`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -295,7 +311,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
               RootTrace 溯源诊断 · 家长补学指导卡（{subName}）
             </div>
             <div className="mt-1 text-xs text-slate-500">
-              测试起点：{report.entryTopicName} · 日期：{report.generatedAtIso.slice(0, 10)}
+              测试起点：{report.entryTopicName} · 日期：{localReportDate(report.generatedAtIso)} · 题库 {report.dataVersion}
             </div>
           </div>
 
@@ -327,26 +343,44 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
               <div className="text-lg font-bold text-emerald-800">
                 {report.stats.nodesPrunedByMastery} 节
               </div>
-              <div className="text-[11px] text-emerald-700">确认扎实·免测跳过</div>
+              <div className="text-[11px] text-emerald-700">仅有间接证据的基础</div>
             </div>
           </div>
         </section>
 
+        {!comparable && (
+          <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-950">
+            这份报告的题库版本或时间与当前环境不符，仅供查阅。请重新诊断后再比较。
+          </p>
+        )}
         {comparison && (
           <section className="rounded-2xl border border-sky-200 bg-sky-50/60 p-4 text-xs leading-relaxed text-slate-700 sm:p-5 sm:text-sm">
             <div className="font-bold text-sky-950">
-              和上次（{comparison.previousGeneratedAtIso.slice(0, 10)}）测「{report.entryTopicName}」相比：
+              和上次（{localReportDate(comparison.previousGeneratedAtIso)}）的报告相比 · 本次测「{report.entryTopicName}」
             </div>
             <ul className="mt-2 space-y-1">
               {comparison.resolved.length > 0 && (
                 <li>
-                  ✅ <strong className="text-emerald-800">已经补上：</strong>
+                  ✅ <strong className="text-emerald-800">本次直接复测通过：</strong>
                   {comparison.resolved.map((r) => `「${r.topicName}」`).join('、')}
+                </li>
+              )}
+              {comparison.inferred.length > 0 && (
+                <li>
+                  <strong className="text-sky-900">后续题答对，以下内容未直接复测：</strong>
+                  {comparison.inferred.map((r) => `「${r.topicName}」`).join('、')}
+                </li>
+              )}
+              {comparison.limited.length > 0 && (
+                <li>
+                  <strong className="text-amber-900">两题答对，证据有限：</strong>
+                  {comparison.limited.map((r) => `「${r.topicName}」`).join('、')}
+                  （无法确认是两道未见的同能力题）
                 </li>
               )}
               {comparison.remaining.length > 0 && (
                 <li>
-                  ⚠️ <strong className="text-rose-800">还需要再补：</strong>
+                  ⚠️ <strong className="text-rose-800">仍需练习或确认：</strong>
                   {comparison.remaining.map((r) => `「${r.topicName}」`).join('、')}
                 </li>
               )}
@@ -358,6 +392,14 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                 </li>
               )}
             </ul>
+            {!paperMode && pendingChecks(comparison)
+              .filter((item) => DATASET.topics.some((t) => t.id === item.topicId && t.verify.status === 'confirmed'))
+              .map((item) => (
+                <button key={item.topicId} type="button" onClick={() => onTargetedRetest(item.topicId)}
+                  className="mt-3 mr-2 rounded-lg bg-sky-800 px-3 py-2 text-xs font-bold text-white hover:bg-sky-900">
+                  定向复测「{item.topicName}」
+                </button>
+              ))}
           </section>
         )}
 
@@ -392,7 +434,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
               <div className="text-sm text-emerald-950">
                 <div className="font-bold">🎉 所有补学步骤都过关了！</div>
                 <div className="mt-0.5 text-xs leading-relaxed">
-                  最后一步：回到「{report.entryTopicName}」再测一次，确认病根真的补上了。这次会自动换一批孩子没见过的题。
+                  建议隔天回到「{report.entryTopicName}」再测一次，优先使用本机未见的同类题。
                 </div>
               </div>
               <button
@@ -409,7 +451,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           {report.remediationSteps.length === 0 ? (
             <div className="flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-bold text-emerald-900">
               <CheckCircle2 className="h-5 w-5 text-emerald-700" />
-              太棒了！这一节和前面的铺垫基础都掌握得很稳，暂时不需要额外补。
+              本次没有新增补学步骤。如需确认某个前置知识点，可以单独测那一节。
             </div>
           ) : (
             <ol className="space-y-4">
@@ -442,7 +484,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                         )}
                         {step.roleInPath === 'unstable_check' && (
                           <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
-                            发挥不稳·巩固一下
+                            待确认·换题试一试
                           </span>
                         )}
                       </div>
@@ -557,7 +599,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                 <span className="h-2.5 w-2.5 rounded-full bg-amber-500" /> 发挥不稳
               </span>
               <span className="inline-flex items-center gap-1">
-                <span className="h-2.5 w-2.5 rounded-full bg-emerald-600" /> 已掌握稳固
+                <span className="h-2.5 w-2.5 rounded-full bg-emerald-600" /> 两题答对
               </span>
             </div>
           </div>
@@ -592,22 +634,22 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                       )}
                       {node.isRootWeakness && (
                         <span className="rounded bg-rose-700 px-2 py-0.5 text-[10px] font-bold text-white">
-                          ★ 最底层病根
+                          ★ 建议先补
                         </span>
                       )}
                     </div>
 
                     <span className={`rounded-lg px-2.5 py-1 text-xs font-bold ${stMeta.badge}`}>
-                      {node.isRootWeakness ? '需要补的病根' : stMeta.label}
+                      {node.isRootWeakness ? '本次两题均错' : stMeta.label}
                     </span>
                   </div>
 
                   {idx < topDownTraceNodes.length - 1 && (
                     <div className="flex items-center gap-2 pl-5 text-xs text-slate-500">
                       <ArrowDown className="h-3.5 w-3.5 shrink-0 text-slate-400" />
-                      <span className="truncate">
+                      <span className="min-w-0 break-words">
                         {connectingEdge
-                          ? `为什么和下面有关：${connectingEdge.reason}`
+                          ? connectingEdge.reason
                           : '继续往下检查前置基础'}
                       </span>
                     </div>
@@ -834,7 +876,7 @@ const RetestQuestionPaperView: React.FC<{ question: Question; passedAtIso?: stri
       <span className="font-bold text-slate-900">✍️ 学完拿这道题考考孩子（做对就算过关）：</span>
       {passedAtIso && (
         <span className="rounded-md bg-emerald-600 px-2 py-0.5 text-[11px] font-bold text-white">
-          已过关 · {passedAtIso.slice(0, 10)}
+          已过关 · {localReportDate(passedAtIso)}
         </span>
       )}
     </div>

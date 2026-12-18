@@ -7,7 +7,7 @@ import {
   type AnswerSubmission,
   type RemediationStep,
 } from '../../engine/index.ts';
-import type { RemediationStepProgress } from '../storage.ts';
+import { localReportDate, type RemediationStepProgress } from '../storage.ts';
 import { MathDiagram } from './MathDiagram.tsx';
 import { MathText } from './MathText.tsx';
 import { QuestionInteractiveControls } from './QuestionInteractiveControls.tsx';
@@ -90,7 +90,7 @@ export const RemediationRetestBox: React.FC<RemediationRetestBoxProps> = ({
         {isPassed && (
           <span className="inline-flex items-center gap-1 rounded-md bg-emerald-600 px-2 py-0.5 text-[11px] font-bold text-white">
             <CheckCircle2 className="h-3.5 w-3.5" />
-            已过关 · {progress!.passedAtIso!.slice(0, 10)}
+            已过关 · {localReportDate(progress!.passedAtIso!)}
           </span>
         )}
       </div>

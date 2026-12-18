@@ -35,7 +35,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别只看到 morning 就用 in，前面有 Sunday 要用 on。别把 by bus 和 on a bus 合成 by a bus。说“在车前面”时，想清楚人在车内还是车外。',
       parent_tip:
-        "请孩子画一辆公交车，把司机画在车内前排，把自行车画在车外前方。能给司机配上 in the front of，给自行车配上 in front of，并说清区别，就掌握了。",
+        "请孩子画一辆公交车，司机在车内前部，自行车在车外前方。给司机标上 in the front of the bus，给自行车标上 in front of the bus。多出来的 the 帮我们区分了里面和外面。",
       worked_example: {
         problem:
           '用恰当的介词（at / on / in / across / through）填空：① Our school science fair opens ______ 8:30 ______ Friday morning. ②（横过马路，从隧道里穿过）Be careful when you walk ______ the busy street, and never run ______ the dark tunnel. ③ My cousin was born ______ October, ______ a warm autumn afternoon.',
@@ -95,7 +95,7 @@ const TOPICS: Topic[] = [
       pitfall:
         'Who’s 和 Whose 听起来一样，但 Who’s 可以展开成 Who is 或 Who has。问“谁的书”用 Whose book。遇到时间别只看数字，还要看前面的 for 或 in。',
       parent_tip:
-        "家长说“住了三天”“三天后到”“每周三次”，请孩子分别用英语说出问句开头。能依次说出 How long、How soon、How often，并解释三个问题的区别就好。",
+        "玩一轮“听答案猜问题”。“住了三天”问住了多久，用 How long。“三天后到”问还要多久，用 How soon。“每周三次”问多常一次，用 How often。",
       worked_example: {
         problem:
           '根据答语填入恰当的特殊疑问词（组）：① — ______ badminton racket is this on the bench? — It’s Leo’s. ②（问还要等多久）— ______ will the high-speed train arrive? — In fifteen minutes. ③ — ______ is your new math teacher like? — She is patient and humorous.',

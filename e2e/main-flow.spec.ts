@@ -9,6 +9,7 @@ import {
   reportHeading,
   runDiagnosis,
   topicById,
+  topicQuestions,
 } from './helpers.ts';
 
 /**
@@ -17,6 +18,27 @@ import {
  * fresh browser profile.
  */
 const ENTRY_ID = 'num.mul-table-div-remainder';
+
+test('direct confirmation needs two fresh slots and survives a JSON round trip', async ({ page }) => {
+  const entry = topicById('geo.shapes-intro');
+  const start = page.locator('li').filter({ hasText: entry.name }).getByRole('button', { name: '测这一节' });
+  await page.goto('./');
+  await start.click();
+  await runDiagnosis(page, 'wrong');
+  await page.getByRole('button', { name: '找漏洞（选起点）' }).click();
+  await start.click();
+  expect(await runDiagnosis(page, 'correct')).toEqual(['q.geo.shapes-intro.3', 'q.geo.shapes-intro.4']);
+  await expect(page.getByText('本次直接复测通过：')).toBeVisible();
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: '保存备份文件' }).click();
+  const backup = await (await download).path();
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.locator('input[type=file]').setInputFiles(backup);
+  await expect(page.getByText('本次直接复测通过：')).toBeVisible();
+  const restored = await page.evaluate(() => JSON.parse(localStorage.getItem('roottrace.question_exposure.v1') ?? '{}'));
+  for (const suffix of [1, 2, 3, 4]) expect(restored['q.geo.shapes-intro.' + suffix]).toBe(1);
+});
 
 test('diagnose → report card → step retests → retest shows new questions and progress', async ({
   page,
@@ -60,6 +82,16 @@ test('diagnose → report card → step retests → retest shows new questions a
   await expect(step1.getByText('这次还没过关，没关系。')).toBeVisible();
   await step1.getByRole('button', { name: '换一道同类题再试' }).click();
   await expect(step1).not.toHaveAttribute('data-question-id', firstRetestId);
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: '保存备份文件' }).click();
+  const backup = await (await download).path();
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.locator('input[type=file]').setInputFiles(backup);
+  await expect(step1).toBeVisible();
+  const restored = await page.evaluate(() => JSON.parse(localStorage.getItem('roottrace.question_exposure.v1') ?? '{}'));
+  expect(restored[firstRetestId]).toBe(1);
+  expect(restored[(await step1.getAttribute('data-question-id'))!]).toBeUndefined();
   await passRetestBox(step1);
   await expect(step1.getByText(/已过关 · \d{4}-\d{2}-\d{2}/)).toBeVisible();
   await expect(remediationProgress(page)).toHaveText(`补学进度：已过关 1 / ${totalSteps} 步`);
@@ -83,9 +115,19 @@ test('diagnose → report card → step retests → retest shows new questions a
   for (const id of secondRun) expect(seen, `question ${id} was shown again`).not.toContain(id);
 
   // 7. The new report compares itself with the previous one.
-  const comparison = page.locator('section').filter({ hasText: `测「${entry.name}」相比` });
+  const comparison = page.locator('section').filter({ hasText: `相比 · 本次测「${entry.name}」` });
   await expect(comparison).toBeVisible();
-  await expect(comparison.getByText('已经补上：')).toBeVisible();
+  await expect(comparison.getByText('后续题答对，以下内容未直接复测：')).toBeVisible();
+  await expect(comparison.getByText('本次直接复测通过：')).toHaveCount(0);
+  await comparison.getByRole('button', { name: /定向复测「20 以内/ }).click();
+  await expect(page.getByText(/定向复测只测/)).toBeVisible();
+  const targeted = await runDiagnosis(page, 'skip');
+  expect(targeted).toHaveLength(1);
+  expect(questionById(targeted[0]).topic_id).toBe('num.add-sub-within-100');
+  await expect(page.getByText('仍需练习或确认：')).toBeVisible();
+  await page.reload();
+  await page.getByRole('button', { name: '补学报告卡' }).click();
+  await expect(page.getByText('仍需练习或确认：')).toBeVisible();
 
   /** Answers the current retest question correctly, switching past types the helper can't fill. */
   async function passRetestBox(box: ReturnType<typeof page.locator>) {
@@ -121,14 +163,22 @@ test('a run where the child skipped everything is still compared on the next ret
   await expect(page.locator('[data-retest-topic-id]').first()).toBeVisible();
   await expect(page.locator('section').filter({ hasText: '相比' })).toHaveCount(0);
 
-  // 2. Test the same topic again, answering correctly: the steps from last time count as fixed.
+  // 2. Force a fallback even after new parallels become available.
+  const parallelIds = topicQuestions(ENTRY_ID).filter((q) => q.diagnostic_parallel_of).map((q) => q.id);
+  await page.evaluate((ids) => {
+    const key = 'roottrace.question_exposure.v1';
+    const seen = JSON.parse(localStorage.getItem(key) ?? '{}');
+    for (const id of ids) seen[id] = 1;
+    localStorage.setItem(key, JSON.stringify(seen));
+  }, parallelIds);
   await page.getByRole('button', { name: '找漏洞（选起点）' }).click();
   await topicRow.getByRole('button', { name: '测这一节' }).click();
   await runDiagnosis(page, 'correct');
-  const comparison = page.locator('section').filter({ hasText: `测「${entry.name}」相比` });
+  const comparison = page.locator('section').filter({ hasText: `相比 · 本次测「${entry.name}」` });
   await expect(comparison).toBeVisible();
-  await expect(comparison.getByText('已经补上：')).toBeVisible();
-  await expect(comparison.getByText('还需要再补：')).toHaveCount(0);
+  await expect(comparison.getByText('两题答对，证据有限：')).toBeVisible();
+  await expect(comparison.getByText('本次直接复测通过：')).toHaveCount(0);
+  await expect(comparison.getByText('仍需练习或确认：')).toHaveCount(0);
 });
 
 test('a diagnosis starts before the explanation texts arrive and shows them once they do', async ({

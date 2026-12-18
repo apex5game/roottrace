@@ -31,7 +31,7 @@ const TOPICS: Topic[] = [
         '每个字母都有大写和小写。大多数长得像，比如 Cc、Oo；有些不太像，比如 Aa、Gg、Rr，要单独记。',
         '字母表的顺序是固定的：A B C D E F G，H I J K L M N，O P Q R S T，U V W X Y Z。',
         '小写字母在四线三格里位置不同。b、d、h、k、l 要往上出头，g、j、p、q、y 要往下出头。',
-        '字母在单词开头常读一个固定的音。比如 bag、bus 开头都读 /b/，cat、kite 开头都读 /k/。',
+        '试着读 bag、bus，开头都是 /b/。再读 cat 和 kite，开头的字母不同，读音却都是 /k/。同一个字母也可能有不同读音，比如 cat 和 city 里的 c。',
       ],
       steps: [
         '先看清题目问的是大小写、字母顺序，还是单词开头的读音。',
@@ -42,7 +42,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '最容易错的是长得像的小写字母：b 和 d、p 和 q 方向相反。写的时候想一想，b 的圆圈在右边，d 的圆圈在左边。还有字母表里 R、S、T 的顺序，可以多唱几遍字母歌来记。',
       parent_tip:
-        '家长随便说一个小写字母，让孩子写出它的大写，再说出字母表里它前后的字母。比如说 k，孩子能写出 K，并说出 j 和 l，就说明认熟了。不会英语的家长可以对照课本最后的字母表来检查。',
+        '在纸上写一个小写 k，请孩子写出大写 K，再找找它的两位邻居。翻到课本的字母表一起核对，k 的前面是 j，后面是 l。',
       worked_example: {
         problem: '① 写出 q 的大写字母。② 字母表里排在 M 后面的字母是什么？③ duck 和 dog 开头的读音一样吗？',
         walkthrough: [
@@ -93,7 +93,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '最容易错的是 I is 和 She are。I 只能配 am，she 只能配 is。另一个错是把姐姐、妈妈说成 he。说到女孩、女人时，要用 she。',
       parent_tip:
-        '家长指着家里的人，让孩子用英语介绍，比如 This is my dad. He is tall.。孩子能自己选对 he 或 she，并说对 am、is、are，就说明掌握了。家长不会英语也能听：he 和 she 是“黑”和“诗”的音，可以听孩子有没有说对。',
+        '一起看张合照，轮流介绍照片里的人。指着自己可以说 “I am Lin.”，指着爸爸可以说 “This is my dad. He is tall.” 换成妈妈试试，听听孩子会把 He 换成哪个词。',
       worked_example: {
         problem: '用 am、is、are 填空：① I ___ Lily. ② This ___ my sister. ③ You ___ my friend.',
         walkthrough: [
@@ -109,7 +109,7 @@ const TOPICS: Topic[] = [
         analysis: '妈妈是女的，要用 she，不能用 he。先想说的是男是女，再选 he 或 she。',
       },
       quick_checks: [
-        { question: '“我是九岁”英语怎么说？', answer: 'I am nine. 也可以说 I’m nine.' },
+        { question: '用英语怎么说“我九岁了”？', answer: 'I am nine. 也可以说 I’m nine.' },
         { question: 'What’s your name? 里的 What’s 是哪两个词？', answer: 'What is。' },
       ],
     },
@@ -143,7 +143,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '最容易错的是 fifteen 写成 fiveteen、twelve 写成 twelf。另一个错是数了好几样东西却忘了加 s，比如说成 five crayon。还有人用 I’m fine. 回答 How old are you?，这是在答“你好吗”。',
       parent_tip:
-        '家长拿出几支笔或几块饼干，用中文问“有几个”，让孩子用英语回答，比如 six pencils。再让孩子用英语写出自己的年龄。孩子能说对数字、并记得在后面加 s，就说明掌握了。',
+        '拿出 6 支笔问 “How many pencils?” 可以答 “Six pencils.” 再问 “How old are you?” 让孩子把自己的年龄填进 “I’m … years old.”，说说两次问的数字有什么不同。',
       worked_example: {
         problem: '— How many apples? 桌上有 15 个苹果，怎么回答？再写出“我十岁”。',
         walkthrough: [

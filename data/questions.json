@@ -755,6 +755,55 @@
     }
   },
   {
+    "id": "q.num.add-sub-within-100.10",
+    "topic_id": "num.add-sub-within-100",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "小悠摘了 53 颗杨梅，还摘了 12 颗枇杷。小悠摘的杨梅比小川多 17 颗。哪一项正确算出了小川摘的杨梅数？",
+    "options": [
+      {
+        "key": "A",
+        "label": "53 + 17 = 70（颗）",
+        "misconception": "把小川当成了摘得更多的人。",
+        "math_value": "70"
+      },
+      {
+        "key": "B",
+        "label": "53 − 12 = 41（颗）",
+        "misconception": "减掉的是枇杷数，两人相差的是 17 颗杨梅。",
+        "math_value": "41"
+      },
+      {
+        "key": "C",
+        "label": "53 − 17 = 36（颗）",
+        "math_value": "36"
+      },
+      {
+        "key": "D",
+        "label": "53 + 12 − 17 = 48（颗）",
+        "misconception": "把枇杷也算进了杨梅总数。",
+        "math_value": "48"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "先看看谁摘的杨梅更多，再圈出两人相差的颗数。",
+    "explanation": "①小悠多摘了 17 颗，去掉这 17 颗，两人的杨梅就一样多了。\n②从 53 里先减 10 得 43，再减 7 得 36。\n③把差加回来，36 加 17 正好是 53。小川摘了 36 颗杨梅。\nA 项把小川当成了摘得更多的人。B 项减掉的是枇杷数，两人相差的是 17 颗杨梅。D 项把枇杷也算进了杨梅总数。所以选 C。",
+    "pitfall_summary": "看到“多”就加容易把两人弄反，先找较多的那个人。",
+    "core_understanding": "已知较大的数和相差的数，用减法就能找到较小的数。",
+    "extension_tip": "如果小悠只比小川多摘 9 颗呢？小川摘了 44 颗。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "53-17",
+      "expected": "36"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.num.mul-table-div-remainder.1",
     "topic_id": "num.mul-table-div-remainder",
     "role": "primary",
@@ -1156,6 +1205,79 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "q.num.mul-table-div-remainder.10",
+    "topic_id": "num.mul-table-div-remainder",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "一个数除以 6，商是 8。余数最大时，被除数是多少？",
+    "correct_value": "53",
+    "solving_tip": "先想余数最多能有几个，再把整组和零散的部分合起来。",
+    "explanation": "①每 6 个分成一组，剩下的如果有 6 个，就能再分一组，所以最多剩 5 个。\n②分出了 8 组，整组有 6 × 8 = 48 个。\n③再加 5 个得 53。验算一下，53 ÷ 6 商 8 余 5，符合要求。",
+    "pitfall_summary": "如果把余数写成 6，就还可以多分一组，商也会跟着变。",
+    "core_understanding": "被除数等于除数乘商再加余数，余数必须比除数小。",
+    "extension_tip": "商仍是 8，余数改成 2，被除数是多少？答案是 50。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "6*8+(6-1)",
+      "expected": "53"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.num.mul-table-div-remainder.11",
+    "topic_id": "num.mul-table-div-remainder",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "一卷纸带长 43 厘米，每做一枚书签要用 6 厘米纸带。最多能做几枚完整的书签？",
+    "options": [
+      {
+        "key": "A",
+        "label": "8 枚",
+        "misconception": "把剩下的 1 厘米也当成了完整的一枚。",
+        "math_value": "8"
+      },
+      {
+        "key": "B",
+        "label": "7 枚",
+        "math_value": "7"
+      },
+      {
+        "key": "C",
+        "label": "6 枚",
+        "misconception": "只用了 36 厘米，余下的 7 厘米还够一枚。",
+        "math_value": "6"
+      },
+      {
+        "key": "D",
+        "label": "1 枚",
+        "misconception": "把剩余的厘米数看成了书签的枚数。",
+        "math_value": "1"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先试试几个 6 最接近 43，又不超过纸带的总长度。",
+    "explanation": "①做 7 枚需要 6 × 7 = 42 厘米，还剩 1 厘米。\n②再做一枚总共就需要 48 厘米，已经超过了 43 厘米。\n③剩下的 1 厘米做不成一枚完整的书签，所以最多做 7 枚。\nA 项把剩下的 1 厘米也当成了完整的一枚。C 项只用了 36 厘米，余下的 7 厘米还够一枚。D 项把剩余的厘米数看成了书签的枚数。所以选 B。",
+    "pitfall_summary": "有余数时要看用途，剩下的短纸带不够做一枚书签。",
+    "core_understanding": "求能做多少个完整物品时，只能数够用的整份。",
+    "extension_tip": "如果纸带增加到 48 厘米，最多做几枚？正好做 8 枚。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(43-1)/6",
+      "expected": "7"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -2366,6 +2488,79 @@
     }
   },
   {
+    "id": "q.num.multidigit-mul-div-1digit.10",
+    "topic_id": "num.multidigit-mul-div-1digit",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "用竖式计算 $306\\times4$，积是多少？",
+    "correct_value": "1224",
+    "solving_tip": "先从个位乘起，特别留意十位的零和个位进上来的数。",
+    "explanation": "①个位上 6 乘 4 得 24，个位写 4，向十位进 2。\n②十位上 0 乘 4 得 0，加进来的 2，十位要写 2。\n③百位上 3 乘 4 得 12，合起来是 1224。用 1200 加 24 验算，结果相同。",
+    "pitfall_summary": "十位上的 0 乘完还是 0，但别漏掉个位进上来的 2。",
+    "core_understanding": "哪一位有进位，就把它加到高一位的乘积里。",
+    "extension_tip": "换成 305 乘 4，十位还写 2 吗？写 2，积是 1220。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "306*4",
+      "expected": "1224"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.num.multidigit-mul-div-1digit.11",
+    "topic_id": "num.multidigit-mul-div-1digit",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "用竖式计算 $824\\div4$，商是多少？",
+    "options": [
+      {
+        "key": "A",
+        "label": "26",
+        "misconception": "漏掉了商中间必须占位的零。",
+        "math_value": "26"
+      },
+      {
+        "key": "B",
+        "label": "260",
+        "misconception": "把个位的 6 提前写到了十位。",
+        "math_value": "260"
+      },
+      {
+        "key": "C",
+        "label": "201",
+        "misconception": "没有把剩下的 2 个十并到个位一起除。",
+        "math_value": "201"
+      },
+      {
+        "key": "D",
+        "label": "206",
+        "math_value": "206"
+      }
+    ],
+    "correct_option": "D",
+    "solving_tip": "先看百位够分几份，再看十位够不够分出一个十。",
+    "explanation": "①8 个百平均分成 4 份，每份有 2 个百。\n②剩下的 2 个十不够每份分到 1 个十，商的十位写 0。\n③把 2 个十和 4 个一合成 24，除以 4 得 6。验算 206 × 4 = 824。\nA 项漏掉了商中间必须占位的零。B 项把个位的 6 提前写到了十位。C 项没有把剩下的 2 个十并到个位一起除。所以选 D。",
+    "pitfall_summary": "十位不够商 1 时要写 0，否则百位的 2 就移到十位了。",
+    "core_understanding": "商的每个数字都有固定位置，某一位没有整份就用零占位。",
+    "extension_tip": "如果被除数变成 844，商是多少？十位够分了，商是 211。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "824/4",
+      "expected": "206"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.frac.intro-fractions-decimals.1",
     "topic_id": "frac.intro-fractions-decimals",
     "role": "primary",
@@ -2792,6 +2987,91 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-09"
+    }
+  },
+  {
+    "id": "q.frac.intro-fractions-decimals.10",
+    "topic_id": "frac.intro-fractions-decimals",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "一张纸剪去原纸的 $\\frac18$，又剪去原纸的 $\\frac48$。剩下原纸的几分之几？用最简分数作答。",
+    "correct_value": "3/8",
+    "require_fraction_form": true,
+    "diagram": {
+      "kind": "fraction_bar",
+      "caption": "整张纸平均分成 8 份，图中涂色部分表示第一次剪去的纸。",
+      "bars": [
+        {
+          "label": "第一次",
+          "totalParts": 8,
+          "shadedParts": 1
+        }
+      ]
+    },
+    "solving_tip": "两次剪去的部分都和原纸比较，先把整张纸写成八分之八。",
+    "explanation": "①把原纸平均分成 8 份，每份是原纸的八分之一。\n②先剪去 1 份又剪去 4 份，共剪去 5 份。\n③从原来的 8 份中减去 5 份还剩 3 份，答案是 $\\frac38$。加回剪去的五份正好是一整张。",
+    "pitfall_summary": "两次说的都是原纸的几分之几，第二次不要改用剩下的纸来分。",
+    "core_understanding": "同分母分数相加减时，每份的大小相同，只要算份数的变化。",
+    "extension_tip": "如果第二次只剪去原纸的八分之二，还剩多少？剩八分之五。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "1-1/8-4/8",
+      "expected": "3/8"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.frac.intro-fractions-decimals.11",
+    "topic_id": "frac.intro-fractions-decimals",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "花架上有 24 盆花，其中 $\\frac34$ 是月季。月季有几盆？",
+    "options": [
+      {
+        "key": "A",
+        "label": "6 盆",
+        "misconception": "只求出一份的盆数，还缺另外两份。",
+        "math_value": "6"
+      },
+      {
+        "key": "B",
+        "label": "8 盆",
+        "misconception": "用分子 3 平分了总数，应当先分成 4 份。",
+        "math_value": "8"
+      },
+      {
+        "key": "C",
+        "label": "18 盆",
+        "math_value": "18"
+      },
+      {
+        "key": "D",
+        "label": "32 盆",
+        "misconception": "把 24 盆当作了其中的三份，结果超过了总数。",
+        "math_value": "32"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "把 24 盆看作一个整体，先找出其中四分之一有几盆。",
+    "explanation": "①分母 4 表示把全部花平均分成 4 份。\n②每份有 24 ÷ 4 = 6 盆，月季占其中 3 份。\n③三份就是 6 × 3 = 18 盆。再加上剩下的一份 6 盆，正好有 24 盆。\nA 项只求出一份的盆数，还缺另外两份。B 项用分子 3 平分了总数，应当先分成 4 份。D 项把 24 盆当作了其中的三份，结果超过了总数。所以选 C。",
+    "pitfall_summary": "把分子当成份数的总数，会把 24 错分为 3 份。",
+    "core_understanding": "分母告诉我们平均分成几份，分子告诉我们取其中几份。",
+    "extension_tip": "如果改成八分之三是月季，有多少盆？每份 3 盆，共 9 盆。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "24/4*3",
+      "expected": "18"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -3973,6 +4253,51 @@
     }
   },
   {
+    "id": "q.num.large-numbers-mul-2digit.10",
+    "topic_id": "num.large-numbers-mul-2digit",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "由 2 个亿、307 个万和 50 个一组成的数，哪一项的写法和读法都正确？",
+    "options": [
+      {
+        "key": "A",
+        "label": "230700050，二亿三千零七十万零五十",
+        "misconception": "把 307 万写成了 3070 万。"
+      },
+      {
+        "key": "B",
+        "label": "203070050，二亿零三百零七万零五十"
+      },
+      {
+        "key": "C",
+        "label": "203070500，二亿零三百零七万零五百",
+        "misconception": "把 50 个一写成了 500 个一。"
+      },
+      {
+        "key": "D",
+        "label": "203070050，二亿零三百七万零五十",
+        "misconception": "读万级的 307 时漏读了中间的零。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "从右往左每四位分一级，先把万级和个级各写满四位。",
+    "explanation": "①亿级写 2，万级写 0307，个级写 0050，连起来是 203070050。\n②万级开头的零和 307 中间的零都要读出来。\n③个级开头的两个零只读一个，末尾的零不用读，读作二亿零三百零七万零五十。\nA 项把 307 万写成了 3070 万。C 项把 50 个一写成了 500 个一。D 项读万级的 307 时漏读了中间的零。所以选 B。",
+    "pitfall_summary": "万级和个级都要占四个位置，读的时候却不用把每个零都念出来。",
+    "core_understanding": "写数时零可以占位，读数时每级末尾的零通常不读。",
+    "extension_tip": "把 50 个一换成 5 个一，个级怎样写？个级要写成 0005。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2*100000000+307*10000+50",
+      "expected": "203070050"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.geo.angle-measure.1",
     "topic_id": "geo.angle-measure",
     "role": "primary",
@@ -4345,6 +4670,30 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.geo.angle-measure.10",
+    "topic_id": "geo.angle-measure",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "将一个 $38^\\circ$ 的角连同两条边一起在复印机上等比例放大到原来的 2 倍，复印出来的角是多少度？",
+    "correct_value": "38",
+    "unit": "度",
+    "solving_tip": "想一想复印时变长的是纸上画出的线段，还是两边张开的程度。",
+    "explanation": "①角的大小要看两条边张开多少。\n②等比例放大时，纸上画出的两段线都变长了，它们的方向没有改变。\n③把原图和复印件的顶点及一条边对齐，另一条边也能重合。因此复印后的角仍是 38 度。",
+    "pitfall_summary": "把长度放大的倍数用在角度上，会误算成 76 度。",
+    "core_understanding": "角的大小取决于两边张开的程度，跟画出的边有多长无关。",
+    "extension_tip": "把一个 90 度的角等比例缩小一半，会变成多少度？仍是 90 度。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "等比例放大保持两条射线的夹角，角仍为 38 度。"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -5865,6 +6214,30 @@
     }
   },
   {
+    "id": "q.num.int-ops-laws.10",
+    "topic_id": "num.int-ops-laws",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "按运算顺序计算 $216\\div[12\\times(8-5)-24]$。",
+    "correct_value": "18",
+    "solving_tip": "先算最里面的小括号，再看中括号里哪一步要先做。",
+    "explanation": "①小括号里 8 减 5 得 3。中括号里还剩乘法和减法，先算 12 乘 3 得 36。\n②再从 36 中减去 24 得 12，整个中括号就等于 12。\n③最后算 216 除以 12 得 18。验算 18 乘 12 正好是 216。",
+    "pitfall_summary": "不要看到开头的除号就先做除法，除数是整个中括号里的结果。",
+    "core_understanding": "括号把一段算式合成一个数，先从最里面的括号算起。",
+    "extension_tip": "如果把 216 换成 144，其他都不变，结果是多少？答案是 12。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "216/(12*(8-5)-24)",
+      "expected": "18"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.num.decimals-meaning-ops.1",
     "topic_id": "num.decimals-meaning-ops",
     "role": "primary",
@@ -6273,6 +6646,79 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.num.decimals-meaning-ops.10",
+    "topic_id": "num.decimals-meaning-ops",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "numeric_or_fraction",
+    "prompt": "列竖式计算 $16-3.57$，结果是多少？",
+    "correct_value": "12.43",
+    "solving_tip": "先把 16 写成 16.00，让两个数的小数点上下对齐。",
+    "explanation": "①把 16 写成 16.00，百分位不够减，从个位借 1，换成 10 个十分之一。\n②再拿出 1 个十分之一换成 10 个百分之一。百分位算 10 减 7 得 3，十分位算 9 减 5 得 4。\n③整数部分算 15 减 3 得 12，所以差是 12.43。加回 3.57 正好得 16。",
+    "pitfall_summary": "向百分位借出一个十分之一后，十分位只剩 9，不能再用 10 去减。",
+    "core_understanding": "小数点对齐后，相同数位上的数才表示同样大小的单位。",
+    "extension_tip": "如果只减去 3.50，差是多少？16 减 3.50 得 12.50。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "16-3.57",
+      "expected": "12.43"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.num.decimals-meaning-ops.11",
+    "topic_id": "num.decimals-meaning-ops",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "计算 $0.25\\times0.08$，化简后的结果是哪一个？",
+    "options": [
+      {
+        "key": "A",
+        "label": "2",
+        "misconception": "只数了两位小数，漏掉另一个因数的两位。",
+        "math_value": "2"
+      },
+      {
+        "key": "B",
+        "label": "0.2",
+        "misconception": "只数了三位小数，积扩大到了正确值的十倍。",
+        "math_value": "0.2"
+      },
+      {
+        "key": "C",
+        "label": "0.02",
+        "math_value": "0.02"
+      },
+      {
+        "key": "D",
+        "label": "0.002",
+        "misconception": "多向左数了一位小数，把积缩小了十倍。",
+        "math_value": "0.002"
+      }
+    ],
+    "correct_option": "C",
+    "solving_tip": "先把小数点遮住做整数乘法，再数两个因数一共有几位小数。",
+    "explanation": "①先算 25 × 8 = 200。\n②两个因数各有两位小数，积要先从右边数出四位小数，位数不够就在前面补零。\n③写出 0.0200，去掉小数末尾的两个零，得到 0.02。用 0.08 除以 4 也能得到 0.02。\nA 项只数了两位小数，漏掉另一个因数的两位。B 项只数了三位小数，积扩大到了正确值的十倍。D 项多向左数了一位小数，把积缩小了十倍。所以选 C。",
+    "pitfall_summary": "积的末尾有零时，先把小数点放对位置，再去掉末尾的零。",
+    "core_understanding": "两个因数都缩小到原来的百分之一，积就缩小到原来的万分之一。",
+    "extension_tip": "把 0.08 改成 0.8，积会怎样变？扩大到原来的 10 倍，得 0.2。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "0.25*0.08",
+      "expected": "0.02"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -8611,6 +9057,32 @@
     }
   },
   {
+    "id": "q.frac.meaning.10",
+    "topic_id": "frac.meaning",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "把 5 升豆浆平均分装到 8 个瓶子里。每瓶装多少升？请用最简分数作答。",
+    "correct_value": "5/8",
+    "unit": "升",
+    "require_fraction_form": true,
+    "solving_tip": "先分清要分的是多少升豆浆，一共要平均分给几个瓶子。",
+    "explanation": "①总共要分 5 升，平均分成 8 份，列式是 5 ÷ 8。\n②把每一升都平均分成 8 份，每瓶从每升里各取一份。\n③每瓶共取了 5 个八分之一升，即 $\\frac58$ 升。8 瓶合起来正好是 5 升。",
+    "pitfall_summary": "把 8 写在分子上会得到大于 1 升的数，8 瓶就超过了总量。",
+    "core_understanding": "用分数表示除法时，被除数写在分子上，除数写在分母上。",
+    "extension_tip": "如果只有 3 升豆浆，仍旧平均分成 8 瓶，每瓶有多少？每瓶 3/8 升。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "5/8",
+      "expected": "5/8"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.frac.factors-lcm.1",
     "topic_id": "frac.factors-lcm",
     "role": "primary",
@@ -8987,6 +9459,30 @@
     }
   },
   {
+    "id": "q.frac.factors-lcm.10",
+    "topic_id": "frac.factors-lcm",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "求 20 和 28 的最大公因数。",
+    "correct_value": "4",
+    "solving_tip": "从较小的数 20 入手，找出能整除它的数再逐个比较。",
+    "explanation": "①20 的因数有 1、2、4、5、10、20。\n②28 能被 1、2、4 整除，不能被 5、10、20 整除。\n③两个数共有的因数里最大的是 4。检查一下，20 ÷ 4 = 5，28 ÷ 4 = 7，5 和 7 没有大于 1 的公因数。",
+    "pitfall_summary": "找到 2 后别急着停，两个数还能同时除以 2，合起来就是除以 4。",
+    "core_understanding": "最大公因数是能够同时整除这两个数的最大正整数。",
+    "extension_tip": "把 28 换成 30，20 和 30 的最大公因数是多少？是 10。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "20-2*(28-20)",
+      "expected": "4"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.frac.basic-property-simplify.1",
     "topic_id": "frac.basic-property-simplify",
     "role": "primary",
@@ -9333,6 +9829,55 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.frac.basic-property-simplify.10",
+    "topic_id": "frac.basic-property-simplify",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "要使 $\\frac58=\\frac{15}{\\square}$ 成立，方框里应该填几？",
+    "options": [
+      {
+        "key": "A",
+        "label": "18",
+        "misconception": "给分母加上了分子增加的 10，应该按倍数来算。",
+        "math_value": "18"
+      },
+      {
+        "key": "B",
+        "label": "8",
+        "misconception": "只改变了分子，分母还留在原来的数。",
+        "math_value": "8"
+      },
+      {
+        "key": "C",
+        "label": "40",
+        "misconception": "用分母乘了原分子 5，真正的倍数是 3。",
+        "math_value": "40"
+      },
+      {
+        "key": "D",
+        "label": "24",
+        "math_value": "24"
+      }
+    ],
+    "correct_option": "D",
+    "solving_tip": "先看分子 5 乘几才变成 15，再对分母做同样的事。",
+    "explanation": "①分子从 5 变成 15，因为 15 ÷ 5 = 3，所以分子乘了 3。\n②要让分数大小不变，分母 8 也要乘 3。\n③算得 8 × 3 = 24。把 15 和 24 同时除以 3，又得到原来的 5/8。\nA 项给分母加上了分子增加的 10，应该按倍数来算。B 项只改变了分子，分母还留在原来的数。C 项用分母乘了原分子 5，真正的倍数是 3。所以选 D。",
+    "pitfall_summary": "分子增加了 10，分母也加 10，并不能让原来的分数大小保持不变。",
+    "core_understanding": "分子和分母同时乘同一个不为零的数，分数大小不变。",
+    "extension_tip": "如果把分子换成 20，分母要变成多少？两者同时乘 4，分母是 32。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "8*(15/5)",
+      "expected": "24"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -9706,6 +10251,30 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.frac.common-denominator.10",
+    "topic_id": "frac.common-denominator",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "把 $\\frac56$ 和 $\\frac7{15}$ 用最小公分母通分。通分后，原来 $\\frac7{15}$ 的分子是多少？",
+    "correct_value": "14",
+    "solving_tip": "先找到 6 和 15 共同的最小正倍数，再看 15 变成它要乘几。",
+    "explanation": "①15 的前两个正倍数是 15 和 30。15 不能被 6 整除，30 可以，所以最小公分母是 30。\n②15 乘 2 得到 30，分子 7 也要乘 2。\n③通分后得到 25/30 和 14/30，第二个分数的分子是 14。",
+    "pitfall_summary": "题目问的是第二个分数的新分子，别把公分母 30 填进答案框。",
+    "core_understanding": "通分时，公分母除以原分母等于几，分子和分母就同时乘几，分数大小不变。",
+    "extension_tip": "如果问第一个分数的新分子，应该填几？5 乘 5 得 25。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "7*(30/15)",
+      "expected": "14"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -10454,6 +11023,31 @@
     }
   },
   {
+    "id": "q.frac.add-sub-unlike.10",
+    "topic_id": "frac.add-sub-unlike",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "计算 $\\frac78-\\frac16$，结果写成最简分数。",
+    "correct_value": "17/24",
+    "require_fraction_form": true,
+    "solving_tip": "先找 8 和 6 的最小公倍数，两种大小不同的份要换成同样的份。",
+    "explanation": "①8 和 6 的最小公倍数是 24。\n②把 7/8 的分子分母同时乘 3，得到 21/24。把 1/6 的分子分母同时乘 4，得到 4/24。\n③两者相减，分子是 21 − 4 = 17，分母仍是 24。17 和 24 互质，答案是 17/24。",
+    "pitfall_summary": "先看分母是否一样，分母不同时不能直接用两个分子相减。",
+    "core_understanding": "分母相同后，每一份才一样大，相减时只需要减去相应的份数。",
+    "extension_tip": "减数改为 1/8，结果是多少？同分母相减后约分，得到 3/4。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "7/8-1/6",
+      "expected": "17/24"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.geo.ordered-pairs-direction.1",
     "topic_id": "geo.ordered-pairs-direction",
     "role": "primary",
@@ -10854,6 +11448,75 @@
     }
   },
   {
+    "id": "q.geo.ordered-pairs-direction.10",
+    "topic_id": "geo.ordered-pairs-direction",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "车站在公园北偏西 $40^\\circ$、距离 300 米处。如果站在车站看，公园在哪个方向，距离多远？",
+    "options": [
+      {
+        "key": "A",
+        "label": "南偏西 40°，300 米",
+        "misconception": "只把北换成了南，忘记把西换成东。"
+      },
+      {
+        "key": "B",
+        "label": "南偏东 40°，300 米"
+      },
+      {
+        "key": "C",
+        "label": "南偏东 50°，300 米",
+        "misconception": "仍从南量起，不能把 40 度换成它的余角。"
+      },
+      {
+        "key": "D",
+        "label": "北偏东 40°，300 米",
+        "misconception": "只把西换成了东，南北方向还没有反过来。"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "先画一条从公园指向车站的箭头，再把箭头掉转过来。",
+    "explanation": "①从公园到车站，先面向北，再向西偏 40 度。\n②换到车站往回看，原来的北换成南，原来的西换成东，偏角仍是 40 度。\n③两地之间的线段没有变长或变短，所以公园在车站南偏东 40 度、距离 300 米处。\nA 项只把北换成了南，忘记把西换成东。C 项仍从南量起，不能把 40 度换成它的余角。D 项只把西换成了东，南北方向还没有反过来。所以选 B。",
+    "pitfall_summary": "只换南北不换东西会走错方向，往回看时两个方向都要反过来。",
+    "core_understanding": "交换观测点时，方向相反，沿同一条线段量出的距离不变。",
+    "extension_tip": "如果车站在公园正西 200 米，公园在哪里？在车站正东 200 米。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "观测点互换后北变南、西变东，偏角和直线距离不变。"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.geo.ordered-pairs-direction.11",
+    "topic_id": "geo.ordered-pairs-direction",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "地图上 1 厘米代表实际 120 米。从家到商店的路线在图上长 3 厘米，商店到学校的路线在图上长 2 厘米。沿这两段路线从家经商店到学校，实际要走多少米？",
+    "correct_value": "600",
+    "unit": "米",
+    "solving_tip": "题目问经过商店的路程，先把两段路线在图上的长度相加。",
+    "explanation": "①从家到商店再到学校，两段都走了，图上的总长度是 3 + 2 = 5 厘米。\n②图上每厘米都代表实际 120 米，所以 5 厘米代表 5 × 120 = 600 米。\n③分开算也行，第一段 360 米，第二段 240 米，合起来正好是 600 米。",
+    "pitfall_summary": "题目问两段路程的和，别把两段长度相减，也别只算其中一段。",
+    "core_understanding": "同一幅按比例绘制的地图上，图上距离扩大几倍，实际距离也扩大几倍。",
+    "extension_tip": "如果从商店去学校的路线多出图上 1 厘米，总路程是多少？720 米。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(3+2)*120",
+      "expected": "600"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.frac.mul-div.1",
     "topic_id": "frac.mul-div",
     "role": "primary",
@@ -11214,6 +11877,80 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.frac.mul-div.10",
+    "topic_id": "frac.mul-div",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "计算 $\\frac5{12}\\div\\frac56$，结果是哪一个？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$\\frac12$",
+        "math_value": "1/2"
+      },
+      {
+        "key": "B",
+        "label": "$\\frac{25}{72}$",
+        "misconception": "直接把原来两个分数相乘，没换成除数的倒数。",
+        "math_value": "25/72"
+      },
+      {
+        "key": "C",
+        "label": "$2$",
+        "misconception": "把被除数取了倒数，得到的正好是正确商的倒数。",
+        "math_value": "2"
+      },
+      {
+        "key": "D",
+        "label": "$\\frac{72}{25}$",
+        "misconception": "把两个分数都颠倒后相乘，多颠倒了被除数。",
+        "math_value": "72/25"
+      }
+    ],
+    "correct_option": "A",
+    "solving_tip": "先圈出除号后面的分数，把除法改写成乘它的倒数。",
+    "explanation": "①除数是 5/6，它的倒数是 6/5。\n②把算式写成 $\\frac5{12}\\times\\frac65$，分子和分母里的 5 可以约掉，剩下 6/12。\n③再把 6/12 约成 1/2。用 1/2 乘原来的除数 5/6，恰好回到 5/12。\nB 项直接把原来两个分数相乘，没换成除数的倒数。C 项把被除数取了倒数，得到的正好是正确商的倒数。D 项把两个分数都颠倒后相乘，多颠倒了被除数。所以选 A。",
+    "pitfall_summary": "改成乘法时，只把除数的分子分母交换位置，被除数保持原样。",
+    "core_understanding": "除以一个不为零的分数，等于乘这个分数的倒数。",
+    "extension_tip": "把除数换成 5/12，商是多少？两个相同的非零数相除，商是 1。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(5/12)/(5/6)",
+      "expected": "1/2"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.frac.mul-div.11",
+    "topic_id": "frac.mul-div",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "计算 $\\frac7{12}\\times\\frac47$，结果写成最简分数。",
+    "correct_value": "1/3",
+    "require_fraction_form": true,
+    "solving_tip": "先找分子和分母中有哪些数能同时除以同一个数。",
+    "explanation": "①乘法可以把两个分子相乘作分子，两个分母相乘作分母。\n②上面的 7 和下面的 7 同时除以 7，再把 4 和 12 同时除以 4，剩下 1 和 3。\n③所以结果是 1/3。也可以先算出 28/84，再约分核对。",
+    "pitfall_summary": "两个分子之间不能互相约去。每次约分都要从分子、分母各取一个因数。",
+    "core_understanding": "乘法里先约分能让参加乘法的数变小，最后的结果不变。",
+    "extension_tip": "把第二个分数改成 6/7，结果是多少？约去两个 7 后得到 1/2。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(7/12)*(4/7)",
+      "expected": "1/3"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -13241,6 +13978,31 @@
     }
   },
   {
+    "id": "q.num.negative-numbers-intro.10",
+    "topic_id": "num.negative-numbers-intro",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "清晨气温是 $-6^\\circ\\text{C}$，午后是 $+7^\\circ\\text{C}$。气温升高了多少摄氏度？",
+    "correct_value": "13",
+    "unit": "℃",
+    "solving_tip": "先把 0 摄氏度当作中间的一站，分别算出前后两段升温。",
+    "explanation": "①清晨是零下 6 摄氏度，要先升高 6 摄氏度才能到 0 摄氏度。\n②从 0 摄氏度到零上 7 摄氏度，还要升高 7 摄氏度。\n③两段都是升温，合起来是 6 + 7 = 13 摄氏度。从零下 6 度往上数 13 格，正好到零上 7 度。",
+    "pitfall_summary": "直接算 7 减 6 只比较了两段各自的长度，会漏掉跨过零点的距离。",
+    "core_understanding": "气温从零下升到零上时，升高的度数是两边到零点的距离之和。",
+    "extension_tip": "若从零下 6 度升到零下 2 度呢？没有跨过零点，只升高了 4 度。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "7-(-6)",
+      "expected": "13"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.geo.solids-cuboid-cylinder.1",
     "topic_id": "geo.solids-cuboid-cylinder",
     "role": "primary",
@@ -14479,6 +15241,94 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.rat.number-line-sign.10",
+    "topic_id": "rat.number-line-sign",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "如图，数轴上的点 $P$ 在 $-4$ 和 $-3$ 的正中间。点 $P$ 表示哪个数？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$3.5$",
+        "misconception": "距离找对了，但原点左侧的数要带负号。",
+        "math_value": "3.5"
+      },
+      {
+        "key": "B",
+        "label": "$-4.5$",
+        "misconception": "从 −4 往左走了半个单位，跑到了区间外面。",
+        "math_value": "-4.5"
+      },
+      {
+        "key": "C",
+        "label": "$-3.5$",
+        "math_value": "-3.5"
+      },
+      {
+        "key": "D",
+        "label": "$-0.5$",
+        "misconception": "把向右走的半个单位当成点到原点的距离了。",
+        "math_value": "-0.5"
+      }
+    ],
+    "correct_option": "C",
+    "diagram": {
+      "kind": "number_line",
+      "min": -5,
+      "max": 1,
+      "step": 0.5,
+      "points": [
+        {
+          "value": -3.5,
+          "label": "P",
+          "showValue": false,
+          "color": "red"
+        }
+      ],
+      "caption": "每小格表示 0.5 个单位。"
+    },
+    "solving_tip": "先判断这个点在零的哪一边，再看它距离整数刻度有多远。",
+    "explanation": "①点在原点左边，表示负数。\n②从 −4 到 −3 共走 1 个单位，走一半就是向右走 0.5 个单位。\n③从 −4 向右移 0.5 到 −3.5。它到两个端点的距离都是 0.5，正好在中间。\nA 项距离找对了，但原点左侧的数要带负号。B 项从 −4 往左走了半个单位，跑到了区间外面。D 项把向右走的半个单位当成点到原点的距离了。所以选 C。",
+    "pitfall_summary": "向右走时数值变大。在负数这一侧，离零越近的数越大。",
+    "core_understanding": "一个点在两个数的正中间，表示它到这两个数的距离相等。",
+    "extension_tip": "如果两端改为 −3 和 −2，中点表示什么数？表示 −2.5。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(-4-3)/2",
+      "expected": "-7/2"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.rat.number-line-sign.11",
+    "topic_id": "rat.number-line-sign",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "在数轴上从 $-2$ 出发，向左移动 $\\frac52$ 个单位长度。终点表示什么数？",
+    "correct_value": "-9/2",
+    "solving_tip": "先看起点在零的哪一边，再判断向左走是加还是减。",
+    "explanation": "①从 −2 出发，向左走，表示的数会变小，所以要用 −2 减去 5/2。\n②把 −2 写成 −4/2，两个分数的分母就相同了。\n③分子相减得 −4 − 5 = −9，终点表示 −9/2。它到原点有 4.5 个单位，比起点远了 2.5 个单位。",
+    "pitfall_summary": "移动的长度是正数，向左这个方向已经告诉我们应该做减法。",
+    "core_understanding": "数轴上向左移动时要从起点的数减去路程，向右移动时才加上路程。",
+    "extension_tip": "从同一个起点向右走 5/2 个单位呢？终点表示 1/2。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "-2-5/2",
+      "expected": "-9/2"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -15944,6 +16794,30 @@
     }
   },
   {
+    "id": "q.rat.mixed-ops.10",
+    "topic_id": "rat.mixed-ops",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "计算 $-2-(-\\frac23)\\div\\frac13$。",
+    "correct_value": "0",
+    "solving_tip": "先找除号两边的数，把前面那个减号暂时留在原位。",
+    "explanation": "①先算 $(-\\frac23)\\div\\frac13$，除以三分之一等于乘 3，得到 −2。\n②原式就变成 −2 − (−2)。减去负数相当于加上它的相反数。\n③所以结果为 −2 + 2 = 0。把商 −2 乘 1/3，确实得到原来的 −2/3。",
+    "pitfall_summary": "如果从左向右直接先做减法，就改变了原式中除法的被除数。",
+    "core_understanding": "乘除在加减前面计算，减去一个数可以改写成加上它的相反数。",
+    "extension_tip": "把第一个 −2 换成 −3，其他不动，结果是多少？−3 + 2 = −1。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "-2-(-2/3)/(1/3)",
+      "expected": "0"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.eq.alg-expr-combine.1",
     "topic_id": "eq.alg-expr-combine",
     "role": "primary",
@@ -16407,6 +17281,30 @@
       "status": "confirmed",
       "reviewer": "RootTrace 内容组（逐题确认）",
       "date": "2026-12-16"
+    }
+  },
+  {
+    "id": "q.eq.alg-expr-combine.11",
+    "topic_id": "eq.alg-expr-combine",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "先化简 $2(2x-1)-(2x-4)$，再求 $x=-\\frac12$ 时的值。只填最后的数值。",
+    "correct_value": "1",
+    "solving_tip": "第一个括号里每项都乘 2，第二个括号里每项都要变号。",
+    "explanation": "①去括号得到 $4x-2-2x+4$。\n②合并同类项，含字母的两项合成 $2x$，常数合成 2。\n③代入 $x=-\\frac12$，得到 −1 + 2 = 1。直接代入原式也能得到 −4 − (−5) = 1。",
+    "pitfall_summary": "括号前是减号时，里面的 −4 也要变号，去掉括号后写成 +4。",
+    "core_understanding": "去括号时外面的因数要乘到每一项，括号前的减号相当于乘 −1。",
+    "extension_tip": "把 x 换成 0，化简后的式子等于几？字母项为零，只剩 2。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2*(2*(-1/2)-1)-(2*(-1/2)-4)",
+      "expected": "1"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -20097,6 +20995,79 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.eq.system-2var.10",
+    "topic_id": "eq.system-2var",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "已知 $\\begin{cases}x+y=9\\\\2x-y=6\\end{cases}$。两式相加消去 $y$ 后，求得 $x$ 的值是多少？",
+    "options": [
+      {
+        "key": "A",
+        "label": "15",
+        "misconception": "相加得到的是 3x 的值，还没有求出 x。",
+        "math_value": "15"
+      },
+      {
+        "key": "B",
+        "label": "5",
+        "math_value": "5"
+      },
+      {
+        "key": "C",
+        "label": "4",
+        "misconception": "这是代回方程求出的 y，题目要的是 x。",
+        "math_value": "4"
+      },
+      {
+        "key": "D",
+        "label": "1",
+        "misconception": "左边相加却把右边算成了 9 减 6。",
+        "math_value": "1"
+      }
+    ],
+    "correct_option": "B",
+    "solving_tip": "看两个方程中 y 的系数，一正一负，相加时正好抵消。",
+    "explanation": "①把两个方程的左右两边分别相加，左边的 y 和 −y 加起来等于 0。\n②剩下的 x 和 2x 合成 3x，右边是 9 + 6 = 15。\n③由 3x = 15 得 x = 5。代回第一式得 y = 4，第二式也满足 10 − 4 = 6。\nA 项相加得到的是 3x 的值，还没有求出 x。C 项这是代回方程求出的 y，题目要的是 x。D 项左边相加却把右边算成了 9 减 6。所以选 B。",
+    "pitfall_summary": "消掉 y 后别忘了 x 的系数是 3，右边的 15 还要除以 3。",
+    "core_understanding": "两个方程中同一个未知数的系数互为相反数时，直接相加就能消去它。",
+    "extension_tip": "如果第二个方程右边改成 9，求出的 x 是多少？3x 等于 18，x 等于 6。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(9+6)/(1+2)",
+      "expected": "5"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.eq.system-2var.11",
+    "topic_id": "eq.system-2var",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "已知 $\\begin{cases}3k+b=10\\\\-k+b=-2\\end{cases}$。用第一个方程减去第二个方程，求 $k$ 的值。",
+    "correct_value": "3",
+    "solving_tip": "两式里 b 的系数相同，先在第二个方程的左边整体加括号。",
+    "explanation": "①左边相减得到 $3k+b-(-k+b)$，去括号后是 $3k+b+k-b=4k$。\n②右边也按相同顺序相减，10 − (−2) = 12。\n③解得 k = 3。代回第一式得到 b = 1，第二式左边 −3 + 1 = −2，正好相等。",
+    "pitfall_summary": "减去第二个方程时，两边都要减，尤其别把减去负数当成减去正数。",
+    "core_understanding": "同一个未知数的系数相同时，两式相减就能消去它，左右顺序必须一致。",
+    "extension_tip": "把第二个方程的右边换成 2，k 等于多少？4k 等于 8，k 等于 2。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(10-(-2))/(3-(-1))",
+      "expected": "3"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {
@@ -25628,6 +26599,94 @@
     }
   },
   {
+    "id": "q.func.general-concept-graph.10",
+    "topic_id": "func.general-concept-graph",
+    "role": "practice",
+    "diagnostic_parallel_of": "primary",
+    "question_type": "choice",
+    "prompt": "在实数范围内，以下哪个关系能保证每给定一个 $x$，就有唯一一个 $y$ 与它对应？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$y^2=x^2$",
+        "misconception": "在 x = 1 时，y 可以是 1，也可以是 −1。"
+      },
+      {
+        "key": "B",
+        "label": "$|y|=x+2$",
+        "misconception": "在 x = 1 时，3 和 −3 的绝对值都等于 3。"
+      },
+      {
+        "key": "C",
+        "label": "$y^2=x^2+3$",
+        "misconception": "在 x = 1 时，2 和 −2 的平方都等于 4。"
+      },
+      {
+        "key": "D",
+        "label": "$y=2x+1$"
+      }
+    ],
+    "correct_option": "D",
+    "solving_tip": "先把 x 固定成一个简单的数，试试能不能找到两个不同的 y。",
+    "explanation": "①先取 x = 1。如果同一个 x 能得到两个不同的 y，这个关系就不符合要求。\n②在 $y=2x+1$ 中，给定 x 后，乘 2 再加 1 的结果只有一个。\n③例如 x = 1 时只能得到 y = 3。换成任何别的实数，计算也只给出一个结果。\nA 项在 x = 1 时，y 可以是 1，也可以是 −1。B 项在 x = 1 时，3 和 −3 的绝对值都等于 3。C 项在 x = 1 时，2 和 −2 的平方都等于 4。所以选 D。",
+    "pitfall_summary": "只找到一个可行的 y 还不够，必须排除同一个 x 对应多个 y 的情况。",
+    "core_understanding": "函数要求每个允许的输入只有一个输出。不同输入得到相同输出是允许的。",
+    "extension_tip": "关系 y = x² 是否符合要求？符合，每个实数的平方都有唯一的值。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "一次式对每个实数输入均给出唯一值。其他三式在 x=1 时都能取两个不同的 y。"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.func.general-concept-graph.11",
+    "topic_id": "func.general-concept-graph",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "choice",
+    "prompt": "函数 $y=\\frac{\\sqrt{x+4}}{x-1}$ 中，自变量 $x$ 的取值范围是哪一个？",
+    "options": [
+      {
+        "key": "A",
+        "label": "$x\\ge-4$ 且 $x\\ne1$"
+      },
+      {
+        "key": "B",
+        "label": "$x>-4$ 且 $x\\ne1$",
+        "misconception": "排除了可以取到的 −4，零也能开平方。"
+      },
+      {
+        "key": "C",
+        "label": "$x\\ge-4$",
+        "misconception": "漏掉了分母不能为零的条件，错误地允许 x = 1。"
+      },
+      {
+        "key": "D",
+        "label": "$x\\ne1$",
+        "misconception": "只看了分母，例如 x = −5 就会让根号里变成负数。"
+      }
+    ],
+    "correct_option": "A",
+    "solving_tip": "先看根号里能否取零，再看哪一个数会让分母等于零。",
+    "explanation": "①根号里的 x + 4 必须大于或等于 0，所以 x 可以从 −4 开始取。\n②分母 x − 1 不能等于 0，因此还要排除 1。\n③把 −4 代进去，分子为 0，分母为 −5，可以计算。两条要求合起来就是 $x\\ge -4$ 且 $x\\ne1$。\nB 项排除了可以取到的 −4，零也能开平方。C 项漏掉了分母不能为零的条件，错误地允许 x = 1。D 项只看了分母，例如 x = −5 就会让根号里变成负数。所以选 A。",
+    "pitfall_summary": "被开方数可以等于零，分母却不能等于零，两处的限制要分开看。",
+    "core_understanding": "同一个式子有几个限制条件时，取值必须同时满足所有条件。",
+    "extension_tip": "如果分母改为 x + 5，还要另外排除一个数吗？不用，−5 已经小于 −4。",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "被开方数非负要求 x≥−4，分母非零要求 x≠1。两个条件必须同时满足。"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.func.concept-eval.1",
     "topic_id": "func.concept-eval",
     "role": "primary",
@@ -26492,6 +27551,30 @@
     }
   },
   {
+    "id": "q.func.graph-properties.10",
+    "topic_id": "func.graph-properties",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "直线 $y=-\\frac34x+6$ 与 $x$ 轴交点的横坐标是多少？",
+    "correct_value": "8",
+    "solving_tip": "横轴上的点上下没有偏移，所以先把纵坐标 y 写成 0。",
+    "explanation": "①交点在 x 轴上，纵坐标为 0，代入得到 $0=-\\frac34x+6$。\n②两边同时加上 $\\frac34x$，得到 $\\frac34x=6$。\n③两边同时乘 4/3，解得 x = 8。把 8 代回，−6 + 6 = 0，所以交点是 (8, 0)。",
+    "pitfall_summary": "令 x 为 0 算到的是与纵轴的交点，题目要找的是与横轴的交点。",
+    "core_understanding": "横轴上的点纵坐标为零，纵轴上的点横坐标为零。",
+    "extension_tip": "如果只把常数项改成 3，横轴交点的横坐标是多少？变成了 4。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(0-6)/(-3/4)",
+      "expected": "8"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
+    }
+  },
+  {
     "id": "q.func.find-formula.1",
     "topic_id": "func.find-formula",
     "role": "primary",
@@ -26975,6 +28058,30 @@
       "status": "confirmed",
       "reviewer": "RootTrace 教研扩充组（逐题确认）",
       "date": "2026-12-07"
+    }
+  },
+  {
+    "id": "q.func.find-formula.10",
+    "topic_id": "func.find-formula",
+    "role": "practice",
+    "diagnostic_parallel_of": "confirm",
+    "question_type": "numeric_or_fraction",
+    "prompt": "直线 $y=kx+b$ 经过 $(-1,5)$ 和 $(3,2)$，求 $k$ 的值。",
+    "correct_value": "-3/4",
+    "solving_tip": "先把两点分别代入同一个式子，观察哪个字母可以通过相减消去。",
+    "explanation": "①代入第一个点，得到 $-k+b=5$。代入第二个点，得到 $3k+b=2$。\n②用第二式减第一式，两个 b 抵消，得到 $4k=2-5=-3$。\n③所以 $k=-\\frac34$。横坐标增加 4，纵坐标减少 3，和算出的结果一致。",
+    "pitfall_summary": "算两组坐标的差时，要从同一个点开始减，否则斜率的符号会反过来。",
+    "core_understanding": "直线上两点的纵坐标之差等于斜率乘横坐标之差，两个差的顺序要一致。",
+    "extension_tip": "如果第二个点改成 (3, 9)，斜率是多少？横纵坐标都增加 4，斜率是 1。",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "(2-5)/(3-(-1))",
+      "expected": "-3/4"
+    },
+    "verify": {
+      "status": "confirmed",
+      "reviewer": "Codex（AI 逐题复核）",
+      "date": "2026-12-17"
     }
   },
   {

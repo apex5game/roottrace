@@ -30,7 +30,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '遇到 Tom and ___，先遮住 Tom and 读一遍。说 let me answer，所以是 let Tom and me answer。两个人作主语时用 Tom and I。',
       ],
       pitfall: '单独写“我”不容易错，一和别人并列就容易错：“老师让我和汤姆回答问题”常被写成 let Tom and I answer（let 后面是宾语位置，应为 Tom and me）。',
-      parent_tip: '问孩子：“This book is my 还是 mine？为什么？”孩子能说出“后面没有 book 了，mine 就等于 my book”，就说明真正理解了。',
+      parent_tip: '拿起一本书说 “This is my book.” 再换个说法 “This book is mine.” 问“第二句里 book 藏在哪儿了？”这里 mine 就代表 my book。',
       worked_example: {
         problem: '用括号中正确的词填空：① My sister and ______ (I / me) often visit Grandma on Sundays. ② Grandma always makes dumplings for ______ (we / us). ③ Their kite is red, and ______ (our / ours) is green.',
         walkthrough: [
@@ -82,7 +82,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '把可数名词变成复数时，一般加 -s。以 s、x、ch、sh 结尾的词常加 -es，如 boxes。辅音字母加 y 结尾的词，把 y 改成 i 再加 -es，如 cities。还要留意 children、teeth 这样的特殊写法。',
       ],
       pitfall: '最容易看走眼的三个不可数名词：paper（纸；“一张纸”要说 a piece of paper，不能说 a paper）、homework（家庭作业；词尾不能加 -s）、bread（面包；不能加 a 或 -s）。',
-      parent_tip: "让孩子用英语说“一张白纸”。如果说成 a white paper，提醒孩子 paper 是不可数名词，要说 a piece of white paper。",
+      parent_tip: "递给孩子一张白纸，试着说 “a piece of white paper”。再递一张，问“两张怎么说？”纸张按张数，变成复数的是 piece，所以说 two pieces of white paper。",
       worked_example: {
         problem: '用括号内的正确形式填空：① There are three ______ (watch) on Grandpa’s desk. ② My little brother lost two front ______ (tooth) last month. ③ What ______ (a fine / fine) weather it is today!',
         walkthrough: [
@@ -135,7 +135,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '没有实义动词（只有形容词 happy、名词 a student、介词短语 at home）→ 必须用 am / is / are。',
       ],
       pitfall: '中文能说“我是喜欢英语的”，英语里却不能把“是”照搬过去。要说 I like English. 问“你有笔吗”也要说 Do you have a pen? 不用 Are 开头。',
-      parent_tip: '问孩子：“Are you like music? 错在哪？”如果孩子能指出 like 是实义动词、不能和 Are 搭配，应改成 Do you like music? 说明这一关已经过了。',
+      parent_tip: '先问 “Are you happy?” 再问 “Do you like music?” 一起圈出 happy 和 like。happy 说的是感受，用 are 来问。like 本身就是动词，一般现在时用 do 来帮忙提问。',
       worked_example: {
         problem: '把下面两句分别改成否定句和一般疑问句：① Lucy’s mum works in a hospital. ② Lucy’s mum is very busy.',
         walkthrough: [
@@ -188,7 +188,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '比较 look 和 look at。look 表示“看起来”时是系动词，look at 表示“看”这个动作。',
       ],
       pitfall: '“听起来不错”常被写成 sounds well。sound 在这里是系动词，后面要接形容词：That sounds good!',
-      parent_tip: '让孩子比较 She looks happy. 和 She looks happily at her baby. 能说出前一句是“看起来开心”，后一句是“开心地看着宝宝”，就分清了。',
+      parent_tip: '一起读 “She looks happy.” 和 “She looks happily at her baby.” 第一句说她看起来很开心，happy 形容她。第二句说她开心地看着宝宝，happily 说的是她怎么看。',
       worked_example: {
         problem: '选词填空：① The birthday cake tastes ______ (delicious / deliciously). ② Grandma cut the cake ______ (slow / slowly) into eight pieces. ③ The little boy looked ______ (sad / sadly) at his broken toy.',
         walkthrough: [
@@ -202,7 +202,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'The silk scarf feels softly, and my aunt smiled happy when she tried it on.',
         correct: 'The silk scarf feels soft, and my aunt smiled happily when she tried it on.',
-        analysis: '前半句 feels（摸起来）是感官系动词，后面要接形容词 soft 作表语，不能加 -ly；后半句 smiled（微笑）是实义动作动词，修饰“笑得开心”要用副词 happily，不能用形容词 happy。',
+        analysis: '围巾摸起来怎么样？soft 形容围巾柔软，放在 feels 后面。阿姨是怎样笑的？happily 说她笑得很开心，修饰的是动作 smiled。',
       },
       quick_checks: [
         {
@@ -240,7 +240,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '最后检查有没有 does 或 doesn’t。有的话，后面的动词用原形。',
       ],
       pitfall: '写出 He doesn’t likes apples（doesn’t 已经带走了 -s，后面应还原为 like）。',
-      parent_tip: "说一句 He likes music，请孩子改成问句。孩子能说出 Does he like music? 并解释用了 Does 就不用 likes，说明学会了。",
+      parent_tip: "写下 “He likes music.” 请孩子改成问句 “Does he like music?” 一起找原来的 s 去了哪里。Does 已经表示主语是 he，后面就用 like。",
       worked_example: {
         problem: '用括号内动词的适当形式填空：Amy usually ______ (watch) TV after dinner, but she ______ (not play) computer games on school days.',
         walkthrough: [
@@ -297,7 +297,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '变否定句、疑问句用 didn’t / Did，后面的动词还原为原形。',
       ],
       pitfall: '① didn’t 后面还用过去式（如 He didn’t went to school，应为 didn’t go）；② cut, put, read, hurt 等过去式与原形相同的动词乱加 -ed（putted 是错误写法）。',
-      parent_tip: '每天睡前说几个动词，让孩子说过去式。先试试 buy、bring、catch、fall、feel。孩子能答出 bought、brought、caught、fell、felt，再换一组。',
+      parent_tip: '轮流抽动词卡片，用 yesterday 说一句话。抽到 buy，可以说 “I bought a book yesterday.” 再试试 bring、catch、fall、feel，对照过去式 brought、caught、fell、felt。',
       worked_example: {
         problem: '用括号内动词的适当形式填空：Last Saturday Lily ______ (be) ill, so she ______ (not go) to the park. Her mum ______ (make) some hot soup for her.',
         walkthrough: [
@@ -349,7 +349,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '用 be going to 时，be 要随主语变化且不能漏掉：I am going to…，She is going to…，They are going to…（不写 They going to…），to 后面同样接动词原形。',
       ],
       pitfall: '把“明天将有一场足球赛”写成 There will have a football match（应为 There will be a football match）。',
-      parent_tip: '用“明天会有一场会议”考孩子：能说出 There will be a meeting tomorrow 而不是 will have，就避开了一个经典错误。',
+      parent_tip: '看看明天的日历，试着说“明天有场会”。今天有会说 “There is a meeting today.” 换到明天说 “There will be a meeting tomorrow.” 让孩子找出 will 后面的 be。',
       worked_example: {
         problem: '用括号内词的适当形式填空：① There ______ (be) two new students in our class next term. ② You should ______ (drink) more water every day. ③ My parents ______ (visit) Hangzhou next month.（用 be going to）',
         walkthrough: [
@@ -368,7 +368,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       quick_checks: [
         {
           question: '回答“Must I clean the classroom right now?”如果意思是“不用现在打扫”，为什么不能答“No, you mustn’t.”？',
-          answer: '因为 mustn’t 表示“严禁、不许”（禁止打扫教室就不合常理了）；回答 Must I…? 表示“没必要、不必”时，要用 No, you needn’t. 或 No, you don’t have to.',
+          answer: 'mustn’t 的意思是“不许”。如果只是说“你不必打扫”，可以答 No, you needn’t. 或者 No, you don’t have to.',
         },
         {
           question: '为什么不能把“他将要去游泳”写成“He will going to swim.”？正确的两种说法是什么？',
@@ -403,7 +403,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '分清 since 和 for：since 后接过去的时间点（since 2018 / since three years ago / since he came here），for 后接一段时间（for three years）。',
       ],
       pitfall: '写出“His grandpa has died for five years”（die 是瞬间动词，不能持续五年，应改为 has been dead for five years）。',
-      parent_tip: '问孩子：“I bought the book two days ago”改用 for two days 怎么说？能答出“I have had the book for two days”，就掌握了八年级的这个难点。',
+      parent_tip: '把 “I bought the book two days ago.” 画在时间线上，标出买书那一点。再从那天画到今天，说 “I’ve had the book for two days.” 买书是一个动作，拥有这本书可以持续两天。',
       worked_example: {
         problem: '用括号内动词的适当形式填空，并在最后一空选填 since 或 for：My cousin ______ (join) the school band two years ago. Now he ______ (be) in the band ______ two years.',
         walkthrough: [
@@ -456,7 +456,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '句中有情态动词时，被动语态是“情态动词 + be + done”，be 用原形（The rubbish must be taken out every day.）。',
       ],
       pitfall: '① 只写过去分词，漏写前面的 be；② happen（发生）、take place（举行）、appear（出现）、sell well（畅销）等没有被动语态。',
-      parent_tip: '让孩子把“工人去年建了这座桥”改成以“这座桥”开头。能说出 The bridge was built last year，并说清桥是被建的、去年要用 was，就懂了。',
+      parent_tip: '一起把 “Workers built the bridge last year.” 换成以桥开头的句子。“The bridge was built last year.” 问“谁在建？什么被建？”桥是被建的，去年发生的事用 was built。',
       worked_example: {
         problem: '用括号内动词的适当形式填空：① The old school gate ______ (paint) green last week. ② Our test papers ______ (check) by Ms. Lin tomorrow. ③ Many trees ______ (plant) on the hill every spring.',
         walkthrough: [
@@ -470,7 +470,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'All smartphones must turn off during the exam, and the result will announce in three days.',
         correct: 'All smartphones must be turned off during the exam, and the result will be announced in three days.',
-        analysis: '手机不会自己关机、成绩也不会自己公布，两处主语都是动作承受者：情态动词 must 和助动词 will 后面既不能漏掉原形 be，实义动词也必须变成过去分词（must be turned off / will be announced）。',
+        analysis: '这句话要求考生关掉手机，手机是被关掉的，所以写 must be turned off。成绩由人公布，要写 will be announced。两处都在说主语被怎样处理，must 和 will 后面都接 be，再加过去分词。',
       },
       quick_checks: [
         {
@@ -509,7 +509,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '比较常见搭配。如 enjoy reading、finish reading 用 doing，want to read、plan to read 用 to do。',
       ],
       pitfall: '把 look forward to 中的 to 当成不定式符号，写成 look forward to see you（这里的 to 是介词，应为 look forward to seeing you）。',
-      parent_tip: '请孩子说“过去常早起”和“习惯早起”。能分清 used to get up early 和 be used to getting up early，再说出 look forward to doing 里的 to 也是介词，就学会了。',
+      parent_tip: '把“过去常早起”和“现在习惯早起”分别写在两张纸上。前一张配上 “I used to get up early.” 后一张配上 “I’m used to getting up early.” 再找找 look forward to doing 里的 to，它也和后面的动名词搭配。',
       worked_example: {
         problem: '用括号内动词的适当形式填空：Lucy decided ______ (join) the English club. She is good at ______ (tell) stories, and she often goes to the library ______ (borrow) English storybooks. She also practices ______ (speak) English with her friends every day.',
         walkthrough: [
@@ -563,7 +563,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '疑问词本身就是主语时（Who broke the cup? / What happened?），问句本来就是陈述语序，原样保留即可（who broke the cup / what happened）。',
       ],
       pitfall: '转换“Where did Tom go?”时去掉了 did，却忘了把 go 变成过去式 went（错写成 where Tom go）。',
-      parent_tip: '让孩子口头转换三句：① Where is it? → where it is；② What does she like? → what she likes；③ Where did he go? → where he went。这三句说熟了，宾语从句的语序就基本过关了。',
+      parent_tip: '轮流问路。先问 “Where is it?” 再请孩子把它接到 Do you know 后面，变成 “Do you know where it is?” 换成 “Where did he go?” 试试，后半句是 where he went。',
       worked_example: {
         problem: '把下面四个问句分别放进“I wonder ______.”中：① Where can we buy the tickets? ② Why did Mary cry? ③ How far is the station? ④ Who sent the flowers?',
         walkthrough: [
@@ -577,7 +577,7 @@ export const ENGLISH_TOPICS: Topic[] = [
       mistake_contrast: {
         wrong: 'Can you tell me how long has your brother kept this magazine and when did he borrow it?',
         correct: 'Can you tell me how long your brother has kept this magazine and when he borrowed it?',
-        analysis: '两处从句都保留了错误的疑问语序：第一处现在完成时的助动词 has 必须挪回主语 your brother 后面（how long your brother has kept）；第二处要删掉助动词 did，并把过去时还给实义动词 borrow，写成 when he borrowed it。',
+        analysis: '开头的 Can you tell me 已经在提问，后面两小句都按陈述句的顺序说。先说 your brother，再说 has kept。第二处去掉 did，用 borrowed 表示过去，写成 when he borrowed it。',
       },
       quick_checks: [
         {
@@ -614,8 +614,8 @@ export const ENGLISH_TOPICS: Topic[] = [
         '再看时间。主句是 He asked 时，从句通常也用过去的时态。主句是 I wonder 时，从句按实际时间选时态。',
         '按意思选引导词。表示“是否”可以用 if 或 whether。留意 whether or not 和 depend on whether 这两种搭配。',
       ],
-      pitfall: '① 混淆 if 的两种意思：在 know / ask / wonder 后面，if 意为“是否”，引导宾语从句，该用将来时就用 will（I don’t know if it will rain tomorrow.）；② 看到主句用过去时，就忘了说自然规律时从句仍可用一般现在时。',
-      parent_tip: '请孩子把 Where is the bank? 放在 Can you tell me 后面。能说出 Can you tell me where the bank is? 并解释为什么 is 放在 bank 后面，就懂了。',
+      pitfall: '同样说到明天下雨，先看看 if 是什么意思。“我不知道明天是否会下雨”可以说 I don’t know if it will rain tomorrow. “如果明天下雨，我们就待在家”用 If it rains tomorrow, we’ll stay home. 另外，转述自然规律时，即使前面说的是过去的事，后面通常仍用一般现在时。',
+      parent_tip: '出门时把 “Where is the bank?” 接到 Can you tell me 后面。请孩子读 “Can you tell me where the bank is?” 里面这一小句按“银行在哪里”的顺序，先说 the bank，再说 is。',
       worked_example: {
         problem: '爷爷昨晚问我当天在学校学了什么。选择正确的一项：Yesterday evening Grandpa asked me ______. A. what did I learn at school  B. what I learn at school  C. what I learned at school  D. that I learned at school',
         walkthrough: [
@@ -668,7 +668,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '最后读一遍。比如“等他到了我就给你打电话”是 I’ll call you when he arrives，表示时间的从句不用 will。',
       ],
       pitfall: '只记住了“从现”，遇到 If it ___ tomorrow 时直接填原形 rain，忘了主语 it 是三单，应写 rains。',
-      parent_tip: '让孩子翻译对比两句：① If it rains tomorrow, we will stay at home.（if = 如果，条件状语从句，主将从现）；② I wonder if it will rain tomorrow.（if = 是否，宾语从句，正常用 will）。能分清这两个 if，就掌握了这个难点。',
+      parent_tip: '一起读 “If it rains tomorrow, we’ll stay home.” 这里 if 是“如果”，用 rains。再读 “I wonder if it will rain tomorrow.” 这里在问明天“是否”下雨，可以用 will rain。',
       worked_example: {
         problem: '用括号内动词的适当形式填空：① When my sister ______ (finish) her homework tonight, she ______ (help) me with my drawing. ② The football match will start on time unless it ______ (snow) heavily.',
         walkthrough: [
@@ -721,7 +721,7 @@ export const ENGLISH_TOPICS: Topic[] = [
         '最后把定语从句括起来。关系代词作主语时，从句动词跟先行词的单复数一致。再读括号外的主句，看看主语和谓语是否一致。',
       ],
       pitfall: '关系代词作主语时，从句谓语的单复数要和先行词一致（The boys who are playing…，先行词 boys 是复数，所以用 are）。',
-      parent_tip: '找课文里含 who / that 的长句，教孩子用括号把定语从句括起来，先读主干，再把括号里的内容译成“……的”，长难句就容易读懂了。',
+      parent_tip: '写下 “The girl who is singing is my sister.” 先遮住 who is singing，读出“那个女孩是我妹妹”。再放回来，问“哪个女孩？”就是正在唱歌的那个。',
       worked_example: {
         problem: '用 who / which / whose / that 填空：① The woman ______ is standing at the gate is our new music teacher. ② I can’t find the pen ______ my aunt bought for me. ③ Do you know the boy ______ bike was stolen yesterday? ④ This is the first English song ______ I have learned by heart.',
         walkthrough: [

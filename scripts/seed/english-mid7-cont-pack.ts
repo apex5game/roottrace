@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '只写 Tom playing 或 Tom is play 都不完整，要写 Tom is playing。也别看到 now 就用进行时，比如“我现在知道了”说“I know now.”',
       parent_tip:
-        "请孩子说“他们正在游泳”，再问 swimming 里为什么有两个 m，而 listening 里只有一个 n。能说出“They are swimming.”，并指出 listen 的重音不在最后，就掌握了。",
+        "请孩子说“他们正在游泳”，再一起写 “They are swimming.” 比一比 swimming 和 listening。swim 末尾的 m 要双写，listen 的重音在前，末尾的 n 只写一次。",
       worked_example: {
         problem:
           '用括号内动词的适当形式填空：① Look! Little Leo ______ (tie) his shoelaces by himself right now. ② Listen! Who ______ (begin) to play the violin in the music room? ③ Emma usually ______ (walk) to school, but it’s 7:40 a.m. now and she ______ (run) to catch the bus.',
@@ -102,7 +102,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别把 Why not go 和 How about going 混成 Why not going。说花时间练习时，人作主语用 spend time practicing，换成 It takes... 就用 to practice。',
       parent_tip:
-        '请孩子用两种方式建议去散步，再说说为什么一个用 go、一个用 going。能说出 “Why not go for a walk?”和“How about going for a walk?”，并指出 about 是介词，就懂了。',
+        '出门散步前轮流提议 “Why not go for a walk?” 和 “How about going for a walk?” 问“为什么一个用 go，一个用 going？”Why not 后接动词原形，about 是介词，后面接动词时用 -ing 形式。',
       worked_example: {
         problem:
           '用括号内动词的适当形式或恰当的花费动词填空：① — Would you like ______ (go) cycling by the lake? — Yes, I’d love ______. ② How about ______ (ask) Clara for advice? She does well in ______ (design) class newspapers. ③ Yesterday that canvas backpack ______ Leo eighty yuan, and it took him ten minutes ______ (walk) back home.',

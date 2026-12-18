@@ -261,7 +261,7 @@ const FeedbackQuestion: React.FC<{
         {/* Render the solution only when opened: hundreds of KaTeX-heavy cards stall mobile browsers. */}
         {open && (
           <div className="pt-2.5">
-            <QuestionSolutionCard question={q} showFeedbackLink={false} />
+            <QuestionSolutionCard question={q} showFeedbackLink={false} recordReveal />
           </div>
         )}
       </details>

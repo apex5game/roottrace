@@ -16,6 +16,10 @@ test('the feedback page opens a pre-filled GitHub issue for a question', async (
   const firstCard = page.locator('details').first();
   await firstCard.locator('summary').click();
   await expect(firstCard.getByText(/标准答案|正确答案/).first()).toBeVisible();
+  const questionId = title.split(' ')[1];
+  await expect.poll(() => page.evaluate((id) =>
+    JSON.parse(localStorage.getItem('roottrace.question_exposure.v1') ?? '{}')[id], questionId,
+  )).toBe(1);
   await expect(firstCard.getByRole('link', { name: /这道题有错/ })).toHaveCount(0);
 
   // Markdown bold in prompts renders as bold, never as literal asterisks.

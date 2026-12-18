@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别按中文词序写 interesting something。先说 something，再说它有趣，写 something interesting。',
       parent_tip:
-        "请孩子翻译两句：“没什么有趣的事”（nothing interesting）和“我的两只手都不脏”（Neither of my hands is dirty.）。能把 interesting 放在 nothing 后面，并说出“一共两只手，所以用 neither 表示两只都不脏”，这节的难点就掌握了。",
+        "问“没什么有趣的事，interesting 放哪里？”说 nothing interesting，形容词跟在 nothing 后。再举起两只手说 “Neither of my hands is dirty.” 这里 neither 表示两只手都不脏。",
       worked_example: {
         problem:
           '用括号内恰当的词或词组填空：①（热情招待客人，希望对方接受）—Would you like ______ (something / anything) warm to drink? —Yes, hot milk, please. ② Listen! Everyone in the hall ______ (is / are) cheering for the winners. ③ Lin Tao held two tickets: ______ (one / another) was for himself, and ______ (the other / others) was for his grandpa.',
@@ -102,7 +102,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '说“他自己”别从 his 开始拼，要写 himself。对全班说“你们自己”，不能只写单数 yourself，要写 yourselves。',
       parent_tip:
-        "和孩子玩个角色扮演：对一个人说“请随便吃水果”怎么说？（Help yourself to some fruit.）对好几个人说呢？（Help yourselves to some fruit.）再问“他自学游泳”里的“他自己”怎么拼（himself，不是 hisself）。都说对就过关了。",
+        "请一位客人吃水果，可以说 “Help yourself to some fruit.” 再请两位客人一起吃，yourself 就换成 yourselves。换成“他自己”时，一起拼一遍 himself。",
       worked_example: {
         problem:
           '用括号内代词的恰当形式填空：①（爷爷自学）Grandpa taught ______ (he) how to edit short videos on the phone. ② "Kids, please help ______ (you) to some fresh strawberries!" Aunt Mei said warmly. ③ My baby sister is too young to dress ______ (she), so Mom dresses ______ (she) every morning.',

@@ -11,6 +11,10 @@ const readJson = <T>(file: string): T =>
 export const TOPICS = readJson<Topic[]>('topics.json');
 const QUESTIONS = new Map(readJson<Question[]>('questions.json').map((q) => [q.id, q]));
 
+export function topicQuestions(id: string): Question[] {
+  return [...QUESTIONS.values()].filter((q) => q.topic_id === id);
+}
+
 export function questionById(id: string): Question {
   const q = QUESTIONS.get(id);
   if (!q) throw new Error(`Question ${id} is not in data/questions.json`);

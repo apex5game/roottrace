@@ -36,7 +36,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '不要看见同样的字母就以为读音相同，比如 bread 和 tea。也别看见词尾有 e 就把元音读成字母本身的音，have 的 a 读 /æ/，come 的 o 读 /ʌ/。',
       parent_tip:
-        "让孩子把手轻放在喉咙上，单独读 thin 和 mother 里的 th，再读 book 和 food。能听出 book 的 oo 短、food 的 oo 长，并感觉到 mother 的 th 会让喉咙振动，就分清了。",
+        "和孩子轻轻摸着喉咙，慢读 thin 和 mother 中的 th。读 mother 里的 th 时能感到振动。再听课本录音里的 book 和 food，一个 oo 读得短，另一个读得长。",
       worked_example: {
         problem:
           '找出每组单词中画线部分读音与其他三个不同的一项：① A. name  B. cake  C. bag  D. face 　② A. look  B. good  C. book  D. zoo 　③ A. what  B. who  C. where  D. when',
@@ -96,7 +96,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别只看第一个字母。hour 的 h 不发音，要说 an hour；uniform 以辅音 /j/ 开头，要说 a uniform。打篮球说 play basketball，弹钢琴才说 play the piano。',
       parent_tip:
-        "请孩子说“一套校服”和“一个小时”，再问为什么选的词不同。能说出 a uniform、an hour，并解释“听第一个音，不是看第一个字母”，就掌握了。",
+        "请孩子跟着录音读 a uniform 和 an hour。uniform 开头的音像 yes 开头的音，用 a。hour 开头的 h 不发音，先听到元音，所以用 an。",
       worked_example: {
         problem:
           '用 a、an、the、“/”（表示零冠词）或恰当代词填空：① There is ______ university near our home, and my elder sister reads ______ useful storybook for ______ hour every night. ② After ______ breakfast, Leo plays ______ violin, while his dad plays ______ chess. ③ —What are these in the box? —______ are strawberries.',

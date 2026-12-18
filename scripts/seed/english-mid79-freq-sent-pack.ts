@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别因为多了 never 就漏掉 eats 的 -s。She never eats junk food. 已经说了“从不吃”，不用再加 doesn\'t。遇到 Do you... 开头的问句，先听完再决定能不能答 Yes 或 No。',
       parent_tip:
-        '早餐时问孩子：“Would you like bread or eggs for breakfast?” 如果孩子只说 Yes，就问：“那该端哪样呢？”再请孩子说“爸爸很少喝咖啡”。能直接说选哪样，也能说对 Dad seldom drinks coffee. 里的 drinks，就学会了。',
+        '早餐时问 “Would you like bread or eggs?” 如果孩子只答 Yes，就笑着问“那我端哪样？”可以说 “Eggs, please.” 再聊家里人喝咖啡的习惯，爸爸很少喝，可以说 “Dad seldom drinks coffee.”',
       worked_example: {
         problem:
           '按要求完成填空与选择：① Peter ______ (often / play) badminton after school, and he ______ (always / be) full of energy. ② — ______ ______ does your grandma go to the morning market? — Twice a week. ③ — Would you like warm milk↗ or soy milk↘ for breakfast? — ______ (Yes, I\'d like warm milk. / Soy milk, please.)',
@@ -70,7 +70,7 @@ const TOPICS: Topic[] = [
           question:
             '回答选择疑问句“Do you want the blue notebook or the green one?”时，如果想表达“两个随便哪个都行”或者“两个都不要”，分别可以用哪个词简答？',
           answer:
-            '哪个都行说 Either is OK.，两个都不要说 Neither.，两个都要说 Both.',
+            '哪个都行，可以说 “Either is OK.” 两个都不要，说 “Neither.” 两个都要，说 “Both.”',
         },
       ],
     },
@@ -107,7 +107,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '汉语说“这很明显”，这里却要写 It is clear that...。别把 that he won 写成 for him that won。whether 后虽然是个问题，仍要写 whether he will...，不是 whether will he...。',
       parent_tip:
-        '请孩子填空：It is amazing ___ a tiny seed can grow into a tall tree. / It is amazing ___ us to see the tall tree. 能说出第一句接完整的句子，填 that，第二句接 us to see，填 for，就分清了。',
+        '让孩子给 “It is amazing ___ a tiny seed can grow into a tall tree.” 填词。后面是一整句话，用 that。换成 “It is amazing ___ us to see the tall tree.”，us 前面填 for。',
       worked_example: {
         problem:
           '按要求完成句子改写与对比填空：① Tall trees can grow from tiny seeds.（用形容词 amazing 改写为形式主语 It 句型）→ ______ ______ ______ ______ tall trees can grow from tiny seeds. ② 对比填空（填 that 或 for）：It is inspiring ______ the blind runner finished the marathon. / It is inspiring ______ us to watch the blind runner finish the marathon. ③ It remains uncertain ______ (that / whether) the outdoor concert will be held tomorrow.',
@@ -175,7 +175,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '看到 or 别急着选并列句，先看它连的是两个动作还是两句话。没看到 that 也别漏掉从句，比如 people they miss 里的 they miss 就说明是哪些人。',
       parent_tip:
-        '给孩子看课本里的对比：“Some students walk or ride bicycles to school.”和“Some students walk to school, and others ride bicycles.”让孩子数数每句话有几套“谁+做什么”：第一句只有一个主语 Some students，是简单句；第二句有 Some students walk 和 others ride 两套主谓，才是并列句。',
+        '请孩子给两句话里的主语画圈。“Some students walk or ride bikes.” 是同一群人选两种方式。“Some students walk, and others ride bikes.” 说了两群人，各有自己的动作。',
       worked_example: {
         problem:
           '判断第①到③句是简单句、并列句还是复合句，再改正第④句的错误。①Some students walk or ride bicycles to school every morning. ②Lanterns lit up the street, and children guessed lantern riddles happily. ③Many families gather to remember relatives they love and miss. ④Although the traditional dragon dance looked difficult, but our team mastered it, we performed it at the lantern fair.',

@@ -39,7 +39,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '说人粗心用 careless of，别把它当成说事情难易的 for。说“让事情变容易”要写 make it easy，不能漏掉 it，也不能把 easy 写成 easily。',
       parent_tip:
-        "请孩子填空：It's kind ___ you to help. / It's necessary ___ you to rest. 能说出“夸人好心用 of，说休息有必要用 for”，就分清了。再请孩子给 I find hard to remember new words. 补一个词，看看能不能在 find 后加 it。",
+        "请孩子给两句话选 of 或 for。“It’s kind of you to help.” 夸的是人热心。“It’s necessary for you to rest.” 说的是休息有必要。再读 “I find it hard to remember new words.”，找找 find 后的 it。",
       worked_example: {
         problem:
           '按要求完成填空（每空一词）：① It was very polite ______ the little boy to give his seat to the elderly passenger, and it is important ______ everyone to follow public rules. ② Audio books make ______ ______ (relax) for busy commuters to enjoy classic novels on the subway. ③ It is no use ______ (argue) about the score now; let\'s prepare for the next match.',
@@ -107,7 +107,7 @@ const TOPICS: Topic[] = [
       pitfall:
         '别把“一定不是”照着中文写成 mustn\'t be，要用 can\'t be。说“属于卡拉”别写成 belong to Carla\'s，因为 to 后要说的是谁，不是谁的。Could I...? 问的是现在能不能做，不必照着 could 回答。',
       parent_tip:
-        "用生活场景问孩子：“爸爸刚发消息说在高铁上，那敲门的不可能是爸爸”——英语用 mustn't be 还是 can't be？（can't be；mustn't 表示“禁止”，不表示推测）再请孩子把“这把吉他一定是她的”用两种方式说：It must belong to her. / It must be hers.",
+        "爸爸正在外地坐高铁，家里却有人敲门。问“怎么说门外不可能是爸爸？”可以说 “It can’t be Dad.” 再换成肯定的猜测，“这把吉他一定是她的”可以说 “It must be hers.”",
       worked_example: {
         problem:
           '根据语境填入恰当的情态动词或归属词：① Look at the "Class 3, Grade 9" badge on the jacket—it ______ belong to a student from that class, and it ______ be Tony\'s because his jacket is much smaller. ② This dictionary must be hers. = This dictionary must ______ ______ ______. ③ — Could I try on this VR headset now? — Of course you ______. Go ahead!',

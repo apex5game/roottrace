@@ -300,10 +300,8 @@ function resolveNodeFinalStatus(
     return 'unstable';
   }
 
+  if (a1.isRapidGuess || a2.isRapidGuess) return 'unstable';
   if (a1.isCorrect && a2.isCorrect) {
-    if (a1.isRapidGuess || a2.isRapidGuess) {
-      return 'unstable';
-    }
     return 'mastered';
   }
 
@@ -339,7 +337,10 @@ export function selectNextTopicToProbe(
   const states = session.nodeStates;
   const isUntested = (id: string) => states[id]?.status === 'untested';
 
-  const wMin = getMinimalWeakFrontier(graph, states);
+  // A soft hint must never start a second hard search outside the entry's chain.
+  const wMin = getMinimalWeakFrontier(graph, Object.fromEntries(
+    Object.entries(states).filter(([, state]) => !state.probedViaSoftFrom),
+  ));
 
   if (wMin.length > 0) {
     const unvisitedPool = new Set<string>();
@@ -421,6 +422,24 @@ export function selectNextTopicToProbe(
         return { topicId: dep.from };
       }
     }
+  }
+
+  // A midpoint jump can find a weak prerequisite on one branch while leaving a
+  // sibling branch untouched. Check its highest independent node before soft hints.
+  if (wMin.length) {
+    let branch: string | undefined;
+    let bestCoverage = 0;
+    for (const id of getProperHardAncestors(graph, session.entryTopicId)) {
+      if (!isUntested(id)) continue;
+      const ancestors = getProperHardAncestors(graph, id);
+      if (wMin.some((root) => ancestors.has(root))) continue;
+      const coverage = 1 + [...ancestors].filter(isUntested).length;
+      if (coverage > bestCoverage) {
+        bestCoverage = coverage;
+        branch = id;
+      }
+    }
+    if (branch) return { topicId: branch };
   }
 
   if (
@@ -511,6 +530,34 @@ export function createDiagnosticSession(
     answers: [],
     flaggedQuestionIds: [],
     questionExposure: sessionExposure,
+  };
+}
+
+/** Fold in answers revealed during a pause without reclassifying already graded work. */
+export function resumeDiagnosticSession(
+  dataset: RootTraceDataset,
+  session: DiagnosticSession,
+  seen: QuestionExposure,
+): DiagnosticSession {
+  const id = session.currentTopicId;
+  if (!id || !session.currentQuestionId) return session;
+  const answered = new Set(session.answers.map((a) => a.questionId));
+  const exposure = { ...session.questionExposure };
+  for (const q of dataset.questions) {
+    if (session.nodeStates[q.topic_id] && seen[q.id] && !answered.has(q.id)) {
+      exposure[q.id] = seen[q.id];
+    }
+  }
+  const pair = buildIndexedGraph(dataset).questionsByTopic.get(id);
+  if (!pair) throw new Error('当前章节已调整，请重新选择起点。');
+  const next = selectDiagnosticQuestions(pair, exposure).find((q) => !answered.has(q.id))!;
+  const state = session.nodeStates[id];
+  const questionIdsAsked = [...state.questionIdsAsked.slice(0, -1), next.id];
+  return {
+    ...session,
+    currentQuestionId: next.id,
+    questionExposure: exposure,
+    nodeStates: { ...session.nodeStates, [id]: { ...state, questionIdsAsked } },
   };
 }
 
@@ -622,12 +669,15 @@ export function submitDiagnosticAnswer(
     : resolveNodeFinalStatus(topicAnswers);
   curNode.status = resolvedStatus;
 
-  if (resolvedStatus === 'mastered') {
+  if (resolvedStatus === 'mastered' && !curNode.probedViaSoftFrom) {
+    // Stop searching behind a successful probe to preserve the question budget.
+    // Only paths supported by the questions can carry an inference of mastery.
     const hardAncestors = getProperHardAncestors(graph, session.currentTopicId);
+    const supported = getProperHardAncestors(graph, session.currentTopicId, 'infer');
     for (const ancId of hardAncestors) {
       const ancState = nextNodeStates[ancId];
-      if (ancState && ancState.status === 'untested') {
-        ancState.status = 'inferred_mastered';
+      if (ancState && (ancState.status === 'untested' || ancState.status === 'skipped')) {
+        ancState.status = supported.has(ancId) ? 'inferred_mastered' : 'skipped';
         ancState.prunedByTopicId = session.currentTopicId;
       }
     }
@@ -655,7 +705,7 @@ export function submitDiagnosticAnswer(
     flaggedQuestionIds: nextFlagged,
   };
 
-  const nextProbe = selectNextTopicToProbe(graph, interimSession);
+  const nextProbe = session.targetedRetest ? null : selectNextTopicToProbe(graph, interimSession);
   if (!nextProbe) {
     return {
       ...interimSession,

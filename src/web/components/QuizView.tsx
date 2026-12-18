@@ -30,7 +30,7 @@ import { StudyGuideBox } from './StudyGuideBox.tsx';
 
 interface QuizViewProps {
   session: DiagnosticSession;
-  onSubmitAnswer: (submission: AnswerSubmission) => void;
+  onSubmitAnswer: (submission: AnswerSubmission, answerRevealed?: boolean) => void;
   onPauseAndExit: () => void;
 }
 
@@ -119,12 +119,12 @@ export const QuizView: React.FC<QuizViewProps> = ({
     if (!pendingReview) return;
     const sub = pendingReview.submission;
     setPendingReview(null);
-    onSubmitAnswer(sub);
+    onSubmitAnswer(sub, true);
   };
 
   const handleSafeExit = () => {
     if (pendingReview) {
-      onSubmitAnswer(pendingReview.submission);
+      onSubmitAnswer(pendingReview.submission, true);
     }
     onPauseAndExit();
   };
@@ -164,6 +164,21 @@ export const QuizView: React.FC<QuizViewProps> = ({
       <div className="rounded-xl border border-amber-200/80 bg-amber-50/60 px-4 py-2.5 text-xs text-amber-950">
         <strong>提醒家长：</strong>请让孩子独立思考作答，<strong>不要在旁边提示答案</strong>。遇到没学过或忘了的题，直接点下方「这题不会，看答案解析」，这样才能找准真正的薄弱点。
       </div>
+
+      {session.targetedRetest && (
+        <p className="text-sm font-semibold text-sky-900">
+          定向复测只测「{topic.name}」，最多两题。请独立作答，跳过或答得过快都需要再确认。
+        </p>
+      )}
+      {Boolean(session.questionExposure?.[question.id]) ? (
+        <p role="status" className="rounded-xl bg-amber-50 p-3 text-sm text-amber-950">
+          本机已做过或展示过这道题，结果仅供练习参考。共用设备时，记录也会共用。
+        </p>
+      ) : question.role === 'practice' && !question.diagnostic_parallel_of ? (
+        <p role="status" className="rounded-xl bg-sky-50 p-3 text-sm text-sky-950">
+          这是一道补充练习，考点可能有差异，不能据此确认旧薄弱点已补上。
+        </p>
+      ) : null}
 
       {/* Main Question Card */}
       <div
@@ -243,6 +258,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
         {pendingReview && (
           <div className="mt-6 space-y-4 border-t border-stone-200 pt-5">
             <QuestionSolutionCard
+              recordReveal
               question={question}
               attemptOutcome={pendingReview.outcome}
               studentAnswerLabel={pendingReview.studentLabel}

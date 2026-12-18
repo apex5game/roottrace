@@ -6,6 +6,7 @@ import { getMinimalWeakFrontier } from './engine.ts';
 import {
   buildIndexedGraph,
   getProperHardAncestors,
+  isFreshDiagnosticPair,
   selectRetestQuestions,
   topologicalSortSubset,
 } from './graph.ts';
@@ -164,51 +165,80 @@ export interface RootProgressItem {
 export interface RootProgressComparison {
   previousReportId: string;
   previousGeneratedAtIso: string;
-  /** Old roots now confirmed mastered (directly, or pruned because a later topic was mastered). */
+  /** Two independently answered, fresh questions covering both diagnostic slots. */
   resolved: RootProgressItem[];
+  inferred: RootProgressItem[];
+  limited: RootProgressItem[];
   /** Old roots still weak or unstable this time. */
   remaining: RootProgressItem[];
   /** Old roots the new diagnosis did not reach (e.g. stopped early). */
   unchecked: RootProgressItem[];
 }
 
+export function pendingChecks(comparison?: RootProgressComparison): RootProgressItem[] {
+  if (!comparison) return [];
+  return [...comparison.inferred, ...comparison.unchecked, ...comparison.limited, ...comparison.remaining];
+}
+
 export function compareWithPreviousReport(
   previous: DiagnosticReport,
   current: DiagnosticReport,
 ): RootProgressComparison | null {
-  if (previous.entryTopicId !== current.entryTopicId) {
+  if (previous.entryTopicId !== current.entryTopicId || previous.dataVersion !== current.dataVersion ||
+      Date.parse(previous.generatedAtIso) > Date.parse(current.generatedAtIso)) {
     return null;
   }
   const trackedIds =
     previous.rootWeakTopicIds.length > 0
       ? previous.rootWeakTopicIds
       : [...new Set(previous.remediationSteps.map((s) => s.topicId))];
-  if (trackedIds.length === 0) {
-    return null;
+  const topics = new Map(pendingChecks(previous.comparison).map((item) => [item.topicId, item]));
+  for (const id of trackedIds) {
+    topics.set(id, {
+      topicId: id,
+      topicName: previous.traceNodes.find((n) => n.topicId === id)?.name ??
+        previous.remediationSteps.find((s) => s.topicId === id)?.topicName ?? id,
+    });
   }
-  const masteredNow = new Set([...current.masteredTopicIds, ...current.inferredMasteredTopicIds]);
+  if (!topics.size) return null;
+  const previouslySeen = new Set([
+    ...(previous.previouslySeenIds ?? []),
+    ...(previous.allQuestionReviews ?? []).map((r) => r.question.id),
+  ]);
+  return compareTopics(previous, current, [...topics.values()], previouslySeen);
+}
+
+function compareTopics(
+  previous: Pick<DiagnosticReport, 'reportId' | 'generatedAtIso'>,
+  current: DiagnosticReport,
+  topics: RootProgressItem[],
+  previouslySeen: ReadonlySet<string>,
+): RootProgressComparison {
   const stillWeakNow = new Set([
     ...current.rootWeakTopicIds,
     ...current.weakTopicIds,
     ...current.unstableTopicIds,
   ]);
-  const nameOf = (id: string) =>
-    previous.traceNodes.find((n) => n.topicId === id)?.name ??
-    previous.remediationSteps.find((s) => s.topicId === id)?.topicName ??
-    id;
 
   const comparison: RootProgressComparison = {
     previousReportId: previous.reportId,
     previousGeneratedAtIso: previous.generatedAtIso,
     resolved: [],
+    inferred: [],
+    limited: [],
     remaining: [],
     unchecked: [],
   };
-  for (const id of trackedIds) {
-    const item = { topicId: id, topicName: nameOf(id) };
-    // Mastering a later topic prunes its hard ancestors to inferred_mastered, so those count as fixed too.
-    if (masteredNow.has(id)) {
-      comparison.resolved.push(item);
+  for (const item of topics) {
+    const id = item.topicId;
+    if (current.masteredTopicIds.includes(id)) {
+      const repeated = current.allQuestionReviews?.some(
+        (r) => r.topicId === id && previouslySeen.has(r.question.id),
+      );
+      if (current.verifiedPairTopicIds?.includes(id) && !repeated) comparison.resolved.push(item);
+      else comparison.limited.push(item);
+    } else if (current.inferredMasteredTopicIds.includes(id)) {
+      comparison.inferred.push(item);
     } else if (stillWeakNow.has(id)) {
       comparison.remaining.push(item);
     } else {
@@ -249,16 +279,20 @@ export function buildDiagnosticReport(
   }
 
   const minimalWeakIds = getMinimalWeakFrontier(graph, hardWeakStates);
-  const rootWeakTopicIds = minimalWeakIds.filter((w) => {
-    const incoming = graph.incomingHard.get(w) ?? [];
-    return incoming.every((dep) => effectiveStatus.get(dep.from) !== 'untested');
-  });
-
-  const effectiveRoots = rootWeakTopicIds.length > 0 ? rootWeakTopicIds : minimalWeakIds;
+  // A mixed result anywhere below a candidate leaves the origin unresolved.
+  // Keep the weak node in the study plan, never promote it to a root by default.
+  const effectiveRoots = session.targetedRetest ? [] : minimalWeakIds.filter((id) =>
+    [...getProperHardAncestors(graph, id)].every((ancestor) => {
+      const status = hardWeakStates[ancestor]?.status;
+      return status === 'mastered' || status === 'inferred_mastered' || status === 'skipped';
+    }),
+  );
   const isCompleteLocalization =
     session.terminationReason === 'entry_mastered' ||
-    (session.terminationReason === 'localized_roots' &&
-      rootWeakTopicIds.length === minimalWeakIds.length);
+    (!session.targetedRetest && session.terminationReason === 'localized_roots' &&
+      minimalWeakIds.length > 0 &&
+      effectiveRoots.length === minimalWeakIds.length &&
+      !Object.values(hardWeakStates).some((node) => node.status === 'unstable'));
 
   if (effectiveRoots.length > 0) {
     const ancOfEntryOrWeak = new Set<string>();
@@ -284,6 +318,7 @@ export function buildDiagnosticReport(
   const unstableTopicIds: string[] = [];
   const masteredTopicIds: string[] = [];
   const inferredMasteredTopicIds: string[] = [];
+  const skippedTopicIds: string[] = [];
 
   for (const [id, st] of effectiveStatus.entries()) {
     if (session.nodeStates[id]?.probedViaSoftFrom) continue;
@@ -291,7 +326,15 @@ export function buildDiagnosticReport(
     else if (st === 'unstable') unstableTopicIds.push(id);
     else if (st === 'mastered') masteredTopicIds.push(id);
     else if (st === 'inferred_mastered') inferredMasteredTopicIds.push(id);
+    else if (st === 'skipped') skippedTopicIds.push(id);
   }
+
+  const verifiedPairTopicIds = masteredTopicIds.filter((id) => {
+    const pair = graph.questionsByTopic.get(id)!;
+    const asked = session.nodeStates[id].questionIdsAsked;
+    const questions = [pair.primary, pair.confirm, ...pair.extras].filter((q) => asked.includes(q.id));
+    return isFreshDiagnosticPair(questions, session.questionExposure ?? {});
+  });
 
   const traceSet = new Set<string>([session.entryTopicId]);
   for (const [id, st] of effectiveStatus.entries()) {
@@ -308,7 +351,7 @@ export function buildDiagnosticReport(
   for (const r of effectiveRoots) {
     for (const dep of graph.incomingHard.get(r) ?? []) {
       const st = effectiveStatus.get(dep.from);
-      if (st === 'inferred_mastered' || st === 'mastered') {
+      if (st === 'inferred_mastered' || st === 'mastered' || st === 'skipped') {
         traceSet.add(dep.from);
       }
     }
@@ -342,7 +385,8 @@ export function buildDiagnosticReport(
           from: dep.from,
           to: dep.to,
           strength: dep.strength,
-          reason: dep.reason,
+          reason: dep.dispute_note ?? dep.reason,
+          probe_only: dep.probe_only,
           verify: dep.verify,
         });
       }
@@ -353,36 +397,45 @@ export function buildDiagnosticReport(
   let summaryDetail = '';
   const terminationReason = session.terminationReason ?? 'localized_roots';
 
+  const namesOf = (ids: string[]) =>
+    ids.map((id) => `「${graph.topics.get(id)!.name}」`).join('、');
+  const pending = sortedTraceIds.filter((id) => unstableTopicIds.includes(id));
   if (terminationReason === 'entry_mastered') {
-    headline = `太棒了！「${entryTopic.name}」掌握得很扎实，前面的基础也没有漏洞。`;
-    summaryDetail = `孩子连续答对了「${entryTopic.name}」的两道测试题，系统据此确认底下 ${inferredMasteredTopicIds.length} 个前置基础点也已过关，不用再花时间重复刷旧题。`;
-  } else if (effectiveRoots.length > 0) {
-    const rootNames = effectiveRoots.map((id) => {
+    headline = `「${entryTopic.name}」这次两题都答对了。`;
+    const prerequisites = getProperHardAncestors(graph, entryTopic.id).size;
+    summaryDetail = prerequisites
+      ? `还有 ${prerequisites} 个前置知识点未直接测。请结合平时的作业，单独复测有疑问的部分。`
+      : '本次只检查了这一节的两道题，可以隔天再试一道同类题。';
+    if (!verifiedPairTopicIds.includes(session.entryTopicId)) {
+      summaryDetail += '题目可能重复或包含普通练习，本次结果仅供参考，不能确认旧薄弱点已经补上。';
+    }
+  } else if (session.targetedRetest) {
+    headline = `「${entryTopic.name}」本次定向复测尚未通过。`;
+    summaryDetail = '本次只检查了这一节。请对照下方作答记录复习，需要排查前置基础时可以重新诊断。';
+  } else if (terminationReason === 'question_limit_reached' || terminationReason === 'time_limit_reached') {
+    headline = `已到${terminationReason === 'time_limit_reached' ? '时间' : '题量'}上限，本次尚未完成定位。`;
+    summaryDetail = `已作答 ${session.answers.length} 题。` +
+      (minimalWeakIds.length ? `${namesOf(minimalWeakIds)}的两道题都没答对。` : '') +
+      (pending.length ? `休息后建议先确认${namesOf(pending.slice(0, 1))}。` : '建议休息后再测。');
+  } else if (pending.length) {
+    headline = minimalWeakIds.length
+      ? `${namesOf(minimalWeakIds)}的两道题都没答对，还有知识点待确认。`
+      : `「${entryTopic.name}」还需要再确认。`;
+    summaryDetail = `${namesOf(pending.slice(0, 2))}的作答证据不足。建议先换题确认${namesOf(pending.slice(0, 1))}，再决定从哪里补起。`;
+  } else if (effectiveRoots.length && isCompleteLocalization) {
+    const roots = effectiveRoots.map((id) => {
       const t = graph.topics.get(id)!;
       return `${formatGradeLabel(t.grade, t.stage)}的「${t.name}」`;
     });
-    if (isCompleteLocalization) {
-      headline =
-        effectiveRoots.length === 1 && effectiveRoots[0] === session.entryTopicId
-          ? `前面的基础都挺稳，孩子只是卡在当前这一节「${entryTopic.name}」本身。`
-          : `「${entryTopic.name}」总出错，根源在${rootNames.join('与')}。`;
-      summaryDetail =
-        effectiveRoots[0] === session.entryTopicId
-          ? `顺着知识链往下查了一圈，前面的必备基础孩子都已掌握。不用翻出低年级课本从头补，直接看下方「${entryTopic.name}」的一分钟讲义，把这一节练透即可。`
-          : `顺着前置基础一层层往下查发现：更早的基础是稳的，但从${rootNames.join('、')}这一步开始没吃透，后面的新课就像盖楼缺了地基。先别急着刷「${entryTopic.name}」，按下面排好的顺序从第 1 步往上补，事半功倍。`;
-    } else {
-      headline = `本次已追查到${rootNames.join('、')}，建议休息一下再从这一步继续往下测。`;
-      summaryDetail = `为了不让孩子太累，做满 ${session.answers.length} 题后已自动结束本轮测试；目前已排除 ${masteredTopicIds.length + inferredMasteredTopicIds.length} 个没问题的基础点。`;
-    }
-  } else if (unstableTopicIds.length > 0) {
-    const uNames = unstableTopicIds
-      .slice(0, 2)
-      .map((id) => `「${graph.topics.get(id)?.name ?? id}」`);
-    headline = `${uNames.join('、')}时对时错（发挥不太稳），先别急着当成“没学会”。`;
-    summaryDetail = `测试中出现了“两道题一对一错”、跳过或作答过快的情况，多半是审题不仔细或一时没想起来。没有发现明显的旧知识断层，看一眼下方讲义里的避坑提醒，换一天再测一次就好。`;
+    headline = `本次建议先补${roots.join('与')}。`;
+    summaryDetail = '这些知识点各有两题没答对。请先看下方的答题记录，再按顺序补学和验收。';
   } else {
-    headline = `已完成「${entryTopic.name}」排查。`;
-    summaryDetail = `共完成 ${session.answers.length} 道题。`;
+    headline = `「${entryTopic.name}」尚未完成定位。`;
+    summaryDetail = '建议结合答题记录，先确认前置知识点。';
+  }
+
+  if (skippedTopicIds.length && terminationReason !== 'entry_mastered') {
+    summaryDetail += `另有 ${skippedTopicIds.length} 个前置点没有测试，不能据此判断是否掌握。`;
   }
 
   const questionLookup = new Map<string, Question>();
@@ -442,11 +495,8 @@ export function buildDiagnosticReport(
   const remediationCandidateSet = new Set<string>();
   for (const id of sortedTraceIds) {
     const st = effectiveStatus.get(id);
-    if (
-      st === 'weak' ||
-      st === 'inferred_affected' ||
-      (st === 'unstable' && !session.nodeStates[id]?.probedViaSoftFrom)
-    ) {
+    if (!session.nodeStates[id]?.probedViaSoftFrom &&
+        (st === 'weak' || st === 'inferred_affected' || st === 'unstable')) {
       remediationCandidateSet.add(id);
     }
   }
@@ -475,11 +525,12 @@ export function buildDiagnosticReport(
     else if (id === session.entryTopicId) roleInPath = 'entry_retest';
 
     let whyThisStep = relevantEdge
-      ? `${relevantEdge.reason}（先打通这一步，下一节「${graph.topics.get(relevantEdge.to)?.name ?? ''}」才学得顺）`
-      : `这是最初测的目标章节，把前面的铺垫补好后，做对下面这道验收题就算彻底过关啦！`;
+      ? relevantEdge.dispute_note ??
+        `${relevantEdge.reason}（先打通这一步，下一节「${graph.topics.get(relevantEdge.to)?.name ?? ''}」才学得顺）`
+      : '先看讲义，再用下面的验收题检查这一步，隔天可以换题复测。';
 
     if (st === 'unstable') {
-      whyThisStep = `孩子在这一节一会做对一会做错，基础其实差不多有了，花 5 分钟看看下面的避坑提醒就能稳住。`;
+      whyThisStep = '这次作答还不足以判断掌握情况。先独立做一道同类题，再决定是否需要补学。';
     }
 
     return {
@@ -524,15 +575,18 @@ export function buildDiagnosticReport(
     (s) => s.questionIdsAsked.length > 0,
   ).length;
 
-  return {
+  const report: DiagnosticReport = {
     reportId: `rep-${session.sessionId}`,
+    verifiedPairTopicIds,
+    previouslySeenIds: Object.keys(session.questionExposure ?? {}),
     subject: entryTopic.subject,
     dataVersion: session.dataVersion,
     generatedAtIso,
     entryTopicId: session.entryTopicId,
     entryTopicName: entryTopic.name,
     terminationReason,
-    isCompleteLocalization,
+    isCompleteLocalization: isCompleteLocalization &&
+      (terminationReason !== 'entry_mastered' || verifiedPairTopicIds.includes(entryTopic.id)),
     headline,
     summaryDetail,
     rootWeakTopicIds: effectiveRoots,
@@ -541,6 +595,7 @@ export function buildDiagnosticReport(
     softHintTopicIds,
     masteredTopicIds,
     inferredMasteredTopicIds,
+    skippedTopicIds,
     traceNodes,
     traceEdges,
     evidenceItems,
@@ -554,4 +609,13 @@ export function buildDiagnosticReport(
       nodesPrunedByMastery: inferredMasteredTopicIds.length,
     },
   };
+  const target = session.targetedRetest;
+  if (target && (!target.dataVersion || target.dataVersion === report.dataVersion) &&
+      Date.parse(target.generatedAtIso) <= Date.parse(generatedAtIso)) {
+    const topics = new Map(target.pending?.map((item) => [item.topicId, item]));
+    topics.set(entryTopic.id, { topicId: entryTopic.id, topicName: entryTopic.name });
+    report.comparison = compareTopics(target, report, [...topics.values()], new Set(target.seenIds));
+    report.previouslySeenIds = [...new Set([...report.previouslySeenIds!, ...(target.seenIds ?? [])])];
+  }
+  return report;
 }

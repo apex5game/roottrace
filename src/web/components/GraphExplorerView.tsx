@@ -125,7 +125,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
         case 'mastered':
           return '#059669';
         case 'inferred_mastered':
-          return '#10b981';
+          return '#0284c7';
         default:
           return '#94a3b8';
       }
@@ -157,7 +157,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
             id: `${dep.from}->${dep.to}`,
             source: dep.from,
             target: dep.to,
-            strength: dep.strength,
+            strength: dep.probe_only ? 'probe' : dep.strength,
           },
         });
       }
@@ -209,6 +209,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
             'target-arrow-color': '#94a3b8',
             width: 1.5,
           },
+        },
+        {
+          selector: 'edge[strength = "probe"]',
+          style: { 'line-style': 'dotted', 'line-color': '#b45309', 'target-arrow-color': '#b45309' },
         },
         {
           selector: '.dimmed',
@@ -434,14 +438,18 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                   <span className="h-2.5 w-2.5 rounded-xs bg-amber-600" /> 发挥不稳
                 </span>
                 <span className="inline-flex items-center gap-1">
-                  <span className="h-2.5 w-2.5 rounded-xs bg-emerald-600" /> 已掌握
+                  <span className="h-2.5 w-2.5 rounded-xs bg-emerald-600" /> 两题答对
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-sky-600" /> 间接推断·未直接测
                 </span>
               </div>
             )}
 
-            <div className="flex items-center gap-3 text-slate-500">
+            <div className="flex flex-wrap items-center gap-3 text-slate-500">
               <span>实线箭头 = 必会前置基础</span>
               <span>虚线箭头 = 辅助巩固基础</span>
+              <span>点线箭头 = 需单独检查</span>
             </div>
           </div>
         </div>
@@ -533,10 +541,10 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                               : 'bg-slate-200 text-slate-700'
                           }`}
                         >
-                          {edge.strength === 'hard' ? '必会基础' : '辅助巩固'}
+                          {edge.probe_only ? '建议单独检查' : edge.strength === 'hard' ? '必会基础' : '辅助巩固'}
                         </span>
                       </div>
-                      <p className="mt-1 text-slate-600">为什么有关：{edge.reason}</p>
+                      <p className="mt-1 text-slate-600">{edge.dispute_note ?? edge.reason}</p>
                     </li>
                   );
                 })}
@@ -667,7 +675,7 @@ export const GraphExplorerView: React.FC<GraphExplorerViewProps> = ({
                   </div>
                 )}
 
-                {showSampleAnswers && <QuestionSolutionCard question={q} />}
+                {showSampleAnswers && <QuestionSolutionCard question={q} recordReveal />}
               </div>
             ))}
           </div>

@@ -63,6 +63,9 @@ import { TOPIC_PACK as ENG_G3_FOUNDATION_PACK } from './seed/english-g3-foundati
 import { TOPIC_PACK as ENG_PRIM_RULES_NUM_PACK } from './seed/english-prim-rules-num-pack.ts';
 import { LEARNING_SEQUENCE } from './seed/learning-order.ts';
 import { DIAGNOSTIC_PARALLELS } from './seed/diagnostic-parallels.ts';
+import { applyProbeLimits } from './seed/math-probe-limits.ts';
+import { LINEAR_PARALLELS } from './seed/math-linear-parallels.ts';
+import { approvalList, approvedQuestions, mergeReview, reviewIndex } from './linear-review.ts';
 import { TOPIC_PACK as ENG_PRIM_PREP_WH_PACK } from './seed/english-prim-prep-wh-pack.ts';
 import { TOPIC_PACK as ENG_MID7_CONT_PACK } from './seed/english-mid7-cont-pack.ts';
 import { TOPIC_PACK as ENG_MID8_PRONOUNS_PACK } from './seed/english-mid8-pronouns-pack.ts';
@@ -132,6 +135,13 @@ const dataDir = path.resolve(__dirname, '../data');
 
 /** `--check`: validate seed modules and fail if data/*.json differs from what they generate, without writing */
 const checkOnly = process.argv.includes('--check');
+const args = process.argv.slice(2).filter((arg) => arg !== '--');
+const importing = args[0] === '--review';
+const applyReview = importing && args[2] === '--apply';
+if (importing && (!args[1] || args[1].startsWith('-') || args.length !== (applyReview ? 3 : 2))) {
+  throw Error('用法 pnpm run review:import -- <审核记录.json> [--apply]');
+}
+if (!importing && args.some((arg) => arg !== '--check')) throw Error('未知的构建参数');
 
 const allPacks: SeedTopicPack[] = [
   // Mathematics packs (22)
@@ -272,12 +282,12 @@ const MODULE_ORDER: ChainModule[] = [
   'hist_world',
 ];
 
-const dependencies: Dependency[] = [
+const dependencies: Dependency[] = applyProbeLimits([
   ...MATH_DEPENDENCIES,
   ...ENGLISH_DEPENDENCIES,
   ...PHYSICS_DEPENDENCIES,
   ...allPacks.flatMap((p) => p.dependencies),
-];
+]);
 
 /**
  * Learning order shown to students: per subject, a topological order over ALL
@@ -427,11 +437,20 @@ function parseQuestionNumericSuffix(id: string): number {
   return m ? Number(m[1]) : 999;
 }
 
-const sortedQuestions: Question[] = [
+const sourceQuestions: Question[] = [
   ...enrichedBaseQuestions,
   ...allExtraQuestions,
   ...allPackQuestions,
-].sort((a, b) => {
+];
+const ledgerPath = path.join(__dirname, 'seed/math-linear-approvals.json');
+const ledgerText = fs.readFileSync(ledgerPath, 'utf8');
+const ledger = approvalList.parse(JSON.parse(ledgerText));
+const index = reviewIndex(sourceQuestions, LINEAR_PARALLELS);
+const batch = importing
+  ? mergeReview(index, ledger, JSON.parse(fs.readFileSync(args[1], 'utf8').replace(/^\uFEFF/, '')))
+  : null;
+const approved = approvedQuestions(index, batch?.approvals ?? ledger);
+const sortedQuestions = [...sourceQuestions, ...approved].sort((a, b) => {
   const ta = topicOrderIndex.get(a.topic_id) ?? 9999;
   const tb = topicOrderIndex.get(b.topic_id) ?? 9999;
   if (ta !== tb) return ta - tb;
@@ -443,6 +462,13 @@ const parallelOf = new Map<string, 'primary' | 'confirm'>();
 {
   const byId = new Map(sortedQuestions.map((q) => [q.id, q]));
   const errors: string[] = [];
+  for (const q of LINEAR_PARALLELS) {
+    const slot = q.diagnostic_parallel_of;
+    if (!slot || q.role !== 'practice' || q.question_type === 'true_false' ||
+        DIAGNOSTIC_PARALLELS[q.topic_id]?.[slot] !== null) {
+      errors.push(`${q.id}: invalid or occupied pilot slot`);
+    }
+  }
   for (const [topicId, pick] of Object.entries(DIAGNOSTIC_PARALLELS)) {
     if (!topicOrderIndex.has(topicId)) errors.push(`unknown topic ${topicId}`);
     for (const slot of ['primary', 'confirm'] as const) {
@@ -471,7 +497,7 @@ const questions: Question[] = sortedQuestions.map((q) => {
 
 const manifest: Manifest = {
   dataset_id: 'roottrace-k12-multi-subject',
-  data_version: '0.1.0-beta',
+  data_version: '0.2.0-beta',
   updated_at: '2026-12-17',
   license: 'CC-BY-4.0',
   chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）',
@@ -503,6 +529,20 @@ const outputs: Record<string, string> = {
   'dependencies.json': JSON.stringify(dependencies, null, 2) + '\n',
   'questions.json': JSON.stringify(questions, null, 2) + '\n',
 };
+
+if (batch) {
+  console.log(`新增通过 ${batch.added.length} 题，退回 ${batch.returned.length} 题，累计确认 ${approved.length} 题。`);
+  for (const item of batch.added) console.log('通过', item.id, item.reviewer, item.date);
+  for (const id of batch.returned) console.log('退回', id);
+  if (!applyReview || !batch.added.length) {
+    console.log('未写入文件。确认预览后加 --apply 可应用新增通过项。');
+    process.exit(0);
+  }
+  if (fs.readFileSync(ledgerPath, 'utf8') !== ledgerText) throw Error('审核清单已变化，请重新预览');
+  const tmp = ledgerPath + '.' + process.pid + '.tmp';
+  fs.writeFileSync(tmp, JSON.stringify(batch.approvals, null, 2) + '\n', { flag: 'wx' });
+  fs.renameSync(tmp, ledgerPath);
+}
 
 if (checkOnly) {
   // The app and tests read data/*.json, so the committed files must be exactly

@@ -41,9 +41,9 @@ const TOPICS: Topic[] = [
         '最后看是不是标牌。No 后若接动作，要写成 -ing 形式，如 No swimming!',
       ],
       pitfall:
-        "别把 Don't be late! 写成 Don't late!late 是形容词，少了 be 就没有动词了。说“咱们别去”用 Let's not go，不用 Let's don't go。",
+        "说“别迟到”用 Don’t be late! 这里 late 是形容词，要有动词 be 来接。说“咱们别去”可以用 Let’s not go.",
       parent_tip:
-        "问孩子：“上课别迟到”是 Don't late 还是 Don't be late？能说出“late 是形容词，Don't 后面要接动词原形，所以要加 be”，就掌握了祈使句最容易错的地方。",
+        "出门前一起说“别迟到”。late 说的是状态，需要 be 来接，所以说 “Don’t be late.” 换成“别跑”，run 本身就是动词，直接说 “Don’t run.”",
       worked_example: {
         problem:
           '用括号内所给词的适当形式填空：① Tina, ______ (not be) noisy in the school reading room! ② ______ (put) away your crayons after art class, please. ③ Look at the sign beside the lake: "No ______ (fish)!"',
@@ -105,7 +105,7 @@ const TOPICS: Topic[] = [
       pitfall:
         "别把 forty 写成 fourty。也别一看见“第几”就加 the，my first day 里已经有 my 了。",
       parent_tip:
-        "问孩子：“三百棵树”和“成百上千棵树”怎么说？（three hundred trees；hundreds of trees）“露西和莉莉共用的卧室”和“露西和莉莉各自的卧室”怎么写？（Lucy and Lily's bedroom；Lucy's and Lily's bedrooms）都说对，说明数词和所有格的规则清楚了。",
+        "在纸上写 three hundred trees 和 hundreds of trees。问“哪一个正好是三百棵？”前一个有具体数量。再画两间卧室，分别写上 Lucy 和 Lily 的名字，各有一间就是 Lucy’s and Lily’s bedrooms。",
       worked_example: {
         problem:
           "用括号内所给词的适当形式填空：① Next Friday is my brother's ______ (nine) birthday. ② Every spring, local volunteers plant ______ (hundred) of pine trees along the river. ③ Look! ______ (Sam and Peter) model plane won first prize — the two boys built it together.",

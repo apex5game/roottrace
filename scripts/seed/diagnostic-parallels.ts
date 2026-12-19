@@ -135,7 +135,7 @@ export const DIAGNOSTIC_PARALLELS: Record<string, DiagnosticParallelPick> = {
   'eng.sentence-types-synthesis': { primary: 'q.eng.sentence-types-synthesis.4', confirm: null },
   // physics
   'phy.unit-conversion': { primary: 'q.phy.unit-conversion.3', confirm: 'q.phy.unit-conversion.4' },
-  'phy.length-time-relativity': { primary: 'q.phy.length-time-relativity.8', confirm: null },
+  'phy.length-time-relativity': { primary: null, confirm: null },
   'phy.speed-ratio': { primary: 'q.phy.speed-ratio.5', confirm: null },
   'phy.sound-properties-control': { primary: 'q.phy.sound-properties-control.3', confirm: null },
   'phy.temp-melting-boiling': { primary: null, confirm: null },
@@ -169,7 +169,7 @@ export const DIAGNOSTIC_PARALLELS: Record<string, DiagnosticParallelPick> = {
   // chemistry
   'chem.changes-and-lab-basics': { primary: null, confirm: null },
   'chem.air-oxygen-properties': { primary: 'q.chem.air-oxygen-properties.10', confirm: 'q.chem.air-oxygen-properties.3' },
-  'chem.oxygen-lab-preparation': { primary: 'q.chem.oxygen-lab-preparation.3', confirm: 'q.chem.oxygen-lab-preparation.10' },
+  'chem.oxygen-lab-preparation': { primary: null, confirm: null },
   'chem.molecules-atoms-ions': { primary: null, confirm: 'q.chem.molecules-atoms-ions.11' },
   'chem.elements-periodic-intro': { primary: null, confirm: 'q.chem.elements-periodic-intro.11' },
   'chem.water-purification-electrolysis': { primary: null, confirm: 'q.chem.water-purification-electrolysis.3' },
@@ -205,9 +205,11 @@ export const DIAGNOSTIC_PARALLELS: Record<string, DiagnosticParallelPick> = {
   // geography
   'geog.earth-latlon-hemispheres': { primary: 'q.geog.earth-latlon-hemispheres.3', confirm: 'q.geog.earth-latlon-hemispheres.10' },
   'geog.earth-motions-seasons': { primary: 'q.geog.earth-motions-seasons.10', confirm: 'q.geog.earth-motions-seasons.3' },
-  'geog.maps-contour-topography': { primary: 'q.geog.maps-contour-topography.3', confirm: 'q.geog.maps-contour-topography.10' },
+  // .3 and .10 ask about map direction/scale, not the relief skills in .1 and .2.
+  'geog.maps-contour-topography': { primary: null, confirm: null },
   'geog.continents-oceans-plates': { primary: 'q.geog.continents-oceans-plates.3', confirm: 'q.geog.continents-oceans-plates.10' },
-  'geog.weather-climate-types': { primary: 'q.geog.weather-climate-types.3', confirm: 'q.geog.weather-climate-types.10' },
+  // .3 tests temperature/precipitation patterns; .10 distinguishes weather from climate.
+  'geog.weather-climate-types': { primary: null, confirm: null },
   'geog.population-culture-development': { primary: 'q.geog.population-culture-development.3', confirm: 'q.geog.population-culture-development.10' },
   'geog.asia-environment-human': { primary: 'q.geog.asia-environment-human.3', confirm: 'q.geog.asia-environment-human.10' },
   'geog.neighbors-jp-sea-in-ru': { primary: 'q.geog.neighbors-jp-sea-in-ru.3', confirm: 'q.geog.neighbors-jp-sea-in-ru.10' },

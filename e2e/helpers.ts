@@ -109,7 +109,7 @@ export async function runDiagnosis(
       // Date and performance.now() consistent across reloads (a fake clock does not).
       await page.waitForTimeout(2_700);
       await card.getByRole('button', { name: '提交答案' }).click();
-      await expect(card.getByText(mode === 'correct' ? '答对了' : '这题卡住了也正常').first()).toBeVisible();
+      await expect(card.getByText(mode === 'correct' ? '答对了' : '这次的答案还没对上。可以对照下面的解题过程。').first()).toBeVisible();
     } else {
       await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
     }

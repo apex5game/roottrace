@@ -22,6 +22,23 @@ import type {
   TraceGraphNode,
 } from './types.ts';
 
+const RAPID_RESPONSE_NOTE = '（这题答得比较快。可以再做一道同类题，确认是否掌握。）';
+const FAMILY_REPORT_ADVICE = '这次只看这几道题里的表现。想接着练，可以从报告里的建议开始。';
+const LEGACY_RAPID_RESPONSE_NOTE = '（点选过快，可能靠猜）';
+const LEGACY_FAMILY_REPORT_ADVICE =
+  '写给家长：一次小测试只看“眼下哪一步卡住了”，请不要拿结果给孩子贴“粗心”或“笨”的标签。';
+
+/** Update fixed older report text only when displaying it; back-ups retain the original record. */
+export function reportAnswerLabelForDisplay(label: string): string {
+  return label.endsWith(LEGACY_RAPID_RESPONSE_NOTE)
+    ? label.slice(0, -LEGACY_RAPID_RESPONSE_NOTE.length) + RAPID_RESPONSE_NOTE
+    : label;
+}
+
+export function reportAdviceForDisplay(advice: string): string {
+  return advice === LEGACY_FAMILY_REPORT_ADVICE ? FAMILY_REPORT_ADVICE : advice;
+}
+
 function formatGradeLabel(grade: number, stage: string): string {
   const cnNums: Record<number, string> = {
     1: '一',
@@ -407,7 +424,7 @@ export function buildDiagnosticReport(
       ? `还有 ${prerequisites} 个前置知识点未直接测。请结合平时的作业，单独复测有疑问的部分。`
       : '本次只检查了这一节的两道题，可以隔天再试一道同类题。';
     if (!verifiedPairTopicIds.includes(session.entryTopicId)) {
-      summaryDetail += '题目可能重复或包含普通练习，本次结果仅供参考，不能确认旧薄弱点已经补上。';
+      summaryDetail += '可以先看这次的作答，再用没做过的同类题确认这一节。';
     }
   } else if (session.targetedRetest) {
     headline = `「${entryTopic.name}」本次定向复测尚未通过。`;
@@ -452,7 +469,7 @@ export function buildDiagnosticReport(
     if (!topic || !question) return;
 
     const studentLabel = ans.isRapidGuess
-      ? `${formatStudentSubmission(question, ans.submission)}（点选过快，可能靠猜）`
+      ? `${formatStudentSubmission(question, ans.submission)}${RAPID_RESPONSE_NOTE}`
       : formatStudentSubmission(question, ans.submission);
     const correctLabel = formatCorrectAnswer(question);
 
@@ -555,7 +572,7 @@ export function buildDiagnosticReport(
   });
 
   const retestAdvice: string[] = [
-    `写给家长：一次小测试只看“眼下哪一步卡住了”，请不要拿结果给孩子贴“粗心”或“笨”的标签。`,
+    FAMILY_REPORT_ADVICE,
     `补学节奏：每天只做补学清单里的 1 小步（看一分钟讲义 + 做 1 道验收题，不超过 15 分钟），稳扎稳打最有效。`,
   ];
   if (unstableTopicIds.length > 0) {

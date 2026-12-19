@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { LINEAR_PARALLELS } from '../scripts/seed/math-linear-parallels.ts';
+import { GEOGRAPHY_RETEST_DRAFTS } from '../scripts/seed/geography-retest-drafts.ts';
 import approvals from '../scripts/seed/math-linear-approvals.json';
 import { approvalList, approvedQuestions, reviewIndex } from '../scripts/linear-review.ts';
 import { auditQuestionKatexAndOptions } from '../scripts/seed/validate-slice.ts';
@@ -13,6 +14,7 @@ import {
   ManifestSchema,
   TopicSchema,
   DependencySchema,
+  DiagramSchema,
   QuestionSchema,
   verifyQuestionMath,
   type Question,
@@ -49,7 +51,9 @@ import {
   gradeQuestionSubmission,
   getCurrentQuestion,
   getProperHardAncestors,
+  isFreshDiagnosticPair,
   isVerifyEligible,
+  resumeDiagnosticSession,
   selectDiagnosticQuestions,
   selectRetestQuestions,
   submitDiagnosticAnswer,
@@ -694,6 +698,82 @@ describe('Re-diagnosis question rotation & remediation loop', () => {
   });
 });
 
+
+describe('Textbook evidence and geography retest semantics', () => {
+  const real = loadRealDataset();
+  const graph = buildIndexedGraph(real);
+
+  it.each(['geog.maps-contour-topography', 'geog.weather-climate-types'])(
+    'keeps the old questions as practice without granting a matched result for %s',
+    (topicId) => {
+      const pair = graph.questionsByTopic.get(topicId)!;
+      expect([pair.primary.id, pair.confirm.id]).toEqual([`q.${topicId}.1`, `q.${topicId}.2`]);
+      for (const number of [3, 10]) {
+        const question = pair.extras.find((q) => q.id === `q.${topicId}.${number}`)!;
+        expect(question.role).toBe('practice');
+        expect(question.diagnostic_parallel_of).toBeUndefined();
+        expect(question.verify.status).toBe('confirmed');
+      }
+      expect(pair.extras.some((q) => q.diagnostic_parallel_of)).toBe(false);
+      const seen = { [pair.primary.id]: 1, [pair.confirm.id]: 1 };
+      const fallback = selectDiagnosticQuestions(pair, seen);
+      expect(isFreshDiagnosticPair(fallback, seen)).toBe(false);
+
+      let s = createDiagnosticSession(real, topicId, { maxQuestions: 2 }, undefined, seen);
+      s.targetedRetest = { reportId: 'prior', generatedAtIso: '2026-12-01T00:00:00Z', dataVersion: real.manifest.data_version };
+      while (s.status === 'active') {
+        const current = getCurrentQuestion(real, s)!;
+        expect(current.role).toBe('practice');
+        s = submitDiagnosticAnswer(real, s, makeCorrectAnswer(current));
+      }
+      const result = buildDiagnosticReport(real, s);
+      expect(result.verifiedPairTopicIds).not.toContain(topicId);
+      expect(result.comparison!.resolved).toEqual([]);
+      expect(result.comparison!.limited.map((item) => item.topicId)).toEqual([topicId]);
+
+      s.targetedRetest = { ...s.targetedRetest!, dataVersion: '0.2.0-beta' };
+      expect(buildDiagnosticReport(real, s).comparison).toBeUndefined();
+    },
+  );
+
+  it('checks both authored geography drafts locally without loading them into the question bank', () => {
+    const errors: string[] = [];
+    expect(GEOGRAPHY_RETEST_DRAFTS).toHaveLength(2);
+    for (const [candidate, answer, wrong] of [
+      [GEOGRAPHY_RETEST_DRAFTS[0], '山谷', '山脊'],
+      [GEOGRAPHY_RETEST_DRAFTS[1], '地中海气候', '温带海洋性气候'],
+    ] as const) {
+      const parsed = QuestionSchema.parse(candidate);
+      expect(verifyQuestionMath(parsed)).toBeNull();
+      auditQuestionKatexAndOptions(candidate.id, candidate, errors);
+      expect(candidate.verify.status).toBe('unverified');
+      expect(real.questions.some((q) => q.id === candidate.id)).toBe(false);
+      expect(gradeQuestionSubmission(parsed, { kind: 'fill_blank', rawInput: answer, responseMs: 5000 }, 0).isCorrect)
+        .toBe(true);
+      expect(gradeQuestionSubmission(parsed, { kind: 'fill_blank', rawInput: wrong, responseMs: 5000 }, 0).isCorrect)
+        .toBe(false);
+    }
+    expect(errors).toEqual([]);
+  });
+
+  it('checks the two table values for the drawing practice, not the paper graph', () => {
+    const q = real.questions.find((item) => item.id === 'q.func.graph-properties.11')!;
+    expect(q.question_type).toBe('fill_blank');
+    expect(q.verify.status).toBe('unverified');
+    expect(q.diagnostic_parallel_of).toBeUndefined();
+    expect(verifyQuestionMath(q)).toBeNull();
+    expect(graph.questionsByTopic.get(q.topic_id)!.extras.map((item) => item.id)).not.toContain(q.id);
+    for (const rawInput of ['-2,1', '-2, 1', '−2， １', '-2 , 1']) {
+      expect(gradeQuestionSubmission(q, { kind: 'fill_blank', rawInput, responseMs: 5000 }, 0).isCorrect)
+        .toBe(true);
+    }
+    for (const rawInput of ['1,-2', '-2', '2,1', '(0,-2),(2,1)']) {
+      expect(gradeQuestionSubmission(q, { kind: 'fill_blank', rawInput, responseMs: 5000 }, 0).isCorrect)
+        .toBe(false);
+    }
+  });
+});
+
 describe('Linear function pilot', () => {
   const live = loadRealDataset();
   const approved = approvedQuestions(reviewIndex(live.questions, LINEAR_PARALLELS), approvalList.parse(approvals));
@@ -767,13 +847,84 @@ describe('Linear function pilot', () => {
   });
 });
 
+describe('Textbook visual reading and question-bank upgrades', () => {
+  const real = loadRealDataset();
+  const graph = buildIndexedGraph(real);
+
+  it('rejects invalid physical diagrams before they can render', () => {
+    expect(DiagramSchema.safeParse({ kind: 'metric_ruler', max_cm: 4, start_mm: 0, end_mm: 41 }).success).toBe(false);
+    expect(DiagramSchema.safeParse({ kind: 'metric_ruler', max_cm: 4, start_mm: 27, end_mm: 15 }).success).toBe(false);
+    expect(DiagramSchema.safeParse({ kind: 'contour_bends', elevations_m: [180, 200, 200], bends_to: 'right' }).success).toBe(false);
+    expect(DiagramSchema.safeParse({ kind: 'contour_bends', elevations_m: [220, 200, 180], bends_to: 'left' }).success).toBe(true);
+  });
+
+  it('grades the four diagrams in self-study without inserting their ids into diagnosis', () => {
+    const cases = [
+      ['q.phy.length-time-relativity.10', 'metric_ruler', 'numeric', ['3.4', '3.40'], '34'],
+      ['q.phy.length-time-relativity.11', 'metric_ruler', 'numeric', ['2.7', '2.70'], '0.27'],
+      ['q.geog.maps-contour-topography.14', 'contour_bends', 'fill_blank', ['山谷', '沟谷'], '山脊'],
+      ['q.geog.maps-contour-topography.15', 'contour_bends', 'fill_blank', ['山脊'], '山谷'],
+    ] as const;
+    for (const [id, diagram, kind, answers, wrong] of cases) {
+      const q = QuestionSchema.parse(real.questions.find((item) => item.id === id));
+      expect(q.role, id).toBe('practice');
+      expect(q.verify.status, id).toBe('unverified');
+      expect(q.diagram?.kind, id).toBe(diagram);
+      expect(q.diagnostic_parallel_of, id).toBeUndefined();
+      if (q.question_type === 'numeric_or_fraction') expect(q.unit).toBe('cm');
+      expect(verifyQuestionMath(q), id).toBeNull();
+      for (const answer of answers) {
+        expect(gradeQuestionSubmission(q, { kind, rawInput: answer, responseMs: 5000 }, 0).isCorrect, id).toBe(true);
+      }
+      expect(gradeQuestionSubmission(q, { kind, rawInput: wrong, responseMs: 5000 }, 0).isCorrect, id).toBe(false);
+      expect(graph.questionsByTopic.get(q.topic_id)?.extras.map((item) => item.id)).not.toContain(id);
+    }
+    expect(real.questions.filter((q) =>
+      q.topic_id === 'geog.maps-contour-topography' && q.verify.status === 'confirmed')).toHaveLength(12);
+  });
+
+  it('keeps unmatched chemistry and physics practice out of directly verified repeats', () => {
+    for (const [topicId, ordinaryIds] of [
+      ['chem.oxygen-lab-preparation', ['.3', '.10']],
+      ['phy.length-time-relativity', ['.8']],
+    ] as const) {
+      const pair = graph.questionsByTopic.get(topicId)!;
+      const original = selectDiagnosticQuestions(pair);
+      expect(original.map((q) => q.id)).toEqual([`q.${topicId}.1`, `q.${topicId}.2`]);
+      for (const suffix of ordinaryIds) {
+        const q = pair.extras.find((item) => item.id === `q.${topicId}${suffix}`);
+        expect(q?.role).toBe('practice');
+        expect(q?.diagnostic_parallel_of).toBeUndefined();
+      }
+      const seen = Object.fromEntries(original.map(({ id }) => [id, 1]));
+      expect(isFreshDiagnosticPair(selectDiagnosticQuestions(pair, seen), seen)).toBe(false);
+    }
+    const legacy = real.questions.find((item) => item.id === 'q.phy.length-time-relativity.8')!;
+    expect(gradeQuestionSubmission(legacy, { kind: 'fill_blank', rawInput: '4.00', responseMs: 5000 }, 0).isCorrect).toBe(true);
+    expect(gradeQuestionSubmission(legacy, { kind: 'fill_blank', rawInput: '4', responseMs: 5000 }, 0).isCorrect).toBe(false);
+  });
+
+  it('requires a fresh session after a dataset upgrade and still resumes the current version', () => {
+    const session = createDiagnosticSession(real, 'phy.length-time-relativity');
+    expect(resumeDiagnosticSession(real, session, {}).sessionId).toBe(session.sessionId);
+    expect(() => resumeDiagnosticSession(real, { ...session, dataVersion: '0.2.1-beta' }, {})).toThrow();
+  });
+});
+
 describe('Unconfirmed drafts', () => {
   const real = loadRealDataset();
 
-  it('the shipped data has every topic, link and question confirmed', () => {
+  it('requires confirmation for all material except the named study drafts', () => {
     for (const t of real.topics) expect(t.verify.status, t.id).toBe('confirmed');
     for (const d of real.dependencies) expect(d.verify.status, `${d.from} -> ${d.to}`).toBe('confirmed');
-    for (const q of real.questions) expect(q.verify.status, q.id).toBe('confirmed');
+    const studyDrafts = new Set([
+      'q.geo.parallel-lines.10', 'q.geo.parallel-lines.11', 'q.func.graph-properties.11',
+      'q.phy.length-time-relativity.10', 'q.phy.length-time-relativity.11',
+      'q.geog.maps-contour-topography.14', 'q.geog.maps-contour-topography.15',
+    ]);
+    for (const q of real.questions) {
+      expect(q.verify.status, q.id).toBe(studyDrafts.has(q.id) ? 'unverified' : 'confirmed');
+    }
   });
 
   // A future draft pack ships as `unverified` until it is checked question by question.
@@ -1002,9 +1153,24 @@ describe('Answer-form grading details', () => {
     ).toBe(true);
   });
 
-  it('provides the base bank plus individually reviewed pilot questions with full explanations', () => {
+  it('keeps textbook-aligned study drafts out of the diagnostic question pool', () => {
+    const ids = ['q.geo.parallel-lines.10', 'q.geo.parallel-lines.11'];
+    const practice = dataset.questions.filter((q) => ids.includes(q.id));
+    expect(practice.map((q) => q.question_type)).toEqual(['match_pairs', 'error_spot']);
+    for (const q of practice) {
+      expect(q.role).toBe('practice');
+      expect(q.verify.status).toBe('unverified');
+      expect(q.diagnostic_parallel_of).toBeUndefined();
+    }
+    const pair = buildIndexedGraph(dataset).questionsByTopic.get('geo.parallel-lines')!;
+    expect([pair.primary.id, pair.confirm.id]).toEqual(['q.geo.parallel-lines.1', 'q.geo.parallel-lines.2']);
+    for (const id of ids) expect(pair.extras.map((q) => q.id)).not.toContain(id);
+  });
+
+  it('provides the base bank plus individually reviewed pilot questions and study drafts with full explanations', () => {
     expect(dataset.topics).toHaveLength(229);
-    expect(dataset.questions).toHaveLength(2291 + approvals.length);
+    expect(dataset.questions.filter((q) => q.verify.status === 'confirmed')).toHaveLength(2291 + approvals.length);
+    expect(dataset.questions.filter((q) => q.verify.status === 'unverified')).toHaveLength(7);
 
     const expanded = new Set(['chemistry', 'biology', 'geography', 'history']);
     for (const topic of dataset.topics) {

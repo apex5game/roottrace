@@ -25,12 +25,12 @@ test('direct confirmation needs two fresh slots and survives a JSON round trip',
   await page.goto('./');
   await start.click();
   await runDiagnosis(page, 'wrong');
-  await page.getByRole('button', { name: '找漏洞（选起点）' }).click();
+  await page.getByRole('button', { name: '选一节做个摸底' }).click();
   await start.click();
   expect(await runDiagnosis(page, 'correct')).toEqual(['q.geo.shapes-intro.3', 'q.geo.shapes-intro.4']);
   await expect(page.getByText('本次直接复测通过：')).toBeVisible();
   const download = page.waitForEvent('download');
-  await page.getByRole('button', { name: '保存备份文件' }).click();
+  await page.getByRole('button', { name: '下载备份' }).click();
   const backup = await (await download).path();
   await page.evaluate(() => localStorage.clear());
   await page.reload();
@@ -83,7 +83,7 @@ test('diagnose → report card → step retests → retest shows new questions a
   await step1.getByRole('button', { name: '换一道同类题再试' }).click();
   await expect(step1).not.toHaveAttribute('data-question-id', firstRetestId);
   const download = page.waitForEvent('download');
-  await page.getByRole('button', { name: '保存备份文件' }).click();
+  await page.getByRole('button', { name: '下载备份' }).click();
   const backup = await (await download).path();
   await page.evaluate(() => localStorage.clear());
   await page.reload();
@@ -171,12 +171,12 @@ test('a run where the child skipped everything is still compared on the next ret
     for (const id of ids) seen[id] = 1;
     localStorage.setItem(key, JSON.stringify(seen));
   }, parallelIds);
-  await page.getByRole('button', { name: '找漏洞（选起点）' }).click();
+  await page.getByRole('button', { name: '选一节做个摸底' }).click();
   await topicRow.getByRole('button', { name: '测这一节' }).click();
   await runDiagnosis(page, 'correct');
   const comparison = page.locator('section').filter({ hasText: `相比 · 本次测「${entry.name}」` });
   await expect(comparison).toBeVisible();
-  await expect(comparison.getByText('两题答对，证据有限：')).toBeVisible();
+  await expect(comparison.getByText('答对两题，待同类题确认：')).toBeVisible();
   await expect(comparison.getByText('本次直接复测通过：')).toHaveCount(0);
   await expect(comparison.getByText('仍需练习或确认：')).toHaveCount(0);
 });
@@ -219,15 +219,17 @@ test('if the explanation texts fail to download, the last answer can be resubmit
   await page.goto('./');
   await page.locator('li').filter({ hasText: entry.name }).getByRole('button', { name: '测这一节' }).click();
   const card = quizCard(page);
-  const failure = page.getByText('报告卡需要的解析没有下载成功，请检查网络后再提交一次这道题。');
+  const failure = page.getByText('这次没加载出解析，报告还没生成。请再提交一次这道题。');
 
   // Skip through the diagnosis; the report cannot be built without the texts.
+  let submittedCount = 0;
   for (let i = 0; i < 40 && !(await failure.isVisible()); i++) {
     await expect(card).toBeVisible();
     const id = (await card.getAttribute('data-question-id'))!;
     await card.getByRole('button', { name: '这题不会，看答案解析' }).click();
-    await expect(card.getByText('解析没有下载成功，请检查网络。')).toBeVisible();
+    await expect(card.getByText('这次没加载出解析。')).toBeVisible();
     await card.getByRole('button', { name: '看懂了，下一题' }).click();
+    submittedCount += 1;
     await expect
       .poll(async () => (await failure.isVisible()) || (await card.getAttribute('data-question-id')) !== id)
       .toBe(true);
@@ -245,6 +247,10 @@ test('if the explanation texts fail to download, the last answer can be resubmit
   await expect(card.getByText('📝 详细分步解析与验算：').locator('..')).toContainText(plain);
   await card.getByRole('button', { name: '看懂了，下一题' }).click();
   await expect(reportHeading(page)).toBeVisible();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('roottrace.saved_reports.v1')!)[0]);
+  expect(saved.stats.questionsAnswered).toBe(submittedCount);
+  expect(saved.allQuestionReviews.filter((row: { question: { id: string } }) => row.question.id === last.id))
+    .toHaveLength(1);
 });
 
 const SUBJECT_NAMES: Record<string, string> = {

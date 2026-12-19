@@ -88,17 +88,17 @@ export const QuestionSolutionCard: React.FC<QuestionSolutionCardProps> = ({
             {attemptOutcome === 'correct' ? (
               <>
                 <CheckCircle2 className="h-4 w-4" />
-                答对了！再看看下面的解析和变式追问，同类题也就会了：
+                {question.correct_feedback ?? '答对了。可以看看下面的解题过程。'}
               </>
             ) : attemptOutcome === 'skipped' ? (
               <>
                 <HelpCircle className="h-4 w-4" />
-                没关系！不会就不瞎猜，是好习惯。顺着破题口一步步看懂它：
+                可以先看看下面的解题过程。
               </>
             ) : (
               <>
                 <AlertCircle className="h-4 w-4" />
-                这题卡住了也正常，对照分步解析看看是哪一环绊住了：
+                这次的答案还没对上。可以对照下面的解题过程。
               </>
             )}
           </span>
@@ -247,7 +247,7 @@ const ExplanationLoading: React.FC<{ topicId: string }> = ({ topicId }) => {
 
   return failed ? (
     <span className="inline-flex flex-wrap items-center gap-2 text-slate-600">
-      解析没有下载成功，请检查网络。
+      这次没加载出解析。
       <button
         type="button"
         onClick={() => setAttempt((n) => n + 1)}

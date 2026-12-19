@@ -7,6 +7,11 @@ const V: VerifyMetadata = {
   date: '2026-12-07',
 };
 
+const PROPOSITION_PRACTICE: VerifyMetadata = {
+  status: 'unverified',
+  notes: '七下 §7.3 自学补题，已由另一模型独立试做；内容组复核前不进入诊断或复测。',
+};
+
 export const SLICE_EXPANSION: SeedSliceExpansion = {
   sliceId: 'math-geo',
   topicIds: [
@@ -1011,6 +1016,84 @@ export const SLICE_EXPANSION: SeedSliceExpansion = {
           'Given parallel lines: l1 alternate interior => α=64° (r4); l2 co-interior => α=180°-64°=116° (r1); l3 co-interior 1:3 => α=180°/4=45° (r5); l4 co-interior 180°-104°=76° bisected => α=38° (r2); distractor r3 (52°=104°/2).',
       },
       verify: V,
+    },
+
+    {
+      id: 'q.geo.parallel-lines.10',
+      topic_id: 'geo.parallel-lines',
+      role: 'practice',
+      question_type: 'match_pairs',
+      prompt:
+        '看这个命题：在同一平面内，如果两条不同的直线都垂直于同一条直线，那么这两条直线互相平行。把左边四项与右边的内容配起来。',
+      left_items: [
+        { id: 'l1', label: '这个命题的题设' },
+        { id: 'l2', label: '这个命题的结论' },
+        { id: 'l3', label: '要证明“满足题设，结论就一定成立”' },
+        { id: 'l4', label: '要推翻“满足题设，结论就一定成立”' },
+      ],
+      right_options: [
+        { id: 'r1', label: '找一个符合题设却不符合结论的例子' },
+        { id: 'r2', label: '这两条直线互相平行' },
+        { id: 'r3', label: '在同一平面内，两条不同的直线都垂直于同一条直线' },
+        { id: 'r4', label: '从题设出发，用已知事实一步一步推出结论' },
+      ],
+      correct_pairs: [
+        { left_id: 'l1', right_id: 'r3' },
+        { left_id: 'l2', right_id: 'r2' },
+        { left_id: 'l3', right_id: 'r4' },
+        { left_id: 'l4', right_id: 'r1' },
+      ],
+      misconception_hint: '先分清已知什么、要推出什么。“同一平面内”也是题设的一部分。',
+      solving_tip: '先圈出“如果”和“那么”。“同一平面内”交代了条件，要连同“如果”后面的内容一起读。',
+      explanation:
+        '①题设是先知道的条件：在同一平面内，两条不同直线都垂直于同一条直线。\n②结论是要推出的话：这两条直线互相平行。\n③要说明符合题设的情形都能得到结论，要给出推理。要推翻这样的说法，只需找到一个满足题设而结论不成立的例子。',
+      pitfall_summary: '读到“互相平行”容易把它当作已知。这里它位于“那么”后面，是要推出的结论。',
+      core_understanding: '题设说的是从哪里出发，结论说的是要证明什么。反例要满足题设，不能换条件。',
+      extension_tip: '把“如果两个角互为邻补角，那么它们的和是 $180^\\circ$”分成题设和结论。（答：两个角互为邻补角是题设；两个角的和是 $180^\\circ$ 是结论。）',
+      math_check: {
+        kind: 'rule_verified',
+        rule_note: '平面、不同直线、同垂一线是条件，互相平行是结论。论证全称结论用有效推理；反驳用满足题设而不满足结论的实例。',
+      },
+      verify: PROPOSITION_PRACTICE,
+    },
+    {
+      id: 'q.geo.parallel-lines.11',
+      topic_id: 'geo.parallel-lines',
+      role: 'practice',
+      question_type: 'error_spot',
+      prompt: '有人说：“能被 $4$ 整除的正整数都能被 $6$ 整除。”小晴想找个例子检验这句话。请找出她最先出错的那一步，再选出正确的改法。',
+      steps: [
+        { id: 's1', label: '要找的反例应是一个能被 $4$ 整除、不能被 $6$ 整除的正整数。' },
+        { id: 's2', label: '$20 = 4 \\times 5$，$20 = 6 \\times 3 + 2$，所以 $20$ 符合这个要求。' },
+        { id: 's3', label: '还没查完所有正整数，所以不能确定原命题是假命题。' },
+      ],
+      error_step_id: 's3',
+      correction_options: [
+        {
+          key: 'A',
+          label: '一个符合题设的例子就能证明原命题为真。',
+          misconception: '只检查了一种情况，就把它当成所有符合题设的情况。',
+        },
+        {
+          key: 'B',
+          label: '有一个符合题设却不符合结论的例子，就能判定原命题为假。',
+        },
+        {
+          key: 'C',
+          label: '必须找一个不能被 $4$ 整除的数，才能判定原命题为假。',
+          misconception: '找的数不符合题设，不能用来检验这条命题。',
+        },
+      ],
+      correct_option: 'B',
+      misconception_hint: '看 $20$ 是否满足题设，再看它是否满足结论。两件事都要检查。',
+      solving_tip: '题设说“能被 $4$ 整除”，结论说“能被 $6$ 整除”。先核对 $20$ 分别除以这两个数会怎样。',
+      explanation:
+        '①第一步没错：反例要能被 $4$ 整除，又不能被 $6$ 整除。\n②第二步也对：$20$ 除以 $4$ 得 $5$，除以 $6$ 余 $2$，所以 $20$ 就是一个反例。\n③第三步最先出错，选 B。一个反例就能推翻“都能”。A 把一个例子当成证明；C 的数不满足题设。',
+      pitfall_summary: '不能被 $4$ 整除的数不在题目讨论的范围里。找反例时，先满足原条件，再让原结论不成立。',
+      core_understanding: '证明“每个都这样”要说清为什么适用于所有符合条件的数；要推翻它，只需找到一个例外。',
+      extension_tip: '把 $20$ 换成 $28$，还能当反例吗？（答：能。$28 = 4 \\times 7$，除以 $6$ 余 $4$。）',
+      math_check: { kind: 'rational_eval', expression: '20 - 6 * 3', expected: '2' },
+      verify: PROPOSITION_PRACTICE,
     },
 
     // ==================== 5. geo.triangle-angles (.6, .7, .8, .9) ====================

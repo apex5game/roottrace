@@ -63,6 +63,7 @@ import { TOPIC_PACK as ENG_G3_FOUNDATION_PACK } from './seed/english-g3-foundati
 import { TOPIC_PACK as ENG_PRIM_RULES_NUM_PACK } from './seed/english-prim-rules-num-pack.ts';
 import { LEARNING_SEQUENCE } from './seed/learning-order.ts';
 import { DIAGNOSTIC_PARALLELS } from './seed/diagnostic-parallels.ts';
+import { GEOGRAPHY_CONTOUR_PRACTICE } from './seed/geography-contour-practice.ts';
 import { applyProbeLimits } from './seed/math-probe-limits.ts';
 import { LINEAR_PARALLELS } from './seed/math-linear-parallels.ts';
 import { approvalList, approvedQuestions, mergeReview, reviewIndex } from './linear-review.ts';
@@ -437,10 +438,22 @@ function parseQuestionNumericSuffix(id: string): number {
   return m ? Number(m[1]) : 999;
 }
 
+// These two separately reviewed visual drafts do not extend the confirmed 12-item pack.
+const contourPracticeIds = new Set(['q.geog.maps-contour-topography.14', 'q.geog.maps-contour-topography.15']);
+for (const q of GEOGRAPHY_CONTOUR_PRACTICE) {
+  if (!contourPracticeIds.delete(q.id) || q.topic_id !== 'geog.maps-contour-topography' ||
+      q.role !== 'practice' || q.verify.status !== 'unverified' || q.diagnostic_parallel_of ||
+      q.diagram?.kind !== 'contour_bends') {
+    throw new Error(`Unexpected contour study draft: ${q.id}`);
+  }
+}
+if (contourPracticeIds.size) throw new Error('The contour study draft list is incomplete');
+
 const sourceQuestions: Question[] = [
   ...enrichedBaseQuestions,
   ...allExtraQuestions,
   ...allPackQuestions,
+  ...GEOGRAPHY_CONTOUR_PRACTICE,
 ];
 const ledgerPath = path.join(__dirname, 'seed/math-linear-approvals.json');
 const ledgerText = fs.readFileSync(ledgerPath, 'utf8');
@@ -478,6 +491,7 @@ const parallelOf = new Map<string, 'primary' | 'confirm'>();
       if (!q) errors.push(`${topicId}.${slot}: unknown question ${id}`);
       else if (q.topic_id !== topicId) errors.push(`${topicId}.${slot}: ${id} belongs to ${q.topic_id}`);
       else if (q.role !== 'practice') errors.push(`${topicId}.${slot}: ${id} is not a practice question`);
+      else if (q.verify.status !== 'confirmed') errors.push(`${topicId}.${slot}: ${id} must be confirmed`);
       else if (q.question_type === 'true_false') errors.push(`${topicId}.${slot}: ${id} is true/false`);
       else if (parallelOf.has(id)) errors.push(`${topicId}.${slot}: ${id} is picked twice`);
       else parallelOf.set(id, slot);
@@ -497,8 +511,8 @@ const questions: Question[] = sortedQuestions.map((q) => {
 
 const manifest: Manifest = {
   dataset_id: 'roottrace-k12-multi-subject',
-  data_version: '0.2.0-beta',
-  updated_at: '2026-12-17',
+  data_version: '0.2.2-beta',
+  updated_at: '2026-12-19',
   license: 'CC-BY-4.0',
   chain_name: '中小学跨学段先修溯源图谱（数学 · 英语 · 物理 · 化学 · 生物 · 地理 · 历史）',
   description: `覆盖义务教育七门学科——数学（小学一–六年级至初中七–九年级）、英语（小学三–六年级至初中七–九年级）、物理（初中八–九年级全22章）、化学（初中九年级上下册全11单元：微观构成 · 方程式 · 金属溶液 · 酸碱盐与化学可持续发展）、生物（初中七–八年级全4册6单元：细胞类群 · 植物生活 · 人体生理 · 生态与遗传进化）、地理（初中七–八年级全4册22章：地球地图 · 世界地理 · 中国地理与四大区域）、历史（初中七–九年级全6册：中国古代史 · 中国近现代史 · 世界历史）共 ${topics.length} 个核心知识点，每讲配七步结构化自学教案，另附 ${questions.length} 道八种互动题型的原创深度精讲题。`,

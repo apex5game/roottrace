@@ -3337,7 +3337,7 @@
     "from": "phy.unit-conversion",
     "to": "phy.length-time-relativity",
     "strength": "hard",
-    "reason": "认清刻度尺的分度值（如 1 mm = 0.1 cm）并准确估读到分度值下一位、换算机械秒表 min+s 以及量筒 mL↔cm³ 读数，以物理常用单位换算为前提",
+    "reason": "要看懂刻度尺的分度值（如 1 mm = 0.1 cm），以及停表和量筒的读数，要先会换算相应的单位",
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",

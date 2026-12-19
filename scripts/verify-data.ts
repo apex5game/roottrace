@@ -297,7 +297,7 @@ for (const [tid, list] of qsByTopic) {
 }
 console.log(`Type Mix       : ${qsByTopic.size - new Set(typeMixErrors.map((e) => e.split(':')[0])).size}/${qsByTopic.size} topics meet multi-type & anti-guess rules`);
 
-// Diagnostic parallels: at most one per slot per topic, practice role, never true/false.
+// Diagnostic parallels: at most one per slot per topic, confirmed practice, never true/false.
 const parallelErrors: string[] = [];
 let parallelPrimary = 0;
 let parallelConfirm = 0;
@@ -307,6 +307,9 @@ for (const [tid, list] of qsByTopic) {
     if (picks.length > 1) parallelErrors.push(`${tid}: ${picks.length} parallels of ${slot} (max 1)`);
     for (const q of picks) {
       if (q.role !== 'practice') parallelErrors.push(`${String(q.id)}: parallel of ${slot} must be a practice question`);
+      if ((q.verify as { status?: unknown } | undefined)?.status !== 'confirmed') {
+        parallelErrors.push(`${String(q.id)}: parallel of ${slot} must be confirmed`);
+      }
       if (q.question_type === 'true_false') parallelErrors.push(`${String(q.id)}: parallel of ${slot} must not be true/false`);
     }
     if (picks.length > 0) {

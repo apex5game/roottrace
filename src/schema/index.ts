@@ -260,11 +260,37 @@ export const CartesianPlotDiagramSchema = z.object({
     .optional(),
 });
 
+export const MetricRulerDiagramSchema = z.object({
+  kind: z.literal('metric_ruler'),
+  max_cm: z.number().int().min(3).max(6),
+  start_mm: z.number().int().nonnegative(),
+  end_mm: z.number().int().positive(),
+});
+
+export const ContourBendsDiagramSchema = z.object({
+  kind: z.literal('contour_bends'),
+  elevations_m: z.tuple([z.number().int(), z.number().int(), z.number().int()]),
+  bends_to: z.enum(['left', 'right']),
+});
+
 export const DiagramSchema = z.discriminatedUnion('kind', [
   FractionBarDiagramSchema,
   NumberLineDiagramSchema,
   CartesianPlotDiagramSchema,
-]);
+  MetricRulerDiagramSchema,
+  ContourBendsDiagramSchema,
+]).superRefine((diagram, ctx) => {
+  if (diagram.kind === 'metric_ruler' &&
+      (diagram.start_mm >= diagram.end_mm || diagram.end_mm > 10 * diagram.max_cm)) {
+    ctx.addIssue({ code: 'custom', path: ['end_mm'], message: '纸条两端须从左到右落在尺的刻度内。' });
+  }
+  if (diagram.kind === 'contour_bends') {
+    const [a, b, c] = diagram.elevations_m;
+    if (b === a || b - a !== c - b) {
+      ctx.addIssue({ code: 'custom', path: ['elevations_m'], message: '三条等高线的标高须等距递增或递减。' });
+    }
+  }
+});
 export type Diagram = z.infer<typeof DiagramSchema>;
 
 /**
@@ -328,6 +354,8 @@ const BaseQuestionFields = {
   role: QuestionRoleSchema,
   prompt: z.string().min(6),
   diagram: DiagramSchema.optional(),
+  /** Optional next step shown after a correct response; describes only what was checked. */
+  correct_feedback: z.string().trim().min(1).max(160).optional(),
   /** First-glance entry angle: what keyword/signal to spot and how to start thinking */
   solving_tip: z.string().min(8).optional(),
   /** Detailed step-by-step derivation, reasoning, and verification check */

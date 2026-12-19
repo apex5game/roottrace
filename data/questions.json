@@ -19840,6 +19840,135 @@
     }
   },
   {
+    "id": "q.geo.parallel-lines.10",
+    "topic_id": "geo.parallel-lines",
+    "role": "practice",
+    "question_type": "match_pairs",
+    "prompt": "看这个命题：在同一平面内，如果两条不同的直线都垂直于同一条直线，那么这两条直线互相平行。把左边四项与右边的内容配起来。",
+    "left_items": [
+      {
+        "id": "l1",
+        "label": "这个命题的题设"
+      },
+      {
+        "id": "l2",
+        "label": "这个命题的结论"
+      },
+      {
+        "id": "l3",
+        "label": "要证明“满足题设，结论就一定成立”"
+      },
+      {
+        "id": "l4",
+        "label": "要推翻“满足题设，结论就一定成立”"
+      }
+    ],
+    "right_options": [
+      {
+        "id": "r1",
+        "label": "找一个符合题设却不符合结论的例子"
+      },
+      {
+        "id": "r2",
+        "label": "这两条直线互相平行"
+      },
+      {
+        "id": "r3",
+        "label": "在同一平面内，两条不同的直线都垂直于同一条直线"
+      },
+      {
+        "id": "r4",
+        "label": "从题设出发，用已知事实一步一步推出结论"
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "l1",
+        "right_id": "r3"
+      },
+      {
+        "left_id": "l2",
+        "right_id": "r2"
+      },
+      {
+        "left_id": "l3",
+        "right_id": "r4"
+      },
+      {
+        "left_id": "l4",
+        "right_id": "r1"
+      }
+    ],
+    "misconception_hint": "先分清已知什么、要推出什么。“同一平面内”也是题设的一部分。",
+    "solving_tip": "先圈出“如果”和“那么”。“同一平面内”交代了条件，要连同“如果”后面的内容一起读。",
+    "explanation": "①题设是先知道的条件：在同一平面内，两条不同直线都垂直于同一条直线。\n②结论是要推出的话：这两条直线互相平行。\n③要说明符合题设的情形都能得到结论，要给出推理。要推翻这样的说法，只需找到一个满足题设而结论不成立的例子。",
+    "pitfall_summary": "读到“互相平行”容易把它当作已知。这里它位于“那么”后面，是要推出的结论。",
+    "core_understanding": "题设说的是从哪里出发，结论说的是要证明什么。反例要满足题设，不能换条件。",
+    "extension_tip": "把“如果两个角互为邻补角，那么它们的和是 $180^\\circ$”分成题设和结论。（答：两个角互为邻补角是题设；两个角的和是 $180^\\circ$ 是结论。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "平面、不同直线、同垂一线是条件，互相平行是结论。论证全称结论用有效推理；反驳用满足题设而不满足结论的实例。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "七下 §7.3 自学补题，已由另一模型独立试做；内容组复核前不进入诊断或复测。"
+    }
+  },
+  {
+    "id": "q.geo.parallel-lines.11",
+    "topic_id": "geo.parallel-lines",
+    "role": "practice",
+    "question_type": "error_spot",
+    "prompt": "有人说：“能被 $4$ 整除的正整数都能被 $6$ 整除。”小晴想找个例子检验这句话。请找出她最先出错的那一步，再选出正确的改法。",
+    "steps": [
+      {
+        "id": "s1",
+        "label": "要找的反例应是一个能被 $4$ 整除、不能被 $6$ 整除的正整数。"
+      },
+      {
+        "id": "s2",
+        "label": "$20 = 4 \\times 5$，$20 = 6 \\times 3 + 2$，所以 $20$ 符合这个要求。"
+      },
+      {
+        "id": "s3",
+        "label": "还没查完所有正整数，所以不能确定原命题是假命题。"
+      }
+    ],
+    "error_step_id": "s3",
+    "correction_options": [
+      {
+        "key": "A",
+        "label": "一个符合题设的例子就能证明原命题为真。",
+        "misconception": "只检查了一种情况，就把它当成所有符合题设的情况。"
+      },
+      {
+        "key": "B",
+        "label": "有一个符合题设却不符合结论的例子，就能判定原命题为假。"
+      },
+      {
+        "key": "C",
+        "label": "必须找一个不能被 $4$ 整除的数，才能判定原命题为假。",
+        "misconception": "找的数不符合题设，不能用来检验这条命题。"
+      }
+    ],
+    "correct_option": "B",
+    "misconception_hint": "看 $20$ 是否满足题设，再看它是否满足结论。两件事都要检查。",
+    "solving_tip": "题设说“能被 $4$ 整除”，结论说“能被 $6$ 整除”。先核对 $20$ 分别除以这两个数会怎样。",
+    "explanation": "①第一步没错：反例要能被 $4$ 整除，又不能被 $6$ 整除。\n②第二步也对：$20$ 除以 $4$ 得 $5$，除以 $6$ 余 $2$，所以 $20$ 就是一个反例。\n③第三步最先出错，选 B。一个反例就能推翻“都能”。A 把一个例子当成证明；C 的数不满足题设。",
+    "pitfall_summary": "不能被 $4$ 整除的数不在题目讨论的范围里。找反例时，先满足原条件，再让原结论不成立。",
+    "core_understanding": "证明“每个都这样”要说清为什么适用于所有符合条件的数；要推翻它，只需找到一个例外。",
+    "extension_tip": "把 $20$ 换成 $28$，还能当反例吗？（答：能。$28 = 4 \\times 7$，除以 $6$ 余 $4$。）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "20 - 6 * 3",
+      "expected": "2"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "七下 §7.3 自学补题，已由另一模型独立试做；内容组复核前不进入诊断或复测。"
+    }
+  },
+  {
     "id": "q.rat.sci-notation-real-roots.1",
     "topic_id": "rat.sci-notation-real-roots",
     "role": "primary",
@@ -27572,6 +27701,59 @@
       "status": "confirmed",
       "reviewer": "Codex（AI 逐题复核）",
       "date": "2026-12-17"
+    }
+  },
+  {
+    "id": "q.func.graph-properties.11",
+    "topic_id": "func.graph-properties",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "准备画一次函数 $y=\\frac{3}{2}x-2$ 的图像。表中第一列取 $x=0$，第二列取 $x=2$。\n$$\\begin{array}{c|cc}x&0&2\\\\\\hline y&?&?\\end{array}$$\n按顺序填两个 $y$ 值，用逗号隔开。然后在纸上描出这两个点，用直尺画出过这两点的直线。",
+    "diagram": {
+      "kind": "cartesian_plot",
+      "caption": "空白坐标网格，每小格为 1。可以照着在纸上画。",
+      "xRange": [
+        -3,
+        3
+      ],
+      "yRange": [
+        -3,
+        3
+      ],
+      "lines": []
+    },
+    "accepted_answers": [
+      "-2,1",
+      "-2, 1",
+      "-2 ,1",
+      "-2 , 1"
+    ],
+    "placeholder": "第一个 y 值，第二个 y 值",
+    "correct_feedback": "这两个 y 值核对好了。接下来，在纸上描出两点，画出过这两点的直线。",
+    "misconception_hint": "按表格顺序代入 $0$ 和 $2$。先乘 $\\frac{3}{2}$，再减 $2$，不要把两个结果填反。",
+    "solving_tip": "先填表。一列算 $x=0$ 的函数值，另一列算 $x=2$ 的函数值。再把每一列写成一个点。",
+    "explanation": "①代入 $x=0$，得 $y=\\frac{3}{2}\\times0-2=-2$。代入 $x=2$，得 $y=\\frac{3}{2}\\times2-2=1$。按表的顺序填 $-2,1$。\n②在纸上标出 $(0,-2)$ 和 $(2,1)$。第一个点在纵轴上，离原点向下两格；第二个点从原点向右两格、向上一格。\n③用直尺画一条经过这两点的直线，向两端延长。图像不是两点之间的一小段。",
+    "pitfall_summary": "填表时先代入再减 $2$。描点时按“先横后纵”，别把 $(2,1)$ 写成 $(1,2)$。画的是直线，两端都要延长。",
+    "core_understanding": "一次函数的图像是一条直线。选两个不同的 $x$，算出对应的 $y$，就能找到确定这条直线的两个点。",
+    "extension_tip": "如果把第二列改成 $x=-2$，第二个点在哪里？（答：代入得 $y=-3-2=-5$，点是 $(-2,-5)$；它仍在同一条直线上。）",
+    "math_check": {
+      "kind": "linear_func_eval",
+      "slope": "3/2",
+      "intercept": "-2",
+      "checks": [
+        {
+          "x": "0",
+          "y": "-2"
+        },
+        {
+          "x": "2",
+          "y": "1"
+        }
+      ]
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "八下 §23.2 原创自学练习，独立试做已核算；内容组复核前不进入诊断或复测。页面只核对 y 值。"
     }
   },
   {
@@ -49625,7 +49807,7 @@
     "topic_id": "phy.length-time-relativity",
     "role": "primary",
     "question_type": "choice",
-    "prompt": "用一把分度值为 $1\\text{ mm}$ 的刻度尺测量某金属块的长度，如图所示情境中，金属块左端恰好对齐 $2.00\\text{ cm}$ 刻度线，右端恰好正对 $5\\text{ cm}$ 后第 $6$ 条毫米刻度线正中央。该金属块长度的规范记录结果应为（  ）",
+    "prompt": "尺上读到金属块左端是 $2.00\\text{ cm}$，右端是 $5.60\\text{ cm}$。这张记录表用厘米，保留两位小数。长度应写哪一项？",
     "options": [
       {
         "key": "A",
@@ -49635,7 +49817,7 @@
       {
         "key": "B",
         "label": "$3.6\\text{ cm}$",
-        "misconception": "虽然减去了起始刻度，但因右端恰好对齐毫米整刻线而漏写了分度值下一位的估读数字 0"
+        "misconception": "长度算对了。这张表要求保留两位小数。"
       },
       {
         "key": "C",
@@ -49644,18 +49826,19 @@
       {
         "key": "D",
         "label": "$3.600\\text{ cm}$",
-        "misconception": "分度值是 1 mm，用 cm 记录只要保留两位小数。写到小数点后三位就多估了一位"
+        "misconception": "长度算对了。这张表只留两位小数。"
       }
     ],
     "correct_option": "C",
-    "solving_tip": "先看分度值$1\\text{ mm}$，确定保留几位小数。左端对齐$2.00\\text{ cm}$，别忘了减去这个数。",
-    "explanation": "①刻度尺的分度值是 $1\\text{ mm} = 0.1\\text{ cm}$，还要往后估一位。用 $\\text{cm}$ 记录时，要保留两位小数，读到 $0.01\\text{ cm}$。\n②左端读数是 $x_{\\text{初}} = 2.00\\text{ cm}$。右端正对 $5.6\\text{ cm}$ 的毫米刻线，估读位要补 $0$，所以 $x_{\\text{末}} = 5.60\\text{ cm}$。\n③$L = x_{\\text{末}} - x_{\\text{初}} = 5.60\\text{ cm} - 2.00\\text{ cm} = 3.60\\text{ cm}$。A 把右端读数当成了长度。B 少写了估读的零，D 多估了一位。所以选 C。",
-    "pitfall_summary": "左端从$2.00\\text{ cm}$开始，不能直接填右端的$5.60\\text{ cm}$。算完$5.60 - 2.00$后，别像做数学题那样去掉末尾的$0$，写成$3.6\\text{ cm}$。",
-    "core_understanding": "记录$3.60\\text{ cm}$时，最后的$0$是估读的一位。它告诉我们用的是分度值为$1\\text{ mm}$的尺，末端正好对着刻度线。",
-    "extension_tip": "如果换用一把分度值为 $1\\text{ cm}$ 的木工尺测同一金属块（左端对 $2.0\\text{ cm}$，右端在 $5\\text{ cm}$ 与 $6\\text{ cm}$ 之间约六成处），应记为多少？（答：估读到 $0.1\\text{ cm}$，记为 $3.6\\text{ cm}$。）",
+    "solving_tip": "用右端读数减去左端，再按题目给的格式写。",
+    "explanation": "①长度等于右端读数减去左端：$5.60\\text{ cm}-2.00\\text{ cm}=3.60\\text{ cm}$。\n②按这张表的格式保留两位小数，选 C。A 是右端的读数。B 和 D 的长度数值相同，但小数位数不同。",
+    "pitfall_summary": "尺上的左端读数不是零，不能把右端读数直接当长度。",
+    "core_understanding": "$3.6$、$3.60$ 和 $3.600$ 表示相同的数值。这道题另外指定了记录格式。",
+    "extension_tip": "保持金属块的位置不变，让左端对齐零刻线，右端会对着哪里？（答：$3.6\\text{ cm}$ 的刻线。）",
     "math_check": {
-      "kind": "rule_verified",
-      "rule_note": "分度值 0.1 cm 须保留至 0.01 cm，L = 5.60 cm - 2.00 cm = 3.60 cm（末位估读 0 不可省）"
+      "kind": "rational_eval",
+      "expression": "5.60 - 2.00",
+      "expected": "3.60"
     },
     "verify": {
       "status": "confirmed",
@@ -49810,15 +49993,15 @@
     "topic_id": "phy.length-time-relativity",
     "role": "practice",
     "question_type": "error_spot",
-    "prompt": "某同学用同一把分度值为 $1\\text{ mm}$ 的刻度尺对八年级物理课本的宽度连续测量了 $5$ 次，记录数据分别为：$18.42\\text{ cm}$、$18.44\\text{ cm}$、$18.63\\text{ cm}$、$18.43\\text{ cm}$、$18.43\\text{ cm}$。请诊断该同学下列数据处理步骤中**最早出错的一步**，并选出正确的订正方案：",
+    "prompt": "一组同学用同一把尺量课本宽度，五次记录依次为 $18.42$、$18.44$、$18.63$、$18.43$、$18.43\\text{ cm}$。复核时发现第三次看错了刻线。这张表用厘米，最终结果保留两位小数。先找出最早出错的一步，再选出正确的改法。",
     "steps": [
       {
         "id": "step1",
-        "label": "第一步：核验记录格式——分度值为 $1\\text{ mm} = 0.1\\text{ cm}$，$5$ 个数据均记录到 $0.01\\text{ cm}$，估读位数格式规范。"
+        "label": "第一步：核对记录。五次读数都用厘米记录，第三次在复核中发现看错了刻线。"
       },
       {
         "id": "step2",
-        "label": "第二步：筛选有效数据——认为 $5$ 个数据的位数均合规，差异全部属于正常测量误差，将 $5$ 个数据全部保留代入求平均。"
+        "label": "第二步：挑出用来求平均的数据。五个数都写了两位小数，所以五次读数都用来求平均。"
       },
       {
         "id": "step3",
@@ -49834,31 +50017,31 @@
       {
         "key": "A",
         "label": "第二步应仿照比赛打分规则，同时去掉最高值 $18.63\\text{ cm}$ 和最低值 $18.42\\text{ cm}$，对剩下 $3$ 个数据求平均",
-        "misconception": "求平均不是比赛打分，不用去掉最高分和最低分。18.42 cm 只在估读位相差 0.01 cm，应该保留"
+        "misconception": "求平均不是比赛打分，不用去掉最高分和最低分。只排除核实读错的第三次，其他读数都保留。"
       },
       {
         "key": "B",
-        "label": "第二步中 $18.63\\text{ cm}$ 的准确值（$18.6\\text{ cm}$）与其余四次（$18.4\\text{ cm}$）相差达 $2\\text{ mm}$，属于读数错误，必须先去掉它，再对剩余 $4$ 个有效数据求平均得 $18.43\\text{ cm}$",
+        "label": "第二步先排除复核中发现读错的 $18.63\\text{ cm}$，再用其他四次读数求平均，得到 $18.43\\text{ cm}$。",
         "math_value": "18.43"
       },
       {
         "key": "C",
         "label": "第二步无需去掉数据，但平均结果应多保留一位小数记为 $18.470\\text{ cm}$ 以提高测量准确度",
-        "misconception": "18.63 cm 明显读错了，要先去掉。平均值还要跟原记录保留相同的小数位数"
+        "misconception": "先排除复核时确认读错的数据。多写一位小数，不能补回读数错误。"
       },
       {
         "key": "D",
-        "label": "第二步去掉 $18.63\\text{ cm}$ 后求得四数平均值为 $18.43\\text{ cm}$，最后删去不确定的估读位记为 $18.4\\text{ cm}$",
-        "misconception": "虽然去掉了读错的数据，但又删掉了末尾的估读位。平均值应保留到分度值的下一位"
+        "label": "第二步去掉 $18.63\\text{ cm}$，对其他四次读数求平均，然后写成 $18.4\\text{ cm}$。",
+        "misconception": "排除的数据找对了。这张表的结果要保留两位小数。"
       }
     ],
     "correct_option": "B",
-    "misconception_hint": "先看几次记录的倒数第二位，也就是准确读出的那一位。这里相差 $2\\text{ mm}$，说明有人读错了刻度，这个数不能用来求平均。",
-    "solving_tip": "先遮住最后一位估读数字，比较前面的数字，找出明显读错的那次测量。",
-    "explanation": "①以 $\\text{cm}$ 为单位时，小数点后第一位是毫米准确值、第二位是估读值。$18.42\\text{ cm}$、$18.44\\text{ cm}$、$18.43\\text{ cm}$、$18.43\\text{ cm}$ 的准确值都是 $18.4\\text{ cm}$，仅末位估读值在 $0.02\\sim 0.04\\text{ cm}$ 间微小波动（属于正常误差）。唯独 $18.63\\text{ cm}$ 准确值变成了 $18.6\\text{ cm}$，偏离达 $2\\text{ mm}$，属于看错毫米刻线的测量错误！\n②第二步（`step2`）未去掉错误数据 $18.63\\text{ cm}$ 是最早出错的一步。\n③去掉 $18.63\\text{ cm}$ 后，对剩余 $4$ 个数据求平均 $\\bar{L} = (18.42 + 18.44 + 18.43 + 18.43) \\div 4 = 18.43\\text{ cm}$（保留两位小数），所以正确订正为 B。",
-    "pitfall_summary": "平均值如果算到 $18.4325\\text{ cm}$，要四舍五入到分度值的下一位，写成 $18.43\\text{ cm}$。多写或少写一位都不能表示这次测量的精度。",
+    "misconception_hint": "用来求平均的应是复核后有效的读数。",
+    "solving_tip": "先看题目告诉你哪次读错，再检查哪一步把它算进去了。",
+    "explanation": "①第一步已记下第三次读错了刻线。第二步却把这条记录也用来求平均，是最早出错的一步。\n②用其他四次的读数求平均：$\\bar L=(18.42+18.44+18.43+18.43)\\div4=18.43\\text{ cm}$。\n③按表里的格式写 $18.43\\text{ cm}$，所以选 B。",
+    "pitfall_summary": "有一条读数差得多时，可以复核那次读数。复核确认读错了，才把它从这次平均里排除。",
     "core_understanding": "读错刻度或操作不对造成的是错误，要改正。测量方法正确也会有误差，多测几次取平均值可以减小误差。",
-    "extension_tip": "如果四次有效测量数据分别为 $12.35\\text{ cm}$、$12.36\\text{ cm}$、$12.36\\text{ cm}$、$12.38\\text{ cm}$，最终记录的平均值应写多少？（答：$(12.35+12.36+12.36+12.38)\\div 4 = 12.3625\\text{ cm}$，四舍五入保留到 $0.01\\text{ cm}$ 记为 $12.36\\text{ cm}$。）",
+    "extension_tip": "如果四次有效测量数据分别为 $12.35\\text{ cm}$、$12.36\\text{ cm}$、$12.36\\text{ cm}$、$12.38\\text{ cm}$，如果这张表仍保留两位小数，平均值应写多少？（答：$(12.35+12.36+12.36+12.38)\\div 4 = 12.3625\\text{ cm}$，四舍五入保留到 $0.01\\text{ cm}$ 记为 $12.36\\text{ cm}$。）",
     "math_check": {
       "kind": "rational_eval",
       "expression": "(18.42 + 18.44 + 18.43 + 18.43) / 4",
@@ -49921,27 +50104,26 @@
     "topic_id": "phy.length-time-relativity",
     "role": "practice",
     "question_type": "fill_blank",
-    "prompt": "用一把分度值为 $1\\text{ mm}$ 的塑料直尺测量一枚金属书签的长度：书签左端与 $1.00\\text{ cm}$ 刻度线对齐，右端**恰好正对** $5\\text{ cm}$ 整厘米刻度线。若以 $\\text{cm}$ 为单位规范记录该书签的长度，横线上应填写的准确数值为 ______ $\\text{cm}$（仅填符合估读位数的纯数字，无需重复写单位）。",
+    "prompt": "尺上读到书签左端是 $1.00\\text{ cm}$，右端是 $5.00\\text{ cm}$。这张记录表用厘米，保留两位小数。请只填长度的数值。",
     "accepted_answers": [
       "4.00"
     ],
-    "placeholder": "请填写带规范估读位数的数值",
-    "misconception_hint": "分度值为 1 mm = 0.1 cm，以 cm 作单位时小数点后必须有两位！哪怕恰好指在整厘米线上，十分位的毫米准确零和百分位的估读零一个都不能省！",
-    "solving_tip": "分度值是$0.1\\text{ cm}$，要读到$0.01\\text{ cm}$。正好对齐整厘米刻线时，想想小数点后两个$0$分别表示什么。",
-    "explanation": "①直尺分度值为 $1\\text{ mm} = 0.1\\text{ cm}$，必须估读到分度值的下一位（$0.01\\text{ cm}$），即记录值以 $\\text{cm}$ 为单位时小数点后必有两位。\n②左端 $x_{\\text{初}} = 1.00\\text{ cm}$。右端恰好正对 $5\\text{ cm}$ 整厘米线，表示 $5\\text{ cm}$ 后第 $0$ 条毫米线且估读为 $0$，所以 $x_{\\text{末}} = 5.00\\text{ cm}$。\n③$L = 5.00\\text{ cm} - 1.00\\text{ cm} = 4.00\\text{ cm}$，所以只能填 `4.00`（填 `4` 或 `4.0` 均丢失有效数字精度）。",
-    "pitfall_summary": "只填 `4`，看起来像分度值是$1\\text{ dm}$。填 `4.0`，看起来像分度值是$1\\text{ cm}$。要写 `4.00`，才能看出分度值是$1\\text{ mm}$。",
-    "core_understanding": "从$4.00\\text{ cm}$也能反过来检查。最后一位是估读的，倒数第二位$0$在十分位，对应的$0.1\\text{ cm} = 1\\text{ mm}$就是分度值。",
-    "extension_tip": "铅笔长度记成 $1.750\\text{ dm}$，用的尺子分度值是多少？准确值和估读值各是多少？（答：倒数第二位表示 $0.01\\text{ dm} = 1\\text{ mm}$，所以分度值为 $1\\text{ mm}$。准确值为 $1.75\\text{ dm}$，估读值为 $0.000\\text{ dm}$。）",
+    "placeholder": "填数值，保留两位小数",
+    "misconception_hint": "先用右端读数减去左端，再按这张表的格式保留两位小数。",
+    "solving_tip": "从尺上的左端位置数到右端，别从零开始数。",
+    "explanation": "①书签左端不在零刻线上。长度是 $5.00\\text{ cm}-1.00\\text{ cm}=4.00\\text{ cm}$。\n②这张表要求保留两位小数，填 $4.00$。",
+    "pitfall_summary": "$5.00\\text{ cm}$ 是右端的位置，不是书签长度。",
+    "core_understanding": "两端读数的差表示长度，记录时再按题目给的格式填写。",
+    "extension_tip": "书签长 $4\\text{ cm}$。如果左端改对 $2\\text{ cm}$，右端会对着哪里？（答：$6\\text{ cm}$ 的刻线。）",
     "math_check": {
       "kind": "rule_verified",
-      "rule_note": "分度值 1 mm = 0.1 cm 要求保留至 0.01 cm，5.00 cm - 1.00 cm = 4.00 cm，严格匹配字符串 4.00"
+      "rule_note": "两端读数相差4 cm；按题设的两位小数格式填写4.00。"
     },
     "verify": {
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
-    },
-    "diagnostic_parallel_of": "primary"
+    }
   },
   {
     "id": "q.phy.length-time-relativity.9",
@@ -50021,6 +50203,66 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-08"
+    }
+  },
+  {
+    "id": "q.phy.length-time-relativity.10",
+    "topic_id": "phy.length-time-relativity",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "读图：纸条长多少厘米？",
+    "diagram": {
+      "kind": "metric_ruler",
+      "max_cm": 4,
+      "start_mm": 0,
+      "end_mm": 34
+    },
+    "unit": "cm",
+    "correct_value": "3.4",
+    "input_hint": "填长度的数值。单位是厘米。",
+    "solving_tip": "找纸条两端对着哪条刻线。再数一厘米分成几个小格。",
+    "explanation": "①一厘米有十小格，每小格是 $0.1\\text{ cm}$。\n②纸条左端对着零刻线。右端对着 $3\\text{ cm}$ 刻线右边第 $4$ 条小刻线。\n③长度是 $3\\text{ cm}+4\\times 0.1\\text{ cm}=3.4\\text{ cm}$。",
+    "pitfall_summary": "从 $3\\text{ cm}$ 刻线往右数时，它后面的第一条小刻线才算第一个小格。",
+    "core_understanding": "左端对准零刻线，右端的读数就是纸条的长度。",
+    "extension_tip": "如果纸条右端再向右多一小格，长度是多少？（答：$3.5\\text{ cm}$。）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "3 + 4/10",
+      "expected": "3.4"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "原创刻度图自学练习；人教八上§1.1书11–13页/PDF18–20页，未进入初测或复测。"
+    }
+  },
+  {
+    "id": "q.phy.length-time-relativity.11",
+    "topic_id": "phy.length-time-relativity",
+    "role": "practice",
+    "question_type": "numeric_or_fraction",
+    "prompt": "看图读出纸条的长度，用厘米表示。",
+    "diagram": {
+      "kind": "metric_ruler",
+      "max_cm": 4,
+      "start_mm": 0,
+      "end_mm": 27
+    },
+    "unit": "cm",
+    "correct_value": "2.7",
+    "input_hint": "填长度的数值。单位是厘米。",
+    "solving_tip": "先读右端左边最近的整厘米刻线，再数右端多出几小格。",
+    "explanation": "①一厘米有十小格，每小格是 $0.1\\text{ cm}$。\n②纸条左端对着零刻线，右端比 $2\\text{ cm}$ 多 $7$ 小格。\n③长度是 $2\\text{ cm}+7\\times 0.1\\text{ cm}=2.7\\text{ cm}$。",
+    "pitfall_summary": "七小格是 $7\\text{ mm}$，用厘米写就是 $0.7\\text{ cm}$，要和前面的 $2\\text{ cm}$ 相加。",
+    "core_understanding": "先认清分度值，再读整厘米和多出来的小格，最后把单位写清楚。",
+    "extension_tip": "如果纸条右端往左少两小格，长度是多少？（答：$2.5\\text{ cm}$。）",
+    "math_check": {
+      "kind": "rational_eval",
+      "expression": "2 + 7/10",
+      "expected": "2.7"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "原创刻度图自学练习；人教八上§1.1书11–13页/PDF18–20页，未进入初测或复测。"
     }
   },
   {
@@ -62909,8 +63151,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "primary"
+    }
   },
   {
     "id": "q.chem.oxygen-lab-preparation.4",
@@ -63231,8 +63472,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "confirm"
+    }
   },
   {
     "id": "q.chem.oxygen-lab-preparation.11",
@@ -80965,8 +81205,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "primary"
+    }
   },
   {
     "id": "q.geog.maps-contour-topography.4",
@@ -81292,8 +81531,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "confirm"
+    }
   },
   {
     "id": "q.geog.maps-contour-topography.11",
@@ -81395,6 +81633,75 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
+    }
+  },
+  {
+    "id": "q.geog.maps-contour-topography.14",
+    "topic_id": "geog.maps-contour-topography",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "图中甲处是哪种地形部位？填两个字。",
+    "diagram": {
+      "kind": "contour_bends",
+      "elevations_m": [
+        180,
+        200,
+        220
+      ],
+      "bends_to": "right"
+    },
+    "accepted_answers": [
+      "山谷",
+      "沟谷"
+    ],
+    "placeholder": "填地形部位",
+    "misconception_hint": "先比较三条等高线的标高，再看甲处的弯曲部分朝哪边凸。",
+    "solving_tip": "先找图上数字从哪边变大，再看线往哪边凸出。",
+    "explanation": "①三条等高线从左到右是 180 米、200 米、220 米，右边标高更高。甲在中间标着 200 米的那条线上。\n②甲处的等高线向右凸出，也就是向较高处凸出。甲处是山谷。",
+    "pitfall_summary": "要看线弯曲的部分凸向哪边，再去比较那边的标高。",
+    "core_understanding": "等高线向标高较高的一边凸出，是山谷的特征。",
+    "extension_tip": "图上相邻两条等高线的标高相差多少？（答：20 米。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "180 < 200 < 220；向右凸即向较高标高凸，判为山谷。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "原创局部等高线图；人教2024审定七上§2.2书33–34页/PDF38–39页，独立自学练习。"
+    }
+  },
+  {
+    "id": "q.geog.maps-contour-topography.15",
+    "topic_id": "geog.maps-contour-topography",
+    "role": "practice",
+    "question_type": "fill_blank",
+    "prompt": "图中甲处是哪种地形部位？填两个字。",
+    "diagram": {
+      "kind": "contour_bends",
+      "elevations_m": [
+        320,
+        290,
+        260
+      ],
+      "bends_to": "right"
+    },
+    "accepted_answers": [
+      "山脊"
+    ],
+    "placeholder": "填地形部位",
+    "misconception_hint": "甲处的线向哪边凸出？那一边的标高是多少？",
+    "solving_tip": "先找甲处的线往哪边凸出，再比较两边的标高。",
+    "explanation": "①三条等高线从左到右是 320 米、290 米、260 米，右边标高更低。甲在中间标着 290 米的那条线上。\n②甲处的等高线向右凸出，也就是向较低处凸出。甲处是山脊。",
+    "pitfall_summary": "不能只凭左凸或右凸判断。要结合标高，看凸出的一边是高还是低。",
+    "core_understanding": "等高线向标高较低的一边凸出，是山脊的特征。",
+    "extension_tip": "比较甲左右两侧的等高线，哪一条标高更高？（答：左侧标着 320 米的那条。）",
+    "math_check": {
+      "kind": "rule_verified",
+      "rule_note": "320 > 290 > 260；向右凸即向较低标高凸，判为山脊。"
+    },
+    "verify": {
+      "status": "unverified",
+      "notes": "原创局部等高线图；人教2024审定七上§2.2书33–34页/PDF38–39页，独立自学练习。"
     }
   },
   {
@@ -82055,8 +82362,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "primary"
+    }
   },
   {
     "id": "q.geog.weather-climate-types.4",
@@ -82382,8 +82688,7 @@
       "status": "confirmed",
       "reviewer": "RootTrace 课程扩充教研组（逐题确认）",
       "date": "2026-12-10"
-    },
-    "diagnostic_parallel_of": "confirm"
+    }
   },
   {
     "id": "q.geog.weather-climate-types.11",

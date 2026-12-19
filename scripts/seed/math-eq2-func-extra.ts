@@ -1427,6 +1427,44 @@ const EXTRA_QUESTIONS: Question[] = [
     verify: V_EXTRA,
   },
 
+  {
+    id: 'q.func.graph-properties.11',
+    topic_id: 'func.graph-properties',
+    role: 'practice',
+    question_type: 'fill_blank',
+    prompt:
+      '准备画一次函数 $y=\\frac{3}{2}x-2$ 的图像。表中第一列取 $x=0$，第二列取 $x=2$。' +
+      '\n$$\\begin{array}{c|cc}x&0&2\\\\\\hline y&?&?\\end{array}$$\n' +
+      '按顺序填两个 $y$ 值，用逗号隔开。然后在纸上描出这两个点，用直尺画出过这两点的直线。',
+    diagram: {
+      kind: 'cartesian_plot',
+      caption: '空白坐标网格，每小格为 1。可以照着在纸上画。',
+      xRange: [-3, 3],
+      yRange: [-3, 3],
+      lines: [],
+    },
+    accepted_answers: ['-2,1', '-2, 1', '-2 ,1', '-2 , 1'],
+    placeholder: '第一个 y 值，第二个 y 值',
+    correct_feedback: '这两个 y 值核对好了。接下来，在纸上描出两点，画出过这两点的直线。',
+    misconception_hint: '按表格顺序代入 $0$ 和 $2$。先乘 $\\frac{3}{2}$，再减 $2$，不要把两个结果填反。',
+    solving_tip: '先填表。一列算 $x=0$ 的函数值，另一列算 $x=2$ 的函数值。再把每一列写成一个点。',
+    explanation:
+      '①代入 $x=0$，得 $y=\\frac{3}{2}\\times0-2=-2$。代入 $x=2$，得 $y=\\frac{3}{2}\\times2-2=1$。按表的顺序填 $-2,1$。\n' +
+      '②在纸上标出 $(0,-2)$ 和 $(2,1)$。第一个点在纵轴上，离原点向下两格；第二个点从原点向右两格、向上一格。\n' +
+      '③用直尺画一条经过这两点的直线，向两端延长。图像不是两点之间的一小段。',
+    pitfall_summary: '填表时先代入再减 $2$。描点时按“先横后纵”，别把 $(2,1)$ 写成 $(1,2)$。画的是直线，两端都要延长。',
+    core_understanding: '一次函数的图像是一条直线。选两个不同的 $x$，算出对应的 $y$，就能找到确定这条直线的两个点。',
+    extension_tip: '如果把第二列改成 $x=-2$，第二个点在哪里？（答：代入得 $y=-3-2=-5$，点是 $(-2,-5)$；它仍在同一条直线上。）',
+    math_check: {
+      kind: 'linear_func_eval', slope: '3/2', intercept: '-2',
+      checks: [{ x: '0', y: '-2' }, { x: '2', y: '1' }],
+    },
+    verify: {
+      status: 'unverified',
+      notes: '八下 §23.2 原创自学练习，独立试做已核算；内容组复核前不进入诊断或复测。页面只核对 y 值。',
+    },
+  },
+
   // ==================== 8. func.find-formula (.6, .7, .8, .9) ====================
   {
     id: 'q.func.find-formula.6',

@@ -19,7 +19,7 @@ export const QuestionBankStatus: React.FC<{
     >
       {state.error ? (
         <>
-          <span>{names}讲义与题库加载失败，请检查网络后重试。</span>
+          <span>{names}的讲义和题目这次没加载出来。</span>
           <button
             type="button"
             onClick={state.retry}

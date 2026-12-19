@@ -162,7 +162,8 @@ export const QuizView: React.FC<QuizViewProps> = ({
 
       {/* Gentle Parent Reminder Banner */}
       <div className="rounded-xl border border-amber-200/80 bg-amber-50/60 px-4 py-2.5 text-xs text-amber-950">
-        <strong>提醒家长：</strong>请让孩子独立思考作答，<strong>不要在旁边提示答案</strong>。遇到没学过或忘了的题，直接点下方「这题不会，看答案解析」，这样才能找准真正的薄弱点。
+        <strong>给家长：</strong>先让孩子自己试一试。没学过或暂时想不起来，可以跳过
+        {instantExplainMode ? '，马上看解题思路。' : '。'}
       </div>
 
       {session.targetedRetest && (
@@ -176,7 +177,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
         </p>
       ) : question.role === 'practice' && !question.diagnostic_parallel_of ? (
         <p role="status" className="rounded-xl bg-sky-50 p-3 text-sm text-sky-950">
-          这是一道补充练习，考点可能有差异，不能据此确认旧薄弱点已补上。
+          这道题用来练习。
         </p>
       ) : null}
 
@@ -238,7 +239,7 @@ export const QuizView: React.FC<QuizViewProps> = ({
                   className="inline-flex items-center gap-1.5 rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-700 hover:bg-stone-50"
                 >
                   <SkipForward className="h-3.5 w-3.5" />
-                  这题不会，看答案解析
+                  {instantExplainMode ? '这题不会，看答案解析' : '跳过这题'}
                 </button>
 
                 <button

@@ -23,7 +23,7 @@ import {
   VERIFY_STATUS_META,
   VISIBLE_SUBJECT_IDS,
 } from '../dataset.ts';
-import { countPassedSteps, loadRemediationProgress, localReportDate } from '../storage.ts';
+import { countPassedSteps, getReportSaveStatus, loadRemediationProgress, localReportDate } from '../storage.ts';
 import { QUESTION_INDEX } from '../questionBank.ts';
 
 interface HomeViewProps {
@@ -62,6 +62,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const activeEntryTopic = activeSession
     ? DATASET.topics.find((t) => t.id === activeSession.entryTopicId)
     : null;
+  const sessionNeedsRestart = activeSession != null && activeSession.dataVersion !== DATASET.manifest.data_version;
 
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     setImportError(null);
@@ -184,7 +185,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   <strong>怎么选起点：</strong>看孩子最近作业或小测哪一节错得最多，就在下方点那一节右侧的<strong>「测这一节」</strong>；拿不准就点上面的推荐起点。
                 </li>
                 <li>
-                  <strong>孩子做题时（最关键）：</strong>请做到<strong>「不提示、不催促、不责备」</strong>。遇到不会的题，鼓励孩子放心点「这题不会，看答案解析」。如果您在旁边提醒、帮他做对了，系统会误以为他已经掌握，反而漏掉真正的薄弱点。
+                  <strong>孩子做题时：</strong>先让孩子自己做。卡住了，可以点「这题不会，看答案解析」。
                 </li>
                 <li>
                   <strong>拿到报告卡后怎么补：</strong>别从最难的错题硬啃，照着报告卡排好的顺序，从<strong>「第 1 步（最底层的薄弱点）」</strong>开始。每天花 15 分钟陪孩子看一遍讲义，用讲义里的「陪练小妙招」问一句，再做对验收题就算过关。
@@ -200,16 +201,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
               <ol className="list-decimal space-y-2 pl-5 text-xs leading-relaxed text-slate-700 sm:text-sm">
                 <li>
-                  <strong>测试不是考试，不打分也不排名：</strong>会的认真做，没学过或忘了的直接点「这题不会，看答案解析」，不要瞎猜。每做完一题都能马上看到答案和解题思路。
+                  <strong>这不是考试，不打分也不排名。</strong>先自己做一做。没学过或暂时想不起来，可以跳过。默认每道题做完就能看解析。
                 </li>
                 <li>
                   <strong>先看「大白话原理」再做题：</strong>不用死背公式，每个知识点都有 1 分钟就能看懂的生活比喻和做题步骤。
                 </li>
                 <li>
-                  <strong>盯住「底层核心理解」：</strong>看完解析最底下那句黄底提示，想想“这题到底考的是什么”，同类题就都会了。
+                  <strong>看完解析再试一题：</strong>找一道同类题自己做一遍，看看刚学的方法能不能用上。
                 </li>
                 <li>
-                  <strong>当一回小老师：</strong>学完一节后，试着把这道题怎么想的讲给爸爸妈妈听——能讲明白，就说明真学会了。
+                  <strong>试着讲给家人听：</strong>说一说这道题每一步怎么想的，看看哪一步还能讲得更清楚。
                 </li>
               </ol>
             </div>
@@ -221,9 +222,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
       {activeSession && (
         <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-amber-300 bg-amber-50 p-5">
           <div>
-            <div className="text-xs font-bold text-amber-900">上次还有一次测试没做完</div>
+            <div className="text-xs font-bold text-amber-900">
+              {sessionNeedsRestart ? '题库已更新' : '上次还有一次测试没做完'}
+            </div>
             <div className="mt-1 text-sm font-semibold text-slate-900">
-              正在测：{SUBJECT_META[activeSession.subject]?.name ?? ''}「
+              {sessionNeedsRestart ? '上次选择：' : '正在测：'}{SUBJECT_META[activeSession.subject]?.name ?? ''}「
               {activeEntryTopic?.name ?? activeSession.entryTopicId}」 · 已完成{' '}
               {activeSession.answers.length} 题
             </div>
@@ -234,7 +237,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               onClick={onResumeSession}
               className="rounded-xl bg-amber-700 px-4 py-2 text-xs font-bold text-white hover:bg-amber-800"
             >
-              接着上次继续做
+              {sessionNeedsRestart ? '重新测这一节' : '接着上次继续做'}
             </button>
             <button
               type="button"
@@ -252,7 +255,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="space-y-4">
         <div>
           <h2 className="text-lg font-bold text-slate-900">
-            第二步 · 选一节：点「测这一节」找漏洞，或点「学讲义」直接看讲解和题目
+            第二步 · 选一节：点「测这一节」看看从哪一步补起，或点「学讲义」直接看讲解和题目
           </h2>
           <p className="text-xs text-slate-500">
             当前显示：{subMeta.name}全部章节
@@ -340,9 +343,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="rounded-2xl border border-stone-200 bg-white p-6 shadow-2xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="text-base font-bold text-slate-900">历史诊断报告记录（仅保存在您当前设备）</h2>
+            <h2 className="text-base font-bold text-slate-900">诊断报告</h2>
             <p className="text-xs text-slate-500">
-              可以随时打开以前的报告卡查看补学顺序，也可以导入备份文件，或一键清空本机全部记录。
+              已保存的记录留在当前浏览器。可以打开报告看补学顺序、导入备份，或清空本机记录。
             </p>
           </div>
 
@@ -418,6 +421,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <CheckCircle2 className="h-4 w-4 shrink-0 text-teal-700" />
                     {rep.headline}
                   </div>
+                  {Object.values(getReportSaveStatus(rep.reportId)).some(Boolean) && (
+                    <div className="mt-1 text-xs font-medium text-amber-800">
+                      本页暂存，可以打开报告下载备份。
+                    </div>
+                  )}
                   <div className="mt-0.5 text-xs text-slate-500">
                     学科：{SUBJECT_META[rep.subject ?? 'math']?.name ?? '数学'} · 起点：
                     {rep.entryTopicName} · 作答 {rep.stats.questionsAnswered} 题 ·{' '}

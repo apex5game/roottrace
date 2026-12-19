@@ -8,6 +8,11 @@ const REMEDIATION_PROGRESS_KEY = 'roottrace.remediation_progress.v1';
 const LEGACY_WORKBENCH_STATE_KEY = 'roottrace.workbench_draft.v1';
 const MAX_SAVED_REPORTS = 20;
 
+// Keep unsaved work usable in this page without claiming it survived a refresh.
+const reportDrafts = new Map<string, DiagnosticReport>();
+const progressDrafts = new Map<string, RemediationProgress>();
+const pendingExposure = new Map<string, number>();
+
 export function loadActiveSession(): DiagnosticSession | null {
   try {
     const raw = window.localStorage.getItem(ACTIVE_SESSION_KEY);
@@ -34,25 +39,55 @@ export function saveActiveSession(session: DiagnosticSession | null): void {
   }
 }
 
+function readStoredReports(): DiagnosticReport[] {
+  const raw = window.localStorage.getItem(SAVED_REPORTS_KEY);
+  if (!raw) return [];
+  const parsed: unknown = JSON.parse(raw);
+  if (!Array.isArray(parsed)) throw new Error('Stored report history is not an array');
+  return parsed.filter((report): report is DiagnosticReport => typeof report?.reportId === 'string');
+}
+
+function mergeReportDrafts(stored: readonly DiagnosticReport[]): DiagnosticReport[] {
+  return [
+    ...Array.from(reportDrafts.values()).reverse(),
+    ...stored.filter((report) => !reportDrafts.has(report.reportId)),
+  ].slice(0, MAX_SAVED_REPORTS);
+}
+
 export function loadSavedReports(): DiagnosticReport[] {
   try {
-    const raw = window.localStorage.getItem(SAVED_REPORTS_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as DiagnosticReport[]) : [];
+    return mergeReportDrafts(readStoredReports());
   } catch {
-    return [];
+    return mergeReportDrafts([]);
   }
 }
 
-export function saveReportToHistory(report: DiagnosticReport): DiagnosticReport[] {
-  const existing = loadSavedReports().filter((r) => r.reportId !== report.reportId);
-  const updated = [report, ...existing].slice(0, MAX_SAVED_REPORTS);
+export function getReportSaveStatus(reportId: string) {
+  return {
+    reportPending: reportDrafts.has(reportId),
+    progressPending: progressDrafts.has(reportId),
+  };
+}
+
+export function saveReportToHistory(
+  report: DiagnosticReport,
+  lastKnownReports: readonly DiagnosticReport[] = [],
+): DiagnosticReport[] {
+  reportDrafts.delete(report.reportId);
+  reportDrafts.set(report.reportId, report);
+  let updated = mergeReportDrafts(lastKnownReports);
   try {
+    updated = mergeReportDrafts(readStoredReports());
     window.localStorage.setItem(SAVED_REPORTS_KEY, JSON.stringify(updated));
   } catch {
-    // Ignore quota errors
+    // In particular, do not prune progress for records still in persisted history.
+    if (reportDrafts.size > MAX_SAVED_REPORTS) {
+      const { value: oldestDraft } = reportDrafts.keys().next();
+      if (oldestDraft) reportDrafts.delete(oldestDraft);
+    }
+    return updated;
   }
+  reportDrafts.clear();
   pruneRemediationProgress(new Set(updated.map((r) => r.reportId)));
   return updated;
 }
@@ -62,26 +97,40 @@ export function saveReportToHistory(report: DiagnosticReport): DiagnosticReport[
 // Feeds the engine so re-diagnosis and report-card retests rotate to unseen questions.
 // ---------------------------------------------------------------------------
 
+function readStoredExposure(): Record<string, number> {
+  const raw = window.localStorage.getItem(QUESTION_EXPOSURE_KEY);
+  if (!raw) return {};
+  const parsed: unknown = JSON.parse(raw);
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('Stored question exposure is not a record');
+  }
+  return parsed as Record<string, number>;
+}
+
+function mergePendingExposure(stored: Record<string, number>): Record<string, number> {
+  for (const [id, count] of pendingExposure) stored[id] = (stored[id] ?? 0) + count;
+  return stored;
+}
+
 export function loadQuestionExposure(): Record<string, number> {
   try {
-    const raw = window.localStorage.getItem(QUESTION_EXPOSURE_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, number>) : {};
+    return mergePendingExposure(readStoredExposure());
   } catch {
-    return {};
+    return mergePendingExposure({});
   }
 }
 
 export function recordQuestionExposure(questionIds: Iterable<string>): void {
-  const exposure = loadQuestionExposure();
   for (const id of new Set(questionIds)) {
-    exposure[id] = (exposure[id] ?? 0) + 1;
+    pendingExposure.set(id, (pendingExposure.get(id) ?? 0) + 1);
   }
+  if (!pendingExposure.size) return;
   try {
+    const exposure = mergePendingExposure(readStoredExposure());
     window.localStorage.setItem(QUESTION_EXPOSURE_KEY, JSON.stringify(exposure));
+    pendingExposure.clear();
   } catch {
-    // Ignore quota errors
+    // Keep already seen questions out of fresh retests while this page remains open.
   }
 }
 
@@ -122,48 +171,52 @@ export function restoreQuestionExposure(report: DiagnosticReport, progress?: Rem
   if (missing.length) recordQuestionExposure(missing);
 }
 
-function loadAllRemediationProgress(): Record<string, RemediationProgress> {
+function readStoredRemediationProgress(): Record<string, RemediationProgress> {
+  const raw = window.localStorage.getItem(REMEDIATION_PROGRESS_KEY);
+  if (!raw) return {};
+  const parsed: unknown = JSON.parse(raw);
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error('Stored remediation progress is not a record');
+  }
+  return parsed as Record<string, RemediationProgress>;
+}
+
+export function loadRemediationProgress(reportId: string): RemediationProgress {
+  const draft = progressDrafts.get(reportId);
+  if (draft) return draft;
   try {
-    const raw = window.localStorage.getItem(REMEDIATION_PROGRESS_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object'
-      ? (parsed as Record<string, RemediationProgress>)
-      : {};
+    const all = readStoredRemediationProgress();
+    return Object.hasOwn(all, reportId) ? all[reportId] ?? {} : {};
   } catch {
     return {};
   }
 }
 
-function saveAllRemediationProgress(all: Record<string, RemediationProgress>): void {
-  try {
-    window.localStorage.setItem(REMEDIATION_PROGRESS_KEY, JSON.stringify(all));
-  } catch {
-    // Ignore quota errors
-  }
-}
-
-export function loadRemediationProgress(reportId: string): RemediationProgress {
-  return loadAllRemediationProgress()[reportId] ?? {};
-}
-
 export function saveRemediationProgress(reportId: string, progress: RemediationProgress): void {
-  const all = loadAllRemediationProgress();
-  all[reportId] = progress;
-  saveAllRemediationProgress(all);
+  try {
+    const all = { ...readStoredRemediationProgress(), [reportId]: progress };
+    window.localStorage.setItem(REMEDIATION_PROGRESS_KEY, JSON.stringify(all));
+    progressDrafts.delete(reportId);
+  } catch {
+    progressDrafts.set(reportId, progress);
+  }
 }
 
-/** Drops progress of reports that fell out of the saved-report history. */
+/** Drops progress only after the corresponding history update has been persisted. */
 function pruneRemediationProgress(keepReportIds: ReadonlySet<string>): void {
-  const all = loadAllRemediationProgress();
-  let changed = false;
-  for (const id of Object.keys(all)) {
-    if (!keepReportIds.has(id)) {
-      delete all[id];
-      changed = true;
-    }
+  for (const id of progressDrafts.keys()) {
+    if (!keepReportIds.has(id)) progressDrafts.delete(id);
   }
-  if (changed) saveAllRemediationProgress(all);
+  try {
+    const all = readStoredRemediationProgress();
+    const entries = Object.entries(all);
+    const kept = entries.filter(([id]) => keepReportIds.has(id));
+    if (kept.length !== entries.length) {
+      window.localStorage.setItem(REMEDIATION_PROGRESS_KEY, JSON.stringify(Object.fromEntries(kept)));
+    }
+  } catch {
+    // Cleanup is optional; existing progress should remain intact.
+  }
 }
 
 export function countPassedSteps(report: DiagnosticReport, progress: RemediationProgress): number {
@@ -171,6 +224,9 @@ export function countPassedSteps(report: DiagnosticReport, progress: Remediation
 }
 
 export function clearAllLocalData(): void {
+  reportDrafts.clear();
+  progressDrafts.clear();
+  pendingExposure.clear();
   try {
     window.localStorage.removeItem(ACTIVE_SESSION_KEY);
     window.localStorage.removeItem(SAVED_REPORTS_KEY);

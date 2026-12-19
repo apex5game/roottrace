@@ -21,6 +21,8 @@ import type { Question } from '../../schema/index.ts';
 import {
   compareWithPreviousReport,
   pendingChecks,
+  reportAdviceForDisplay,
+  reportAnswerLabelForDisplay,
   type DiagnosticReport,
   type NodeEvaluationStatus,
   type RemediationStep,
@@ -29,6 +31,7 @@ import { DATASET, SUBJECT_META } from '../dataset.ts';
 import {
   countPassedSteps,
   downloadReportAsJson,
+  getReportSaveStatus,
   localReportDate,
   loadRemediationProgress,
   recordQuestionExposure,
@@ -206,8 +209,8 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
   const totalSteps = report.remediationSteps.length;
   const passedSteps = countPassedSteps(report, progress);
   const allStepsPassed = totalSteps > 0 && passedSteps === totalSteps;
-  const comparable = report.dataVersion === DATASET.manifest.data_version &&
-    Date.parse(report.generatedAtIso) <= Date.now();
+  const sameDataVersion = report.dataVersion === DATASET.manifest.data_version;
+  const comparable = sameDataVersion && Date.parse(report.generatedAtIso) <= Date.now();
   const comparison = comparable ? report.comparison ??
     (previousReport ? compareWithPreviousReport(previousReport, report) : null) : null;
 
@@ -245,6 +248,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
   };
 
   const allReviews = report.allQuestionReviews ?? [];
+  const { reportPending, progressPending } = getReportSaveStatus(report.reportId);
 
   return (
     <div className="mx-auto max-w-3xl space-y-5">
@@ -275,7 +279,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
             className="inline-flex items-center gap-1.5 rounded-lg border border-stone-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-stone-50"
           >
             <FileText className="h-3.5 w-3.5" />
-            保存备份文件
+            下载备份
           </button>
 
           <button
@@ -289,6 +293,13 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           </button>
         </div>
       </div>
+
+      {(reportPending || progressPending) && (
+        <p role="status" className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-950">
+          {reportPending ? '这份报告没存下来。' : '这次补学进度没存下来。'}
+          先别刷新或关闭页面。可以点上方「下载备份」保留这次进度。
+        </p>
+      )}
 
       {exportError && (
         <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs text-rose-700">
@@ -350,7 +361,9 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
 
         {!comparable && (
           <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-950">
-            这份报告的题库版本或时间与当前环境不符，仅供查阅。请重新诊断后再比较。
+            {sameDataVersion
+              ? '报告时间比当前设备时间晚。核对时间后再比较。'
+              : '这份报告仍可查看。可以用新版题目从这一节重新测起。'}
           </p>
         )}
         {comparison && (
@@ -373,9 +386,8 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
               )}
               {comparison.limited.length > 0 && (
                 <li>
-                  <strong className="text-amber-900">两题答对，证据有限：</strong>
+                  <strong className="text-amber-900">答对两题，待同类题确认：</strong>
                   {comparison.limited.map((r) => `「${r.topicName}」`).join('、')}
-                  （无法确认是两道未见的同能力题）
                 </li>
               )}
               {comparison.remaining.length > 0 && (
@@ -418,7 +430,9 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
             <div className="rounded-xl border border-stone-200 bg-white px-4 py-3">
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-800">
                 <span>补学进度：已过关 {passedSteps} / {totalSteps} 步</span>
-                <span className="font-medium text-slate-500">进度只保存在这台设备上</span>
+                <span className="font-medium text-slate-500">
+                  {reportPending || progressPending ? '进度暂留在当前页面' : '进度已保存在当前浏览器'}
+                </span>
               </div>
               <div className="mt-2 h-2 overflow-hidden rounded-full bg-stone-100">
                 <div
@@ -743,7 +757,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
                     <div>
                       <span className="text-slate-500">孩子的回答：</span>
                       <span className="font-bold text-slate-800">
-                        <MathText text={item.studentAnswerLabel} />
+                        <MathText text={reportAnswerLabelForDisplay(item.studentAnswerLabel)} />
                       </span>
                     </div>
                     <div>
@@ -808,7 +822,7 @@ export const ReportCardView: React.FC<ReportCardViewProps> = ({
           <div className="font-bold text-slate-800">给家长的温馨提醒</div>
           <ul className="list-disc space-y-1 pl-4 leading-relaxed">
             {report.retestAdvice.map((line, i) => (
-              <li key={i}>{line}</li>
+              <li key={i}>{reportAdviceForDisplay(line)}</li>
             ))}
           </ul>
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 pt-2.5 text-[11px] text-slate-500">

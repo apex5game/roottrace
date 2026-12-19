@@ -622,7 +622,7 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
         <div className="space-y-4">
           <div className="space-y-2">
             <div className="text-xs font-bold text-rose-900">
-              【第一步 · 揪出病根】下面是某同学的分步过程，请点选<strong>最先出错</strong>的那一步：
+              先选出<strong>最先出错</strong>的一步。
             </div>
             <div className="grid gap-2">
               {question.steps.map((st, idx) => {
@@ -659,7 +659,7 @@ export const QuestionInteractiveControls: React.FC<QuestionInteractiveControlsPr
 
           <div className="space-y-2">
             <div className="text-xs font-bold text-teal-900">
-              【第二步 · 正确订正】把上面最先出错的那一步改正，正确的写法应该是：
+              再选出正确的改法。
             </div>
             <div className="grid gap-2">
               {question.correction_options.map((opt) => {

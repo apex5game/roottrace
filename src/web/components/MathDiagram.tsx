@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Diagram } from '../../schema/index.ts';
+import { ContourBendsDiagram, MetricRulerDiagram } from './ReadingDiagram.tsx';
 
 interface MathDiagramProps {
   diagram: Diagram;
@@ -182,6 +183,9 @@ export const MathDiagram: React.FC<MathDiagramProps> = ({ diagram }) => {
       </figure>
     );
   }
+
+  if (diagram.kind === 'metric_ruler') return <MetricRulerDiagram diagram={diagram} />;
+  if (diagram.kind === 'contour_bends') return <ContourBendsDiagram diagram={diagram} />;
 
   // cartesian_plot
   const size = 300;

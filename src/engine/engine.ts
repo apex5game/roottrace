@@ -539,6 +539,9 @@ export function resumeDiagnosticSession(
   session: DiagnosticSession,
   seen: QuestionExposure,
 ): DiagnosticSession {
+  if (session.dataVersion !== dataset.manifest.data_version) {
+    throw new Error('A session saved with a different dataset version cannot be resumed.');
+  }
   const id = session.currentTopicId;
   if (!id || !session.currentQuestionId) return session;
   const answered = new Set(session.answers.map((a) => a.questionId));

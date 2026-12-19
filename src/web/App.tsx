@@ -141,7 +141,7 @@ export const App: React.FC = () => {
       // Questions + lessons are enough to start; explanation texts keep loading in the background.
       await ensureQuestionsLoaded(subjectsForDiagnosis(entryTopicId));
     } catch {
-      setLoadNotice('题库加载失败，请检查网络后再点一次「测这一节」。');
+      setLoadNotice('这次题目没加载出来。可以再试一次。');
       return;
     }
     setLoadNotice(null);
@@ -169,8 +169,14 @@ export const App: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const canContinueSession = activeSession?.dataVersion === DATASET.manifest.data_version;
+
   const handleResume = async () => {
     if (!activeSession) return;
+    if (!canContinueSession) {
+      await handleStartDiagnosis(activeSession.entryTopicId);
+      return;
+    }
     try {
       await ensureQuestionsLoaded(subjectsForDiagnosis(activeSession.entryTopicId));
       const resumed = resumeDiagnosticSession(DATASET, activeSession, loadQuestionExposure());
@@ -179,7 +185,7 @@ export const App: React.FC = () => {
       setLoadNotice(null);
       setRoute('quiz');
     } catch {
-      setLoadNotice('未能恢复进度，请检查网络后重试，或重新选择起点。');
+      setLoadNotice('没能恢复上次进度。可以重试，或重新选一节。');
     }
   };
 
@@ -194,9 +200,11 @@ export const App: React.FC = () => {
   const handleAnswerSubmit = async (submission: AnswerSubmission, answerRevealed = false) => {
     if (!activeSession) return;
     const nextSession = submitDiagnosticAnswer(DATASET, activeSession, submission);
-    if (!answerRevealed && activeSession.currentQuestionId) {
-      recordQuestionExposure([activeSession.currentQuestionId]);
-    }
+    const recordSubmittedQuestion = () => {
+      if (!answerRevealed && activeSession.currentQuestionId) {
+        recordQuestionExposure([activeSession.currentQuestionId]);
+      }
+    };
 
     if (nextSession.status === 'completed') {
       // The report embeds every explanation (it is saved and exported as a self-contained file), so
@@ -207,18 +215,19 @@ export const App: React.FC = () => {
         try {
           await ensureSubjectsLoaded(subjects);
         } catch {
-          // The last answer is not recorded: the child can submit it again once back online.
-          setLoadNotice('报告卡需要的解析没有下载成功，请检查网络后再提交一次这道题。');
+          // The last answer has not been committed, so submitting again does not count it twice.
+          setLoadNotice('这次没加载出解析，报告还没生成。请再提交一次这道题。');
           return;
         }
         setLoadNotice(null);
       }
+      recordSubmittedQuestion();
       const report = buildDiagnosticReport(DATASET, nextSession);
       const prior = latestEarlierReport(savedReports, report);
       if (prior && !report.comparison) {
         report.comparison = compareWithPreviousReport(prior, report) ?? undefined;
       }
-      const updatedHistory = saveReportToHistory(report);
+      const updatedHistory = saveReportToHistory(report, savedReports);
       saveActiveSession(null);
       setActiveSession(null);
       setCurrentReport(report);
@@ -226,6 +235,7 @@ export const App: React.FC = () => {
       setRoute('report');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
+      recordSubmittedQuestion();
       setActiveSession(nextSession);
       saveActiveSession(nextSession);
     }
@@ -234,7 +244,7 @@ export const App: React.FC = () => {
   const handleImportReport = (rawJson: string) => {
     const { report: imported, remediationProgress } = parseImportedReportJson(rawJson);
     restoreQuestionExposure(imported, remediationProgress);
-    const updatedHistory = saveReportToHistory(imported);
+    const updatedHistory = saveReportToHistory(imported, savedReports);
     if (remediationProgress) saveRemediationProgress(imported.reportId, remediationProgress);
     setSavedReports(updatedHistory);
     setCurrentReport(imported);
@@ -257,7 +267,7 @@ export const App: React.FC = () => {
       <div className="bg-teal-950 px-4 py-1.5 text-center text-xs font-medium text-teal-100">
         <span className="inline-flex items-center gap-1.5">
           <Lock className="h-3.5 w-3.5 text-teal-300" />
-          家长放心用：无需注册登录，不填手机号；孩子的答题记录只保存在您自己的手机或电脑上，不会上传
+          无需注册或填写手机号。答题记录留在当前浏览器，不会上传。
         </span>
       </div>
 
@@ -286,7 +296,10 @@ export const App: React.FC = () => {
           <nav className="-mx-4 flex w-[calc(100%+2rem)] items-center gap-1 overflow-x-auto px-4 [scrollbar-width:none] sm:mx-0 sm:w-auto sm:flex-wrap sm:gap-1.5 sm:overflow-visible sm:px-0">
             <button
               type="button"
-              onClick={() => setRoute(activeSession && route === 'quiz' ? 'quiz' : 'home')}
+              onClick={() => {
+                if (!canContinueSession) setRoute('home');
+                else if (route !== 'quiz') void handleResume();
+              }}
               className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap transition ${
                 route === 'home' || route === 'quiz'
                   ? 'bg-teal-900 text-white'
@@ -294,7 +307,7 @@ export const App: React.FC = () => {
               }`}
             >
               <Compass className="h-3.5 w-3.5" />
-              {activeSession ? '继续找漏洞' : '找漏洞（选起点）'}
+              {canContinueSession ? '继续做题' : '选一节做个摸底'}
             </button>
 
             <button
